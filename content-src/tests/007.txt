@@ -1,0 +1,274 @@
+TITLE: IBPS SO IT Prelims – Mock Test 7 (Top 25 MCQs)
+SUBJECT: it-knowledge
+
+Q: Which of the following statements is FALSE?
+A) A standard view generally stores the query definition rather than an independent physical copy of the underlying table data.
+B) Stored procedures can improve modularity and reduce network traffic by encapsulating multiple SQL statements into a single executable program.
+C) Database triggers execute automatically in response to predefined database events and generally execute within the same transaction that triggered them.
+D) Every trigger is executed only after a transaction has been successfully committed to the database. *
+E) Although views simplify data access and enhance security, they do not necessarily improve query performance in every situation.
+EXP: Source: Mock Test 7
+
+Q: A Binary Search Tree is constructed by inserting the keys in strictly increasing order.
+Which consequence is most likely?
+A) The tree automatically becomes balanced.
+B) Search complexity always remains O(log n).
+C) The tree degenerates into a linear structure, making search operations O(n). *
+D) Duplicate nodes are automatically removed.
+E) The inorder traversal no longer produces sorted output.
+EXP: Source: Mock Test 7
+
+Q: An organization wants employees to send emails to external mail servers.
+Which default port is primarily used for this communication?
+A) 21
+B) 25 *
+C) 53
+D) 110
+E) 143
+EXP: Source: Mock Test 7
+
+Q: A database designer is evaluating different integrity constraints while designing an
+enterprise database.
+During the discussion, the following observations are made:
+1.A PRIMARY KEY constraint guarantees both uniqueness and non-null values for the participating column(s).
+2.A UNIQUE constraint and a PRIMARY KEY constraint are functionally identical because both prevent
+duplicate values under all circumstances.
+3.A CHECK constraint validates every inserted or modified value against a specified logical condition, but it
+does not enforce relationships between rows in different tables.
+4.A DEFAULT constraint is applied only when an explicit value is not supplied for the corresponding column.
+5.A NOT NULL constraint alone is sufficient to uniquely identify every record in a table.
+Which of the following is correct?
+A) Only 1, 2 and 3 are correct.
+B) Only 1, 3 and 4 are correct. *
+C) Only 2, 4 and 5 are correct.
+D) Only 1, 2, 3 and 4 are correct.
+E) All five statements are correct.
+EXP: Source: Mock Test 7
+
+Q: A software company develops a class Employee containing common attributes
+such as Employee ID and Name. Another class Manager extends Employee by adding
+team size and project details.
+Which inheritance relationship is demonstrated?
+A) Multiple Inheritance
+B) Multilevel Inheritance
+C) Hierarchical Inheritance
+D) Single Inheritance *
+E) Hybrid Inheritance
+EXP: Source: Mock Test 7
+
+Q: A developer reads a few lines from a text file and then immediately attempts to read
+the same lines again without reopening the file.
+Instead of obtaining the previous data, the program continues reading from the current
+location.
+Which concept best explains this behavior?
+A) Python automatically caches previously read data.
+B) The file pointer advances after every read operation and maintains the current position. *
+C) Read mode automatically deletes processed data.
+D) The operating system permanently closes the file after each read.
+E) The file becomes write-protected after the first read operation.
+EXP: Source: Mock Test 7
+
+Q: A retail company wants to identify only those product categories that have a
+sufficient number of recorded sales transactions before performing further business
+analysis.
+The database administrator suggests using the HAVING clause instead of the WHERE
+clause.
+Which of the following best explains this recommendation?
+A) HAVING filters individual rows before grouping, whereas WHERE filters complete tables after grouping.
+B) HAVING is evaluated after the GROUP BY operation and is therefore capable of filtering groups based on aggregate values, unlike WHERE. *
+C) WHERE and HAVING are completely interchangeable whenever aggregate functions are involved.
+D) HAVING can be used only with COUNT(), whereas WHERE supports all aggregate functions.
+E) GROUP BY automatically removes duplicate rows, making HAVING mandatory for every grouped query.
+EXP: Source: Mock Test 7
+
+Q: A processor repeatedly accesses a frequently used operand during program
+execution. To minimize memory access time, the operand is temporarily stored in the
+fastest storage location available inside the CPU.
+Which component stores this operand?
+A) Cache Memory
+B) Main Memory
+C) Register *
+D) Secondary Storage
+E) Virtual Memory
+EXP: Source: Mock Test 7
+
+Q: A network engineer explains the purpose of TCP's three-way handshake before
+reliable communication begins. One trainee argues that the handshake exists merely to
+exchange IP addresses, while another claims it helps both communicating hosts
+synchronize sequence numbers before data transfer.
+Which statement best explains the primary objective of the TCP three-way handshake?
+A) To assign unique IP addresses dynamically before data transmission begins.
+B) To synchronize sequence numbers, verify bidirectional communication and establish a reliable connection before exchanging application data. *
+C) To determine the shortest routing path between sender and receiver using routing protocols.
+D) To perform encryption and authentication before every TCP session.
+E) To detect and correct transmission errors using CRC before establishing the connection.
+EXP: Source: Mock Test 7
+
+Q: Which option correctly associates networking devices with their primary OSI layers?
+A) Hub – Network, Router – Physical, Switch – Transport
+B) Router – Data Link, Bridge – Network, Hub – Session
+C) Hub – Physical, Switch – Data Link, Router – Network *
+D) Router – Presentation, Hub – Transport, Switch – Session
+E) Bridge – Transport, Hub – Network, Router – Data Link
+EXP: Source: Mock Test 7
+
+Q: A switch forwards Ethernet frames based on MAC addresses.
+Which additional function is also performed at the same OSI layer?
+A) Logical addressing
+B) Routing
+C) Framing and error detection *
+D) End-to-end reliability
+E) Data encryption
+EXP: Source: Mock Test 7
+
+Q: A startup is evaluating different cloud service models.
+•Team A wants virtual machines with complete administrative control.
+•Team B wants only a development platform to deploy applications.
+•Team C wants a ready-to-use business application without worrying about infrastructure or
+software maintenance.
+Which option correctly maps these requirements?
+A) Team A – SaaS, Team B – IaaS, Team C – PaaS
+B) Team A – IaaS, Team B – PaaS, Team C – SaaS *
+C) Team A – PaaS, Team B – SaaS, Team C – IaaS
+D) Team A – Public Cloud, Team B – Hybrid Cloud, Team C – SaaS
+E) Team A – IaaS, Team B – SaaS, Team C – PaaS
+EXP: Source: Mock Test 7
+
+Q: A company is designing a network for its headquarters where uninterrupted
+communication is critical. The management wants the network to continue functioning
+even if multiple communication links fail, but is willing to bear a higher installation cost.
+Which network topology best satisfies this requirement?
+A) Bus Topology
+B) Ring Topology
+C) Star Topology
+D) Mesh Topology *
+E) Tree Topology
+EXP: Source: Mock Test 7
+
+Q: An attacker floods a banking website with an enormous volume of requests
+originating from thousands of compromised devices, making the service unavailable to
+legitimate users.
+Which attack best describes this incident?
+A) Man-in-the-Middle Attack
+B) Denial-of-Service (DDoS)
+C) Distributed Denial-of-Service (DDoS) *
+D) Session Hijacking
+E) Cross-Site Request Forgery
+EXP: Source: Mock Test 7
+
+Q: A software architect designs a banking system where:
+•Customer details cannot be accessed directly.
+•Different account types inherit common account features.
+•Each account calculates interest differently using the same method name.
+Which combination of OOP principles is correctly represented?
+A) Abstraction, Aggregation, Composition
+B) Encapsulation, Inheritance, Runtime Polymorphism *
+C) Inheritance, Recursion, Encapsulation
+D) Polymorphism, Threading, Encapsulation
+E) Encapsulation, Exception Handling, Composition
+EXP: Source: Mock Test 7
+
+Q: A bank deploys a virtual assistant that answers customer queries, recommends
+suitable banking products, and performs only the tasks for which it has been specifically
+designed. It cannot independently perform unrelated activities such as driving a car or
+diagnosing diseases.
+Which type of Artificial Intelligence best describes this system?
+A) Artificial General Intelligence (AGI)
+B) Narrow Artificial Intelligence (ANI) *
+C) Super Artificial Intelligence (ASI)
+D) Hybrid Intelligence
+E) Distributed Intelligence
+EXP: Source: Mock Test 7
+
+Q: A software project consists of hundreds of Python files organized into logical
+directories to improve maintainability and code reuse.
+Which Python feature primarily supports this organization?
+A) Lambda Functions
+B) Packages *
+C) Dictionaries
+D) Tuples
+E) List Comprehensions
+EXP: Source: Mock Test 7
+
+Q: A data scientist divides a dataset into two separate subsets before building a
+predictive model.
+What is the primary purpose of the testing dataset?
+A) To optimize model parameters during learning.
+B) To increase the amount of training data.
+C) To evaluate the model's performance on previously unseen data. *
+D) To remove noisy observations.
+E) To perform feature engineering.
+EXP: Source: Mock Test 7
+
+Q: A software engineer provisions a virtual machine from a cloud provider's web
+portal without contacting the provider's technical support or waiting for manual
+approval.
+Which cloud characteristic is best illustrated?
+A) Resource Pooling
+B) Broad Network Access
+C) Measured Service
+D) On-demand Self-Service *
+E) Multi-tenancy
+EXP: Source: Mock Test 7
+
+Q: A company wants to group similar customers into different market segments
+without any predefined labels.
+Which algorithm is most appropriate?
+A) Linear Regression
+B) Support Vector Machine
+C) K-Means Clustering *
+D) Decision Tree
+E) K-Nearest Neighbors
+EXP: Source: Mock Test 7
+
+Q: An ATM allows customers to withdraw cash, check balance, and transfer funds
+through a simple interface. Customers are unaware of the complex authentication,
+transaction logging, and database operations performed internally.
+Which OOP principle is best illustrated?
+A) Encapsulation
+B) Inheritance
+C) Abstraction *
+D) Polymorphism
+E) Aggregation
+EXP: Source: Mock Test 7
+
+Q: An application needs to read the existing contents of a file and modify certain
+portions without deleting the remaining data. The file is guaranteed to exist.
+Which file mode is most suitable?
+A) w
+B) a
+C) r
+D) r+ *
+E) x
+EXP: Source: Mock Test 7
+
+Q: A navigation application must determine the minimum number of roads required
+to reach a destination in an unweighted graph.
+Which traversal algorithm is most appropriate?
+A) Depth-First Search
+B) Prim's Algorithm
+C) Breadth-First Search *
+D) Kruskal's Algorithm
+E) Heap Sort
+EXP: Source: Mock Test 7
+
+Q: Which statement best describes the Sliding Window mechanism in TCP?
+A) It prevents duplicate IP addresses.
+B) It allows multiple segments to be transmitted before receiving acknowledgments, improving throughput. *
+C) It performs packet routing.
+D) It compresses transmitted data.
+E) It replaces congestion control.
+EXP: Source: Mock Test 7
+
+Q: A bank maintains a table containing customer account numbers, balances, Aadhaar
+numbers, PAN details and loan information. Different departments require access to only
+specific portions of this data without exposing confidential columns or allowing direct
+access to the original table.
+Which database feature provides the most appropriate solution while minimizing
+application changes?
+A) Clustered Index
+B) View *
+C) Stored Procedure
+D) Trigger
+E) CHECK Constraint
+EXP: Source: Mock Test 7

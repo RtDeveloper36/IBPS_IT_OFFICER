@@ -1,0 +1,1460 @@
+TITLE: IBPS SO IT Officer – PK Mock 4
+SUBJECT: it-knowledge
+
+Q: Which semantic tag is generally used for the introductory content of a webpage or section?
+A) <head>
+B) <header> *
+C) <intro>
+D) <top>
+E) None of these
+EXP: <header> holds introductory content / a group of navigational or heading elements for a page or a <section>. <head> is metadata (title, CSS/JS links) and is NOT rendered; <top> and <intro> are not real HTML tags.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Where should a session identifier or authentication token be stored to minimize the risk of a Cross-Site Scripting (XSS) attack?
+A) A Custom HTTP Request Header
+B) In an in-memory application variable
+C) An HttpOnly and Secure cookie *
+D) localStorage with a fallback to sessionStorage
+E) None of these
+EXP: An HttpOnly cookie cannot be read by JavaScript, so injected XSS script cannot steal it; Secure ensures it travels only over HTTPS. localStorage/sessionStorage are readable by any script on the page and are the classic XSS token-theft target.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: In an API, a URL that identifies a particular resource is called:
+A) Endpoint *
+B) Header
+C) Payload
+D) Gateway
+E) None of these
+EXP: An endpoint is the specific URL at which a resource can be accessed (e.g. /accounts/123/balance). A gateway routes/aggregates API traffic, headers carry metadata, and the payload is the request/response body.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which of the following is a web server?
+A) Node.js
+B) MySQL
+C) Apache *
+D) Docker
+E) None of these
+EXP: Apache HTTP Server (httpd) is a dedicated web server. Node.js is a JS runtime, MySQL is a database, Docker is a containerization platform. (Note: Node can host a server, but Apache is the purpose-built web server here.)
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which cookie attribute ensures that a cookie is sent only over HTTPS?
+A) Encrypted
+B) Secure *
+C) SameSite
+D) HttpOnly
+E) None of these
+EXP: The Secure attribute restricts the cookie to encrypted HTTPS connections. HttpOnly blocks JS access, SameSite mitigates CSRF, and 'Encrypted' is not a cookie attribute.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which CSS property is used to change the text color?
+A) font-color
+B) foreground-color
+C) color *
+D) text-color
+E) None of these
+EXP: 'color' sets the foreground/text color of an element. font-color, text-color and foreground-color are not valid CSS properties.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which DOM method returns the first element matching a specified CSS selector?
+A) document.getElementById()
+B) document.querySelector() *
+C) document.querySelectorAll()
+D) document.getElementsByClassName()
+E) None of these
+EXP: querySelector() returns the FIRST matching element for any CSS selector. querySelectorAll() returns ALL matches (a NodeList); getElementById()/getElementsByClassName() match only by id/class, not arbitrary selectors.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: What is a reverse proxy?
+A) A server that receives client requests and forwards them to backend servers *
+B) A client that connects directly to another client
+C) A DNS resolver
+D) A database index
+E) None of these
+EXP: A reverse proxy sits in front of backend servers, receiving client requests and forwarding them (used for load balancing, SSL termination, caching). A forward proxy sits in front of clients instead.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A customer calls a bank's REST API for account details without a valid token and receives HTTP status 401. This indicates the request:
+A) Hit a non-existent resource
+B) Was authenticated but forbidden
+C) Was not authenticated (credentials missing/invalid) *
+D) Succeeded
+E) None of these
+EXP: + 401 Unauthorized = the client is not authenticated (no/invalid credentials). 403 Forbidden = authenticated but not allowed; 404 = resource not found; 200 = success.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A bank's API must let a client replace a customer's ENTIRE profile such that repeating the same call has the same effect. Which HTTP method fits best?
+A) PATCH
+B) POST
+C) PUT *
+D) GET
+E) None of these
+EXP: + PUT is idempotent and replaces the full resource — repeating it yields the same state. POST creates/appends (not idempotent), PATCH is a partial update, GET only reads.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: To make a payment API safe against duplicate charges when a client retries a timed-out request, the design mainly relies on the request being:
+A) Idempotent *
+B) Cached
+C) Stateful
+D) Encrypted
+E) None of these
+EXP: + Idempotency means processing the same request multiple times has the same net effect (one charge). Banks add an idempotency key so retries don't double-debit; encryption/caching don't solve duplication.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which semantic HTML5 tag is intended to wrap a block of navigation links?
+A) <nav> *
+B) <menu>
+C) <navigate>
+D) <links>
+E) None of these
+EXP: + <nav> marks a section of major navigation links. <menu> is for command/context menus; <links> and <navigate> are not valid tags.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which of the following is NOT a valid way to apply CSS to an HTML page?
+A) External via a linked .css file
+B) Via a <css> element in the body *
+C) Internal via a <style> block
+D) Inline via the style attribute
+E) None of these
+EXP: + CSS is applied inline (style=), internally (<style>), or externally (<link rel=stylesheet>). There is no <css> element.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which of the following is NOT an essential characteristic of cloud computing?
+A) On-demand self-service
+B) Manual resource allocation only *
+C) Resource pooling
+D) Broad network access
+E) None of these
+EXP: The five NIST essential characteristics are on-demand self-service, broad network access, resource pooling, rapid elasticity, and measured service. Manual-only allocation is the opposite of on-demand self-service.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: The ability of a user to provision computing resources automatically without human interaction with the service provider is called:
+A) Rapid Elasticity
+B) On-Demand Self-Service *
+C) Resource Pooling
+D) Measured Service
+E) None of these
+EXP: On-demand self-service lets a consumer provision compute/storage automatically without human intervention from the provider. Rapid elasticity is about scaling up/down; measured service is metered usage.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which service model provides a platform for developers to build, deploy, and manage applications without managing the underlying infrastructure?
+A) SaaS
+B) PaaS *
+C) DaaS
+D) IaaS
+E) None of these
+EXP: PaaS (Platform as a Service) gives runtimes, middleware and tools to build/deploy apps while the provider manages OS, servers and networking. IaaS gives raw infrastructure; SaaS gives finished apps.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Cloud services being accessible through standard networks and devices such as laptops, smartphones, and tablets represents:
+A) Measured Service
+B) Broad Network Access *
+C) Virtualization
+D) Resource Pooling
+E) None of these
+EXP: Broad network access = capabilities available over the network and reachable by heterogeneous thin/thick clients (phones, tablets, laptops).
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which cloud service model provides virtual machines, storage, and networking resources?
+A) SaaS
+B) PaaS
+C) DBaaS only
+D) IaaS *
+E) None of these
+EXP: IaaS (Infrastructure as a Service) provides fundamental compute (VMs), storage and networking; the consumer manages OS and above.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Amazon EC2 is primarily an example of:
+A) Community Cloud
+B) SaaS
+C) IaaS *
+D) PaaS
+E) None of these
+EXP: Amazon EC2 rents virtual machines (compute infrastructure) — the classic IaaS offering.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Google App Engine is an example of:
+A) Private Cloud
+B) IaaS
+C) SaaS
+D) PaaS *
+E) None of these
+EXP: Google App Engine is a managed platform where you deploy application code and Google runs the underlying servers/scaling — a PaaS.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which cloud service model provides a complete software application to end users?
+A) PaaS
+B) HaaS
+C) IaaS
+D) SaaS *
+E) None of these
+EXP: SaaS delivers a ready-to-use application (e.g. Gmail, Salesforce) over the browser; the provider manages everything beneath it.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which of the following correctly represents the order of increasing abstraction?
+A) IaaS → PaaS → SaaS *
+B) PaaS → IaaS → SaaS
+C) SaaS → PaaS → IaaS
+D) IaaS → SaaS → PaaS
+E) None of these
+EXP: IaaS is closest to raw hardware (least abstract); PaaS abstracts the OS/runtime; SaaS abstracts everything (most abstract). So increasing abstraction = IaaS → PaaS → SaaS.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A company wants to use an online email application without installing or maintaining the software. Which model is most suitable?
+A) SaaS *
+B) IaaS
+C) Private Cloud only
+D) PaaS
+E) None of these
+EXP: A fully hosted email app with no install/maintenance is SaaS — the provider runs and updates the software; the user just logs in.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which of the following correctly matches the cloud provider and service?
+A) All of the above *
+B) Google Cloud — Compute Engine
+C) AWS — EC2
+D) Microsoft Azure — Virtual Machines
+E) None of these
+EXP: All three are correct IaaS compute services: AWS EC2, Google Cloud Compute Engine, Azure Virtual Machines.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Virtualization primarily enables:
+A) Elimination of operating systems
+B) Only one application to run on a computer
+C) Removal of all hardware
+D) One physical resource to be divided into multiple virtual resources *
+E) None of these
+EXP: Virtualization abstracts one physical machine into many isolated virtual machines/resources, improving utilization. It does not remove the OS or hardware.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: The software layer that creates and manages Virtual Machines is called:
+A) Hypervisor *
+B) Compiler
+C) Firewall
+D) Container Registry
+E) None of these
+EXP: A hypervisor (VMM) creates, runs and manages VMs and allocates hardware to them. A container registry stores container images; it does not create VMs.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Docker is primarily used for:
+A) Replacing databases
+B) Managing physical network cables
+C) Creating only virtual machines
+D) Creating and managing containers *
+E) None of these
+EXP: Docker packages applications into lightweight containers that share the host OS kernel. It works with containers, not physical cabling or VMs.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which statement correctly differentiates a Virtual Machine from a Container?
+A) Both always require separate guest operating systems
+B) Containers are always heavier than VMs
+C) VM includes a guest OS, while containers generally share the host OS kernel *
+D) VM shares the host OS kernel, while containers include a complete guest OS
+E) None of these
+EXP: A VM runs a full guest OS on a hypervisor (heavier); a container shares the host kernel and packages only the app + dependencies (lighter, faster to start).
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A Type-1 (bare-metal) hypervisor is one that:
+A) Runs directly on the physical hardware *
+B) Runs as an application on top of a host OS
+C) Can only create containers
+D) Requires a browser to launch VMs
+E) None of these
+EXP: + Type-1 hypervisors (VMware ESXi, Microsoft Hyper-V, Xen) run directly on hardware for performance and are used in data centres. Type-2 (VirtualBox, VMware Workstation) run as an app on a host OS.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A bank runs hundreds of containers across many servers and needs automated deployment, scaling and self-healing. Which tool is designed for this?
+A) Grafana
+B) MySQL
+C) Apache
+D) Kubernetes *
+E) None of these
+EXP: + Kubernetes is a container-orchestration platform that schedules, scales and self-heals containerized workloads across a cluster.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A bank is billed only for the exact compute-seconds and storage it actually uses each month. This directly reflects which cloud characteristic?
+A) Resource pooling
+B) Measured service *
+C) Multi-tenancy
+D) Broad network access
+E) None of these
+EXP: + Measured service = usage is metered and billed pay-per-use. Rapid elasticity is about scaling; measured service is about the metering/billing itself.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: During peak salary-credit days, a bank's cloud app automatically adds servers and removes them afterwards. This is an example of:
+A) Rapid elasticity *
+B) Data residency
+C) Vendor lock-in
+D) Resource pooling
+E) None of these
+EXP: + Rapid elasticity is the ability to scale capacity out and back in quickly with demand, appearing near-unlimited to the consumer.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which AWS service is primarily object storage (buckets of files)?
+A) VPC
+B) RDS
+C) EC2
+D) S3 *
+E) None of these
+EXP: + Amazon S3 (Simple Storage Service) is object storage. EC2 = compute VMs, RDS = managed relational DB, VPC = virtual network.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A bank runs a fraud-check function that executes only when a transaction arrives, with no server to manage. This 'serverless' model is exemplified by:
+A) Apache Tomcat
+B) Amazon EC2
+C) Docker Hub
+D) AWS Lambda *
+E) None of these
+EXP: + AWS Lambda is Function-as-a-Service (serverless) — code runs on demand and you never provision servers. EC2/Tomcat still require server management.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A bank rents virtual machines from a cloud provider but installs, patches and manages the OS and its core banking software itself. This is which service model?
+A) IaaS *
+B) PaaS
+C) BPaaS
+D) SaaS
+E) None of these
+EXP: + Renting VMs while managing the OS and application yourself is IaaS — the provider handles only the underlying hardware/hypervisor.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A bank keeps customer PII on its own private cloud for compliance but 'bursts' non-sensitive analytics to a public cloud at month-end. This deployment model is called:
+A) Hybrid cloud *
+B) Public cloud
+C) Private cloud
+D) Community cloud
+E) None of these
+EXP: + Hybrid cloud combines a private cloud (sensitive workloads) with a public cloud (scalable/bursty workloads), with data and apps moving between them.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: By the CAP theorem, when a network partition occurs, a distributed banking database must trade off between:
+A) Encryption and Hashing
+B) Latency and Bandwidth
+C) Consistency and Availability *
+D) Cost and Performance
+E) None of these
+EXP: + CAP: under a network Partition you can guarantee either Consistency or Availability, not both. Core banking usually favours consistency (correct balances) over availability.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: An organization configures its firewall with the rules: (1) Allow traffic from 192.168.1.0/24, (2) Deny all traffic from 192.168.1.50, (3) Allow HTTP from all sources. If rules are processed top-to-bottom with a first-match approach, what is the most important issue?
+A) HTTP traffic can never be filtered
+B) Firewalls cannot filter IP addresses
+C) The second rule may never be reached for traffic already matched by the first rule *
+D) Firewalls always process rules randomly
+E) None of these
+EXP: 192.168.1.50 is inside 192.168.1.0/24, so rule 1 allows it first and the more specific Deny (rule 2) is never reached. Order matters: put the specific Deny above the broad Allow.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: In VPN communication, tunneling primarily refers to:
+A) Blocking all network traffic
+B) Encapsulating one network protocol packet inside another to create a logical communication path *
+C) Physically digging a cable tunnel between two networks
+D) Converting plaintext directly into a hash
+E) None of these
+EXP: Tunneling wraps (encapsulates) an original packet inside another packet, creating a secure logical path across a public network — the basis of VPNs (e.g. IPsec).
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which IPsec mode encapsulates and protects the entire original IP packet, including the original IP header?
+A) Proxy Mode
+B) Transport Mode
+C) Broadcast Mode
+D) Tunnel Mode *
+E) None of these
+EXP: Tunnel mode encrypts the WHOLE original IP packet (header + payload) and prepends a new IP header — used for site-to-site VPNs. Transport mode protects only the payload and keeps the original header.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which SHA algorithm produces a 256-bit message digest?
+A) SHA-224
+B) SHA-512
+C) SHA-256 *
+D) SHA-1
+E) None of these
+EXP: SHA-256 outputs 256 bits. SHA-1 = 160 bits, SHA-224 = 224 bits, SHA-512 = 512 bits.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A company uses RSA to securely exchange a secret AES key between two systems. Why is this hybrid approach commonly used?
+A) AES provides key exchange while RSA provides only hashing
+B) Both RSA and AES are hashing algorithms
+C) RSA is generally suitable for encrypting large amounts of data faster than AES
+D) RSA can securely exchange keys, while AES is efficient for bulk data encryption *
+E) None of these
+EXP: Asymmetric RSA safely transports the symmetric key without a pre-shared secret, then fast symmetric AES encrypts the bulk data. RSA alone is far too slow for large data.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which of the following combinations contains only encryption algorithms?
+A) SHA-256, RSA, MD5
+B) DES, AES, RSA *
+C) SHA-3, SHA-512, AES
+D) MD5, SHA-1, SHA-256
+E) None of these
+EXP: DES and AES are symmetric ciphers, RSA is an asymmetric cipher — all encryption. MD5 and every SHA are hash functions, not encryption.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A security engineer needs algorithms for: (1) Bulk data encryption, (2) Message integrity verification, (3) Secure public-key encryption. Which combination is most appropriate?
+A) SHA-256, AES, MD5
+B) MD5, SHA-1, DES
+C) RSA, DES, AES
+D) AES, SHA-256, RSA *
+E) None of these
+EXP: AES = fast symmetric bulk encryption; SHA-256 = integrity (hash); RSA = secure public-key encryption. The mapping (1)AES (2)SHA-256 (3)RSA is exactly right.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which of the following correctly represents a common digital signature process?
+A) Message → DES → MD5 decryption → Signature
+B) Message → Hash → Encrypt hash with private key → Digital Signature *
+C) Message → AES → Public key → Hash
+D) Message → IP address → RSA → Certificate
+E) None of these
+EXP: To sign: hash the message, then encrypt the hash (digest) with the signer's PRIVATE key. The verifier decrypts with the signer's public key and compares hashes.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A digital certificate binds an entity's identity to which important cryptographic component?
+A) Password hash
+B) Public key *
+C) Private key
+D) MAC address
+E) None of these
+EXP: An X.509 certificate binds an identity to its PUBLIC key, signed by a CA. (The private key is kept secret by the owner and is never inside the certificate — signing uses the private key, but the cert publishes the public key.)
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A firewall examines the source IP, destination IP, port number and protocol of each packet but does NOT keep information about previous connections. Which type is this?
+A) Stateful Inspection Firewall
+B) Next-Generation Firewall
+C) Proxy Firewall
+D) Stateless Packet-Filtering Firewall *
+E) None of these
+EXP: A stateless packet-filtering firewall inspects each packet independently against rules, with no memory of connection state. A stateful firewall tracks connection state; NGFW adds app awareness.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which of the following algorithms can be used for creating digital signatures?
+A) All of the above *
+B) DSA
+C) RSA
+D) ECDSA
+E) None of these
+EXP: RSA, DSA and ECDSA are all standard digital-signature algorithms (ECDSA is the elliptic-curve variant of DSA).
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: An attacker sends a TCP SYN to a target port; on receiving SYN-ACK infers the port is open but never completes the three-way handshake. Which scan is this?
+A) UDP Scan
+B) XMAS Scan
+C) SYN Scan / Half-Open Scan *
+D) TCP Connect Scan
+E) None of these
+EXP: A SYN (half-open) scan sends SYN, reads the SYN-ACK to mark the port open, then sends RST instead of ACK — never completing the handshake, so it is stealthier and faster than a full connect scan.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: In a TCP NULL scan, the scanner sends a TCP packet with:
+A) Only the ACK flag set
+B) All TCP flags set
+C) No TCP flags set *
+D) Only the SYN flag set
+E) None of these
+EXP: A NULL scan sends a packet with NO flags set. Per RFC 793, a closed port replies RST while an open port stays silent (works only on RFC-compliant stacks).
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which of the following represents the correct general classification of a port based on the response received during scanning?
+A) Open, Closed, and Filtered *
+B) Public, Private, and Hybrid
+C) Encrypted, Hashed, and Signed
+D) Stateful, Stateless, and Proxy
+E) None of these
+EXP: Scanners classify ports as Open (service listening), Closed (no service but reachable), or Filtered (no clear response — usually a firewall dropping packets).
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which of the following is the correct order of hash output size from smallest to largest?
+A) MD5 < SHA-1 < SHA-256 < SHA-512 *
+B) SHA-1 < MD5 < SHA-512 < SHA-256
+C) SHA-512 < SHA-256 < SHA-1 < MD5
+D) MD5 < SHA-256 < SHA-1 < SHA-512
+E) None of these
+EXP: MD5 = 128 bits < SHA-1 = 160 < SHA-256 = 256 < SHA-512 = 512.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which of the following is a correct comparison between DES and AES?
+A) DES uses a 56-bit effective key, while AES supports 128-, 192-, and 256-bit keys *
+B) DES is asymmetric while AES is a hashing algorithm
+C) DES has a 128-bit block size and AES has a 64-bit block size
+D) AES is weaker than DES because it uses fewer key sizes
+E) None of these
+EXP: DES has a 56-bit effective key (64-bit block); AES supports 128/192/256-bit keys (128-bit block) and is far stronger. Both are symmetric block ciphers, not hashes.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: In RSA encryption, which key is generally used to encrypt a message intended for a particular recipient?
+A) Sender's private key
+B) Recipient's private key
+C) Recipient's public key *
+D) Sender's public key only
+E) None of these
+EXP: Encrypt with the RECIPIENT's public key so only that recipient can decrypt with their private key. (Signing, in contrast, uses the sender's private key.)
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A bank must prove that a customer who authorized an online transfer cannot later deny doing so. Which security service provides this?
+A) Anonymity
+B) Availability
+C) Confidentiality
+D) Non-repudiation *
+E) None of these
+EXP: + Non-repudiation prevents a party from denying an action; it is achieved with digital signatures (sign with the customer's private key).
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Encryption of data primarily protects which pillar of the CIA triad?
+A) Confidentiality *
+B) Availability
+C) Accountability
+D) Integrity
+E) None of these
+EXP: + Encryption keeps data secret from unauthorized parties = Confidentiality. Hashing/MACs address integrity; redundancy/backups address availability.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A bank compares a received file's SHA-256 hash with the sender's hash to detect tampering. This primarily provides:
+A) Compression
+B) Integrity *
+C) Confidentiality
+D) Availability
+E) None of these
+EXP: + A matching hash confirms the data was not altered in transit = Integrity. It does not hide (confidentiality) or ensure uptime (availability).
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Two systems that have never met need to agree on a shared secret over an insecure channel. Which algorithm is designed for this key exchange?
+A) Diffie-Hellman *
+B) DES
+C) MD5
+D) AES
+E) None of these
+EXP: + Diffie-Hellman lets two parties derive a shared secret over a public channel without transmitting it. AES/DES encrypt data; MD5 hashes.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A bank stores password hashes with a unique random 'salt' per user. The main purpose of the salt is to:
+A) Compress the hash
+B) Encrypt the password reversibly
+C) Defeat precomputed rainbow-table attacks *
+D) Speed up hashing
+E) None of these
+EXP: + A per-user salt makes identical passwords hash differently, so a single precomputed rainbow table cannot crack many accounts at once.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A one-time password (OTP) sent to a registered mobile for net-banking login belongs to which authentication factor?
+A) Something you are
+B) Somewhere you are
+C) Something you know
+D) Something you have *
+E) None of these
+EXP: + An OTP delivered to a device you possess is 'something you have'. A password is 'something you know'; a fingerprint is 'something you are'.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A flood of bogus requests makes a bank's internet-banking site unreachable to real customers. This DDoS attack primarily targets which security goal?
+A) Confidentiality
+B) Availability *
+C) Integrity
+D) Non-repudiation
+E) None of these
+EXP: + DoS/DDoS attacks exhaust resources to deny service = attack on Availability.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: To comply with PCI-DSS, a bank replaces stored card numbers (PAN) with a non-sensitive surrogate value. This technique is called:
+A) Compression
+B) Tokenization *
+C) Normalization
+D) Fragmentation
+E) None of these
+EXP: + Tokenization substitutes the PAN with a token that has no exploitable value, reducing PCI-DSS scope. The real PAN is kept in a secure vault.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A Web Application Firewall (WAF) protecting a bank's customer portal mainly defends against:
+A) Weak Wi-Fi signals
+B) Physical theft of servers
+C) Layer-7 web attacks such as SQL injection and XSS *
+D) Power failures
+E) None of these
+EXP: + A WAF inspects HTTP(S) traffic to block application-layer attacks (SQLi, XSS, CSRF). A network firewall filters IP/port, not app payloads.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: An XMAS scan sends a TCP packet with which flags set?
+A) SYN only
+B) FIN, PSH and URG *
+C) No flags
+D) ACK only
+E) None of these
+EXP: + An XMAS scan 'lights up' the packet with FIN, PSH and URG flags. A NULL scan sets none; a SYN scan sets SYN.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: If 10 bank systems must communicate pairwise using symmetric keys, the number of distinct keys needed is n(n-1)/2 =
+A) 10
+B) 100
+C) 45 *
+D) 90
+E) None of these
+EXP: + n(n-1)/2 = 10×9/2 = 45 keys. This key-management blow-up is why asymmetric crypto/PKI is used at scale.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: HMAC (Hash-based Message Authentication Code) primarily provides:
+A) Data integrity and message authentication *
+B) Data compression
+C) Only confidentiality
+D) Key exchange
+E) None of these
+EXP: + HMAC uses a hash plus a shared secret key to verify BOTH that a message is unaltered (integrity) and that it came from a party holding the key (authentication).
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: In a PKI, the role of the Certificate Authority (CA) is to:
+A) Store users' private keys
+B) Issue and digitally sign digital certificates *
+C) Generate one-time passwords
+D) Encrypt all user data
+E) None of these
+EXP: + A CA verifies identities and issues/signs digital certificates binding an identity to a public key; it does not hold users' private keys.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which compiler phase checks type compatibility and variable declarations?
+A) Lexical Analysis
+B) Parsing
+C) Semantic Analysis *
+D) Syntax Analysis
+E) None of these
+EXP: Semantic analysis checks meaning: type compatibility, declaration-before-use, scope rules. Lexical makes tokens; syntax/parsing checks grammar structure.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which phase of the compiler removes comments and extra white spaces?
+A) Syntax Analysis
+B) Code Optimization
+C) Lexical Analysis *
+D) Semantic Analysis
+E) None of these
+EXP: The lexical analyzer (scanner) reads source characters, strips comments/whitespace, and emits tokens.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which stage of the instruction cycle performs arithmetic or logical operations?
+A) Execute *
+B) Decode
+C) Store
+D) Fetch
+E) None of these
+EXP: In the Execute stage the ALU carries out the arithmetic/logic operation the instruction specifies. Fetch gets the instruction, Decode interprets it, Store writes back results.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which of the following CPU components is primarily responsible for comparing two values?
+A) Register
+B) Control Unit
+C) Program Counter
+D) ALU *
+E) None of these
+EXP: Comparisons are arithmetic/logic operations (e.g. subtraction setting flags) done by the ALU. The Control Unit sequences operations; the PC holds the next instruction address.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which of the following buses is unidirectional?
+A) Address Bus *
+B) Data Bus
+C) System Bus
+D) Control Bus
+E) None of these
+EXP: The address bus is unidirectional — the CPU always drives addresses out to memory/IO. The data bus is bidirectional (read and write).
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which bus carries signals such as Read, Write, Interrupt, and Clock?
+A) Control Bus *
+B) Memory Bus
+C) Address Bus
+D) Data Bus
+E) None of these
+EXP: The control bus carries control/timing signals: Read, Write, Interrupt, Clock, Bus-Request, etc. Address/data buses carry addresses/data only.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which compiler phase is also known as scanning?
+A) Parsing
+B) Semantic Analysis
+C) Lexical Analysis *
+D) Optimization
+E) None of these
+EXP: Lexical analysis is also called scanning — it scans the character stream and produces tokens.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which of the following is the fastest storage location inside a CPU?
+A) RAM
+B) Register *
+C) Hard Disk
+D) Cache Memory
+E) None of these
+EXP: Registers are the fastest storage, sitting inside the CPU core. Order of speed: registers > cache > RAM > SSD/HDD.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which ordering of storage from FASTEST to slowest is correct?
+A) Hard Disk > RAM > Cache > Register
+B) RAM > Register > Cache > Hard Disk
+C) Register > Cache > RAM > Hard Disk *
+D) Cache > Register > Hard Disk > RAM
+E) None of these
+EXP: + The memory hierarchy by speed: CPU Register (fastest) > Cache > Main memory (RAM) > Secondary storage (SSD/HDD).
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: The Program Counter (PC) register holds:
+A) The result of the last ALU operation
+B) The data currently being written to memory
+C) The operating system version
+D) The address of the next instruction to be executed *
+E) None of these
+EXP: + The PC (instruction pointer) stores the memory address of the next instruction. The accumulator/registers hold ALU results; the MBR/MDR holds data in transit.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: In Flynn's taxonomy, a processor executing one instruction on multiple data elements simultaneously is:
+A) MISD
+B) SISD
+C) MIMD
+D) SIMD *
+E) None of these
+EXP: + SIMD = Single Instruction, Multiple Data (e.g. vector/GPU operations). SISD is a classic single core; MIMD is multi-core/multiprocessor.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Modern CPUs most commonly represent signed integers using:
+A) Sign-magnitude
+B) BCD
+C) One's complement
+D) Two's complement *
+E) None of these
+EXP: + Two's complement is standard: it has a single representation of zero and lets the same adder handle addition and subtraction.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A compiler data structure that stores identifiers with their types and scope, used heavily during declaration/type checking, is the:
+A) Symbol table *
+B) Register file
+C) Parse stack
+D) Instruction cache
+E) None of these
+EXP: + The symbol table records identifiers, types and scopes; semantic analysis consults it to check declarations and type compatibility.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: The 'von Neumann bottleneck' refers to:
+A) The lack of an operating system
+B) Too many registers slowing the CPU
+C) The shared bus/path between CPU and memory limiting data throughput *
+D) Excessive cache reducing performance
+E) None of these
+EXP: + In the von Neumann architecture, instructions and data share one memory path, so CPU speed is throttled by memory transfer rate — the bottleneck.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which of the following is NOT generally considered a characteristic of an AI system?
+A) Learning from data
+B) Perception and pattern recognition
+C) Reasoning and decision-making
+D) Always requiring manual instructions for every decision *
+E) None of these
+EXP: AI aims to learn, reason and perceive with autonomy. Needing explicit manual instructions for every decision is the opposite of intelligent behaviour.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A model performs extremely well on training data but poorly on unseen test data. This is most likely:
+A) Reinforcement
+B) Overfitting *
+C) Underfitting
+D) Clustering
+E) None of these
+EXP: Overfitting = the model memorizes training noise and fails to generalize (high train accuracy, low test accuracy). Underfitting is poor on both.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: In supervised learning, the training dataset generally contains:
+A) Only random numbers
+B) No data at all
+C) Only input data with no known output
+D) Input data along with corresponding target labels *
+E) None of these
+EXP: Supervised learning trains on labelled pairs (input, correct output); the model learns to map inputs to those target labels.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which of the following is an example of supervised learning?
+A) Grouping customers without predefined categories
+B) Finding hidden groups in transaction data without labels
+C) Randomly selecting customers
+D) Predicting whether a loan applicant will default using labelled historical data *
+E) None of these
+EXP: Predicting default from past labelled (defaulted / not) data is supervised classification. Grouping without labels is unsupervised (clustering).
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Unsupervised learning is mainly used when:
+A) A teacher manually provides every answer
+B) The algorithm discovers hidden patterns or structures in unlabeled data *
+C) The system receives rewards for actions
+D) Data has predefined output labels
+E) None of these
+EXP: Unsupervised learning finds structure (clusters, associations) in UNlabelled data. Reward-based learning is reinforcement; labelled data is supervised.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Customer segmentation based on transaction behavior without predefined customer categories is an example of:
+A) Unsupervised Learning *
+B) Supervised Learning
+C) Reinforcement Learning
+D) Compilation
+E) None of these
+EXP: Segmenting customers into groups that are not defined in advance is clustering = unsupervised learning.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: In Reinforcement Learning, an agent learns primarily through:
+A) Manual programming of every possible action
+B) Labels provided for every input
+C) Rewards and penalties received from interactions with an environment *
+D) Static database tables
+E) None of these
+EXP: An RL agent takes actions in an environment and learns a policy from the rewards/penalties (feedback) it receives over time.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which algorithm is commonly used for clustering?
+A) Decision Tree
+B) k-Means *
+C) SVM only
+D) Linear Regression
+E) None of these
+EXP: k-Means partitions data into k clusters by minimizing within-cluster distance — a core unsupervised clustering method. Regression/Decision Tree/SVM are (mainly) supervised.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which of the following contains only commonly recognized supervised learning algorithms?
+A) Clustering, Association Rules, k-Means
+B) k-Means, Linear Regression, PCA
+C) Linear Regression, Decision Tree, SVM *
+D) k-Means, PCA, Hierarchical Clustering
+E) None of these
+EXP: Linear Regression, Decision Trees and SVM are all supervised. k-Means, PCA, hierarchical clustering and association rules are unsupervised.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A basic artificial neural network is generally organized into:
+A) Block layer and hash layer
+B) Physical layer and application layer only
+C) Database layer, firewall layer, and router layer
+D) Input layer, hidden layer(s), and output layer *
+E) None of these
+EXP: An ANN has an input layer, one or more hidden layers, and an output layer of interconnected neurons.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which of the following correctly represents the relationship between AI, ML, and Deep Learning?
+A) AI is a subset of Deep Learning
+B) Deep Learning is a subset of ML, and ML is a subset of AI *
+C) ML and AI are completely unrelated
+D) AI is a subset of ML, and ML is a subset of Deep Learning
+E) None of these
+EXP: Deep Learning ⊆ Machine Learning ⊆ Artificial Intelligence. AI is the broadest field; DL is the narrowest (neural-network subset of ML).
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Artificial Narrow Intelligence (ANI) is designed to:
+A) Replace all human intelligence
+B) Possess human consciousness
+C) Perform a specific task or a limited set of tasks *
+D) Perform every intellectual task a human can perform
+E) None of these
+EXP: ANI (weak AI) is built for a specific/limited task (spam filtering, face recognition). Performing any human task is General AI (AGI).
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which of the following is generally considered a hypothetical or future level of AI?
+A) Narrow AI
+B) Super AI *
+C) Rule-based AI
+D) General AI
+E) None of these
+EXP: Super AI (ASI) — intelligence exceeding humans across all domains — is hypothetical. Narrow AI already exists; General AI is aspirational but Super AI is the far-future level.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A reactive machine AI system:
+A) Uses only current input and does not retain past experiences *
+B) Stores complete human memories
+C) Has self-awareness
+D) Understands human emotions perfectly
+E) None of these
+EXP: Reactive machines respond only to current input with no memory of the past (e.g. Deep Blue). Retaining recent context is 'limited memory'; self-awareness is a hypothetical stage.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A bank wants to predict the exact loan AMOUNT (a continuous number) a customer will need. This is best framed as:
+A) Association mining
+B) Clustering
+C) Regression *
+D) Classification
+E) None of these
+EXP: + Predicting a continuous numeric value is regression. Classification predicts a category (e.g. default / not default).
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A fraud-detection dataset has 99.8% legitimate and 0.2% fraudulent transactions. The main challenge this poses to a classifier is:
+A) Data compression
+B) Overclocking
+C) Data encryption
+D) Class imbalance *
+E) None of these
+EXP: + Highly skewed classes (class imbalance) can make a model predict 'legit' for everything and still score 99.8% accuracy while missing fraud. Techniques: resampling, class weights, precision/recall metrics.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A bank's fraud model must AVOID wrongly flagging genuine customers (false positives are costly). Which metric should be prioritized?
+A) Learning rate
+B) Recall
+C) Precision *
+D) Batch size
+E) None of these
+EXP: + Precision = TP/(TP+FP) — high precision means few false positives. Recall focuses on catching all frauds (minimizing false negatives).
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Random Forest is best described as:
+A) A hashing technique
+B) A clustering algorithm
+C) A single deep neural network
+D) An ensemble of many decision trees *
+E) None of these
+EXP: + Random Forest is an ensemble that combines many decision trees (bagging + feature randomness) and averages/votes their outputs for better accuracy and stability.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: To verify a customer's signature image against a stored specimen, which model family is most naturally suited?
+A) Naive Bayes on raw pixels
+B) k-Means
+C) Convolutional Neural Network (CNN) *
+D) Linear regression
+E) None of these
+EXP: + CNNs excel at image/visual pattern tasks (signature, cheque, KYC document verification) by learning spatial features.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Splitting a dataset into training, validation and test sets is done mainly to:
+A) Estimate how well the model generalizes to unseen data *
+B) Encrypt the data
+C) Compress storage
+D) Speed up the CPU
+E) None of these
+EXP: + Holding out validation/test data measures generalization and guards against overfitting, since the model is evaluated on data it did not train on.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: In k-Means clustering, the parameter k represents:
+A) The number of clusters to form *
+B) The learning rate
+C) The number of features
+D) The number of epochs
+E) None of these
+EXP: + k is the number of clusters the algorithm partitions the data into (chosen in advance, e.g. via the elbow method).
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Gradient descent is an optimization technique used to:
+A) Increase the loss function
+B) Label the training data
+C) Encrypt model weights
+D) Minimize the loss/cost function by iteratively adjusting parameters *
+E) None of these
+EXP: + Gradient descent updates model parameters in the direction that reduces the loss/cost function, step by step, to train the model.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which of the following is the correct basic IoT data flow?
+A) Sensor → Network → Processing → Application *
+B) Application → Sensor → Keyboard → Printer
+C) Database → Monitor → Sensor → Router
+D) Actuator → Keyboard → Compiler → Sensor
+E) None of these
+EXP: IoT flow: sensors collect data → network transports it → processing/analytics → application/action layer.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: The perception layer in a basic IoT architecture is mainly responsible for:
+A) Sensing and collecting data from the physical environment *
+B) Performing business-level decision-making only
+C) Managing banking regulations
+D) Creating software licenses
+E) None of these
+EXP: The perception (device) layer is the sensors/actuators that sense and collect physical-world data (temperature, motion, etc.).
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A smart ATM that sends an alert when cash is running low is an example of:
+A) A compiler optimization
+B) IoT-based monitoring *
+C) Only a word-processing application
+D) A blockchain consensus algorithm
+E) None of these
+EXP: A networked device (ATM) with sensors reporting status and triggering alerts is IoT-based monitoring/telemetry.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which technology is most directly associated with maintaining a tamper-evident distributed transaction ledger?
+A) CNN
+B) IoT
+C) Blockchain *
+D) Expert System
+E) None of these
+EXP: Blockchain keeps a distributed, append-only ledger where each block is hash-linked, making tampering evident across all nodes.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A blockchain is operated by a single bank, and only authorized employees or systems can access it. This is best classified as:
+A) Permissionless Blockchain
+B) Private Blockchain *
+C) Consortium Blockchain
+D) Public Blockchain
+E) None of these
+EXP: A single-organization, permissioned ledger with restricted access is a private blockchain. A consortium is governed by MULTIPLE organizations; public/permissionless is open to anyone.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: The primary feature of a distributed ledger in Blockchain is:
+A) No transaction records are maintained
+B) It works only without computers
+C) The record is maintained only on one central computer
+D) Copies of the ledger may be maintained across multiple participating nodes *
+E) None of these
+EXP: A distributed ledger keeps synchronized copies across many nodes (no single central copy), improving resilience and transparency.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: If the contents of a blockchain block are changed, its hash will generally:
+A) Remain exactly the same
+B) Automatically become a password
+C) Change, potentially breaking the chain relationship *
+D) Convert into an IP address
+E) None of these
+EXP: Any change alters the block's hash; since each block stores the previous block's hash, the link breaks and tampering is detected.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which property of cryptographic hashing makes it difficult to derive the original input from the hash?
+A) Centralization
+B) One-way nature *
+C) Compression only
+D) Reversibility
+E) None of these
+EXP: Cryptographic hashes are one-way (preimage-resistant): easy to compute forward, computationally infeasible to invert.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: In a Proof-of-Work blockchain, miners compete to:
+A) Delete old blocks
+B) Assign IP addresses
+C) Find a hash that meets a difficulty target by varying a nonce *
+D) Encrypt user passwords
+E) None of these
+EXP: + Proof-of-Work requires repeatedly hashing the block with different nonce values until the hash meets the difficulty target; this work secures the chain.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A 'smart contract' on a blockchain is:
+A) A paper agreement scanned to PDF
+B) A hardware wallet
+C) Self-executing code that runs automatically when conditions are met *
+D) A type of firewall
+E) None of these
+EXP: + A smart contract is program code stored on the blockchain that executes automatically when predefined conditions are satisfied (e.g. release escrow on delivery).
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A Merkle root in a block header is used to:
+A) Encrypt the whole internet
+B) Efficiently summarize and verify all transactions in the block *
+C) Increase screen resolution
+D) Store user passwords
+E) None of these
+EXP: + A Merkle tree hashes transactions in pairs up to a single Merkle root, letting a node verify any transaction's inclusion/integrity without downloading the whole block.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: In Proof-of-Work mining, the 'nonce' is:
+A) The user's private key
+B) The block's timestamp
+C) The miner's IP address
+D) A number repeatedly changed to search for a valid block hash *
+E) None of these
+EXP: + The nonce (number-used-once) is varied by miners so that the block's hash falls below the difficulty target.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Several banks jointly operate a shared permissioned ledger where only member institutions can validate transactions. This is a:
+A) Standalone spreadsheet
+B) Consortium blockchain *
+C) Public blockchain
+D) Private (single-org) blockchain
+E) None of these
+EXP: + A consortium (federated) blockchain is governed by a group of organizations — the typical model for inter-bank settlement (e.g. Hyperledger Fabric deployments).
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: In IoT, 'edge computing' primarily means:
+A) Processing data close to where it is generated to reduce latency *
+B) Encrypting the electricity supply
+C) Removing all sensors
+D) Storing all data only in a central cloud
+E) None of these
+EXP: + Edge computing runs processing near the devices/sensors, cutting latency and bandwidth versus sending everything to the cloud first.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A Central Bank Digital Currency (CBDC) such as the digital rupee is:
+A) A type of debit card
+B) A sovereign digital currency issued by the central bank *
+C) An email protocol
+D) A private cryptocurrency with no issuer
+E) None of these
+EXP: + A CBDC is legal tender issued and backed by the central bank (RBI's e₹), often using distributed-ledger technology — distinct from decentralized cryptocurrencies.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: In an IoT system, an actuator (as opposed to a sensor):
+A) Only senses temperature
+B) Compiles source code
+C) Stores the blockchain
+D) Performs a physical action on the environment based on a command *
+E) None of these
+EXP: + A sensor measures/collects data; an actuator acts on the environment (opens a valve, locks a door, dispenses cash).
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which command compares two files and reports their differences?
+A) cmpfile
+B) diff *
+C) check
+D) compare
+E) None of these
+EXP: diff compares two files line by line and prints the differences. 'compare', 'check', 'cmpfile' are not standard Unix commands (there is a binary comparator 'cmp', not 'cmpfile').
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which command is primarily used to test basic network reachability using ICMP Echo Request messages?
+A) ping *
+B) route
+C) traceroute
+D) netstat
+E) None of these
+EXP: ping sends ICMP Echo Requests and waits for Echo Replies to test reachability and round-trip time. traceroute maps the path; netstat/route show connections/routing.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Consider: 'cd /var/log' then 'cd ../tmp'. Which directory becomes the final current working directory?
+A) /tmp/log
+B) /var/log/../tmp
+C) /var/log/tmp
+D) /var/tmp *
+E) None of these
+EXP: From /var/log, '..' goes up to /var, then 'tmp' makes it /var/tmp.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which command is commonly used to download files from the Internet?
+A) getfile
+B) wget *
+C) fetchhttp
+D) download
+E) None of these
+EXP: wget downloads files over HTTP/HTTPS/FTP from the command line (e.g. 'wget https://.../file.zip'). The others are not real commands (curl is the other common one).
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which command displays the absolute path of the current working directory?
+A) path
+B) locate
+C) ls -p
+D) pwd *
+E) None of these
+EXP: pwd (print working directory) outputs the absolute path of the current directory.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which command is specifically used to display hidden files along with regular files in a directory?
+A) ls -a *
+B) ls -l
+C) ls -r
+D) ls -h
+E) None of these
+EXP: ls -a shows all entries including hidden dotfiles. -l is long format, -h is human-readable sizes, -r reverses the sort order.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which command searches for files based on conditions such as name, size, type, and modification time?
+A) locate
+B) search
+C) find *
+D) grep
+E) None of these
+EXP: find walks the filesystem in real time and filters by -name, -size, -type, -mtime, etc. locate uses a prebuilt index; grep searches text inside files.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which statement correctly differentiates find and locate?
+A) find searches only directories, while locate searches only files
+B) Both always use exactly the same search mechanism
+C) locate searches in real time, while find uses a database
+D) find generally searches the filesystem in real time, while locate commonly uses a prebuilt database *
+E) None of these
+EXP: find scans the live filesystem (accurate, slower); locate queries a periodically-updated database (fast, may be stale).
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which command can both create an empty file and update the access/modification timestamp of an existing file?
+A) create
+B) touch *
+C) mkdir
+D) file
+E) None of these
+EXP: touch creates an empty file if it doesn't exist and updates the timestamps if it does. mkdir makes directories; 'file' reports a file's type.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which command changes the permissions associated with a file?
+A) chmod *
+B) perm
+C) chown
+D) chgrp
+E) None of these
+EXP: chmod changes read/write/execute permissions. chown changes owner, chgrp changes group; 'perm' is not a command.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which command is most appropriate for searching for a specific pattern recursively across files in a directory?
+A) grep -r *
+B) awk -r
+C) find -text
+D) search -r
+E) None of these
+EXP: grep -r (recursive) searches for a text pattern through all files under a directory tree.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: What is the effect of: grep -i "error" logfile.txt
+A) Counts the number of errors
+B) Searches only for the exact lowercase word error
+C) Searches for error without considering letter case *
+D) Replaces all occurrences of error
+E) None of these
+EXP: The -i flag makes the match case-insensitive, so it finds error, Error, ERROR, etc. (-c would count; grep never replaces).
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which command generally provides more detailed DNS query information than a basic nslookup query?
+A) dnsinfo
+B) hostroute
+C) trace
+D) dig *
+E) None of these
+EXP: dig (Domain Information Groper) gives detailed, flexible DNS query output (records, sections, flags). 'trace/dnsinfo/hostroute' are not standard.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which command is used to securely log in to a remote system over an encrypted connection?
+A) ssh *
+B) ftp
+C) telnet
+D) rlogin
+E) None of these
+EXP: ssh (Secure Shell) provides an encrypted remote login. telnet/ftp/rlogin send data (including passwords) in plaintext and are insecure.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: What does the command 'wc -l file.txt' display?
+A) Number of characters
+B) Number of files
+C) Number of lines *
+D) Number of words
+E) None of these
+EXP: wc -l counts lines. -w counts words, -c counts bytes/characters.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which command combination searches for the word 'failed' in all files under /var/log, ignoring case?
+A) find /var/log -name failed -i
+B) awk -i failed /var/log
+C) grep -ri "failed" /var/log *
+D) search -r -case failed /var/log
+E) None of these
+EXP: grep -r recurses through /var/log and -i ignores case, matching failed/Failed/FAILED. find matches file NAMES, not content.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: After 'chmod 755 script.sh', the file permissions are:
+A) rwxrwxrwx
+B) r-xr-xr-x
+C) rw-r--r--
+D) rwxr-xr-x *
+E) None of these
+EXP: + 7 = rwx (owner), 5 = r-x (group), 5 = r-x (others) → rwxr-xr-x. 644 would give rw-r--r--.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: What is the difference between '>' and '>>' in the shell?
+A) Both only read a file
+B) '>' overwrites the file, '>>' appends to it *
+C) '>' appends, '>>' overwrites
+D) Both append to a file
+E) None of these
+EXP: + '>' redirects output and truncates/overwrites the target file; '>>' appends output to the end without erasing existing content.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: The pipe operator '|' in a command like 'ps aux | grep java' is used to:
+A) Comment out a line
+B) Change file permissions
+C) Send the output of one command as the input of the next *
+D) Delete files
+E) None of these
+EXP: + A pipe feeds stdout of the left command into stdin of the right command, chaining tools together.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: To watch a bank server's log file update in real time as new lines are written, an admin uses:
+A) tail -f file.log *
+B) cat file.log
+C) wc file.log
+D) head file.log
+E) None of these
+EXP: + tail -f 'follows' the file, streaming new lines as they are appended — ideal for live log monitoring.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which utility schedules a bank's end-of-day batch job to run automatically every night at 11 PM?
+A) chmod
+B) grep
+C) cron (crontab) *
+D) ping
+E) None of these
+EXP: + cron runs commands on a schedule defined in crontab entries — the standard way to automate recurring batch jobs.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which grep option shows only the lines that do NOT contain the pattern?
+A) grep -n
+B) grep -c
+C) grep -l
+D) grep -v *
+E) None of these
+EXP: + grep -v inverts the match (prints non-matching lines). -c counts, -n numbers lines, -l lists filenames.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which command creates a single compressed (gzip) archive of a directory?
+A) zip -x mydir
+B) cat mydir
+C) tar -czf backup.tar.gz mydir *
+D) gunzip mydir
+E) None of these
+EXP: + tar -czf creates (c) a gzip-compressed (z) archive file (f). -xzf would extract it.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which command changes the OWNER of a file?
+A) chgrp
+B) touch
+C) chmod
+D) chown *
+E) None of these
+EXP: + chown changes file ownership (user, and optionally group). chmod changes permissions; chgrp changes only the group.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: To run a single command with superuser privileges on Linux, an administrator prefixes it with:
+A) cd
+B) sudo *
+C) echo
+D) exit
+E) None of these
+EXP: + sudo executes a command as the superuser (or another user) with elevated privileges, subject to sudoers policy.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Consider: (1) Classification generally uses predefined classes. (2) Clustering generally works without predefined class labels. (3) Association rule mining discovers relationships among items. Which statement(s) is/are correct?
+A) 1, 2 and 3 *
+B) Only 1
+C) 1 and 2 only
+D) Only 2
+E) None of these
+EXP: All three are correct: classification uses known labels, clustering groups without labels, and association rule mining (e.g. market-basket) finds item relationships.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which technology is primarily associated with distributed storage and parallel processing of massive datasets?
+A) Apache Kafka
+B) Apache Spark
+C) Apache Hive
+D) Apache Hadoop *
+E) None of these
+EXP: Hadoop provides distributed storage (HDFS) plus parallel batch processing (MapReduce/YARN). Kafka is streaming, Spark is an in-memory engine, Hive is SQL-on-Hadoop.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which of the following is NOT traditionally considered one of the core 5Vs of Big Data?
+A) Velocity
+B) Virtualization *
+C) Volume
+D) Veracity
+E) None of these
+EXP: The 5 Vs are Volume, Velocity, Variety, Veracity and Value. Virtualization is not one of them.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: In banking, predicting whether a loan applicant is likely to default or not default is an example of:
+A) Classification *
+B) Association mining
+C) Data cleaning
+D) Clustering
+E) None of these
+EXP: Assigning applicants to the labelled categories default / no-default is a classification task.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which of the following is NOT generally considered a data mining task?
+A) Clustering
+B) Classification
+C) Association analysis
+D) CPU instruction decoding *
+E) None of these
+EXP: Classification, clustering and association analysis are data-mining tasks. CPU instruction decoding is a hardware/architecture function, unrelated to mining.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A transaction occurring at an unusual location and time compared to a customer's historical behaviour is an example of:
+A) Anomaly detection *
+B) Load balancing
+C) Data compression
+D) Syntax analysis
+E) None of these
+EXP: Spotting transactions that deviate from a customer's normal pattern is anomaly (outlier) detection — the backbone of fraud monitoring.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A Transaction Processing System (TPS) is primarily designed to:
+A) Replace senior management
+B) Design computer hardware
+C) Make long-term strategic decisions only
+D) Support routine day-to-day business transactions *
+E) None of these
+EXP: A TPS records and processes routine daily operations (deposits, withdrawals, orders). Strategic decision support is the job of DSS/EIS.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Combining data from multiple sources into a unified dataset is known as:
+A) Data compilation
+B) Data integration *
+C) Data encryption
+D) Data partitioning
+E) None of these
+EXP: Data integration merges data from different sources into a single, consistent view. Partitioning splits data; encryption secures it.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which of the following best represents a digital ecosystem?
+A) A standalone calculator
+B) A connected ecosystem involving banks, fintechs, APIs, users and digital payment platforms *
+C) A disconnected offline computer
+D) A printer driver
+E) None of these
+EXP: A digital ecosystem is an interconnected network of participants and platforms (banks, fintechs, APIs, users) exchanging value digitally.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Which principle requires an organization to collect only the data necessary for a specified purpose?
+A) Data fragmentation
+B) Data inflation
+C) Data minimization *
+D) Data duplication
+E) None of these
+EXP: Data minimization (a core privacy/DPDP principle) says collect only what is needed for the stated purpose, and no more.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: The MapReduce programming model processes data in which two main phases?
+A) Map phase, then Reduce phase *
+B) Encrypt phase, then Decrypt phase
+C) Compile phase, then Link phase
+D) Fetch phase, then Store phase
+E) None of these
+EXP: + MapReduce first 'maps' input into key-value pairs in parallel, then 'reduces' (aggregates) values per key to produce the result.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: What is the default replication factor of a block in HDFS?
+A) 2
+B) 3 *
+C) 1
+D) 5
+E) None of these
+EXP: + HDFS stores 3 copies of each block by default (across different nodes/racks) for fault tolerance.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A core banking system that records live deposits and withdrawals with fast, frequent short transactions is characterized as:
+A) ETL
+B) OLAP
+C) ETL only
+D) OLTP *
+E) None of these
+EXP: + OLTP (Online Transaction Processing) handles many short, real-time operational transactions. OLAP handles analytical, read-heavy queries over historical data.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A bank runs complex analytical, multidimensional queries over years of historical data for reporting. This workload is:
+A) A firewall
+B) A TPS
+C) OLAP *
+D) OLTP
+E) None of these
+EXP: + OLAP (Online Analytical Processing) supports complex aggregations and slicing over a data warehouse for decision support/BI.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: A key advantage of Apache Spark over classic Hadoop MapReduce is that Spark:
+A) Requires no cluster
+B) Only works on a single file
+C) Cannot process large data
+D) Performs much of its processing in memory, making iterative jobs faster *
+E) None of these
+EXP: + Spark keeps intermediate data in memory (RDDs/DataFrames), greatly speeding up iterative and interactive workloads versus MapReduce's disk-heavy model.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: In data warehousing, ETL stands for:
+A) Encrypt, Transfer, Load
+B) Extract, Transform, Load *
+C) Export, Trace, Log
+D) Evaluate, Test, Launch
+E) None of these
+EXP: + ETL = Extract data from sources, Transform/clean it, and Load it into the warehouse.
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: Before sharing customer data with an analytics team, a bank replaces names and account numbers with fictitious but realistic values. This technique is:
+A) Data masking / anonymization *
+B) Data compression
+C) Data replication
+D) Load balancing
+E) None of these
+EXP: + Data masking/anonymization hides real PII while keeping data usable for testing/analytics, supporting privacy compliance (DPDP).
+Source: IBPS SO IT Officer PK Mock 4
+
+Q: In the 5Vs of Big Data, 'Value' refers to:
+A) The size of the data in terabytes
+B) The variety of formats
+C) The speed of data arrival
+D) The useful business insight extracted from the data *
+E) None of these
+EXP: + Value is about turning raw data into meaningful insight/benefit. Volume = size, Velocity = speed, Variety = formats, Veracity = quality/trustworthiness.
+Source: IBPS SO IT Officer PK Mock 4

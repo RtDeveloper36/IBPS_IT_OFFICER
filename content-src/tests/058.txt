@@ -1,0 +1,509 @@
+TITLE: IBPS SO IT – Practice Set 27 (Extreme Hard)
+SUBJECT: it-knowledge
+
+Q: What values are printed?
+```
+int a[]={4,3}; int *p=a; printf("%d ",*p++); printf("%d",*p);
+```
+A) 4 5 *
+B) 5 5
+C) 5 4
+D) 4 4
+E) 6 5
+EXP: The dereference observes the current value before the pointer itself is incremented.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: Which browser mechanism restricts a script from reading responses from another origin unless explicitly permitted?
+A) Same-origin policy *
+B) DNSSEC
+C) ARP
+D) HSTS only
+E) SMTP
+EXP: The same-origin policy restricts cross-origin script access; CORS can selectively relax it.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: A service must remain correct when multiple threads invoke the same operation concurrently. Which concern is central?
+A) Thread safety and synchronization of shared mutable state *
+B) HTML semantics
+C) DNS TTL
+D) Disk formatting
+E) Static linking
+EXP: Concurrent access to shared mutable state requires synchronization or a correct lock-free design.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: With an 4-bit sequence number field, what is the maximum Selective Repeat sender window?
+```
+m=4
+```
+A) 10
+B) 9
+C) 16
+D) 11
+E) 8 *
+EXP: Selective Repeat needs a sequence space at least twice the window size, so W≤2^(m−1).
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: In an authenticated TLS connection, certificate validation primarily establishes what?
+A) The server identity is bound to an authenticated public key *
+B) The server private key is revealed
+C) The network uses UDP
+D) The payload is compressed
+E) The client CPU is trusted
+EXP: Certificate validation checks that the expected identity is associated with the presented public key under a trusted chain.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: During a network partition, a distributed system cannot guarantee both strong consistency and availability for all requests. Which principle explains this trade-off?
+A) CAP theorem *
+B) Moore’s law
+C) Amdahl’s law
+D) Little’s law
+E) Dennard scaling
+EXP: CAP identifies the consistency/availability trade-off under partition.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: A divide-and-conquer algorithm satisfies T(n)=3T(n/3)+Θ(n). What is the tight bound?
+```
+T(n)=3T(n/3)+Θ(n)
+```
+A) Θ(n)
+B) Θ(log n)
+C) Θ(n log n) *
+D) Θ(n²)
+E) Θ(2^n)
+EXP: With a subproblems of size n/a and linear combine work, the recurrence is Θ(n log n).
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: A precedence graph has edges T1→T2, T2→T3, T3→T1. What follows?
+A) Conflict-serializable
+B) Acyclic but not serializable
+C) Not conflict-serializable *
+D) Strict 2PL
+E) Necessarily serial
+EXP: A directed cycle in the precedence graph means the schedule is not conflict-serializable.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: For IEEE 754 single precision, what stored exponent corresponds to an unbiased exponent of -19?
+A) 108 *
+B) 109
+C) 107
+D) 127
+E) 19
+EXP: Single precision uses a bias of 127, so stored exponent = unbiased exponent + 127.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: With an 3-bit sequence number field, what is the maximum Selective Repeat sender window?
+```
+m=3
+```
+A) 7
+B) 5
+C) 8
+D) 6
+E) 4 *
+EXP: Selective Repeat needs a sequence space at least twice the window size, so W≤2^(m−1).
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: A dynamic array doubles capacity whenever it becomes full. What is the amortized cost per append?
+A) Θ(n)
+B) Θ(log n)
+C) Θ(1) *
+D) Θ(n log n)
+E) Θ(n²)
+EXP: Geometric growth makes the total cost of resizing over n appends Θ(n), giving O(1) amortized cost.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: A DAG has negative edges but no cycles. Which method computes single-source shortest paths in Θ(V+E)?
+A) Dijkstra
+B) Topological-order relaxation *
+C) Prim
+D) Kruskal
+E) BFS only
+EXP: Topological order lets every predecessor relax before its successor, and negative edges are safe because there are no cycles.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: A process has 4 actively referenced pages but only 4 frames. What phenomenon is most directly indicated?
+A) Thrashing *
+B) Deadlock
+C) Starvation
+D) Priority inversion
+E) Spooling
+EXP: When the working set exceeds the allocated frames, repeated page faults can dominate execution, causing thrashing.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: If \`p=&a\[2\]\`, which expression accesses \`a\[3\]\`?
+```
+int a[6]={0}; int *p=&a[2];
+```
+A) *(p+0)
+B) *(p+1) *
+C) *(p+3)
+D) p[3]
+E) &p[1]
+EXP: Pointer arithmetic is measured in elements. Moving from a[k] to a[target] requires target−k increments.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: A process has 8 actively referenced pages but only 3 frames. What phenomenon is most directly indicated?
+A) Thrashing *
+B) Deadlock
+C) Starvation
+D) Priority inversion
+E) Spooling
+EXP: When the working set exceeds the allocated frames, repeated page faults can dominate execution, causing thrashing.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: A 32-bit byte-addressable cache is 16 KB, block size 32 B, 1-way set associative. How many tag bits are used?
+```
+cache=16KB; block=32B; ways=1; sets=512; offset=5; index=9
+```
+A) 18 *
+B) 19
+C) 20
+D) 21
+E) 22
+EXP: Compute lines=capacity/block, sets=lines/ways, then tag bits=32−index bits−offset bits.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: A single-level page table has 262,144 entries and each PTE is 2 bytes. How much memory does it occupy?
+```
+entries=262144; PTE=2 bytes
+```
+A) 1.5 MiB
+B) 2.5 MiB
+C) 4.5 MiB
+D) 0.5 MiB *
+E) 3.5 MiB
+EXP: Multiply the number of entries by the bytes per entry, then convert to MiB.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: If \`p=&a\[1\]\`, which expression accesses \`a\[2\]\`?
+```
+int a[8]={0}; int *p=&a[1];
+```
+A) *(p+0)
+B) *(p+1) *
+C) *(p+2)
+D) p[2]
+E) &p[1]
+EXP: Pointer arithmetic is measured in elements. Moving from a[k] to a[target] requires target−k increments.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: A process has 8 actively referenced pages but only 2 frames. What phenomenon is most directly indicated?
+A) Thrashing *
+B) Deadlock
+C) Starvation
+D) Priority inversion
+E) Spooling
+EXP: When the working set exceeds the allocated frames, repeated page faults can dominate execution, causing thrashing.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: With the macro below, what value is assigned when x=2, y=7?
+```
+#define SUMSQ(x,y) x+y*x+y
+int z=SUMSQ(2,7);
+```
+A) 23 *
+B) 24
+C) 25
+D) 26
+E) 27
+EXP: The macro is expanded textually without implicit parentheses, so SUMSQ(x,y) becomes x+y*x+y.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: How many traditionally usable hosts are in a /28 IPv4 subnet?
+```
+prefix=/28
+```
+A) 16
+B) 18
+C) 20
+D) 14 *
+E) 12
+EXP: The host field has 32−p bits, giving 2^(32−p) addresses; subtract network and broadcast addresses.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: In a graph with non-negative edge weights, why can Dijkstra finalize the smallest tentative-distance vertex?
+A) No path through an unfinalized vertex can later produce a smaller distance *
+B) All edges have equal weight
+C) The graph is a tree
+D) The source has degree one
+E) Negative edges are ignored
+EXP: Any route through another unfinalized vertex adds a non-negative edge cost, so it cannot beat the current minimum tentative distance.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: Why do secure protocols commonly combine asymmetric and symmetric cryptography?
+A) Asymmetric methods help establish/protect keys; symmetric methods efficiently encrypt bulk data *
+B) Symmetric encryption cannot encrypt data
+C) Asymmetric encryption is always faster for bulk data
+D) They are identical
+E) It removes authentication
+EXP: Public-key methods solve key-establishment/authentication problems; symmetric ciphers efficiently protect bulk traffic.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: For IEEE 754 single precision, what stored exponent corresponds to an unbiased exponent of -10?
+A) 117 *
+B) 118
+C) 116
+D) 127
+E) 10
+EXP: Single precision uses a bias of 127, so stored exponent = unbiased exponent + 127.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: An array contains 1,000 elements. What is the asymptotic running time of bottom-up binary-heap construction?
+A) Θ(1)
+B) Θ(log n)
+C) Θ(n) *
+D) Θ(n log n)
+E) Θ(n²)
+EXP: Bottom-up heap construction runs in linear time; it does not require n separate log n insertions.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: Why do B+ tree leaves commonly contain sibling links in key order?
+A) To make point lookup O(1)
+B) To support efficient sequential range scans after the first key is located *
+C) To remove all separator keys
+D) To avoid internal nodes
+E) To guarantee constant-time insertion
+EXP: Leaf links allow a range scan to proceed through adjacent keys without restarting a root-to-leaf search.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: An edge of weight 33 is the unique heaviest edge on a cycle. What must be true?
+A) It belongs to every MST
+B) It belongs to no MST *
+C) It belongs to exactly one MST
+D) It is a bridge
+E) It is always a cut minimum
+EXP: The unique heaviest edge on a cycle is excluded from every minimum spanning tree by the cycle property.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: A CRC generator polynomial has degree 5. How many zero bits are appended before polynomial division?
+```
+generator degree=5
+```
+A) 5 *
+B) 4
+C) 6
+D) 10
+E) 32
+EXP: A generator of degree r requires r appended zero bits before computing the remainder.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: R(A,B,C) has AB→C and C→B. If C is not a superkey, which conclusion follows?
+A) R is necessarily BCNF
+B) C→B violates BCNF *
+C) AB→C violates 3NF
+D) C→B is impossible
+E) Foreign keys determine BCNF
+EXP: BCNF requires every determinant of a non-trivial FD to be a superkey.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: An attacker infers secret-dependent information from execution-time differences. What class of attack is this?
+A) Side-channel attack *
+B) SQL injection
+C) Phishing
+D) CSRF
+E) ARP poisoning
+EXP: Timing leakage is a side-channel attack.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: With the macro below, what value is assigned when x=6, y=2?
+```
+#define SUMSQ(x,y) x+y*x+y
+int z=SUMSQ(6,2);
+```
+A) 20 *
+B) 21
+C) 22
+D) 23
+E) 24
+EXP: The macro is expanded textually without implicit parentheses, so SUMSQ(x,y) becomes x+y*x+y.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: Why does a consensus system such as Raft replicate an ordered log?
+A) To make state-machine commands appear in the same order on correct replicas *
+B) To compress all traffic
+C) To eliminate leader election
+D) To replace authentication
+E) To avoid persistence
+EXP: Replicated ordered commands allow correct replicas to apply the same deterministic state transitions.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: A single-level page table has 524,288 entries and each PTE is 8 bytes. How much memory does it occupy?
+```
+entries=524288; PTE=8 bytes
+```
+A) 8 MiB
+B) 4 MiB *
+C) 7 MiB
+D) 6 MiB
+E) 5 MiB
+EXP: Multiply the number of entries by the bytes per entry, then convert to MiB.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: Mutation testing evaluates a test suite by what mechanism?
+A) Injecting small code changes and checking whether tests detect them *
+B) Encrypting source code
+C) Running only production tests
+D) Measuring CPU usage
+E) Replacing unit tests with manual testing
+EXP: Mutation testing creates small faults (mutants); effective tests should kill them.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: A token is valid but carries only \`read:accounts\`. What should happen on a \`write:accounts\` request?
+A) Allow it because the token is valid
+B) Reject it because the scope is insufficient *
+C) Convert it to a password
+D) Ask DNS
+E) Disable TLS
+EXP: Token validity does not imply authorization for operations outside its scopes.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: A model has high training error and similarly high validation error. Which diagnosis is most consistent?
+A) High variance
+B) High bias/underfitting *
+C) Data leakage
+D) Overfitting
+E) Perfect generalization
+EXP: High error on both training and validation data is characteristic of underfitting/high bias.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: TLB=10 ns, memory=80 ns, hit ratio=0.8. On a miss, an extra memory access reads the page-table entry. What is EAT?
+```
+TLB=10 ns; memory=80 ns; hit=0.8
+```
+A) 106 ns *
+B) 116 ns
+C) 96 ns
+D) 126 ns
+E) 160 ns
+EXP: EAT = TLB lookup + hit×memory + miss×two memory accesses.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: A /20 network starts at 10.10.80.0 where the third octet is aligned to a 16-address block. Which is the first address outside the prefix?
+A) 10.10.96.0 *
+B) 10.10.95.255
+C) 10.10.80.1
+D) 10.10.88.1
+E) 10.10.81.1
+EXP: A /20 spans 16 consecutive /24-sized third-octet values; the next third-octet boundary is outside the prefix.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: What is printed by the following program when a=390 and b=27?
+```
+int a=390, b=27;
+printf("%d %d",a/b,a%b);
+```
+A) 15 13
+B) 14 12 *
+C) 14 13
+D) 15 12
+E) 13 12
+EXP: Both operands are integers, so division truncates toward zero and modulo gives the remainder.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: A precedence graph has edges T1→T2, T2→T4, T4→T1. What follows?
+A) Conflict-serializable
+B) Acyclic but not serializable
+C) Not conflict-serializable *
+D) Strict 2PL
+E) Necessarily serial
+EXP: A directed cycle in the precedence graph means the schedule is not conflict-serializable.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: What is the value of \`a+b<<2\` for a=8, b=8?
+```
+int a=8,b=8; int z=a+b<<2;
+```
+A) 18
+B) 8192
+C) 32
+D) 40
+E) 64 *
+EXP: Additive operators have higher precedence than shift operators, so the expression is parsed as (a+b)<<c.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: Which IPsec protocol provides integrity/authentication for IP packets but not confidentiality?
+A) AH *
+B) ESP
+C) TLS
+D) SSH
+E) DNSSEC
+EXP: AH provides integrity/authentication and anti-replay but does not encrypt the payload.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: A query must retain every row of relation R and attach matching attributes from S when available. Which operation has this row-preserving behavior?
+A) INNER JOIN
+B) LEFT OUTER JOIN *
+C) RIGHT OUTER JOIN
+D) CROSS JOIN
+E) INTERSECT
+EXP: A left outer join preserves all rows of its left input and adds matches from the right.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: In Linux containers, which mechanism primarily constrains CPU and memory resource usage?
+A) Namespaces
+B) cgroups *
+C) DNS
+D) iptables only
+E) system calls only
+EXP: cgroups control and account for resource usage; namespaces isolate views/resources.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: If \`limit\` is NULL, what is the truth value of \`limit > 100000\`?
+A) TRUE
+B) FALSE
+C) UNKNOWN *
+D) ERROR
+E) NULL is treated as zero
+EXP: SQL comparisons with NULL generally evaluate to UNKNOWN rather than TRUE or FALSE.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: A divide-and-conquer algorithm satisfies T(n)=2T(n/2)+Θ(n). What is the tight bound?
+```
+T(n)=2T(n/2)+Θ(n)
+```
+A) Θ(n)
+B) Θ(log n)
+C) Θ(n log n) *
+D) Θ(n²)
+E) Θ(2^n)
+EXP: With a subproblems of size n/a and linear combine work, the recurrence is Θ(n log n).
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: Which selector has greater specificity than \`div.menu ul li a:hover\`?
+A) .header .item a
+B) #nav .item a *
+C) div ul li a
+D) a:hover
+E) ul li a
+EXP: The selector containing an ID has greater specificity than combinations of classes/elements without an ID.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: A service must remain correct when multiple threads invoke the same operation concurrently. Which concern is central?
+A) Thread safety and synchronization of shared mutable state *
+B) HTML semantics
+C) DNS TTL
+D) Disk formatting
+E) Static linking
+EXP: Concurrent access to shared mutable state requires synchronization or a correct lock-free design.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: For R(A,B,C,D,E), F={A→B, B→C, CD→E}, what is A+?
+A) {A,B}
+B) {A,B,C} *
+C) {A,B,C,D}
+D) {A,B,C,D,E}
+E) {A,D,E}
+EXP: A gives B, then C. D is absent, so CD→E cannot fire.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)
+
+Q: What values are printed?
+```
+int a[]={4,5}; int *p=a; printf("%d ",*p++); printf("%d",*p);
+```
+A) 4 5 *
+B) 5 5
+C) 5 4
+D) 4 4
+E) 6 5
+EXP: The dereference observes the current value before the pointer itself is incremented.
+Source: IBPS SO IT Practice Set 27 (Extreme Hard)

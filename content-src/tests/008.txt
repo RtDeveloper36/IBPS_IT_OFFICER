@@ -1,0 +1,278 @@
+TITLE: IBPS SO IT Prelims – Mock Test 8 (Top 25 MCQs)
+SUBJECT: it-knowledge
+
+Q: A database designer performs the following improvements:
+•Eliminates partial dependencies.
+•Removes transitive dependencies.
+•Removes repeating values from attributes.
+•Ensures every determinant is a candidate key.
+Which sequence correctly represents these normalization stages?
+A) BCNF → 3NF → 2NF → 1NF
+B) 2NF → 3NF → 1NF → BCNF *
+C) 2NF → 1NF → BCNF → 3NF
+D) 3NF → 2NF → 1NF → BCNF
+E) 1NF → BCNF → 2NF → 3NF
+EXP: Source: Mock Test 8
+
+Q: An online banking system is planned in multiple phases:
+•Phase 1: User Login
+•Phase 2: Fund Transfer
+•Phase 3: Loan Management
+•Phase 4: Investments
+Each phase should become operational immediately after completion.
+Which SDLC model is illustrated?
+A) Waterfall
+B) Spiral
+C) Incremental *
+D) Prototype
+E) V-Model
+EXP: Source: Mock Test 8
+
+Q: Assume demo.txt exists.
+with open("demo.txt","r") as f:
+print(f.closed)
+print(f.closed)
+Output?
+A) True True
+B) False True *
+C) False False
+D) Error
+E) True False
+EXP: Source: Mock Test 8
+
+Q: A relation TEACHES(Student, Course, Instructor) satisfies all conditions of 3NF.
+However, an instructor always teaches exactly one course, creating the dependency:
+Instructor → Course
+The determinant Instructor is not a candidate key.
+Which normalization form is violated?
+A) 1NF
+B) 2NF
+C) 3NF
+D) BCNF *
+E) 4NF
+EXP: Source: Mock Test 8
+
+Q: A company changes the length of the Employee\_Name column from 30 to 60
+characters without modifying any stored employee records.
+Which SQL command category is primarily involved?
+A) DML
+B) DCL
+C) DDL *
+D) TCL
+E) JOIN
+EXP: Source: Mock Test 8
+
+Q: A user opens an online banking website. The browser sends an HTTP request to a
+web server. The server authenticates the user, maintains the login state across multiple
+pages, and later exposes customer account details through a lightweight JSON-based
+API.
+Which sequence correctly identifies the technologies involved?
+A) B. SOAP → DNS → HTML
+B) CSS → Session Hijacking → SMTP
+C) FTP → Cookies → SOAP
+D) Apache → SQL Injection → REST
+E) Client-Server Architecture → Sessions/Cookies → REST API *
+EXP: Source: Mock Test 8
+
+Q: A Linux administrator wants to continuously monitor running
+processes, CPU usage, and memory utilization in real time.
+Which command is most appropriate?
+A) ps
+B) jobs
+C) top *
+D) kill
+E) who
+EXP: Source: Mock Test 8
+
+Q: Two organizations merge their employee databases. Management wants a report
+containing:
+•Employees present in both databases
+•Employees present only in the first database
+•Employees present only in the second database
+Which join type satisfies this requirement?
+A) INNER JOIN
+B) LEFT OUTER JOIN
+C) RIGHT OUTER JOIN
+D) FULL OUTER JOIN *
+E) CROSS JOIN
+EXP: Source: Mock Test 8
+
+Q: A workstation needs to communicate with another host located on a completely
+different IP network.
+Which device is contacted first?
+A) Hub
+B) Bridge
+C) Switch
+D) Default Gateway *
+E) Repeater
+EXP: Source: Mock Test 8
+
+Q: A process has stopped responding, but its Process ID (PID) is known.
+Which command is primarily used to terminate the process?
+A) shutdown
+B) exit
+C) kill *
+D) logout
+E) clear
+EXP: Source: Mock Test 8
+
+Q: A switch receives an Ethernet frame whose destination MAC address already exists
+in its MAC address table.
+What is the switch most likely to do?
+A) Broadcast the frame to every connected port.
+B) Forward the frame only to the port associated with the destination MAC address. *
+C) Send the frame to the default gateway.
+D) Discard the frame because broadcasting is not allowed.
+E) Convert the frame into an IP packet before forwarding.
+EXP: Source: Mock Test 8
+
+Q: A router receives an IP packet destined for a remote network. Before forwarding
+the packet, it consults its routing table.
+What is the primary purpose of the routing table?
+A) Store MAC addresses of connected hosts.
+B) Maintain DNS records.
+C) Determine the best next hop or outgoing interface toward the destination network. *
+D) Allocate IP addresses dynamically.
+E) Translate IP addresses into MAC addresses.
+EXP: Source: Mock Test 8
+
+Q: A shopping website stores only a small identifier on the user's browser, while all
+sensitive shopping cart information remains securely stored on the server.
+Why is this design generally preferred?
+A) Cookies can store unlimited data.
+B) Sessions keep sensitive information on the server, reducing exposure on the client side. *
+C) Sessions eliminate the need for HTTP communication.
+D) Cookies are always encrypted automatically.
+E) Sessions are stored permanently in the browser.
+EXP: Source: Mock Test 8
+
+Q: A software company evaluates the following projects:
+•Project A: Stable requirements with strict documentation.
+•Project B: Frequently changing requirements with continuous customer feedback.
+•Project C: High technical risk requiring repeated risk analysis.
+Which sequence correctly matches the SDLC models?
+A) Agile – Waterfall – Prototype
+B) Waterfall – Agile – Spiral *
+C) Spiral – Agile – Waterfall
+D) Prototype – Waterfall – V-Model
+E) RAD – Spiral – Waterfall
+EXP: Source: Mock Test 8
+
+Q: Consider the following code:
+x = \[1,2,3\]
+y = tuple(x)
+x.append(4)
+print(y)
+Output?
+A) (1,2,3,4)
+B) (1,2,3) *
+C) [1,2,3]
+D) [1,2,3,4]
+E) None
+EXP: Source: Mock Test 8
+
+Q: A process is loaded into memory, but only the pages that are actually referenced
+during execution are brought into RAM. When the process attempts to access a page that
+is not currently in memory, the operating system loads it from secondary storage.
+Which memory management technique is illustrated?
+A) Segmentation
+B) Demand Paging *
+C) Static Partitioning
+D) Swapping
+E) Memory Compaction
+EXP: Source: Mock Test 8
+
+Q: A system designer makes the following observations:
+•Algorithm X replaces the oldest page in memory.
+•Algorithm Y replaces the page that has not been used for the longest time.
+•Algorithm Z replaces the page that will not be used for the longest period in the future.
+Which sequence correctly identifies X, Y, and Z?
+A) FIFO – LRU – Optimal *
+B) LRU – FIFO – Optimal
+C) Optimal – FIFO – LRU
+D) LFU – LRU – FIFO
+E) FIFO – LFU – Optimal
+EXP: Source: Mock Test 8
+
+Q: A page replacement algorithm never replaces a page that is expected to
+be referenced again in the near future.
+Which fundamental property is it attempting to exploit?
+A) Temporal Locality *
+B) External Fragmentation
+C) Deadlock Prevention
+D) Process Synchronization
+E) Mutual Exclusion
+EXP: Source: Mock Test 8
+
+Q: A process finishes an I/O operation and is now eligible to execute again.
+However, the CPU is currently executing another process.
+Which state will the process enter immediately after the I/O completion?
+A) Running
+B) Waiting
+C) Ready *
+D) New
+E) Terminated
+EXP: Source: Mock Test 8
+
+Q: A log file contains millions of records. The administrator wants to display only
+the lines containing the word "ERROR".
+Which command is most appropriate?
+A) cat
+B) grep *
+C) head
+D) tail
+E) pwd
+EXP: Source: Mock Test 8
+
+Q: A process is executing on the CPU when a timer interrupt occurs. The operating
+system saves the current process's execution information and loads another process
+for execution.
+Which operating system activity is being performed?
+A) Paging
+B) Context Switching *
+C) Deadlock Recovery
+D) Swapping
+E) Fragmentation
+EXP: Source: Mock Test 8
+
+Q: A project manager insists that software should be delivered to customers in small
+working increments instead of waiting until the entire project is completed.
+Which Agile principle is primarily reflected?
+A) Complete documentation before coding.
+B) Deliver working software frequently. *
+C) Perform testing only after development.
+D) Freeze requirements before design.
+E) Avoid customer involvement during development.
+EXP: Source: Mock Test 8
+
+Q: A company is developing mobile and web applications that require lightweight
+communication using JSON over HTTP with minimal overhead.
+Which API architecture is generally more suitable?
+A) SOAP
+B) REST *
+C) RPC
+D) CORBA
+E) CGI
+EXP: Source: Mock Test 8
+
+Q: A small branch office router contains a default route in addition to routes for
+directly connected networks.
+Under what condition will the default route typically be used?
+A) Whenever a packet is received.
+B) Only for broadcast traffic.
+C) When no more specific route exists for the destination network. *
+D) Only during routing protocol failures.
+E) Only for locally generated packets.
+EXP: Source: Mock Test 8
+
+Q: A relation ORDER(Order\_ID, Product\_ID, Product\_Name, Quantity) has a
+composite primary key (Order\_ID, Product\_ID).
+It is observed that Product\_Name depends only on Product\_ID.
+Into which normal form must the relation first be transformed to eliminate this
+dependency?
+A) 1NF
+B) 2NF *
+C) 3NF
+D) BCNF
+E) 4NF
+EXP: Source: Mock Test 8

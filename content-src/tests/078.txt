@@ -1,0 +1,1471 @@
+TITLE: Computer Awareness Mock – Files, Internet, Abbreviations & Cyber Laws
+SUBJECT: computer-awareness
+
+Q: Which file extension is used by Microsoft Word 2007 and later versions by default?
+A) .doc
+B) .rtf
+C) .docx *
+D) .odt
+E) None of these
+EXP: .docx (Office Open XML) is the default from Word 2007; .doc is Word 97–2003.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Consider the statements:
+I. A .docx file is internally a ZIP package of XML files.
+II. A .doc file is the XML-based format introduced with Office 2007.
+III. Files ending in .docm can contain macros.
+Which are correct?
+A) All I, II and III
+B) Only II and III
+C) Only I and II
+D) Only I and III *
+E) None of these
+EXP: .doc is the older binary format (≤2003). .docx is zipped XML; .docm is macro-enabled.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: A spreadsheet saved in .xlsx format can hold a maximum of how many rows per worksheet?
+A) 16,384
+B) 65,536
+C) 1,048,576 *
+D) 1,000,000
+E) None of these
+EXP: Excel 2007+ (.xlsx): 1,048,576 rows × 16,384 columns (last column XFD). 65,536 rows was the .xls limit.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: A branch officer exports a loan sheet containing formulas, colour formatting and three worksheets to .csv. What will the .csv file retain?
+A) Only the values of the active sheet as plain text *
+B) Formatting but not formulas
+C) Formulas but not formatting
+D) All three sheets with formatting
+E) None of these
+EXP: CSV is plain comma-separated text: it keeps values of one sheet only — no formulas, formatting, charts or multiple sheets.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which LibreOffice/OpenOffice application creates files with the .ods extension?
+A) Base
+B) Calc *
+C) Impress
+D) Writer
+E) None of these
+EXP: .ods = OpenDocument Spreadsheet (Calc). Writer → .odt, Impress → .odp.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: The .odp extension belongs to which type of file?
+A) OpenDocument Picture
+B) Office Data Package
+C) OpenDocument Presentation *
+D) Open Data Protocol file
+E) None of these
+EXP: .odp is a presentation made in LibreOffice/OpenOffice Impress.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which document format keeps basic formatting (bold, fonts) and can be opened by almost any word processor, and was developed by Microsoft in 1987?
+A) .pdf
+B) .odt
+C) .rtf *
+D) .txt
+E) None of these
+EXP: RTF = Rich Text Format (Microsoft, 1987). .txt has no formatting at all.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which file format is best when a document must look exactly the same on every device and printer?
+A) .docx
+B) .pdf *
+C) .csv
+D) .txt
+E) None of these
+EXP: PDF (Portable Document Format, Adobe 1993, ISO 32000) preserves fixed layout everywhere.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: An Excel workbook that contains VBA macros must be saved with which extension?
+A) .xltx
+B) .xlsx
+C) .xls
+D) .xlsm *
+E) None of these
+EXP: Macro-enabled files end in 'm' — .xlsm, .docm, .pptm. .xlsx cannot store macros; .xltx is a template.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which extension opens a PowerPoint file directly in slide-show mode?
+A) .pptx
+B) .ppsx *
+C) .potx
+D) .odp
+E) None of these
+EXP: .ppsx = PowerPoint Show; .potx is a template; .pptx opens in normal edit view.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which of these does NOT match correctly?
+A) .txt – supports bold and italic formatting *
+B) .odt – OpenDocument Text
+C) .xls – Excel 2003 or earlier
+D) .pdf – Portable Document Format
+E) None of these
+EXP: .txt is plain text with no formatting at all.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: A bank wants its logo on the website with a transparent background and no loss of quality. Which format suits best?
+A) .bmp
+B) .jpg
+C) .gif
+D) .png *
+E) None of these
+EXP: PNG is lossless and supports full transparency (alpha). JPG has no transparency; GIF is limited to 256 colours.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Consider the statements about GIF:
+I. It supports animation.
+II. It is limited to 256 colours.
+III. Its full form is Graphics Interchange Format.
+Which are correct?
+A) Only II and III
+B) Only I and II
+C) Only I and III
+D) All I, II and III *
+E) None of these
+EXP: GIF (CompuServe, 1987) = Graphics Interchange Format, 8-bit (256 colours), supports simple animation.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which image format is uncompressed and therefore produces very large files?
+A) .bmp *
+B) .png
+C) .webp
+D) .jpg
+E) None of these
+EXP: BMP (Bitmap) stores raw uncompressed pixels.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which of the following is a LOSSY compression format?
+A) .png
+B) .flac
+C) .tiff
+D) .jpg *
+E) None of these
+EXP: JPEG permanently discards detail. PNG, TIFF (usual) and FLAC are lossless.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: TIFF, widely used for high-quality scanning and printing, stands for:
+A) Transfer Image File Format
+B) Tagged Interchange File Format
+C) Tagged Image File Format *
+D) Text Image File Format
+E) None of these
+EXP: TIFF = Tagged Image File Format.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which audio format stores uncompressed, high-quality sound and was developed by Microsoft and IBM?
+A) .wav *
+B) .m4a
+C) .mp3
+D) .aac
+E) None of these
+EXP: WAV (Waveform Audio File Format) normally holds uncompressed PCM audio.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: The MP3 audio format is technically known as:
+A) MPEG-1 Audio Layer III *
+B) Media Player 3 format
+C) Multimedia Protocol 3
+D) MPEG-3 Audio Layer I
+E) None of these
+EXP: MP3 = MPEG-1 (or MPEG-2) Audio Layer III — a lossy format.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which audio format was designed as the successor of MP3, giving better quality at the same bit rate?
+A) .mid
+B) .wma
+C) .wav
+D) .aac *
+E) None of these
+EXP: AAC = Advanced Audio Coding; used by Apple, YouTube. .m4a usually contains AAC audio.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: A .mid/.midi file mainly contains:
+A) Musical note instructions, not recorded sound *
+B) Uncompressed recorded audio
+C) Video with subtitles
+D) Compressed lossy audio from CDs
+E) None of these
+EXP: MIDI stores performance instructions (notes, timing) that a synthesizer plays.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which video container is open-source and can hold multiple audio tracks and subtitle streams in one file?
+A) .mov
+B) .avi
+C) .wmv
+D) .mkv *
+E) None of these
+EXP: MKV = Matroska Video, an open container supporting many streams.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: AVI, a Microsoft video format, stands for:
+A) Advanced Video Interchange
+B) Analog Video Input
+C) Audio Video Interleave *
+D) Audio Visual Interface
+E) None of these
+EXP: AVI = Audio Video Interleave (Microsoft, 1992).
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: The .mov video format is associated with:
+A) Adobe Flash
+B) Google WebM
+C) Apple QuickTime *
+D) Microsoft Media Player
+E) None of these
+EXP: .mov is Apple's QuickTime format.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Match correctly: \(P) .wmv (Q) .m4a \(R) .mp4 (S) .svg
+(1) MPEG-4 Audio (2) Scalable vector image (3) Windows Media Video (4) MPEG-4 video
+A) P-1, Q-3, R-4, S-2
+B) P-3, Q-4, R-1, S-2
+C) P-3, Q-1, R-4, S-2 *
+D) P-4, Q-1, R-3, S-2
+E) None of these
+EXP: .wmv Windows Media Video; .m4a MPEG-4 Audio; .mp4 MPEG-4 video; .svg Scalable Vector Graphics.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Consider the statements:
+I. A .tar file bundles many files but does not compress them by itself.
+II. .tar.gz is called a tarball.
+III. .gz can bundle multiple files into one archive on its own.
+Which are correct?
+A) Only I and II *
+B) All I, II and III
+C) Only I and III
+D) Only II and III
+E) None of these
+EXP: tar (Tape ARchive) only bundles; gzip compresses a single file, so the two are combined as .tar.gz/.tgz.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: The RAR archive format, used by WinRAR, is named after:
+A) Remote Archive Repository
+B) Read-Access Registry
+C) Its developer Eugene Roshal *
+D) Rapid Archive Recovery
+E) None of these
+EXP: RAR = Roshal ARchive, after Eugene Roshal.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which statement about the .zip format is correct?
+A) 'ZIP' is a format name, not an abbreviation *
+B) ZIP files cannot hold more than one file
+C) ZIP stands for Zipped Integrated Package
+D) ZIP stands for Zone Information Protocol
+E) None of these
+EXP: ZIP (PKZIP, Phil Katz 1989) is not an acronym. Zone Information Protocol is an unrelated AppleTalk protocol.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which archive format, made by Igor Pavlov's open-source tool, usually gives the highest compression ratio?
+A) .7z *
+B) .tar
+C) .zip
+D) .bak
+E) None of these
+EXP: 7z (7-Zip, LZMA compression).
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which file type contains a list of DOS/Command Prompt commands executed in sequence?
+A) .dll
+B) .msi
+C) .ini
+D) .bat *
+E) None of these
+EXP: .bat = batch file.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: The file used to install an Android app outside the Play Store is:
+A) .exe
+B) .apk *
+C) .dmg
+D) .ipa
+E) None of these
+EXP: APK = Android Package (Kit). .ipa is iOS, .dmg macOS.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which of the following is NOT an executable/installer file type?
+A) .apk
+B) .dll *
+C) .msi
+D) .exe
+E) None of these
+EXP: .dll is a library of shared code used by programs; it is not launched directly.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: A '.json' file is mainly used for:
+A) Running Linux shell commands
+B) Lightweight data exchange, especially in APIs *
+C) Storing Java bytecode
+D) Compressing images
+E) None of these
+EXP: JSON = JavaScript Object Notation, a text data-interchange format used by APIs.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which file extension is used for a vCard (electronic contact card)?
+A) .vcs
+B) .csv
+C) .vcf *
+D) .ics
+E) None of these
+EXP: .vcf = vCard; .vcs (vCalendar) and .ics (iCalendar) are calendar files.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: An .iso file is best described as:
+A) A disc image of a CD/DVD, used to create bootable media *
+B) An Internet Standard Object
+C) An installer for macOS
+D) An image file used for icons
+E) None of these
+EXP: ISO = full disc image (named after ISO 9660).
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which file type was used for Flash animations and became obsolete when Adobe ended Flash Player on 31 Dec 2020?
+A) .sh
+B) .swf *
+C) .sys
+D) .svg
+E) None of these
+EXP: .swf = Shockwave Flash.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Consider:
+I. .torrent contains the actual movie/file data.
+II. .bak is a backup copy of another file.
+III. .sys is a Windows system/driver file.
+Which are correct?
+A) Only I and III
+B) All I, II and III
+C) Only II and III *
+D) Only I and II
+E) None of these
+EXP: A .torrent holds only metadata (tracker, pieces) used to download via P2P — not the content.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which extension denotes server-side web scripting whose name is a recursive acronym?
+A) .html
+B) .php *
+C) .js
+D) .css
+E) None of these
+EXP: PHP: Hypertext Preprocessor — runs on the server.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: The compiled form of a .java source file is stored with which extension?
+A) .jar
+B) .exe
+C) .class *
+D) .obj
+E) None of these
+EXP: javac converts .java to .class bytecode; a .jar is an archive of class files.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: An e-mail attachment named 'Statement\_Oct.pdf.exe' appears as 'Statement\_Oct.pdf' on a Windows PC. Why?
+A) PDF readers rename executables
+B) Windows converts .exe files into PDF
+C) The file is a genuine PDF
+D) Windows hides known file extensions by default *
+E) None of these
+EXP: Hidden extensions are a classic malware trick — the real (last) extension is .exe.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which extension is used for Markdown documentation files like README?
+A) .mid
+B) .md *
+C) .mkv
+D) .msi
+E) None of these
+EXP: .md = Markdown.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which shortcut reopens the browser tab you closed most recently?
+A) Ctrl + T
+B) Ctrl + Shift + N
+C) Ctrl + Shift + T *
+D) Ctrl + Shift + W
+E) None of these
+EXP: Ctrl+T new tab; Ctrl+Shift+N incognito window.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: In MS Word, Ctrl + D opens the Font dialog. In Chrome, Ctrl + D:
+A) Deletes history
+B) Duplicates the tab
+C) Bookmarks the current page *
+D) Opens downloads
+E) None of these
+EXP: Context matters: Ctrl+D bookmarks in browsers; Ctrl+J opens downloads.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which function key starts a PowerPoint slide show from the CURRENT slide when pressed with Shift?
+A) F5 *
+B) F7
+C) F2
+D) F11
+E) None of these
+EXP: F5 = from beginning; Shift+F5 = from current slide.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which key combination opens the Task Manager directly in Windows?
+A) Ctrl + Shift + Esc *
+B) Ctrl + Alt + Delete
+C) Win + R
+D) Alt + F4
+E) None of these
+EXP: Ctrl+Alt+Del shows the security screen from which Task Manager can be chosen; Ctrl+Shift+Esc opens it directly.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Consider the statements:
+I. F2 renames a selected file in File Explorer.
+II. Shift + F10 works like a right-click.
+III. F12 opens Save As in MS Word.
+Which are correct?
+A) Only I and III
+B) Only I and II
+C) All I, II and III *
+D) Only II and III
+E) None of these
+EXP: All three are standard Windows/Office behaviours.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which key, pressed in MS Word, starts the Spelling & Grammar check?
+A) F3
+B) F7 *
+C) F9
+D) F1
+E) None of these
+EXP: F7 = spelling (Shift+F7 = thesaurus). In browsers F7 toggles caret browsing.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Ctrl + Home in a Word document moves the cursor to:
+A) The beginning of the current line
+B) The beginning of the document *
+C) The top of the current page
+D) The end of the document
+E) None of these
+EXP: Home = line start; Ctrl+Home = document start (cell A1 in Excel).
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which shortcut selects text from the cursor to the beginning of the line?
+A) Ctrl + Home
+B) Shift + Home *
+C) Ctrl + A
+D) Shift + End
+E) None of these
+EXP: Shift+End selects to the end of the line.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which shortcut deletes a file permanently without sending it to the Recycle Bin?
+A) Ctrl + X
+B) Shift + Delete *
+C) Ctrl + Delete
+D) Alt + Delete
+E) None of these
+EXP: Shift+Delete bypasses the Recycle Bin.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Windows key + M does what?
+A) Opens Ease of Access
+B) Opens the Start menu search
+C) Locks the computer
+D) Minimises all open windows *
+E) None of these
+EXP: Win+L locks; Win+U opens Ease of Access/Accessibility.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which shortcut locks a Windows PC instantly — useful when a cashier leaves the counter?
+A) Ctrl + L
+B) Win + L *
+C) Win + D
+D) Alt + Tab
+E) None of these
+EXP: Win+D shows the desktop; Ctrl+L focuses the browser address bar.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: In MS Excel, pressing F4 while editing a cell reference like A1 will:
+A) Insert a new worksheet
+B) Create a chart
+C) Open the Format Cells dialog
+D) Toggle it between relative and absolute ($A$1) references *
+E) None of these
+EXP: Shift+F11 inserts a sheet, Ctrl+1 opens Format Cells, F11 makes a chart sheet.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which Excel shortcut inserts today's date into a cell?
+A) Ctrl + Shift + ;
+B) Ctrl + D
+C) Ctrl + ; *
+D) Alt + =
+E) None of these
+EXP: Ctrl+Shift+; inserts the time; Alt+= is AutoSum.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Alt + Shift + Tab is used to:
+A) Switch between open apps in reverse order *
+B) Close the current window
+C) Open a new browser window
+D) Change keyboard language
+E) None of these
+EXP: Alt+Tab goes forward; adding Shift reverses.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which function key toggles full-screen mode in browsers?
+A) F12
+B) F11 *
+C) F6
+D) F10
+E) None of these
+EXP: F12 opens Developer Tools; F10 activates the menu bar.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which of the following pairs is INCORRECT?
+A) Ctrl + E – Centre align in Word
+B) Ctrl + H – History in Chrome
+C) Ctrl + L – Address bar in Chrome
+D) Ctrl + J – Justify in Chrome *
+E) None of these
+EXP: In Chrome Ctrl+J opens Downloads. Ctrl+J justifies text only in Word.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Ctrl + F5 in a browser:
+A) Bookmarks the page
+B) Opens a private window
+C) Reloads the page bypassing the cache *
+D) Opens the browser in full screen
+E) None of these
+EXP: F5/Ctrl+R = normal reload; Ctrl+F5 = hard reload.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: In computer terminology, UEFI stands for:
+A) Universal Extended Firmware Interface
+B) Universal Embedded File Interface
+C) Unified Extensible Firmware Interface *
+D) Unified External Function Interface
+E) None of these
+EXP: UEFI replaces legacy BIOS; supports Secure Boot and GPT disks larger than 2 TB.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which test is run by the BIOS/UEFI when a computer is switched on to check hardware?
+A) POST *
+B) SMPS
+C) UAC
+D) RPA
+E) None of these
+EXP: POST = Power-On Self-Test (errors shown as beep codes).
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: SMPS, found inside a computer cabinet, stands for:
+A) Single Mode Power Supply
+B) Switched Mode Power Supply *
+C) System Memory Power Switch
+D) Switch Mounted Power System
+E) None of these
+EXP: SMPS converts AC mains into regulated low-voltage DC.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: CAPTCHA stands for:
+A) Completely Automated Public Turing test to tell Computers and Humans Apart *
+B) Computer Aided Public Test to Check Human Access
+C) Central Authentication Process To Confirm Human Access
+D) Completely Automated Program To Check Human Activity
+E) None of these
+EXP: CAPTCHA was coined in 2003 at Carnegie Mellon University.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Consider the statements:
+I. HDMI carries digital audio and video in a single cable.
+II. VGA is an analog video interface.
+III. DVD stands for Digital Versatile Disc.
+Which are correct?
+A) Only I and III
+B) All I, II and III *
+C) Only II and III
+D) Only I and II
+E) None of these
+EXP: All correct. DVD was originally called Digital Video Disc.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which abbreviation refers to the technology used to read the code line printed at the bottom of a cheque?
+A) MICR *
+B) OMR
+C) RFID
+D) OCR
+E) None of these
+EXP: MICR = Magnetic Ink Character Recognition, E-13B font in India.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: A university uses a technology to evaluate filled bubbles on multiple-choice answer sheets. It is:
+A) QR
+B) OMR *
+C) MICR
+D) OCR
+E) None of these
+EXP: OMR = Optical Mark Recognition; OCR converts printed text into editable text.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which full form is correct?
+A) KPO – Knowledge Process Outsourcing *
+B) ERP – Enterprise Resource Process
+C) BPO – Business Product Outsourcing
+D) ITES – Information Technology Enhanced Services
+E) None of these
+EXP: BPO = Business Process Outsourcing; ITES = IT Enabled Services; ERP = Enterprise Resource Planning.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: UAC in Windows, which shows the 'Do you want to allow this app to make changes?' prompt, stands for:
+A) User Authorization Certificate
+B) User Account Control *
+C) Unified Admin Console
+D) Universal Access Control
+E) None of these
+EXP: UAC = User Account Control.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which statement about SSL and TLS is correct?
+A) TLS is the successor of SSL; SSL is now deprecated *
+B) Both stand for Secure Socket Layer
+C) SSL is newer and more secure than TLS
+D) TLS works only for e-mail, SSL only for websites
+E) None of these
+EXP: TLS = Transport Layer Security (TLS 1.3, 2018). 'SSL certificate' is only a popular name.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: RPA, increasingly used by banks for repetitive back-office tasks, stands for:
+A) Real-time Payment Automation
+B) Robotic Process Automation *
+C) Remote Process Access
+D) Rapid Processing Application
+E) None of these
+EXP: RPA uses software bots to mimic repetitive human actions.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which of the following is a recursive acronym?
+A) GNU *
+B) HTML
+C) BIOS
+D) ASCII
+E) None of these
+EXP: GNU = GNU's Not Unix. PHP, YAML and WINE are also recursive.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: The 11-character IFSC code used in NEFT/RTGS has which structure?
+A) 2 state + 4 bank + 5 branch
+B) 6 bank code + 0 + 4 branch code
+C) 4 letters bank code + 0 + 6-character branch code *
+D) 3 city + 3 bank + 3 branch digits
+E) None of these
+EXP: IFSC = Indian Financial System Code. The 9-digit MICR code is 3 city + 3 bank + 3 branch.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: DTP software such as PageMaker and InDesign is used for:
+A) Digital Text Processing
+B) Document Tracking Program
+C) Data Transfer Protocol
+D) Desktop Publishing *
+E) None of these
+EXP: DTP = Desktop Publishing.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which full form is INCORRECT?
+A) MAC – Memory Access Control *
+B) VPN – Virtual Private Network
+C) ISP – Internet Service Provider
+D) IoT – Internet of Things
+E) None of these
+EXP: In networking, MAC = Media Access Control (48-bit hardware address).
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which device provides battery backup so that a branch's PCs do not shut down during a power cut?
+A) NIC
+B) UPS *
+C) SMPS
+D) VDU
+E) None of these
+EXP: UPS = Uninterruptible Power Supply.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: SDK, provided by platforms like Android to app developers, stands for:
+A) Software Deployment Key
+B) System Design Kernel
+C) Standard Developer Kit
+D) Software Development Kit *
+E) None of these
+EXP: SDK = Software Development Kit; IDE = Integrated Development Environment.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: NFC, used for tap-to-pay contactless card payments, stands for:
+A) Network Frequency Control
+B) Near Field Communication *
+C) Near Frequency Card
+D) Non-Fixed Connection
+E) None of these
+EXP: NFC works at about 4 cm range.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Arrange in increasing order: Exabyte, Petabyte, Zettabyte, Yottabyte
+A) Petabyte, Zettabyte, Exabyte, Yottabyte
+B) Exabyte, Petabyte, Zettabyte, Yottabyte
+C) Petabyte, Exabyte, Zettabyte, Yottabyte *
+D) Exabyte, Zettabyte, Petabyte, Yottabyte
+E) None of these
+EXP: Order: K, M, G, T, P, E, Z, Y, R (ronna), Q (quetta).
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Four bits together are called a:
+A) Byte
+B) Chunk
+C) Word
+D) Nibble *
+E) None of these
+EXP: 1 nibble = 4 bits; 1 byte = 8 bits.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: 1 Terabyte is equal to (binary convention used in exams):
+A) 1024 GB *
+B) 1024 MB
+C) 1000 MB
+D) 1024 PB
+E) None of these
+EXP: Each step is ×1024: 1 TB = 1024 GB = 2⁴⁰ bytes.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which two new SI prefixes, larger than yotta, were adopted in November 2022?
+A) Hella and Nova
+B) Xenna and Weka
+C) Ronna and Quetta *
+D) Bronto and Geop
+E) None of these
+EXP: Ronna = 10²⁷, Quetta = 10³⁰ (CGPM, 2022). Bronto/Geop were never adopted.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Standard ASCII uses how many bits to represent a character?
+A) 8 bits (256 characters)
+B) 16 bits
+C) 4 bits
+D) 7 bits (128 characters) *
+E) None of these
+EXP: Extended ASCII uses 8 bits (256). EBCDIC is 8-bit.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: EBCDIC, an 8-bit character code, was developed by and mainly used in:
+A) Apple Macintosh
+B) Linux servers
+C) IBM mainframes *
+D) Microsoft Windows
+E) None of these
+EXP: EBCDIC = Extended Binary Coded Decimal Interchange Code.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which encoding can represent characters of almost all world scripts, including Hindi?
+A) BCD
+B) ASCII
+C) Unicode *
+D) EBCDIC
+E) None of these
+EXP: Unicode (e.g. UTF-8 with 1–4 bytes) covers all scripts.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: QR Code, a two-dimensional barcode used in UPI payments, was invented in 1994 by:
+A) Google (USA)
+B) Denso Wave (Japan) *
+C) IBM (USA)
+D) NPCI (India)
+E) None of these
+EXP: QR = Quick Response; invented by Masahiro Hara at Denso Wave.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Arrange chronologically:
+1. Launch of ARPANET
+2. First e-mail using '@'
+3. TCP/IP adopted as ARPANET standard
+4. World Wide Web proposed
+A) 1, 2, 3, 4 *
+B) 1, 2, 4, 3
+C) 2, 1, 3, 4
+D) 1, 3, 2, 4
+E) None of these
+EXP: ARPANET 1969 → @ e-mail 1971 → TCP/IP 1983 → WWW proposal 1989.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Who sent the first network e-mail using the '@' symbol in 1971?
+A) Robert Metcalfe
+B) Tim Berners-Lee
+C) Vint Cerf
+D) Ray Tomlinson *
+E) None of these
+EXP: Ray Tomlinson, on ARPANET.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Ethernet was created in 1973–74 by:
+A) Bob Kahn
+B) Alan Emtage
+C) Robert Metcalfe *
+D) Dennis Hayes
+E) None of these
+EXP: Metcalfe at Xerox PARC.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Who is credited with inventing the Domain Name System (DNS) in 1983?
+A) Paul Mockapetris *
+B) IETF
+C) Tim Berners-Lee
+D) J.C.R. Licklider
+E) None of these
+EXP: The IETF was formed only in 1986.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Consider the statements:
+I. Tim Berners-Lee proposed the World Wide Web in 1989 at CERN.
+II. The W3C was founded in 1989.
+III. The first web browser was called WorldWideWeb.
+Which are correct?
+A) Only II and III
+B) Only I and III *
+C) Only I and II
+D) All I, II and III
+E) None of these
+EXP: W3C was founded in 1994 at MIT. The first browser was WorldWideWeb (later Nexus).
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Public Internet service was launched in India on 15 August 1995 by:
+A) MTNL
+B) ERNET
+C) VSNL *
+D) BSNL
+E) None of these
+EXP: Videsh Sanchar Nigam Ltd. ERNET (1986) was an earlier education/research network.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: The concept of a 'Galactic Network' (1962), an early vision of the Internet, was given by:
+A) Marc Andreessen
+B) Vint Cerf
+C) J.C.R. Licklider *
+D) Ray Tomlinson
+E) None of these
+EXP: Licklider of MIT, later at ARPA.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Mosaic, the first popular graphical web browser (1993), was developed at NCSA by:
+A) Larry Page
+B) Tim Berners-Lee
+C) Bill Gates
+D) Marc Andreessen (with Eric Bina) *
+E) None of these
+EXP: Andreessen later co-founded Netscape.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: How many layers does the TCP/IP model have?
+A) 7
+B) 3
+C) 4 *
+D) 5
+E) None of these
+EXP: Application, Transport, Internet, Network Access. The OSI model has 7.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: In the TCP/IP model, protocols like HTTP, HTTPS and DNS work at which layer?
+A) Application layer *
+B) Internet layer
+C) Network access layer
+D) Transport layer
+E) None of these
+EXP: Transport = TCP/UDP; Internet = IP.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Consider:
+I. IPv4 addresses are 32 bits long.
+II. IPv6 addresses are 128 bits long.
+III. IPv6 addresses are written in dotted decimal.
+Which are correct?
+A) All I, II and III
+B) Only II and III
+C) Only I and III
+D) Only I and II *
+E) None of these
+EXP: IPv6 is written in hexadecimal groups separated by colons.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: The delay before a data transfer begins after an instruction is called:
+A) Latency *
+B) Throughput
+C) Jitter
+D) Bandwidth
+E) None of these
+EXP: Bandwidth = data per unit time; latency = delay (ms).
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which system converts a domain name like rbi.org.in into an IP address?
+A) DHCP
+B) DNS *
+C) ARP
+D) FTP
+E) None of these
+EXP: DNS is called the 'phonebook of the Internet'.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which organisation coordinates domain names and IP address allocation globally?
+A) W3C
+B) CERN
+C) IEEE
+D) ICANN *
+E) None of these
+EXP: W3C sets web standards; IETF sets protocol standards.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Who is widely known as the 'Father of the Internet'?
+A) Charles Babbage
+B) Tim Berners-Lee
+C) Vint Cerf *
+D) Alan Turing
+E) None of these
+EXP: Vint Cerf co-designed TCP/IP with Bob Kahn. Berners-Lee invented the Web, not the Internet.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Making voice calls over the Internet (e.g., WhatsApp calls) is known as:
+A) VPN
+B) VDU
+C) VGA
+D) VoIP *
+E) None of these
+EXP: VoIP = Voice over Internet Protocol.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which statement correctly distinguishes the Internet from the Web?
+A) The Internet is the network infrastructure; the Web is a service running on it *
+B) Both are the same thing
+C) E-mail and FTP are parts of the Web
+D) The Web is the hardware; the Internet is the software
+E) None of these
+EXP: The Internet carries e-mail, VoIP, FTP and the Web; the Web is only hyperlinked pages.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which three technologies form the foundation of the WWW as designed by Tim Berners-Lee?
+A) TCP, IP and DNS
+B) FTP, SMTP and POP
+C) HTML, CSS and JavaScript
+D) HTML, HTTP and URL *
+E) None of these
+EXP: HTML for pages, HTTP for transfer, URL for addressing.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: A bank allows its ATM-maintenance vendors to log in and view only service tickets of its machines. This network is a(n):
+A) Intranet
+B) Internet
+C) Ethernet
+D) Extranet *
+E) None of these
+EXP: Extranet = private network giving limited access to authorised outsiders.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Consider the statements:
+I. An intranet is accessible only to the organisation's employees.
+II. An extranet is more secure than an intranet.
+III. The Internet has no single owner.
+Which are correct?
+A) All I, II and III
+B) Only I and III *
+C) Only II and III
+D) Only I and II
+E) None of these
+EXP: Security order: Intranet (highest) > Extranet > Internet.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Arrange the working steps of a search engine in the correct order:
+A) Indexing → Crawling → Ranking
+B) Ranking → Crawling → Indexing
+C) Crawling → Indexing → Ranking *
+D) Crawling → Ranking → Indexing
+E) None of these
+EXP: Bots crawl pages, store them in the index, and the algorithm ranks results.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Programs that automatically browse the web to discover pages for a search engine are called:
+A) Proxies
+B) Plug-ins
+C) Cookies
+D) Crawlers / spiders / bots *
+E) None of these
+EXP: e.g. Googlebot.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: The first search engine, Archie (1990), was created by:
+A) Marc Andreessen
+B) Larry Page
+C) Alan Emtage *
+D) Jerry Yang
+E) None of these
+EXP: Alan Emtage at McGill University.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which statement is INCORRECT?
+A) A web browser can be installed on a PC or mobile
+B) A search engine must be installed on the computer before use *
+C) A search engine works within a browser
+D) Google is a search engine and Chrome is a browser
+E) None of these
+EXP: A search engine is an online service — you only visit it.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which search engine is known for not tracking its users?
+A) DuckDuckGo *
+B) Yandex
+C) Baidu
+D) Bing
+E) None of these
+EXP: Baidu is Chinese and Yandex Russian; Bing belongs to Microsoft.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Yahoo Search results are currently powered by which engine?
+A) Ask
+B) Baidu
+C) Bing *
+D) Google
+E) None of these
+EXP: Yahoo has used Microsoft Bing's results since 2009–10.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: The input given to a web browser's address bar to open a site directly is a(n):
+A) Keyword
+B) URL *
+C) Port
+D) Cookie
+E) None of these
+EXP: A search engine takes keywords; a browser opens a URL.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which of these is a web browser and NOT a search engine?
+A) Bing
+B) Yandex
+C) Ecosia
+D) Opera *
+E) None of these
+EXP: Opera (Norway, 1995) is a browser.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which feature of the WWW refers to 'text containing links to other pages'?
+A) Interactivity
+B) Global access
+C) Multimedia
+D) Hypertext *
+E) None of these
+EXP: Hyperlinks inside hypertext connect pages.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Google's original algorithm that ranked pages using the links pointing to them is called:
+A) SiteIndex
+B) PageRank *
+C) LinkScore
+D) WebRank
+E) None of these
+EXP: Developed by Larry Page and Sergey Brin.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Cookies are stored on the user's device by:
+A) The ISP
+B) The operating system kernel
+C) The antivirus
+D) The web browser *
+E) None of these
+EXP: The website's server sends them; the browser stores them.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Consider the statements about cookies:
+I. A session cookie is deleted when the browser is closed.
+II. A persistent cookie remains until its expiry date.
+III. A third-party cookie is set by the website you are visiting.
+Which are correct?
+A) All I, II and III
+B) Only I and III
+C) Only I and II *
+D) Only II and III
+E) None of these
+EXP: Third-party cookies are created by a different domain (e.g. an ad network); first-party cookies are set by the site you visit.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which cookie attribute prevents JavaScript from reading the cookie, reducing the risk of XSS-based theft?
+A) Third-party
+B) Persistent
+C) HttpOnly *
+D) Secure
+E) None of these
+EXP: Secure only restricts the cookie to HTTPS connections.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: A cookie that is sent by the browser only over encrypted HTTPS connections is a:
+A) HttpOnly cookie
+B) Zombie cookie
+C) Secure cookie *
+D) Session cookie
+E) None of these
+EXP: The Secure flag blocks sending over plain HTTP.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: A net-banking customer ticks 'Remember this device'. The bank stores this choice in a:
+A) Cache file
+B) Session cookie
+C) Third-party cookie
+D) Persistent cookie *
+E) None of these
+EXP: It must survive after the browser closes.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Items in an e-commerce cart that disappear once the browser is closed are typically stored in a:
+A) Session cookie *
+B) Secure cookie
+C) Persistent cookie
+D) Third-party cookie
+E) None of these
+EXP: Session cookies have no expiry date set.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Cookies were invented in 1994 by:
+A) Lou Montulli at Netscape *
+B) Marc Andreessen at NCSA
+C) Brendan Eich at Mozilla
+D) Tim Berners-Lee at CERN
+E) None of these
+EXP: The name comes from the programming term 'magic cookie'.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Why are cookies needed on the web?
+A) Cookies speed up the processor
+B) HTTP is stateless, so cookies let a site remember a user between requests *
+C) Cookies replace IP addresses
+D) HTTP encrypts data and cookies decrypt it
+E) None of these
+EXP: Each HTTP request is independent; cookies carry the session ID back each time.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which statement about cookies is correct?
+A) A cookie is a small text file; it cannot execute code by itself *
+B) A cookie is an executable program that can infect files
+C) Cookies can be of unlimited size
+D) Cookies are stored on the ISP's server
+E) None of these
+EXP: Cookies are data (about 4 KB max each); they can be stolen but cannot run like a virus.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which of the following is NOT a common use of cookies?
+A) Saving shopping-cart items
+B) Keeping users logged in
+C) Remembering language preference
+D) Encrypting the hard disk *
+E) None of these
+EXP: Main uses: authentication, session management, tracking/analytics, preferences.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Consider (as of 2026):
+I. Safari and Firefox block third-party cookies by default.
+II. Google Chrome has completely removed third-party cookies.
+III. Chrome's Incognito mode blocks third-party cookies by default.
+Which are correct?
+A) Only II and III
+B) Only I and III *
+C) All I, II and III
+D) Only I and II
+E) None of these
+EXP: Google dropped its third-party cookie phase-out plan in April 2025; normal Chrome still allows them.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Cookies used by ad networks to follow a user across many different websites are:
+A) Session cookies
+B) HttpOnly cookies
+C) Secure cookies
+D) Third-party cookies *
+E) None of these
+EXP: They are set by a domain other than the site being visited.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: The Information Technology Act, 2000 is based on which model law?
+A) UNCITRAL Model Law on Electronic Commerce, 1996 *
+B) Budapest Convention on Cybercrime
+C) WIPO Copyright Treaty
+D) GDPR of the European Union
+E) None of these
+EXP: It came into force on 17 October 2000.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: A fraudster calls posing as a bank official and tricks a customer into sharing card details. This is mainly an offence under which IT Act section?
+A) Section 69
+B) Section 66D *
+C) Section 67
+D) Section 66C
+E) None of these
+EXP: 66D = cheating by personation using a computer resource. 66C covers identity theft (misuse of password/e-signature).
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Using someone else's password or electronic signature dishonestly is punishable under:
+A) Section 66C *
+B) Section 43A
+C) Section 70
+D) Section 66E
+E) None of these
+EXP: 66C = identity theft: up to 3 years and ₹1 lakh fine.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which section of the IT Act provides the punishment of life imprisonment?
+A) Section 66F – cyber terrorism *
+B) Section 67 – obscene material
+C) Section 72 – breach of confidentiality
+D) Section 66 – computer-related offences
+E) None of these
+EXP: 66F (cyber terrorism) is the only life-imprisonment section.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Section 66A of the IT Act was struck down by the Supreme Court in:
+A) Anuradha Bhasin v. Union of India (2020)
+B) Navtej Johar v. Union of India (2018)
+C) Shreya Singhal v. Union of India (2015) *
+D) K.S. Puttaswamy v. Union of India (2017)
+E) None of these
+EXP: 66A (offensive online messages) was declared unconstitutional on 24 March 2015.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Consider the statements:
+I. Section 43 provides for compensation for unauthorised access and damage to a computer.
+II. Section 66 makes the same acts punishable when done dishonestly or fraudulently.
+III. Section 43 prescribes life imprisonment.
+Which are correct?
+A) Only I and III
+B) Only I and II *
+C) All I, II and III
+D) Only II and III
+E) None of these
+EXP: Sec 43 is civil (compensation); Sec 66 is criminal: up to 3 years / ₹5 lakh.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: An outsourced call-centre vendor of a bank discloses customers' personal data in breach of its contract. The relevant IT Act section is:
+A) Section 72
+B) Section 69
+C) Section 72A *
+D) Section 66E
+E) None of these
+EXP: 72A covers disclosure in breach of a lawful contract (3 yrs / ₹5 lakh). Section 72 applies to persons who got access through powers under the Act.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Under which section can the Government block public access to websites or apps (as done for 59 Chinese apps in June 2020)?
+A) Section 79
+B) Section 70
+C) Section 66A
+D) Section 69A *
+E) None of these
+EXP: Section 69 is interception/monitoring/decryption; 69A is blocking.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which IT Act section deals with 'protected systems', such as banking networks treated as Critical Information Infrastructure?
+A) Section 67
+B) Section 66E
+C) Section 70 *
+D) Section 43
+E) None of these
+EXP: Unauthorised access to a protected system: up to 10 years.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which agency is designated under Section 70B of the IT Act as the national agency for cyber-incident response?
+A) CERT-In *
+B) NCIIPC
+C) I4C
+D) NPCI
+E) None of these
+EXP: NCIIPC is under 70A (Critical Information Infrastructure); I4C is under MHA.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Under the CERT-In directions of April 2022, organisations must report cyber-security incidents within:
+A) 24 hours
+B) 7 days
+C) 72 hours
+D) 6 hours *
+E) None of these
+EXP: They must also keep ICT logs for 180 days.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: With effect from 1 July 2024, the Indian Penal Code was replaced by:
+A) Bharatiya Nyaya Sanhita, 2023 *
+B) Digital India Act, 2023
+C) Bharatiya Sakshya Adhiniyam, 2023
+D) Bharatiya Nagarik Suraksha Sanhita, 2023
+E) None of these
+EXP: Defamation is now Section 356 of the BNS (formerly IPC 499).
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Consider the statements:
+I. The Personal Data Protection Bill is still a draft under consideration.
+II. India's data protection law is the DPDP Act, 2023.
+III. The DPDP Rules were notified in November 2025.
+Which are correct?
+A) All I, II and III
+B) Only II and III *
+C) Only I and II
+D) Only I and III
+E) None of these
+EXP: The PDP Bill was withdrawn in August 2022 and replaced by the DPDP Act 2023; the Rules were notified on 13 Nov 2025.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: The maximum penalty under the DPDP Act, 2023 for failing to take reasonable security safeguards is:
+A) ₹500 crore
+B) ₹25 crore
+C) ₹250 crore *
+D) ₹50 crore
+E) None of these
+EXP: Penalties are imposed by the Data Protection Board of India.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Under the Bharatiya Sakshya Adhiniyam 2023, the certificate for admitting electronic evidence is in Section 63. Under the old Indian Evidence Act it was Section:
+A) 79A
+B) 45A
+C) 66A
+D) 65B *
+E) None of these
+EXP: 65B of the Evidence Act is now Section 63 of the BSA.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: The IT Rules amendment effective 20 February 2026 requires that a lawful government takedown order be complied with within:
+A) 3 hours *
+B) 7 days
+C) 36 hours
+D) 24 hours
+E) None of these
+EXP: Cut from 36 hours to 3 hours; AI-generated content must also be clearly labelled.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: The national cyber-crime helpline number for reporting online financial fraud is:
+A) 155260
+B) 1930 *
+C) 112
+D) 1098
+E) None of these
+EXP: Run by I4C (MHA), along with cybercrime.gov.in. 155260 was the older helpline number.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which firewall decides only on the basis of source/destination IP address, port and protocol, and is also called a static firewall?
+A) Proxy firewall
+B) Packet-filtering firewall *
+C) Circuit-level gateway
+D) Next-generation firewall
+E) None of these
+EXP: It is stateless and fast but cannot inspect the content of packets.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: 'Dynamic packet filtering' is another name for:
+A) Cloud firewall
+B) Packet-filtering firewall
+C) Software firewall
+D) Stateful inspection firewall *
+E) None of these
+EXP: It checks whether each packet belongs to an established session.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: A firewall that inspects HTTP requests at the application layer and hides internal IP addresses is a:
+A) Hardware firewall
+B) Packet-filtering firewall
+C) Proxy firewall (application-level gateway) *
+D) Circuit-level gateway
+E) None of these
+EXP: It works at OSI layer 7.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: A circuit-level gateway operates mainly at which OSI layer?
+A) Data link layer
+B) Session layer *
+C) Physical layer
+D) Network layer
+E) None of these
+EXP: It sits between the transport and application layers and validates TCP/UDP connections (handshakes).
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Consider the statements about Next-Generation Firewalls (NGFW):
+I. They include application awareness and control.
+II. They have integrated intrusion prevention.
+III. They work only on IP addresses and ports.
+Which are correct?
+A) All I, II and III
+B) Only II and III
+C) Only I and III
+D) Only I and II *
+E) None of these
+EXP: Filtering only by IP and port is a basic packet filter; NGFWs add deep inspection, IPS and threat intelligence.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Firewall-as-a-Service (FWaaS) refers to a:
+A) Personal software firewall
+B) Hardware firewall
+C) Packet filter on a router
+D) Cloud-based firewall *
+E) None of these
+EXP: It filters traffic at the cloud level.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: A physical appliance placed at the boundary of a bank's network to inspect all inbound and outbound traffic is a:
+A) Proxy server only
+B) Hardware firewall *
+C) Software firewall
+D) Signature antivirus
+E) None of these
+EXP: Software firewalls run on individual computers.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which firewall is specifically designed to protect web applications from SQL injection and XSS?
+A) Packet-filtering firewall
+B) Circuit-level gateway
+C) Stateful firewall
+D) Web Application Firewall (WAF) *
+E) None of these
+EXP: A WAF inspects HTTP traffic to web applications.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which antivirus type is most effective against new, unknown (zero-day) malware?
+A) Signature-based
+B) Manual scanner
+C) On-demand
+D) Heuristic-based *
+E) None of these
+EXP: Heuristics analyse behaviour and code patterns; signatures only match known malware.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Consider the statements:
+I. Signature-based antivirus needs regular database updates.
+II. Cloud-based antivirus reduces load on the local system.
+III. On-demand antivirus continuously monitors files in the background.
+Which are correct?
+A) Only I and III
+B) Only I and II *
+C) Only II and III
+D) All I, II and III
+E) None of these
+EXP: Continuous background monitoring is real-time (on-access) scanning; on-demand scans run only when the user starts them.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: An antivirus that scans files the moment they are opened or copied is called:
+A) Real-time (on-access) scanner *
+B) Heuristic analyser
+C) On-demand scanner
+D) Cloud sandbox
+E) None of these
+EXP: It alerts immediately on detection.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which statement correctly differentiates a firewall from an antivirus?
+A) Both work only on e-mails
+B) A firewall removes viruses; an antivirus blocks ports
+C) An antivirus is always hardware
+D) A firewall filters network traffic; an antivirus scans files and programs on the system *
+E) None of these
+EXP: They complement each other.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which of these is an Indian antivirus company?
+A) Quick Heal *
+B) Avast
+C) McAfee
+D) Norton
+E) None of these
+EXP: Quick Heal (Pune) and K7 (Chennai) are Indian.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws
+
+Q: Which of the following can a firewall NOT protect against?
+A) An employee who willingly opens a phishing e-mail attachment *
+B) Traffic on blocked ports
+C) Unauthorised inbound connections
+D) Packets from blacklisted IP addresses
+E) None of these
+EXP: Firewalls control traffic; they cannot stop users from being socially engineered or insiders from misusing access.
+Source: CA Mock – Files, Internet, Abbreviations & Cyber Laws

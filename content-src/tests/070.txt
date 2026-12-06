@@ -1,0 +1,1253 @@
+TITLE: IBPS SO IT Officer – PK Mock 6
+SUBJECT: it-knowledge
+
+Q: Which sequence does a DNS resolver follow to translate a domain name into its corresponding IP address?
+A) TLD server → Root server → Authoritative server → returns IP
+B) TLD server → Authoritative server → Root server → returns IP
+C) Authoritative server → TLD server → Root server → returns IP
+D) Root server → TLD server → Authoritative server → returns IP *
+E) None of the above
+EXP: A recursive resolver walks the hierarchy top-down: it asks a ROOT server (which points to the TLD server for e.g. .com), then the TLD server (which points to the authoritative name-server for the domain), then the authoritative server, which finally returns the A/AAAA record.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which of the following is an example of a bit-oriented protocol?
+A) FTP (File Transfer Protocol)
+B) HDLC (High-Level Data Link Control) *
+C) SMTP (Simple Mail Transfer Protocol)
+D) HTTP (Hypertext Transfer Protocol)
+E) None of the above
+EXP: HDLC is a bit-oriented Data-Link-layer protocol — it treats the frame as a stream of bits delimited by the 01111110 flag and uses bit-stuffing. SMTP/FTP/HTTP are character/byte-oriented application-layer protocols.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which of the following is a built-in feature of IPv6 that is NOT mandatory in IPv4?
+A) NAT
+B) DHCP
+C) IPsec support *
+D) Static routing
+E) DNS
+EXP: IPsec (AH/ESP) was designed as a mandatory-to-implement part of the IPv6 stack, whereas in IPv4 it is optional/add-on. NAT, DHCP, DNS and static routing exist in both.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: What is the default port number used by RDP (Remote Desktop Protocol)?
+A) 3389 *
+B) 3388
+C) 1433
+D) 3390
+E) 5900
+EXP: RDP listens on TCP 3389 by default. (1433 = MS-SQL, 5900 = VNC.) Banks routinely block 3389 at the perimeter and allow it only over VPN because open RDP is a common ransomware entry point.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which of the following devices copies (regenerates) electrical signals from one Ethernet segment to another, operating at the Physical layer?
+A) Repeater *
+B) Gateway
+C) Router
+D) Bridge
+E) None of the above
+EXP: A repeater/amplifier works at Layer 1 — it simply regenerates and retimes the signal to extend distance; it makes no forwarding decision. A bridge/switch works at Layer 2, a router at Layer 3.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: The network administrator of ABC Bank can decide the optimum route based only on a single (hop-count) metric. Which routing protocol is being used?
+A) IS-IS
+B) BGP
+C) RIP *
+D) OSPF
+E) None of the above
+EXP: RIP is a distance-vector protocol that uses ONE metric — hop count (max 15) — via the Bellman-Ford algorithm. OSPF/IS-IS are link-state and use composite cost; BGP is a path-vector EGP.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: What type of LLC (Logical Link Control) provides a connection-oriented, acknowledged service?
+A) LLC1
+B) LLC5
+C) LLC4
+D) LLC3
+E) LLC2 *
+EXP: IEEE 802.2 defines LLC Type-1 = connectionless unacknowledged, Type-2 = connection-oriented (uses HDLC-style sequencing/ACKs), Type-3 = connectionless acknowledged. So LLC2 is connection-oriented.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: The Gujarat branch of XYZ Bank has all routers configured with ISDN. Administrator Robert must check the status of the different BRI interfaces on a router. Which IOS command will he use?
+A) show interface status
+B) show isdn
+C) show interface bri *
+D) show isdn status
+E) None of the above
+EXP: 'show interface bri' displays the state of the ISDN Basic Rate Interface (B and D channels) on a Cisco router. 'show isdn status' shows Layer-1/2/3 ISDN state but the question asks specifically about interface status.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: PPP (Point-to-Point Protocol) provides which of the following?
+A) Error detection only
+B) Both error detection and authentication *
+C) Authentication only
+D) Routing only
+E) None of the above
+EXP: PPP includes an FCS field for error detection and supports authentication via PAP/CHAP during the LCP phase, plus multi-protocol encapsulation via NCP. Bank leased-line links commonly run PPP with CHAP.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: What is the maximum bandwidth of a standard Category 5 (Cat5) UTP cable?
+A) 100 Gbps
+B) 1000 Mbps (1 Gbps)
+C) 100 Mbps *
+D) 10 Gbps
+E) 10 Mbps
+EXP: Plain Cat5 is rated for 100 MHz → 100 Mbps (Fast Ethernet). Cat5e raises this to 1 Gbps, Cat6 to 1–10 Gbps over short runs.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which part of a GSM system is operated by an administration or a Recognised Operating Agency (ROA) to provide mobile telecommunication services to the public?
+A) Operation and Maintenance Centre (OMC)
+B) Public Land Mobile Network (PLMN) *
+C) Authentication Centre (AUC)
+D) Gateway Mobile Switching Centre (GMSC)
+E) Switching System (SS)
+EXP: The PLMN is the entire mobile network run by one operator/ROA to serve the public. OMC, SS, AUC and GMSC are internal sub-systems within a PLMN.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which of the following statements is TRUE about a baseband signal?
+A) It is the source signal only
+B) It is the source signal and its frequency is relatively close to zero *
+C) Its frequency is relatively close to zero only
+D) It is a modulated (passband) signal
+E) None of these
+EXP: A baseband signal is the original, unmodulated source signal whose frequency components lie near 0 Hz. Modulation shifts it up to a passband (broadband) signal for transmission.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: What is the purpose of the subnet mask in an IPv4 network configuration?
+A) To separate the Network ID from the Host ID *
+B) To dynamically assign IP addresses
+C) To identify the physical (MAC) address of the device
+D) To route packets to external networks
+E) None of the above
+EXP: The subnet mask marks which bits of the 32-bit address are network bits (1s) versus host bits (0s), letting a host decide whether a destination is local or must go via the default gateway.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: In IPv4 addressing, for the host 192.168.16.45/28, what is the subnet mask and the number of USABLE hosts per subnet?
+A) 255.255.255.248, 14 hosts
+B) 255.255.255.224, 30 hosts
+C) 255.255.255.240, 30 hosts
+D) 255.255.255.240, 14 hosts *
+E) 255.255.255.248, 6 hosts
+EXP: /28 = 28 network bits → last octet 11110000 = 240, so mask 255.255.255.240. Host bits = 32−28 = 4 → 2^4 − 2 = 14 usable hosts (minus network + broadcast).
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: In email handling, what is the function of a User Agent (UA/MUA)?
+A) It encrypts messages for secure communication
+B) It stores email messages permanently on a server
+C) It transfers emails between different mail servers
+D) It filters spam emails before delivery
+E) It provides an interface to the user to compose, read and send emails *
+EXP: The Mail User Agent (e.g. Outlook, Thunderbird) is the client that lets a user compose/read/send. The Mail Transfer Agent (MTA) moves mail server-to-server via SMTP; retrieval uses POP3/IMAP.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: This is the protocol used by all computers participating in the World Wide Web to exchange hypertext over web addresses.
+A) HTTP *
+B) HTML
+C) XMP
+D) IMXP
+E) Other than those given in options
+EXP: HTTP (HyperText Transfer Protocol) is the request/response protocol computers use to fetch web resources. HTML is a MARKUP LANGUAGE, not a protocol — a common trap; the correct answer here is HTTP.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which lightweight messaging protocol, designed for unreliable networks and constrained devices, uses a publish/subscribe model for efficient data transfer in IoT environments?
+A) TCP
+B) MQTT *
+C) HTTP
+D) FTP
+E) SMTP
+EXP: MQTT (Message Queuing Telemetry Transport) is a lightweight pub/sub protocol built on TCP, ideal for low-bandwidth/high-latency IoT links. A broker routes messages between publishers and subscribers by topic.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: A bank must carve its 10.20.16.0/24 core segment into subnets that each support at least 60 hosts, with the maximum possible number of such subnets. Which prefix should be used?
+A) /27
+B) /24
+C) /28
+D) /26 *
+E) /25
+EXP: 60 hosts need 2^h − 2 ≥ 60 → h = 6 host bits → /26 (mask .192), giving 62 usable hosts and 4 subnets from a /24 — the smallest block that still fits 60 and yields the most subnets.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Two branch offices of a bank connect over the public Internet, but all traffic between them is encrypted and tunnelled so it appears as one private network. Which technology is this?
+A) Proxy server
+B) NAT
+C) VLAN
+D) VPN *
+E) None of the above
+EXP: A site-to-site VPN builds an encrypted tunnel (usually IPsec) across an untrusted network so the two LANs behave as a single private network. A VLAN segments within a switch; NAT translates addresses.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: A customer's ATM session must guarantee that transaction data arrives in order and without loss. Which transport-layer protocol provides this?
+A) ARP
+B) IP
+C) ICMP
+D) UDP
+E) TCP *
+EXP: TCP is connection-oriented and reliable — it sequences segments, acknowledges receipt, retransmits losses and delivers in order. UDP is connectionless/best-effort, unsuitable for financial transactions.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: A technician sees repeated CRC errors on a bank branch's serial WAN link. At which OSI layer is the CRC (Frame Check Sequence) computed and checked?
+A) Application layer
+B) Data Link layer *
+C) Physical layer
+D) Network layer
+E) Transport layer
+EXP: The FCS/CRC is part of the Layer-2 frame trailer; the Data-Link layer computes it on transmit and verifies it on receive to detect bit errors introduced on the physical medium.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which device operates at the Network layer and forwards packets between different IP networks using a routing table?
+A) Bridge
+B) Router *
+C) Switch
+D) Hub
+E) Repeater
+EXP: A router is a Layer-3 device that examines the destination IP and consults its routing table to forward the packet toward the correct network, providing inter-network connectivity and breaking up broadcast domains.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: For the network 172.16.0.0/22, how many usable host addresses are available?
+A) 254
+B) 2046
+C) 1024
+D) 510
+E) 1022 *
+EXP: /22 leaves 32−22 = 10 host bits → 2^10 − 2 = 1022 usable hosts (subtracting the network and broadcast addresses).
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: A bank wants a WAN protocol that authenticates the peer using a three-way challenge–response handshake without sending the password in cleartext. Which is it?
+A) HDLC
+B) SLIP
+C) PAP
+D) CHAP *
+E) None of the above
+EXP: CHAP (Challenge-Handshake Authentication Protocol) uses a periodic 3-way challenge/response with a hash of a shared secret — the password never crosses the wire. PAP sends credentials in cleartext.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which field in the IPv4 header is decremented by each router and causes the packet to be discarded when it reaches zero, preventing routing loops?
+A) Type of Service
+B) Time To Live (TTL) *
+C) Header Checksum
+D) Fragment Offset
+E) Protocol
+EXP: Each hop decrements TTL by 1; at TTL = 0 the packet is dropped and an ICMP 'Time Exceeded' is returned. This caps the packet's lifetime and stops it circulating forever in a routing loop.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which statement about Third Normal Form (3NF) is TRUE?
+A) A table is in 3NF if it is in 1NF and has only one candidate key
+B) A table is in 3NF if it is in 2NF and every non-prime attribute is dependent on every non-key attribute
+C) A table is in 3NF if it has no transitive dependencies and every non-prime attribute is partially dependent on a candidate key
+D) A table is in 3NF if it has no repeating groups and all attributes are atomic
+E) A table is in 3NF if it is in 2NF and every non-prime attribute is non-transitively dependent on every key of the table *
+EXP: 3NF = 2NF + no transitive dependency: every non-prime attribute must depend directly (non-transitively) on the key, not through another non-prime attribute. Removing repeating groups/atomicity is 1NF.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Aggregation is a special form of \_\_\_\_\_\_\_\_ between a whole and its parts, in which the whole is composed of the parts.
+A) Association *
+B) Object
+C) Generalization
+D) Specialization
+E) None of these
+EXP: In ER/UML modelling, aggregation is a special kind of association representing a 'whole–part' (has-a) relationship. Generalization/specialization are 'is-a' relationships.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: By relation cardinality we mean:
+A) The number of entity sets which may be related to a given entity
+B) The number of relationships in which an entity can appear
+C) The number of tuples (rows) in a relation *
+D) The number of attributes in a relation
+E) None of these
+EXP: Cardinality of a relation = the number of tuples (rows) it contains; degree = the number of attributes (columns). (Note: 'mapping cardinality' between entities — 1:1, 1:N, M:N — is a different, related concept.)
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which of the following is TRUE about keys?
+A) Foreign keys are based on data values and are purely logical, not physical pointers *
+B) A primary key value can be freely changed at any time
+C) You can define a foreign key without a corresponding primary/unique key existing
+D) Duplicate values are allowed in a primary key
+E) None of these
+EXP: A foreign key references the value of a primary/unique key in another table — it is a logical value match, not a stored physical pointer. Primary keys must be unique, non-null, and stable, and an FK needs a referenced key to exist.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which statement is correct about a VIEW?
+A) A view always has its own physical storage
+B) A view can be created without any underlying database table
+C) A view can be used to manipulate (INSERT/UPDATE/DELETE) data of an underlying table *
+D) A view is always used in a read-only manner
+E) None of these
+EXP: A view is a virtual table with no storage of its own; a simple (updatable) view can be used to modify the base table's data. Views built with joins/aggregates/DISTINCT are generally read-only.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: What is the maximum number of PRIMARY KEYS a single table can have?
+A) Maximum 5
+B) Maximum 2
+C) No specific limit
+D) Dependent on database size
+E) Only 1 *
+EXP: A table can have exactly ONE primary key constraint. That key may be composite (span several columns), but there is still only one primary key; it enforces UNIQUE + NOT NULL.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which statement is used to break a deadlock in the case of transactions?
+A) Break
+B) Savepoint
+C) Commit
+D) Rollback *
+E) Transact
+EXP: When the DBMS detects a deadlock it chooses a victim transaction and issues a ROLLBACK to release its locks, letting the other transactions proceed. COMMIT/SAVEPOINT do not resolve a deadlock.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which type of database backup copies only the data that has changed since the last FULL backup?
+A) Synthetic Backup
+B) Cold Backup
+C) Differential Backup *
+D) Mirror Backup
+E) Incremental Backup
+EXP: A DIFFERENTIAL backup captures all changes since the last full backup (so it grows each day). An INCREMENTAL captures changes since the last backup of ANY type (full or incremental).
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: A funds-transfer debits account A and credits account B. The system crashes right after the debit. Which ACID property guarantees the whole transaction is undone so no money is lost?
+A) Consistency
+B) Isolation
+C) Atomicity *
+D) Durability
+E) None of these
+EXP: Atomicity makes a transaction all-or-nothing: if any part fails, the DBMS rolls back the completed steps (the debit) so the database is left as if the transaction never ran.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Two ATMs read a customer's balance of ₹10,000 at the same time; each withdraws ₹5,000 and writes back based on its own read, so one withdrawal is lost. This concurrency problem is called:
+A) Unrepeatable Read
+B) Dirty Read
+C) Phantom Read
+D) Lost Update *
+E) None of these
+EXP: A lost update occurs when two transactions read the same value and write back based on their own read, so one transaction's write silently overwrites the other's. Proper locking / serialisability prevents it.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: In a bank's Accounts table, {BranchCode, LocalAccountNo} together uniquely identify a row, and neither column alone does. Such a multi-attribute key is called a:
+A) Surrogate key
+B) Super key with a single attribute
+C) Composite key *
+D) Foreign key
+E) None of these
+EXP: A composite (concatenated) key is a candidate/primary key made of two or more columns that are unique together but not individually. It is a valid primary key choice.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: A transaction T1 reads a value that T2 has written but not yet committed; T2 then rolls back. The value T1 read never really existed. This anomaly is a:
+A) Phantom Read
+B) Non-repeatable Read
+C) Lost Update
+D) Dirty Read *
+E) None of these
+EXP: A dirty read is reading uncommitted data from another transaction that later rolls back. Isolation level READ COMMITTED (or higher) prevents it.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which normal form specifically eliminates PARTIAL dependency of a non-prime attribute on part of a composite candidate key?
+A) 3NF
+B) 1NF
+C) 2NF *
+D) 4NF
+E) BCNF
+EXP: 2NF requires the table to be in 1NF and have no partial dependency — every non-prime attribute must depend on the WHOLE candidate key, not just part of a composite key. 3NF then removes transitive dependency.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: A view is created by JOINing the Accounts and Customers tables and grouping by branch. Can rows generally be INSERTed directly through this view?
+A) Yes — but only if the view has its own storage
+B) Yes — all views are fully updatable
+C) No — views with joins/aggregation/GROUP BY are generally not updatable *
+D) Yes — because a view is just a copy of the table
+E) None of these
+EXP: Such a view maps to multiple base tables and summarised rows, so the DBMS cannot unambiguously map an INSERT back to base rows; these views are read-only unless an INSTEAD OF trigger is defined.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which query returns employees NOT assigned to any department (DeptID has no value)?
+A) SELECT * FROM Employee WHERE DeptID = NULL;
+B) SELECT * FROM Employee WHERE DeptID <> NULL;
+C) SELECT * FROM Employee WHERE DeptID != 0;
+D) SELECT * FROM Employee WHERE DeptID = 0;
+E) SELECT * FROM Employee WHERE DeptID IS NULL; *
+EXP: NULL means 'unknown', so it can never be tested with =, <> or != (those return UNKNOWN). The only correct test for absence of a value is IS NULL.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which SELECT statement retrieves the system date in the format "TUESDAY, 23 August, 2016" (Oracle)?
+A) SELECT TO_CHAR(SYSDATE, 'DAY, DY Month, YYYY') FROM dual;
+B) SELECT TO_CHAR(SYSDATE, 'FMDAY, DDD Month, YYYY') FROM dual;
+C) SELECT TO_DATE(SYSDATE, 'FMDAY, DD Month, YYYY') FROM dual;
+D) SELECT TO_DATE(SYSDATE, 'FMDAY, DDD Month, YYYY') FROM dual;
+E) SELECT TO_CHAR(SYSDATE, 'FMDAY, DD Month, YYYY') FROM dual; *
+EXP: TO_CHAR formats a date into text (TO_DATE does the reverse). FM trims padding, DAY = full weekday, DD = day-of-month (DDD is day-of-year), Month = full month name.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which query lists accounts whose balance is greater than the average balance of ALL accounts?
+A) SELECT * FROM Accounts WHERE Balance > (SELECT AVG(Balance) FROM Accounts); *
+B) SELECT * FROM Accounts HAVING Balance > AVG(Balance);
+C) SELECT * FROM Accounts WHERE Balance > AVG(Balance);
+D) SELECT * FROM Accounts WHERE Balance > ALL(Balance);
+E) None of these
+EXP: An aggregate like AVG() cannot appear directly in WHERE, so the average is computed by a subquery and each row is compared to that single value.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which clause is used to filter GROUPS produced by GROUP BY (e.g. branches whose total deposits exceed ₹1 crore)?
+A) DISTINCT
+B) WHERE
+C) HAVING *
+D) ORDER BY
+E) None of these
+EXP: WHERE filters individual rows BEFORE grouping; HAVING filters the aggregated groups AFTER GROUP BY, so 'SUM(deposit) > 1cr' must use HAVING.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: What is the result of AVG(Salary) over the values {1000, 2000, NULL} in standard SQL?
+A) 3000
+B) NULL
+C) 1000 (treating NULL as 0)
+D) 1500 *
+E) 1000
+EXP: Aggregate functions IGNORE NULLs, so AVG uses only {1000, 2000} → 3000/2 = 1500. (COUNT(*) would still count 3 rows, but COUNT(Salary) = 2.)
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: A branch-manager needs to permanently remove ALL rows from a large Transactions\_Temp table as fast as possible, keeping the table structure, with no per-row rollback logging. Which statement fits best?
+A) TRUNCATE TABLE Transactions_Temp; *
+B) ALTER TABLE Transactions_Temp;
+C) DELETE FROM Transactions_Temp;
+D) DROP TABLE Transactions_Temp;
+E) None of these
+EXP: TRUNCATE is a DDL operation that deallocates the data pages — fast, minimal logging, keeps the structure. DELETE logs each row (slower, rollback-able); DROP removes the whole table definition.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which SQL command is used to give a user SELECT permission on a table (Data Control Language)?
+A) COMMIT
+B) GRANT *
+C) UPDATE
+D) ALTER
+E) None of these
+EXP: GRANT (and its counterpart REVOKE) are DCL commands that assign/withdraw privileges such as SELECT, INSERT, etc. COMMIT is TCL, ALTER/UPDATE are DDL/DML.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: In Disaster Recovery Planning, which term refers to the MAXIMUM ACCEPTABLE DATA LOSS measured in units of time?
+A) MAO (Maximum Acceptable Outage)
+B) RTO (Recovery Time Objective)
+C) BCP (Business Continuity Plan)
+D) MTBF (Mean Time Between Failures)
+E) RPO (Recovery Point Objective) *
+EXP: RPO = how much data (in time) you can afford to lose → drives backup frequency. RTO = how quickly you must be back online after an outage.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which statement about offsite recovery strategies is CORRECT?
+A) A hot site provides fully operational systems with real-time data mirroring and requires minimal downtime during recovery *
+B) A cold site has all necessary equipment pre-installed and ready to use immediately
+C) A warm site is identical to a hot site but without real-time synchronisation
+D) A backup site is always fully equipped for immediate switchover
+E) None of the above statements are correct
+EXP: A HOT site is a fully mirrored, running duplicate → near-zero downtime. A COLD site is just space/power (no equipment). A WARM site is partially equipped with periodic (not real-time) sync.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which of the following is NOT a memory segment of a running process?
+A) Data
+B) Heap
+C) Stack
+D) Text
+E) Image *
+EXP: A process's address space is divided into Text (code), Data (initialised globals), BSS, Heap (dynamic/malloc) and Stack. 'Image' is not a standard memory segment.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which statement is TRUE for the critical section?
+A) It is the scheduler queue
+B) It is a hardware interrupt
+C) It is a scenario when all processes are created
+D) It is a part of the program where shared data are accessed, and controlling access to it addresses the race condition *
+E) None of these
+EXP: The critical section is the code region that accesses shared resources; mutual exclusion over it prevents race conditions. The original item combined 'accesses shared data' + 'solution to race condition' — both facets are captured here.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: The subsystem of the kernel and hardware that cooperates to translate a virtual address into a physical address is the:
+A) I/O management subsystem
+B) Process management subsystem
+C) Memory management subsystem *
+D) File management subsystem
+E) None of these
+EXP: Virtual-to-physical translation (paging, page tables, and the hardware MMU/TLB) is handled by the memory-management subsystem of the OS.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: In a multi-threaded process, which resource is SHARED among all threads (not private to each thread)?
+A) Stack
+B) Heap (and code/global data) *
+C) Registers
+D) Program counter
+E) None of the above
+EXP: Threads of one process share the code, global/static data and the HEAP. Each thread has its OWN stack, program counter and register set.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: External fragmentation is commonly associated with which memory-allocation technique?
+A) Contiguous memory allocation *
+B) Demand paging
+C) Segmentation with paging
+D) Virtual memory
+E) Paging
+EXP: In contiguous allocation (and pure segmentation), free memory ends up split into scattered holes too small to use → external fragmentation. Paging avoids it (its waste is internal fragmentation).
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Real-Time VBR (RT-VBR) ATM service is characterised by:
+A) Guaranteed zero jitter at a fixed rate
+B) A constant bit rate with no delay bound
+C) Best-effort delivery with no timing needs
+D) A variable bit rate combined with stringent real-time requirements, used in interactive video/video-conferencing *
+E) None of these
+EXP: RT-VBR suits sources that are bursty (variable rate) yet delay/jitter-sensitive, such as compressed interactive video and video-conferencing.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Three bank batch jobs arrive at time 0 with CPU bursts 6, 8 and 7 ms and are scheduled by FCFS in that order. What is the average WAITING time?
+A) 10.00 ms
+B) 7.00 ms
+C) 8.33 ms
+D) 5.00 ms
+E) 6.67 ms *
+EXP: Waiting times = 0, 6, 14 → average = (0+6+14)/3 = 20/3 ≈ 6.67 ms.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Using the FIFO page-replacement policy with 3 frames on the reference string 1,2,3,4,1,2,5,1,2,3,4,5, how many page faults occur (illustrating Belady's anomaly)?
+A) 7
+B) 12
+C) 10
+D) 8
+E) 9 *
+EXP: Tracing FIFO with 3 frames on this classic Belady string yields 9 page faults (and famously more faults with 4 frames — Belady's anomaly).
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: A set of transactions each holds one lock and waits for a lock held by another, in a circular chain, so none can proceed. Which set of conditions must ALL hold for this deadlock?
+A) Mutual exclusion, Preemption, Aging, Starvation
+B) Mutual exclusion, Hold-and-wait, No preemption, Circular wait *
+C) Paging, Segmentation, Swapping, Thrashing
+D) Fork, Join, Wait, Signal
+E) None of these
+EXP: Coffman's four necessary conditions for deadlock are mutual exclusion, hold-and-wait, no preemption and circular wait. Breaking any one prevents deadlock.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: The Banker's algorithm is an example of which deadlock-handling strategy?
+A) Deadlock avoidance *
+B) Deadlock detection
+C) Deadlock recovery
+D) Deadlock prevention
+E) None of these
+EXP: The Banker's algorithm grants a resource request only if the resulting state remains 'safe', dynamically AVOIDING deadlock. Prevention removes a Coffman condition structurally; detection allows deadlock then finds it.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: A bank server's file must be readable and writable by the owner, readable by the group and by others. Which numeric chmod value sets this?
+A) 600
+B) 755
+C) 777
+D) 640
+E) 644 *
+EXP: rw-r--r-- → owner 6 (rw-), group 4 (r--), others 4 (r--) → 644. (755 = rwxr-xr-x, 640 = rw-r-----.)
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which scheduling algorithm can cause STARVATION of long jobs because short jobs keep pre-empting them?
+A) Shortest Job First (SJF/SRTF) *
+B) FIFO page replacement
+C) Round Robin (RR)
+D) First-Come-First-Served (FCFS)
+E) None of these
+EXP: SJF/SRTF always favours the shortest burst, so a steady stream of short jobs can indefinitely postpone a long job. Aging is used to mitigate this starvation.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: In Linux, which symbol/variable is used to check the EXIT STATUS of the last executed command?
+A) $#
+B) $@
+C) echo $$
+D) $? *
+E) $$
+EXP: $? holds the exit code of the previous command (0 = success). $$ = current shell PID, $# = number of positional parameters, $@ = all arguments.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which Linux command displays the CURRENT WORKING DIRECTORY?
+A) whoami
+B) ls -l
+C) cd
+D) pwd *
+E) dir
+EXP: pwd = 'print working directory'. cd changes directory, ls -l lists contents, whoami prints the logged-in user.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: In which Linux directory are variable data like log files, transient files and temporary files stored?
+A) /home
+B) /root
+C) /tmp
+D) /var *
+E) /usr
+EXP: /var holds variable data — /var/log (logs), /var/spool, /var/cache, etc. /usr holds user programs, /home holds user home directories.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: In Linux, a shell prompt is also referred to as the:
+A) Console window
+B) Command prompt *
+C) Shell script
+D) Command language
+E) None of these
+EXP: The shell prompt (e.g. $ or #) where a user types commands is also called the command prompt / command line.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which Linux directory holds essential BINARY EXECUTABLE files (commands available to all users)?
+A) /dev
+B) /sbin
+C) /home
+D) /usr
+E) /bin *
+EXP: /bin contains essential user command binaries (ls, cp, cat…). /sbin holds system/admin binaries, /dev holds device files, /home holds user data.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: A DBA is at /var/log and runs 'cd ../tmp'. Which absolute path is the shell now in?
+A) /var
+B) /tmp
+C) /usr/tmp
+D) /var/tmp *
+E) /var/log/tmp
+EXP: '..' moves up from /var/log to /var, then 'tmp' descends into /var/tmp.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which command changes the OWNERSHIP of a file to another user in Linux?
+A) chown *
+B) chgrp only
+C) usermod
+D) chmod
+E) None of these
+EXP: chown sets the file owner (and optionally group). chmod changes permission bits, chgrp changes only the group.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which command is used to view the running processes and system resource usage in real time?
+A) ls
+B) df
+C) top *
+D) ps -ef (static snapshot)
+E) None of these
+EXP: top gives a live, continuously-updating view of processes, CPU and memory. 'ps' gives a one-time snapshot; df shows disk usage.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which command searches for a text pattern inside files (e.g. scanning bank logs for 'FAILED')?
+A) locate
+B) wc
+C) grep *
+D) find
+E) None of these
+EXP: grep searches file contents for a regular-expression pattern. 'find' searches by file attributes/names, 'wc' counts lines/words.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: What is the space complexity of a TAIL-RECURSIVE implementation of Quick Sort on an array of size n?
+A) O(log n) *
+B) O(n²)
+C) O(1)
+D) O(n log n)
+E) O(n)
+EXP: By recursing on the smaller partition and tail-eliminating the larger one, the recursion-stack depth is bounded by O(log n) in the worst case. Naive quicksort can hit O(n) stack.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which sorting algorithm does NOT use comparison operations between elements?
+A) Heap Sort
+B) Merge Sort
+C) Insertion Sort
+D) Quick Sort
+E) Radix Sort *
+EXP: Radix sort is a non-comparison (distribution) sort — it buckets elements digit-by-digit. It can beat the Ω(n log n) comparison lower bound, running in O(d·(n+k)).
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which algorithm finds the Minimum Spanning Tree by selecting edges in increasing order of weight (skipping those that form a cycle)?
+A) Floyd-Warshall Algorithm
+B) Dijkstra's Algorithm
+C) Kruskal's Algorithm *
+D) Prim's Algorithm
+E) Bellman-Ford Algorithm
+EXP: Kruskal sorts all edges by weight and greedily adds the next lightest edge that does not create a cycle (using a disjoint-set). Prim grows the tree from a start vertex instead.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: How many queues are necessary to implement a priority queue efficiently (as taught in the standard two-queue construction)?
+A) One
+B) Two *
+C) Four
+D) Three
+E) None of these
+EXP: In the classic construction, a priority queue can be built from two ordinary queues (one for high-priority, one for low-priority items) so dequeue always services the higher-priority queue first.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: A banking application stores daily transaction amounts in an array of size N. At end of day, a new transaction must be inserted at the BEGINNING while preserving the order of all existing elements. What is the worst-case time complexity?
+A) O(1)
+B) O(N²)
+C) O(N log N)
+D) O(log N)
+E) O(N) *
+EXP: Inserting at index 0 in a contiguous array requires shifting every one of the N existing elements one position right → O(N).
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: When is an ADJACENCY MATRIX preferred over an adjacency list to represent a graph?
+A) Never; adjacency lists are always better
+B) When memory usage is the primary concern
+C) For sparse graphs with few edges
+D) For dense graphs where quick O(1) checking of edge existence is needed *
+E) None of the above
+EXP: A matrix uses O(V²) space but answers 'is there an edge u-v?' in O(1) — ideal for dense graphs. Adjacency lists use O(V+E) space and are better for sparse graphs.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: What is the worst-case time complexity to search for an element in a BALANCED Binary Search Tree of N nodes?
+A) O(log N) *
+B) O(N log N)
+C) O(1)
+D) O(N²)
+E) O(N)
+EXP: A balanced BST (AVL/Red-Black) keeps height Θ(log N), so search follows one root-to-leaf path in O(log N). An unbalanced BST can degrade to O(N).
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: What is the maximum stack depth needed while validating the bracket sequence  { \[ ( ) ( ) \] ( ( ) \[ \] ) } ?
+A) 6
+B) 3 *
+C) 2
+D) 4
+E) 5
+EXP: Pushing on every opener and popping on every closer, the running depth peaks at 3 (e.g. at the innermost '(' inside '{[(...' ), so a stack of depth 3 suffices.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: A bank's application needs an UNDO feature that reverses the most recent operations first. Which data structure naturally supports this?
+A) Priority queue
+B) Stack (LIFO) *
+C) Circular queue
+D) Queue (FIFO)
+E) None of these
+EXP: Undo/redo, expression evaluation and function-call handling all rely on Last-In-First-Out behaviour, which is exactly what a stack provides.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: For account lookup by account number, a well-designed HASH TABLE gives what AVERAGE-case time for search/insert/delete?
+A) O(log N)
+B) O(N²)
+C) O(N log N)
+D) O(N)
+E) O(1) *
+EXP: With a good hash function and low load factor, hashing gives expected O(1) operations. Worst case (many collisions with chaining) degrades to O(N).
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: The postfix expression  5 3 + 2 \*  evaluates to:
+A) 16 *
+B) 25
+C) 11
+D) 13
+E) 40
+EXP: 5 3 + = 8, then 8 2 * = 16. (Postfix is evaluated left-to-right using a stack.)
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: In a 0-indexed array representation of a binary heap, the LEFT child of the node at index i is at index:
+A) i + 1
+B) 2i
+C) i/2
+D) 2i − 1
+E) 2i + 1 *
+EXP: For 0-based heaps: left child = 2i+1, right child = 2i+2, parent = ⌊(i−1)/2⌋.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which traversal of a Binary Search Tree visits the nodes in ascending sorted order?
+A) Pre-order (Root, Left, Right)
+B) Post-order (Left, Right, Root)
+C) Level-order (BFS)
+D) In-order (Left, Root, Right) *
+E) None of these
+EXP: In a BST, an in-order traversal yields keys in non-decreasing order, because everything in the left subtree is smaller and everything in the right subtree is larger than the root.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: What is the worst-case time complexity of Merge Sort on N elements?
+A) O(N log N) *
+B) O(1)
+C) O(N²)
+D) O(log N)
+E) O(N)
+EXP: Merge sort always divides in half (log N levels) and merges each level in O(N) → O(N log N) in best, average AND worst case; it is a stable, non-in-place sort.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: In object-oriented programming, the mechanism by which one type is defined based on (derived from) another type is called:
+A) Class
+B) Object
+C) Polymorphism
+D) Encapsulation
+E) Inheritance *
+EXP: Inheritance lets a derived (child) class reuse and extend the members of a base (parent) class — the key enabler of code reusability and 'is-a' relationships.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which of the following is a VALID identifier in Python?
+A) variable-name
+B) for
+C) 1stVariable
+D) variable_name *
+E) variable@name
+EXP: Identifiers may use letters, digits and underscore but cannot start with a digit (1stVariable), contain '-' or '@' (operators), or be a reserved keyword ('for').
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which statement is CORRECT regarding method binding in Java?
+A) Static binding is used for method overriding and is more flexible
+B) Dynamic binding is used for method overloading and is resolved at runtime
+C) Static binding is faster than dynamic binding, and dynamic binding does not apply to method overloading *
+D) Both static and dynamic binding are resolved at runtime
+E) Method overloading is resolved using dynamic binding
+EXP: Overloading is resolved at COMPILE time (static/early binding) — faster. Overriding is resolved at RUN time (dynamic/late binding) via the vtable. So static binding is faster and overloading is not dynamic.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: In object-oriented programming, the fundamental SYNTACTIC unit is the:
+A) Module
+B) Class *
+C) Algorithm
+D) Table
+E) None of these
+EXP: The class is the basic syntactic/structural unit of OOP — it defines the blueprint (attributes + methods) from which objects (instances) are created.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: The values that can legally appear on the RIGHT-hand side of an assignment operator are called:
+A) variables
+B) int values
+C) constants
+D) r-values *
+E) None of these
+EXP: An r-value is any expression that yields a value and can appear on the right of '='. An l-value (like a variable) can appear on the left and denotes a storage location.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which of the following is/are JUMP statements in a programming language?
+A) All of these *
+B) continue only
+C) break only
+D) return only
+E) None of these
+EXP: break, continue, return and goto all transfer control unconditionally, so they are jump/control-transfer statements.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: What is the output of the expression 9 // 2 in Python?
+A) 5
+B) 4.5
+C) 1
+D) 4.0
+E) 4 *
+EXP: '//' is integer floor division, so 9 // 2 = 4 (an int). '/' would give 4.5 and floor of a float (9.0 // 2) would give 4.0.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which regular expression matches the strings "cat" and "bat" but NOT "at"?
+A) ^.[cb]at$
+B) ^*at$
+C) .*at$
+D) |cat|bat|
+E) ^[cb]at$ *
+EXP: ^[cb]at$ requires exactly one character from the set {c,b} followed by 'at', anchored at both ends — matches 'cat'/'bat' but not 'at' (missing the leading char) or 'chat'.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: What does the list comprehension  \[x\*x for x in range(1, 4)\]  produce in Python?
+A) [1, 4, 9] *
+B) [2, 4, 6]
+C) [0, 1, 4, 9]
+D) [1, 4, 9, 16]
+E) [1, 2, 3]
+EXP: range(1,4) yields 1,2,3; squaring each gives [1, 4, 9]. The upper bound 4 is exclusive.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which OOP principle hides an object's internal state and exposes it only through methods (getters/setters)?
+A) Abstraction only
+B) Encapsulation *
+C) Inheritance
+D) Polymorphism
+E) None of these
+EXP: Encapsulation bundles data with the methods that operate on it and restricts direct access (data hiding), typically via private fields and public accessors.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: The ability of a single interface/method name to behave differently depending on the object or arguments is called:
+A) Abstraction
+B) Polymorphism *
+C) Inheritance
+D) Encapsulation
+E) None of these
+EXP: Polymorphism ('many forms') lets the same operation act differently — e.g. method overloading (compile-time) and overriding (run-time).
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: In C/C++, if p is a pointer to a structure, which operator accesses a member through the pointer?
+A) &
+B) ∗
+C) . (dot)
+D) -> (arrow) *
+E) None of these
+EXP: p->member is shorthand for (*p).member. The dot operator is used on a structure variable directly, not through a pointer.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: In Java, which keyword prevents a class from being inherited (subclassed)?
+A) private
+B) static
+C) final *
+D) abstract
+E) None of these
+EXP: A 'final' class cannot be extended (e.g. java.lang.String). 'abstract' forces subclassing; 'static' relates to class-level members.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which best describes a Watering Hole attack?
+A) Infecting a commonly visited website to compromise a specific target group of users *
+B) Redirecting traffic from a secure website to a fake login page
+C) Infecting software on a user's local system through email attachments
+D) Encrypting files and demanding ransom for access
+E) Sending mass phishing emails to unknown users
+EXP: In a watering-hole attack, the attacker compromises a legitimate website the target group frequents (e.g. an industry portal) so visitors get infected — the digital equivalent of poisoning a watering hole.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which standard defines the format of digital certificates in a Public Key Infrastructure (PKI)?
+A) RSA
+B) X.509 *
+C) SHA-256
+D) TLS 1.2
+E) AES
+EXP: X.509 is the ITU-T standard that specifies the digital-certificate format (subject, issuer, validity, public key, CA signature) used in PKI. RSA/AES/SHA are algorithms; TLS is a protocol.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which mechanism is mainly used to provide NON-REPUDIATION in cybersecurity?
+A) Digital signature *
+B) Digital certificate
+C) Encryption
+D) Hash function
+E) Firewall
+EXP: A digital signature, created with the signer's PRIVATE key, cryptographically binds the message to the signer so they cannot later deny having sent it — providing non-repudiation (plus integrity + authentication).
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which is a form of snooping attack that involves unauthorised MONITORING of network communications to capture sensitive information?
+A) Spoofing
+B) Eavesdropping *
+C) SQL Injection
+D) Phishing
+E) Denial of Service (DoS)
+EXP: Eavesdropping (sniffing) is a passive attack — the attacker silently monitors/intercepts traffic to steal data. Spoofing/DoS are active attacks; phishing is social engineering.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: What is BitLocker?
+A) A backup-management tool
+B) A network firewall tool
+C) A file-compression utility
+D) A full-disk encryption feature in Windows *
+E) A malware-protection (antivirus) software
+EXP: BitLocker is Microsoft Windows' built-in volume/full-disk encryption feature, typically using AES and a TPM chip to protect data at rest if a device is lost or stolen.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: A fraudster secretly positions themselves between a bank customer and the bank's server, intercepting and possibly altering the OTP exchange in real time. This attack is a:
+A) SQL Injection
+B) Denial-of-Service attack
+C) Brute-force attack
+D) Man-in-the-Middle (MITM) attack *
+E) None of these
+EXP: In MITM, the attacker relays and can modify the communication between two parties who believe they are talking directly. TLS with certificate validation is the primary defence.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: A bank stores its cryptographic keys in tamper-resistant dedicated hardware. What is this device called?
+A) IDS
+B) Load balancer
+C) Hardware Security Module (HSM) *
+D) Proxy server
+E) None of these
+EXP: An HSM securely generates, stores and uses keys inside tamper-resistant hardware, and performs signing/encryption without the keys ever leaving it — mandated for PIN/key management in banking (PCI-DSS).
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Adding a unique random value to each password BEFORE hashing, so identical passwords produce different hashes and rainbow tables are defeated, is called:
+A) Encoding
+B) Salting *
+C) Compression
+D) Padding
+E) None of these
+EXP: A salt is a per-user random value concatenated with the password before hashing; it ensures unique hashes and neutralises precomputed (rainbow) tables.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Order the following hash outputs by digest length, smallest to largest: MD5, SHA-1, SHA-256, SHA-512.
+A) SHA-1 (160) < MD5 (128) < SHA-256 (256) < SHA-512 (512)
+B) MD5 (128) < SHA-1 (160) < SHA-256 (256) < SHA-512 (512) *
+C) MD5 (128) < SHA-256 (256) < SHA-1 (160) < SHA-512 (512)
+D) All produce a 256-bit digest
+E) None of these
+EXP: Digest sizes: MD5 = 128 bits, SHA-1 = 160, SHA-256 = 256, SHA-512 = 512. MD5 and SHA-1 are considered broken for collision resistance.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: A digital certificate binds an entity's identity to its:
+A) Session key
+B) IP address
+C) Private key
+D) Public key *
+E) MAC address
+EXP: An X.509 certificate binds an identity to its PUBLIC key and is signed by a CA. (Signing/decryption is done with the corresponding private key, which is never placed in the certificate.)
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which encryption type uses the SAME key for both encryption and decryption, making it fast for bulk data such as an entire transaction file?
+A) Symmetric-key (e.g. AES) *
+B) Hashing (e.g. SHA-256)
+C) Digital signature
+D) Asymmetric-key (e.g. RSA)
+E) None of these
+EXP: Symmetric ciphers (AES, 3DES) use one shared secret key and are fast for large data. Asymmetric (RSA/ECC) uses a public/private key pair and is slower, mainly used for key exchange and signatures.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which of the following is a threat to an electronic payment system?
+A) All of these *
+B) Trojan horse
+C) Computer virus
+D) Computer worm
+E) None of these
+EXP: Trojans, viruses and worms are all malware that can steal credentials, modify transactions or degrade an e-payment system — so all listed items are threats.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: The <template> tag in HTML is NOT used for:
+A) Holding reusable HTML blocks
+B) Delaying rendering until required
+C) Rendering its content immediately when the page loads *
+D) Keeping markup hidden from display until needed
+E) Defining HTML to be instantiated later with JavaScript
+EXP: <template> holds inert markup that is parsed but NOT rendered on load; scripts clone and insert it later. So 'rendering immediately' is precisely what it does NOT do.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which international standard defines the processes for the software development life cycle and is adopted by BIS (India)?
+A) ISO/IEC 9126
+B) ISO/IEC 15504
+C) ISO 27001
+D) ISO 9001
+E) ISO/IEC 12207 *
+EXP: ISO/IEC 12207 specifies software life-cycle processes. (9126 = product quality, 27001 = information security, 9001 = general quality management, 15504/SPICE = process assessment.)
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: In an ETL pipeline, which phase is primarily responsible for refining, converting or preparing data for analysis?
+A) Analyze
+B) Transform *
+C) Collect
+D) Load
+E) Extract
+EXP: Extract pulls data from sources, TRANSFORM cleans/converts/aggregates/standardises it, and Load writes it to the target warehouse.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which of the following is a software metric?
+A) All of the above *
+B) Size-oriented
+C) Function-oriented
+D) Extended function point
+E) None of these
+EXP: Size-oriented (LOC), function-oriented (Function Points) and extended function points (Feature Points) are all recognised software measurement approaches.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: In software engineering, Cohesion is a measure of:
+A) System cost
+B) Inter-module coupling
+C) Intra-module functional strength (how focused a single module is) *
+D) Testing efficiency
+E) Code complexity
+EXP: Cohesion measures how strongly the elements WITHIN one module belong together (high cohesion is good). Coupling measures interdependence BETWEEN modules (low coupling is good).
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: In Business Continuity Planning, a Disaster Recovery Plan is part of which international standard?
+A) ISO 9001
+B) ISO 22301 *
+C) ISO 27001
+D) ISO 31000
+E) ISO/IEC 20000
+EXP: ISO 22301 is the standard for Business Continuity Management Systems, under which disaster-recovery planning falls. (27001 = infosec, 31000 = risk management, 20000 = IT service management.)
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: A loan-approval module's control-flow graph has 8 edges and 7 nodes. What is its cyclomatic complexity (E − N + 2)?
+A) 4
+B) 2
+C) 5
+D) 1
+E) 3 *
+EXP: Cyclomatic complexity = E − N + 2 = 8 − 7 + 2 = 3, indicating 3 independent (linearly-independent) paths to test.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: A vendor bidding for a bank's core-banking project claims its processes are 'defined and standardised across the organisation'. Which CMMI maturity level does that best correspond to?
+A) Level 1 (Initial)
+B) Level 2 (Managed)
+C) Level 3 (Defined) *
+D) Level 5 (Optimizing)
+E) None of these
+EXP: CMMI Level 3 = Defined: processes are documented, standardised and integrated organisation-wide. Level 2 is project-level managed; Level 5 focuses on continuous, quantitative process improvement.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: After the RBI changes a compliance rule, a bank re-tests previously working modules to ensure the fix did not break them. This testing is called:
+A) Unit testing
+B) Acceptance testing
+C) Smoke testing
+D) Regression testing *
+E) None of these
+EXP: Regression testing re-runs existing test cases after a change to confirm that unchanged functionality still works and no new defects were introduced.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which SDLC model is best suited when requirements are unclear and the product is built and refined through repeated build–feedback cycles with heavy customer involvement?
+A) Big-Bang
+B) Waterfall
+C) V-Model
+D) Agile *
+E) None of these
+EXP: Agile delivers software in short iterations/sprints with continuous customer feedback, making it ideal for evolving/unclear requirements. Waterfall/V-Model assume stable, fully-specified requirements up front.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which of the following can be exactly represented by a three-binary-digit group (i.e. its base is 2³)?
+A) Decimal number
+B) Binary number
+C) Hexadecimal number
+D) Octal number *
+E) None of these
+EXP: Octal (base 8 = 2³) maps each digit to exactly 3 bits. Hexadecimal (base 16 = 2⁴) maps to 4 bits per digit; decimal has no clean power-of-two mapping.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which unit measures the OUTPUT RESOLUTION of a printer?
+A) fpi
+B) epi
+C) cpi
+D) dpi (dots per inch) *
+E) None of these
+EXP: Printer resolution is measured in dots per inch (dpi) — higher dpi = finer detail. (cpi = characters per inch, used for text-density in older printers.)
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: In the 8085 microprocessor, which flag is set when the result of an operation is ZERO?
+A) Auxiliary Carry Flag
+B) Zero Flag *
+C) Carry Flag
+D) Parity Flag
+E) Sign Flag
+EXP: The Zero (Z) flag is set to 1 when the accumulator/result is 0. The Sign flag reflects the MSB, Carry the carry-out, Parity the even/odd number of 1s.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Flat-panel displays are based on which type of technology?
+A) RGB CRT monitor
+B) Very Large Scale Integration (VLSI)
+C) Solid-state *
+D) Direct-view storage tube
+E) None of these
+EXP: Flat-panel displays (LCD/LED/OLED/plasma) are solid-state, thin-profile devices — unlike the bulky CRT (which uses an electron gun and phosphor).
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Data entry can be performed with all of the following EXCEPT:
+A) Voice-recognition system
+B) COM (Computer Output Microfilm) *
+C) OMR
+D) OCR
+E) None of these
+EXP: OCR, OMR and voice recognition are INPUT methods. COM (Computer Output Microfilm) is an OUTPUT technology, so it cannot be used for data entry.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: The ability to temporarily halt the CPU and use that time to transfer data on the buses (as done by a DMA controller) is called:
+A) Polling
+B) Vectoring the interrupts
+C) Cycle stealing *
+D) Direct memory access
+E) None of these
+EXP: In cycle stealing, the DMA controller 'steals' a bus cycle from the CPU to move a word of data, pausing the CPU briefly. DMA is the mechanism; cycle stealing is the specific bus-sharing technique.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: The second-generation computer that was built using transistors was built by:
+A) Stanford University
+B) Oxford University
+C) Harvard University
+D) ETH Zurich
+E) University of Manchester *
+EXP: The first working transistorised (second-generation) computer, the Manchester Transistor Computer, was built at the University of Manchester (1953).
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: A unit-distance code is a non-weighted, non-arithmetic code (successive values differ in exactly one bit). It is also known as:
+A) Black code
+B) Green code
+C) Gray code *
+D) Red code
+E) White code
+EXP: Gray code is the classic unit-distance (reflected binary) code where consecutive numbers differ in only one bit — reducing switching errors in encoders and K-maps.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which time is the total time required to read/write data to memory, including the set-up time before the actual data transfer?
+A) Access time *
+B) Transient time
+C) Clock time
+D) Cycle time
+E) Processor time
+EXP: Memory access time = the interval from issuing a read/write request until the data is available/written (includes addressing/set-up). Memory CYCLE time additionally includes the recovery before the next access.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: The hexadecimal number 2F equals which decimal value?
+A) 31
+B) 63
+C) 47 *
+D) 43
+E) 45
+EXP: 2F₁₆ = 2×16 + 15 = 32 + 15 = 47.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: The decimal number 25 in binary is:
+A) 10101
+B) 10011
+C) 11001 *
+D) 11010
+E) 11101
+EXP: 25 = 16 + 8 + 1 = 11001₂.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: In a pipelined processor, which hazard occurs when an instruction needs a result that a previous instruction has not yet produced?
+A) Structural hazard
+B) Control hazard
+C) Data hazard *
+D) Cache miss
+E) None of these
+EXP: A data (RAW) hazard arises from a dependency on a not-yet-written result; forwarding/stalls resolve it. Structural hazards are resource conflicts; control hazards come from branches.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which memory is the FASTEST and is located inside the CPU, holding data it is currently working on?
+A) Main memory (RAM)
+B) Registers *
+C) Cache
+D) Hard disk
+E) None of these
+EXP: The memory hierarchy fastest→slowest is Registers → Cache → RAM → Secondary storage. Registers sit inside the CPU and are accessed in a single cycle.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: In a virtualization environment, which component manages the interaction between the guest operating systems and the physical hardware?
+A) Device manager
+B) Task scheduler
+C) Application layer
+D) BIOS
+E) Hypervisor *
+EXP: The hypervisor (VMM) abstracts the physical hardware and lets multiple guest OSes share it. Type-1 runs on bare metal; Type-2 runs on a host OS.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which is a type of PaaS that typically allows customising an existing SaaS platform?
+A) Application delivery-only environments
+B) Add-on development facilities *
+C) Stand-alone development environments
+D) Open platform-as-a-service
+E) None of the above
+EXP: Add-on PaaS provides tools to extend/customise an existing SaaS application (e.g. building add-ons on a hosted CRM). Stand-alone PaaS is independent of any particular SaaS.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which is a software tool for compiler construction available under UNIX?
+A) Yacc only
+B) Neither
+C) Lex only
+D) Both Lex and Yacc *
+E) None of these
+EXP: Lex generates the lexical analyser (scanner) and Yacc ('Yet Another Compiler-Compiler') generates the parser; both are classic UNIX compiler-construction tools, so both apply.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Specialized programs that assist users in locating information on the web are called:
+A) Search engines *
+B) Locator engines
+C) Resource locators
+D) Information engines
+E) Web browsers
+EXP: Search engines (Google, Bing) crawl, index and rank web pages so users can find information by keyword. A web browser only renders pages; a URL is a resource locator.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: A bank rents virtual machines, storage and networking from a cloud provider and installs its own OS and software on them. Which service model is this?
+A) FaaS only
+B) IaaS (Infrastructure as a Service) *
+C) PaaS (Platform as a Service)
+D) SaaS (Software as a Service)
+E) None of these
+EXP: IaaS provides raw compute/storage/network (VMs) that the customer manages up the stack (OS, runtime, apps). PaaS also gives the runtime/platform; SaaS delivers a finished application.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Compared with virtual machines, CONTAINERS are lighter mainly because they:
+A) Cannot be deployed on cloud platforms
+B) Require a Type-1 hypervisor to run
+C) Include a full separate guest OS for stronger isolation
+D) Share the host operating system kernel instead of running a full guest OS each *
+E) None of these
+EXP: Containers virtualise at the OS level and share the host kernel, so they start faster and use less memory than VMs, which each carry a complete guest OS on a hypervisor.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: In a blockchain, each block contains the cryptographic HASH of the previous block, which makes the ledger:
+A) Tamper-evident (immutable) — altering one block invalidates all later blocks *
+B) Unencrypted and publicly editable
+C) Faster to write than a normal database
+D) Centrally controlled by one server
+E) None of these
+EXP: Because every block chains to the previous block's hash, changing any block changes its hash and breaks every subsequent link, so tampering is immediately detectable across the distributed copies.
+Source: IBPS SO IT Officer PK Mock 6
+
+Q: Which characteristic distinguishes 'Big Data' beyond just large size (the classic 3 V's)?
+A) Only the total number of gigabytes
+B) Always being fully structured relational data
+C) Volume, Velocity and Variety *
+D) Being stored in a single spreadsheet
+E) None of these
+EXP: Big Data is characterised by the 3 V's — Volume (scale), Velocity (speed of generation/processing) and Variety (structured, semi-structured and unstructured formats), often extended with Veracity and Value.
+Source: IBPS SO IT Officer PK Mock 6

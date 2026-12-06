@@ -1,0 +1,254 @@
+TITLE: IBPS SO IT Mains 2026 – Mock Test 2
+SUBJECT: it-knowledge
+
+Q: Let R(A, B, C, D) have the functional dependencies F = {A → B, B → C, C → D}.
+What is the highest normal form satisfied by R?
+A) BCNF
+B) 3NF
+C) 2NF *
+D) Unnormalized
+E) 1NF
+EXP: [Unverified: answer worked out by Claude, not given in the source] The key is A, so there are no partial dependencies (2NF), but B→C and C→D are transitive, so it is not in 3NF.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 2
+
+Q: Suppose transaction T1 reads a data item X. Subsequently, transaction T2 updates X
+and commits the change. When T1 reads X again, it finds a different value from the one it
+read previously.
+Which concurrency anomaly has occurred, and which ACID property is violated?
+A) Phantom Read violating Consistency
+B) Cascading Abort violating Durability
+C) Non-Repeatable Read violating Isolation *
+D) Lost Update violating Durability
+E) Dirty Read violating Atomicity
+EXP: [Unverified: answer worked out by Claude, not given in the source] Reading a different committed value on a second read is a non-repeatable read, an isolation problem.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 2
+
+Q: Consider the following statements about Bubble Sort, assuming a standard
+implementation that swaps adjacent out-of-order elements.
+I. Its worst-case time complexity is (O(n^2)).
+II. With an early-exit flag, its best-case time complexity is (O(n)).
+III. Standard Bubble Sort is stable if it swaps elements only when the left element is strictly
+greater than the right element.
+IV. Its auxiliary space complexity is (O(n)) in the usual iterative implementation.
+Which of the following statements are correct?
+A) I and II only
+B) I, II and III only *
+C) I, III and IV only
+D) II and IV only
+E) I, II, III and IV
+EXP: [Unverified: answer worked out by Claude, not given in the source] I, II and III are true; bubble sort needs only O(1) extra space, so IV is false.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 2
+
+Q: Consider the relation R(A, B, C, D, E) with the functional
+dependencies F = {AB → C, B → D, C → E}.
+Which dependency represents a partial dependency?
+A) C → E
+B) B → D *
+C) AB → C
+D) AB → E
+E) B → C
+EXP: [Unverified: answer worked out by Claude, not given in the source] The key is AB; B→D depends on part of the key, so it is a partial dependency.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 2
+
+Q: Consider the following Java code:
+```
+class Parent {
+    static void display() {
+        System.out.println("Parent");
+    }
+}
+
+class Child extends Parent {
+    static void display() {
+        System.out.println("Child");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Parent obj = new Child();
+        obj.display();
+    }
+}
+```
+What is the output?
+A) Parent *
+B) Child
+C) Parent followed by Child
+D) Compilation error because static methods cannot be hidden
+E) Runtime exception
+EXP: [Unverified: answer worked out by Claude, not given in the source] Static methods are hidden, not overridden; the call is resolved by the reference type Parent.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 2
+
+Q: In a relation schema R(EmpID, DeptID, DeptHead), the functional dependencies are
+EmpID → DeptID and DeptID → DeptHead.
+What deletion anomaly can occur if the dependency DeptID → DeptHead is not
+normalized out?
+A) Deleting the last employee in a department removes the department head record. *
+B) Deleting an employee causes duplicate DeptHead entries.
+C) Deleting a department head removes employee project allocations.
+D) Deleting a department head invalidates foreign key constraints.
+E) Deleting DeptID forces EmpID values to become NULL.
+EXP: [Unverified: answer worked out by Claude, not given in the source] If department head is stored only with employees, deleting the last employee of a department loses its head.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 2
+
+Q: Which statement accurately compares the operations of Distance Vector and Link State
+routing protocols?
+A) Distance Vector protocols converge faster and consume more memory resources than Link State protocols.
+B) Link State protocols suffer from the count-to-infinity problem, whereas Distance Vector protocols are immune to it.
+C) Link State protocols use periodic full routing table dumps, while Distance Vector protocols send only triggered incremental updates.
+D) Link State protocols flood topology information to routers within an area, whereas Distance Vector protocols exchange distance metrics and routing information with directly connected neighbors. *
+E) Distance Vector protocols recalculate routes using Dijkstra's algorithm, while Link State protocols rely on the Bellman-Ford algorithm.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Link-state routers flood topology information in an area; distance-vector routers exchange distances with neighbours.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 2
+
+Q: A user opens a web browser and enters www.ibps.in. The local OS resolver cache and
+HOSTS file do not contain the corresponding entry.
+What is the correct sequence of DNS server queries performed by the recursive resolver
+to resolve the domain name to an IP address?
+A) HTTP Proxy Server → Root Name Server (.) → WINS Server
+B) Root Name Server (.) → Top-Level Domain (TLD) Name Server (.in) → Authoritative Name Server (ibps.in) *
+C) Authoritative Name Server → Top-Level Domain (TLD) Name Server → Root Name Server
+D) Top-Level Domain (TLD) Name Server (.in) → Root Name Server (.) → DHCP Server
+E) Authoritative Name Server (ibps.in) → Root Name Server (.) → Top-Level Domain (TLD) Name Server (.in)
+EXP: [Unverified: answer worked out by Claude, not given in the source] A recursive resolver queries root, then the .in TLD server, then the authoritative server for ibps.in.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 2
+
+Q: Which HTTP status code category and specific status code indicate that a requested
+web resource has been permanently moved to a new URI, allowing clients to update their
+bookmarks?
+A) 403
+B) 301 *
+C) 200
+D) 404
+E) 503
+EXP: [Unverified: answer worked out by Claude, not given in the source] 301 Moved Permanently tells clients to use the new URI.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 2
+
+Q: A workstation sends an ARP Request to discover the hardware (MAC) address of its
+default gateway.
+What are the destination MAC address in the Layer 2 Ethernet frame header and the
+target IP address in the ARP message, respectively?
+A) Destination MAC: 00:00:00:00:00:00; Target IP: 0.0.0.0
+B) Destination MAC: Gateway's actual MAC address; Target IP: 255.255.255.255
+C) Destination MAC: FF:FF:FF:FF:FF:FF; Target IP: Gateway's IP address *
+D) Destination MAC: Multicast 01:00:5E:00:00:01; Target IP: 127.0.0.1
+E) Destination MAC: FF:FF:FF:FF:FF:FF; Target IP: Client's own IP address
+EXP: [Unverified: answer worked out by Claude, not given in the source] An ARP request is broadcast to FF:FF:FF:FF:FF:FF and its target IP is the gateway's IP.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 2
+
+Q: Consider a system using fixed-size partitioning, where the available memory blocks
+are 100 KB, 500 KB, 200 KB, 300 KB, and 600 KB, in that order. Four processes arrive
+sequentially: P₁ (212 KB), P₂ (417 KB), P₃ (112 KB), and P₄ (426 KB). If the Best-Fit
+allocation strategy is used, which process is allocated to the 500 KB memory block?
+A) P₄
+B) P₁
+C) None of the processes
+D) P₃
+E) P₂ *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Best fit: P1→300, P2(417)→500, P3→200, P4→600, so the 500 KB block goes to P2.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 2
+
+Q: Four processes have the following arrival times and CPU burst times. Under non-
+preemptive Shortest Job First (SJF) scheduling, what is the correct execution order
+of the processes?
+Process           Arrival Time             Burst Time
+P1                0                        5
+P2                1                        3
+P3                2                        8
+P4                3                        6
+A) P2 → P1 → P4 → P3
+B) P1 → P2 → P4 → P3 *
+C) P2 → P4 → P1 → P3
+D) P1 → P4 → P2 → P3
+E) P1 → P2 → P3 → P4
+EXP: [Unverified: answer worked out by Claude, not given in the source] P1 runs first (only one at t=0, finishes at 5); then shortest available: P2(3), P4(6), P3(8).
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 2
+
+Q: Consider this Python code:
+```
+class Account:
+    def __init__(self, balance):
+        self.__balance = balance
+
+a = Account(5000)
+print(a.__balance)
+```
+What happens when the code executes?
+A) It prints 5000 because double underscores make the variable public.
+B) It prints None because the variable is private.
+C) It raises AttributeError because the attribute is name-mangled. *
+D) It raises SyntaxError because Python does not support private attributes.
+E) It prints 5000 because constructors automatically expose private variables.
+EXP: [Unverified: answer worked out by Claude, not given in the source] self.__balance is name-mangled to _Account__balance, so a.__balance raises AttributeError.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 2
+
+Q: Consider the inheritance structure:
+• A is the parent of B.
+• A is also the parent of C.
+• D inherits from both B and C.
+Which statement is correct?
+A) The structure demonstrates only single inheritance.
+B) The structure demonstrates hierarchical inheritance, but not multiple inheritance.
+C) The structure combines hierarchical and multiple inheritance and is therefore an example of hybrid inheritance. *
+D) The structure is multilevel inheritance only.
+E) The structure is impossible in every object-oriented language.
+EXP: [Unverified: answer worked out by Claude, not given in the source] B and C both inherit from A (hierarchical) and D inherits from both (multiple): hybrid inheritance.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 2
+
+Q: Consider the following statements about symmetric and asymmetric cryptography.
+I. AES is a symmetric-key block cipher that supports 128-, 192- and 256-bit keys.
+II. DES uses a 56-bit effective key and a 64-bit block size.
+III. RSA encryption and decryption require the same secret key.
+IV. Symmetric encryption is generally faster than public-key encryption for encrypting
+large volumes of data.
+Which statements are correct?
+A) I and II only
+B) I, II and IV only *
+C) I, III and IV only
+D) II, III and IV only
+E) I, II, III and IV
+EXP: [Unverified: answer worked out by Claude, not given in the source] I, II and IV are true; RSA uses a public/private key pair, not one shared secret key.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 2
+
+Q: A website displays user-submitted comments without properly encoding or
+sanitizing the content. An attacker submits a malicious script that executes in other
+users' browsers when they view the affected page.
+Which type of attack is being performed?
+A) SQL Injection
+B) XSS *
+C) ARP Poisoning
+D) IP Spoofing
+E) SYN Flooding
+EXP: [Unverified: answer worked out by Claude, not given in the source] Injecting a script that runs in other users' browsers is cross-site scripting (XSS).
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 2
+
+Q: An attacker sends a fraudulent email that closely resembles a bank's official
+communication and directs customers to a fake login page to steal their credentials.
+Which type of cyberattack is being described?
+A) ARP Poisoning
+B) Phishing *
+C) SQL Injection
+D) Distributed Denial-of-Service (DDoS)
+E) Packet Fragmentation
+EXP: [Unverified: answer worked out by Claude, not given in the source] A fake email leading to a fake login page to steal credentials is phishing.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 2
+
+Q: Which option correctly matches firewall types with their primary characteristics?
+A) Packet-filtering firewall — analyzes application payloads and user identities exclusively.
+B) Stateful firewall — tracks connection state and uses it when evaluating traffic. *
+C) Proxy firewall — forwards packets without terminating or mediating application-level connections.
+D) Next-generation firewall — cannot inspect application-layer traffic.
+E) Stateless firewall — automatically identifies every packet belonging to an established TCP connection without maintaining state.
+EXP: [Unverified: answer worked out by Claude, not given in the source] A stateful firewall tracks connection state and uses it to evaluate traffic.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 2
+
+Q: An array contains records with duplicate keys. Which of the following sorting
+algorithms is normally stable in its standard implementation?
+A) Heap Sort
+B) Selection Sort
+C) Quick Sort using ordinary in-place partitioning
+D) Merge Sort with equal elements taken from the left half first *
+E) None of the above
+EXP: [Unverified: answer worked out by Claude, not given in the source] Merge sort is stable when equal elements are taken from the left half first.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 2

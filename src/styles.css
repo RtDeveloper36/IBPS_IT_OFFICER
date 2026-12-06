@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-bg: var(--hp-bg);
+  --color-surface: var(--hp-surface);
+  --color-surface-2: var(--hp-surface-2);
+  --color-line: var(--hp-line);
+  --color-ink: var(--hp-ink);
+  --color-muted: var(--hp-muted);
+  --color-accent: var(--hp-accent);
+  --color-accent-ink: var(--hp-accent-ink);
+  --color-accent-soft: var(--hp-accent-soft);
+  --color-good: var(--hp-good);
+  --color-bad: var(--hp-bad);
+  --color-warn: var(--hp-warn);
+  --font-sans: "Inter Variable", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+  --radius-xl2: 1.1rem;
+}
+
+:root {
+  --hp-bg: #f5f6f8;
+  --hp-surface: #ffffff;
+  --hp-surface-2: #f0f2f5;
+  --hp-line: #e3e6eb;
+  --hp-ink: #111827;
+  --hp-muted: #6b7280;
+  --hp-accent: #0f766e;
+  --hp-accent-ink: #ffffff;
+  --hp-accent-soft: #ccfbf1;
+  --hp-good: #15803d;
+  --hp-bad: #dc2626;
+  --hp-warn: #b45309;
+  --hp-reading: 18px;
+  color-scheme: light;
+}
+
+.dark {
+  --hp-bg: #0b0f17;
+  --hp-surface: #121826;
+  --hp-surface-2: #1a2233;
+  --hp-line: #263044;
+  --hp-ink: #e8ecf3;
+  --hp-muted: #94a0b4;
+  --hp-accent: #2dd4bf;
+  --hp-accent-ink: #052e2b;
+  --hp-accent-soft: #0f2f2c;
+  --hp-good: #4ade80;
+  --hp-bad: #f87171;
+  --hp-warn: #fbbf24;
+  color-scheme: dark;
+}
+
+html, body, #app { height: 100%; }
+body {
+  background: var(--hp-bg);
+  color: var(--hp-ink);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Component classes live in the components layer, so any utility class in a template still overrides them. */
+@layer components {
+  .card { @apply rounded-2xl border border-line bg-surface; }
+  .card-pad { @apply p-4 sm:p-5; }
+  .btn, .btn-primary, .btn-ghost, .btn-soft, .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 h-11 text-[15px] font-semibold transition active:scale-[0.98] disabled:opacity-50 disabled:pointer-events-none select-none;
+  }
+  .btn-primary { @apply bg-accent text-accent-ink hover:brightness-110 shadow-sm; }
+  .btn-ghost { @apply bg-transparent text-ink hover:bg-surface-2; }
+  .btn-soft { @apply bg-surface-2 text-ink hover:brightness-95 dark:hover:brightness-125; }
+  .btn-outline { @apply border border-line bg-surface text-ink hover:bg-surface-2; }
+  .btn-sm { @apply h-9 px-3 text-sm rounded-lg; }
+  .chip { @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-medium; }
+  .input { @apply h-11 w-full rounded-xl border border-line bg-surface px-3 text-[15px] outline-none focus:ring-2 focus:ring-accent/40; }
+  .label { @apply text-sm font-medium text-muted; }
+  .muted { @apply text-muted; }
+  .section-title { @apply text-lg font-semibold tracking-tight; }
+}
+
+/* Question content */
+.q-text { font-size: var(--hp-reading); line-height: 1.6; }
+.q-text p { margin: 0 0 .6em; }
+.q-text table { border-collapse: collapse; margin: .6em 0; width: 100%; font-size: .95em; }
+.q-text th, .q-text td { border: 1px solid var(--hp-line); padding: .45em .6em; text-align: left; vertical-align: top; }
+.q-text th { background: var(--hp-surface-2); font-weight: 600; }
+.q-img { max-width: 100%; height: auto; border-radius: .75rem; background: #fff; }
+.dark .q-img { filter: invert(0.92) hue-rotate(180deg); background: #fff; }
+.q-img-wrap { background: #fff; border-radius: .9rem; padding: .5rem; }
+.dark .q-img-wrap { background: #fff; filter: invert(0.92) hue-rotate(180deg); }
+.dark .q-img-wrap .q-img { filter: none; }
+
+/* NTA exam palette colours (same meaning as the real CBT) */
+.pal { @apply relative grid place-items-center h-10 w-10 text-sm font-semibold select-none transition; }
+.pal-nv { background: #e5e7eb; color: #111827; border-radius: .5rem; }
+.pal-na { background: #dc2626; color: #fff; border-radius: .5rem .5rem 1.1rem 1.1rem; }
+.pal-a { background: #16a34a; color: #fff; border-radius: 1.1rem 1.1rem .5rem .5rem; }
+.pal-m { background: #7c3aed; color: #fff; border-radius: 999px; }
+.pal-am { background: #7c3aed; color: #fff; border-radius: 999px; }
+.pal-am::after { content: ""; position: absolute; right: -2px; bottom: -2px; width: 14px; height: 14px; border-radius: 999px; background: #16a34a; border: 2px solid #fff; }
+.dark .pal-nv { background: #374151; color: #e5e7eb; }
+
+.scroll-thin::-webkit-scrollbar { width: 8px; height: 8px; }
+.scroll-thin::-webkit-scrollbar-thumb { background: var(--hp-line); border-radius: 8px; }
+
+.fade-enter-active, .fade-leave-active { transition: opacity .18s ease, transform .18s ease; }
+.fade-enter-from, .fade-leave-to { opacity: 0; transform: translateY(4px); }
+.drawer-enter-active, .drawer-leave-active { transition: transform .22s ease; }
+.drawer-enter-from, .drawer-leave-to { transform: translateX(100%); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
+
+/* Exam screen can stay light (like the real NTA screen) even when the app is in dark mode */
+.exam-light {
+  --hp-bg: #f5f6f8; --hp-surface: #ffffff; --hp-surface-2: #f0f2f5; --hp-line: #e3e6eb;
+  --hp-ink: #111827; --hp-muted: #6b7280; --hp-accent: #0f766e; --hp-accent-ink: #ffffff; --hp-accent-soft: #ccfbf1;
+  --hp-good: #15803d; --hp-bad: #dc2626; --hp-warn: #b45309;
+  color-scheme: light;
+}
+.dark .exam-light .q-img, .dark .exam-light .q-img-wrap { filter: none; }
+.dark .exam-light .pal-nv { background: #e5e7eb; color: #111827; }

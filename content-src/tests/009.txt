@@ -1,0 +1,274 @@
+TITLE: IBPS SO IT Prelims – Mock Test 9 (Top 25 MCQs)
+SUBJECT: it-knowledge
+
+Q: A database contains the business rule:
+Account Balance ≥ 0
+A transaction attempts to withdraw an amount that would make the balance negative.
+The DBMS rejects the transaction before committing it.
+Which ACID property is primarily responsible for enforcing this behavior?
+A) Atomicity
+B) Consistency *
+C) Isolation
+D) Durability
+E) Recoverability
+EXP: Source: Mock Test 9
+
+Q: A software architect makes the following observations:
+•Technique X: Uses sequential probing of adjacent locations.
+•Technique Y: Uses quadratic increments for probing.
+•Technique Z: Uses a second hash function to determine probe intervals.
+Which combination correctly identifies X, Y, and Z?
+A) Linear Probing – Quadratic Probing – Double Hashing *
+B) Separate Chaining – Linear Probing – Double Hashing
+C) Quadratic Probing – Double Hashing – Linear Probing
+D) Double Hashing – Linear Probing – Quadratic Probing
+E) Linear Probing – Separate Chaining – Quadratic Probing
+EXP: Source: Mock Test 9
+
+Q: A transaction acquires all required locks before releasing any lock.
+Which protocol is being followed?
+A) Timestamp Ordering
+B) Mutual Exclusive
+C) 2PL *
+D) Multiversion Concurrency Control (MVCC)
+E) Validation-Based Concurrency Control (OCC)
+EXP: Source: Mock Test 9
+
+Q: A payroll application initially stores employee records in an array. Due to frequent
+insertion of new employees between existing records, performance begins to degrade
+significantly because many elements must be shifted after each insertion.
+Which data structure would most effectively reduce this overhead?
+A) Stack
+B) Queue
+C) Singly Linked List *
+D) Heap
+E) Binary Search Tree
+EXP: Source: Mock Test 9
+
+Q: A table ORDER\_DETAILS stores:
+•Order\_ID
+•Product\_ID
+•Quantity
+An order may contain multiple products.
+Which key is most appropriate?
+A) Candidate Key (Product_ID)
+B) Composite Primary Key (Order_ID, Product_ID) *
+C) Alternate Key (Order_ID)
+D) Foreign Key (Quantity)
+E) Super Key (Order_ID)
+EXP: Source: Mock Test 9
+
+Q: An airport check-in system serves passengers strictly in the order in which they
+arrive. Every new passenger joins at one end of the waiting line, while service is
+provided from the opposite end.
+Which pair of operations correctly describes this process?
+A) Push and Pop
+B) Insert and Delete at the same end
+C) Enqueue at Rear and Dequeue from Front *
+D) Push at Front and Pop at Rear
+E) Insert Anywhere and Delete Anywhere
+EXP: Source: Mock Test 9
+
+Q: Suppose an employee references Department\_ID = 20, but no such department
+exists in the DEPARTMENT table.
+Which integrity constraint is violated?
+A) Entity Integrity
+B) Domain Integrity
+C) Referential Integrity *
+D) Key Integrity
+E) Functional Dependency
+EXP: Source: Mock Test 9
+
+Q: A traversal algorithm visits nodes level by level, starting from the root
+and moving left to right within each level.
+Which auxiliary data structure is primarily required?
+A) Stack
+B) Queue *
+C) Heap
+D) Linked List
+E) Hash Table
+EXP: Source: Mock Test 9
+
+Q: Which pair of traversals always visits the left subtree before the right
+subtree, but differs in the position where the root is processed?
+A) Inorder and Preorder
+B) Preorder and Postorder
+C) Inorder and Postorder
+D) All of the above *
+E) None of the above
+EXP: Source: Mock Test 9
+
+Q: Two transactions simultaneously attempt to update the same customer
+balance. The DBMS ensures that each transaction behaves as if it were
+executing alone, even though execution overlaps.
+Which property is primarily responsible?
+A) Atomicity
+B) Durability
+C) Isolation *
+D) Consistency
+E) Recoverability
+EXP: Source: Mock Test 9
+
+Q: A transaction with timestamp 50 attempts to write a data item that has already
+been written by a transaction with timestamp 100.
+According to Timestamp Ordering Protocol, what generally happens?
+A) The newer transaction rolls back.
+B) The older transaction may be rolled back. *
+C) Both transactions wait.
+D) A deadlock occurs.
+E) Both writes are allowed.
+EXP: Source: Mock Test 9
+
+Q: A financial institution wants to exchange a secret key securely between two parties
+who have never communicated before. Once the key is exchanged, all subsequent
+communication will use that shared key for better performance.
+Which combination of cryptographic techniques is most appropriate?
+A) Symmetric encryption followed by symmetric encryption
+B) Asymmetric encryption for key exchange followed by symmetric encryption for data transfer *
+C) Hashing followed by digital signatures
+D) Digital signatures followed by hashing
+E) Symmetric encryption followed by digital signatures
+EXP: Source: Mock Test 9
+
+Q: A hospital database implements the following controls:
+•Encryption of patient records.
+•Daily backups.
+•User authentication and role-based access.
+Which objective is primarily achieved through daily backups?
+A) Confidentiality
+B) Integrity
+C) Availability *
+D) Authentication
+E) Authorization
+EXP: Source: Mock Test 9
+
+Q: An online payment gateway performs the following steps:
+•Verifies the server certificate.
+•Establishes a session key.
+•Encrypts customer payment information.
+•Detects any modification during transmission.
+Which technology performs all these functions?
+A) HTTP
+B) TLS *
+C) DNS
+D) SMTP
+E) ARP
+EXP: Source: Mock Test 9
+
+Q: A banking database contains the following entities:
+•CUSTOMER
+•ACCOUNT
+•BRANCH
+Each account belongs to one customer and one branch.
+Every account has a unique Account\_Number, while Customer\_ID references the
+CUSTOMER table.
+Which statement is correct?
+A) Account_Number is a Foreign Key.
+B) Customer_ID is a Candidate Key.
+C) Customer_ID acts as a Foreign Key ensuring Referential Integrity. *
+D) Branch is a Weak Entity.
+E) CUSTOMER and ACCOUNT have an M:N relationship.
+EXP: Source: Mock Test 9
+
+Q: Which protocol pair operates primarily at the Application Layer of the OSI model?
+A) TCP and UDP
+B) IP and ICMP
+C) HTTP and SMTP *
+D) Ethernet and PPP
+E) ARP and RARP
+EXP: Source: Mock Test 9
+
+Q: Which IPv6 address type is intended to identify a group of interfaces, allowing a
+packet to be delivered to all members of that group?
+A) Unicast
+B) Broadcast
+C) Multicast *
+D) Anycast
+E) Loopback
+EXP: Source: Mock Test 9
+
+Q: A computer has 8 GB of physical RAM, but a user simultaneously runs several
+applications whose combined memory requirement exceeds 20 GB. Despite insufficient
+physical memory, the operating system continues to execute all applications, although
+performance degrades.
+Which operating system concept primarily makes this possible?
+A) Cache Memory
+B) Virtual Memory *
+C) Register Allocation
+D) Process Scheduling
+E) DMA
+EXP: Source: Mock Test 9
+
+Q: A social networking platform wants to display all users reachable from a given
+user level by level, where direct friends are shown first, followed by friends of friends,
+and so on.
+Which traversal algorithm naturally satisfies this requirement?
+A) DFS
+B) BFS *
+C) Dijkstra
+D) Prim
+E) Kruskal
+EXP: Source: Mock Test 9
+
+Q: During recursion, where are the details of each active function call (such as
+parameters, return address, and local variables) primarily stored?
+A) Heap Memory
+B) CPU Cache
+C) Call Stack *
+D) Secondary Storage
+E) Register File Only
+EXP: Source: Mock Test 9
+
+Q: A hospital management system declares patient medical records as private and
+allows access only through controlled methods that verify user authorization.
+What is the primary objective of this design?
+A) Increase inheritance depth.
+B) Protect data integrity by preventing unauthorized direct access. *
+C) Improve recursion performance.
+D) Reduce method overloading.
+E) Eliminate abstraction.
+EXP: Source: Mock Test 9
+
+Q: Which type of signal is generally more affected by accumulated noise over long
+transmission distances?
+A) Digital Signal
+B) Analog Signal *
+C) Both are equally affected.
+D) Neither is affected.
+E) Optical Signal only.
+EXP: Source: Mock Test 9
+
+Q: A company expects the number of records to grow unpredictably over time and
+wants collision handling that allows each bucket to expand dynamically without
+depending on empty table slots.
+Which technique is most suitable?
+A) Linear Probing
+B) Quadratic Probing
+C) Double Hashing
+D) Separate Chaining *
+E) Rehashing
+EXP: Source: Mock Test 9
+
+Q: Transaction T1 updates an employee's salary but has not yet committed.
+Transaction T2 attempts to read the updated salary but is prevented from doing so
+until T1 completes.
+Which ACID property is primarily responsible for this behavior?
+A) Consistency
+B) Isolation *
+C) Durability
+D) Atomicity
+E) Recoverability
+EXP: Source: Mock Test 9
+
+Q: A software engineer makes the following observations:
+•Traversal X: Root → Left → Right
+•Traversal Y: Left → Root → Right
+•Traversal Z: Left → Right → Root
+•Traversal W: Nodes visited level by level
+Which option correctly identifies X, Y, Z, and W?
+A) Preorder, Inorder, Postorder, Level-order *
+B) Inorder, Preorder, Postorder, Level-order
+C) Preorder, Postorder, Inorder, BFS
+D) BFS, Inorder, DFS, Postorder
+E) Level-order, Preorder, Postorder, Inorder
+EXP: Source: Mock Test 9

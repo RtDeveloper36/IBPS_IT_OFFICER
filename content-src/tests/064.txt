@@ -1,0 +1,202 @@
+TITLE: IBPS SO 2026 – Memory-Based PK Questions (25 Qs)
+SUBJECT: it-knowledge
+
+Q: What is the port number used by DNS?
+A) 21
+B) 25
+C) 53 *
+D) 80
+E) 110
+EXP: Source: IBPS SO 2026 Memory-Based PK Questions (@ershivamjha)
+
+Q: What is the primary purpose of the /etc directory in Unix/Linux?
+A) Storage of binary executable files
+B) Storage of optional application data
+C) Storage of system and application configuration files *
+D) Storage of individual users' personal files
+E) Storage of temporary files
+EXP: Source: IBPS SO 2026 Memory-Based PK Questions (@ershivamjha)
+
+Q: What is the main purpose of polymorphism in Object-Oriented Programming?
+A) To allow the same function or operator to have different implementations *
+B) To prevent inheritance between classes
+C) To allocate memory dynamically
+D) To hide all data members of a class
+E) To convert source code directly into machine code
+EXP: Source: IBPS SO 2026 Memory-Based PK Questions (@ershivamjha)
+
+Q: What is the main purpose of a B+ Tree in database systems?
+A) Efficient selection, insertion and deletion of records *
+B) Encrypting database records
+C) Compressing database files
+D) Managing user authentication
+E) Preventing duplicate records
+EXP: Source: IBPS SO 2026 Memory-Based PK Questions (@ershivamjha)
+
+Q: Using the FIFO page replacement algorithm, how many page faults occur for the following reference string with 3 page frames? Reference string: 7 0 1 2 0 3 0 4
+A) 6
+B) 7 *
+C) 8
+D) 4
+E) 5
+EXP: Source: IBPS SO 2026 Memory-Based PK Questions (@ershivamjha)
+
+Q: Which of the following is NOT a right/provision under the Digital Personal Data Protection (DPDP) Act, 2023?
+A) Right to access information
+B) Right to correction and erasure
+C) Right to nominate
+D) Right to modify/correct personal data
+E) Right to transfer *
+EXP: Source: IBPS SO 2026 Memory-Based PK Questions (@ershivamjha)
+
+Q: What is the primary purpose of KYC (Know Your Customer) in banking?
+A) Verification of customer identity and prevention of financial crime *
+B) Increasing the interest rate on deposits
+C) Reducing bank operating costs
+D) Determining stock-market prices
+E) Increasing ATM withdrawal limits
+EXP: Source: IBPS SO 2026 Memory-Based PK Questions (@ershivamjha)
+
+Q: What is the default access specifier in a C++ class?
+A) private *
+B) public
+C) protected
+D) virtual
+E) static
+EXP: Source: IBPS SO 2026 Memory-Based PK Questions (@ershivamjha)
+
+Q: Which Java keyword is used for a variable whose value cannot be changed after initialization?
+A) final *
+B) static
+C) private
+D) protected
+E) const
+EXP: Source: IBPS SO 2026 Memory-Based PK Questions (@ershivamjha)
+
+Q: Which page replacement algorithm replaces the page that has not been used for the maximum amount of time?
+A) LRU *
+B) FIFO
+C) Optimal
+D) Round Robin
+E) MRU
+EXP: Source: IBPS SO 2026 Memory-Based PK Questions (@ershivamjha)
+
+Q: Which cloud computing service model provides a complete application managed primarily by the service provider?
+A) IaaS
+B) CaaS
+C) PaaS
+D) SaaS *
+E) FaaS
+EXP: Source: IBPS SO 2026 Memory-Based PK Questions (@ershivamjha)
+
+Q: An e-commerce website frequently accesses the database for the same/repeated data. Which technique can reduce repeated database access and improve performance?
+A) Normalisation
+B) Cache *
+C) Fragmentation
+D) Encryption
+E) Index deletion
+EXP: Source: IBPS SO 2026 Memory-Based PK Questions (@ershivamjha)
+
+Q: The unit of data used in quantum computers is called:
+A) Qbit
+B) Qubit *
+C) Quantum byte
+D) Qword
+E) Q-register
+EXP: Source: IBPS SO 2026 Memory-Based PK Questions (@ershivamjha)
+
+Q: Which SQL set operator combines the results of two queries and eliminates duplicate tuples?
+A) UNION *
+B) DISTINCT
+C) INTERSECT ALL
+D) INTERSECT
+E) UNION ALL
+EXP: Source: IBPS SO 2026 Memory-Based PK Questions (@ershivamjha)
+
+Q: Which Agile framework is iterative, uses a product backlog and emphasizes development through iterative sprints?
+A) Scrum *
+B) Spiral
+C) Kanban
+D) V-Model
+E) Waterfall
+EXP: Source: IBPS SO 2026 Memory-Based PK Questions (@ershivamjha)
+
+Q: An organisation segments its network workload into separate segments primarily for what purpose?
+A) Threat management *
+B) Storage management
+C) Access management
+D) Process management
+E) Increasing CPU clock speed
+EXP: Source: IBPS SO 2026 Memory-Based PK Questions (@ershivamjha)
+
+Q: Which protocol is used to map an IPv4 address to a MAC address?
+A) ARP *
+B) RARP
+C) NAT
+D) DHCP
+E) ICMP
+EXP: Source: IBPS SO 2026 Memory-Based PK Questions (@ershivamjha)
+
+Q: Which cryptographic algorithm is symmetric and uses the same key for encryption and decryption?
+A) AES *
+B) Diffie-Hellman
+C) RSA
+D) DSA
+E) ECC
+EXP: Source: IBPS SO 2026 Memory-Based PK Questions (@ershivamjha)
+
+Q: A machine-learning model performs extremely well on training data, giving almost 100% accuracy, but performs poorly on unseen data. What is this problem called?
+A) Overfitting *
+B) Underfitting
+C) Gradient descent
+D) Normalisation
+E) Classification
+EXP: Source: IBPS SO 2026 Memory-Based PK Questions (@ershivamjha)
+
+Q: Which RAID level uses both striping and mirroring, provides high performance, and requires a minimum of four disks?
+A) RAID Level 0
+B) RAID Level 1
+C) RAID Level 5
+D) RAID Level 6
+E) RAID Level 10 *
+EXP: Source: IBPS SO 2026 Memory-Based PK Questions (@ershivamjha)
+
+Q: Which traversal technique will visit the nodes of a Binary Search Tree in ascending order?
+A) Preorder
+B) Postorder
+C) Inorder *
+D) Level-order
+E) Reverse-order
+EXP: Source: IBPS SO 2026 Memory-Based PK Questions (@ershivamjha)
+
+Q: Which keyword is used to produce values from a generator function in Python?
+A) yield *
+B) produce
+C) async
+D) return
+E) generate
+EXP: Source: IBPS SO 2026 Memory-Based PK Questions (@ershivamjha)
+
+Q: A Boolean variable/system with 4 binary inputs can have how many possible input combinations?
+A) 16 *
+B) 8
+C) 14
+D) 4
+E) 32
+EXP: Source: IBPS SO 2026 Memory-Based PK Questions (@ershivamjha)
+
+Q: Which technology is commonly used in Unix/Linux for automation?
+A) Bash shell *
+B) Network File System
+C) Virtual Network Computing
+D) Common Gateway Interface
+E) Lightweight Directory Access Protocol
+EXP: Source: IBPS SO 2026 Memory-Based PK Questions (@ershivamjha)
+
+Q: What is the maximum directly addressable memory space with a 32-bit address bus when the system is byte-addressable?
+A) 4 GB *
+B) 16 GB
+C) 8 GB
+D) 32 GB
+E) 2 GB
+EXP: Source: IBPS SO 2026 Memory-Based PK Questions (@ershivamjha)

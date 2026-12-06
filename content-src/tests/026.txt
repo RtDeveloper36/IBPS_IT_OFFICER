@@ -1,0 +1,649 @@
+TITLE: IBPS SO IT Mains 2026 – Mini Marathon 2
+SUBJECT: it-knowledge
+
+Q: What is the primary architectural difference between Dynamic Binding (Runtime
+Polymorphism) and Static Binding (Compile-Time Polymorphism)?
+A) Static binding requires interface abstraction, whereas dynamic binding relies exclusively on concrete class inheritance.
+B) Dynamic binding is performed entirely by the linker, whereas static binding is performed by the operating system kernel.
+C) Dynamic binding applies only to overloaded functions, whereas static binding applies exclusively to overridden methods.
+D) Dynamic binding uses runtime method dispatch, often through virtual method tables (vtables), whereas static binding resolves method calls at compile time. *
+E) Static binding executes faster because it uses dynamic reflection, whereas dynamic binding relies on stack frames.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Dynamic binding dispatches at run time (vtables); static binding resolves at compile time.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A Python program needs to open an existing file in a mode that allows reading and
+writing without truncating its existing contents.
+Which file mode is most appropriate?
+A) w
+B) r
+C) a
+D) r+ *
+E) x
+EXP: [Unverified: answer worked out by Claude, not given in the source] r+ reads and writes without truncating.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Which option correctly represents the responsibility of the customer in the three
+major cloud service models?
+A) IaaS – Manage physical servers; PaaS – Manage networking hardware; SaaS – Manage hypervisor.
+B) IaaS – Manage OS and applications; PaaS – Manage application code and data; SaaS – Use the provider's application. *
+C) IaaS – Manage only data; PaaS – Manage physical servers; SaaS – Manage operating systems.
+D) IaaS – Manage applications only; PaaS – Manage physical storage; SaaS – Manage networking.
+E) IaaS, PaaS and SaaS require customers to manage all infrastructure components.
+EXP: [Unverified: answer worked out by Claude, not given in the source] IaaS: OS and apps; PaaS: code and data; SaaS: just use the app.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: During instruction execution, the CPU fetches an instruction from memory. Which
+register generally holds that instruction after it has been fetched?
+A) Program Counter
+B) Instruction Register *
+C) MDR
+D) MAR
+E) AC
+EXP: [Unverified: answer worked out by Claude, not given in the source] The fetched instruction goes into the IR.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A bank uses an AI system to identify forged cheque images and detect visual patterns
+such as altered signatures and unusual marks. Which deep learning architecture is
+particularly suitable for image-related tasks?
+A) RNN
+B) CNN *
+C) K-means
+D) Linear regression
+E) Apriori
+EXP: [Unverified: answer worked out by Claude, not given in the source] CNNs suit image tasks.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Consider the following statements about Java:
+1. Method overloading is resolved at compile time.
+2. Method overriding supports runtime polymorphism.
+3. A static method can be overridden in the traditional runtime-polymorphism sense.
+4. A method's return type alone is sufficient to distinguish overloaded methods.
+Which statements are correct?
+A) 1 and 2 only *
+B) 1 and 3 only
+C) 2 and 4 only
+D) 1, 2 and 4 only
+E) All 1, 2, 3 and 4
+EXP: [Unverified: answer worked out by Claude, not given in the source] Statement 3 is false (static methods are hidden, not overridden); statement 4 is false (return type alone can't overload).
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Consider the following Java code:
+```
+public class Main {
+    public static void main(String[] args) {
+        String s1 = "IT";
+        String s2 = "IT";
+        String s3 = new String("IT");
+
+        System.out.println(s1 == s2);
+        System.out.println(s1 == s3);
+        System.out.println(s1.equals(s3));
+    }
+}
+```
+What will be the output?
+A) true true true
+B) false false true
+C) true false true *
+D) true false false
+E) false true false
+EXP: [Unverified: answer worked out by Claude, not given in the source] Literals share the pool (true); new String is a different object (false); equals compares content (true).
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: In Java, what happens if a subclass attempts to override a protected method
+inherited from its superclass by declaring the overriding method as private?
+A) A compile-time error occurs because an overriding method cannot reduce the visibility of the inherited method. *
+B) The superclass method is converted to static at the bytecode level.
+C) The program compiles successfully, and the subclass method hides the superclass method within the subclass scope.
+D) A runtime IllegalAccessException is thrown when an instance of the subclass is created.
+E) The subclass method is treated as an overload and implicitly registered under a compiler- generated alias.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Overriding can't reduce visibility, so this is a compile error.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Consider the following C++ code:
+```
+class A {
+public:
+    void display() {
+        cout << "A";
+    }
+};
+
+class B {
+public:
+    void display() {
+        cout << "B";
+    }
+};
+
+class C : public A, public B {
+};
+
+int main() {
+    C obj;
+    obj.display();
+    return 0;
+}
+```
+What will happen?
+A) A
+B) B
+C) AB
+D) Compilation Error due to ambiguity *
+E) Runtime Error
+EXP: [Unverified: answer worked out by Claude, not given in the source] display() is inherited from both A and B, so the call is ambiguous.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: What is the primary mechanism through which encapsulation improves software
+maintainability in object-oriented programming?
+A) By requiring classes to inherit exclusively from abstract base classes.
+B) By exposing internal memory addresses directly to calling routines to improve execution speed.
+C) By converting all instance variables into static global constants at runtime.
+D) By restricting direct external modification of an object's internal state and providing controlled access through methods. *
+E) By tightly coupling internal state representations with external interface parameters.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Encapsulation restricts direct access to internal state.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A compiler identifies that a variable has been used without being declared, where the
+programming language requires declaration. Which compiler phase is most closely
+associated with this check?
+A) Lexical analysis
+B) Syntax analysis
+C) Semantic analysis *
+D) Code generation
+E) Loading
+EXP: [Unverified: answer worked out by Claude, not given in the source] Undeclared identifiers are caught in semantic analysis.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Consider the following C code:
+```
+int main() {
+    int x = 25;
+    int *p = &x;
+
+    *p = *p + 15;
+
+    printf("%d %d", x, *p);
+
+    return 0;
+}
+```
+What will be the output?
+A) 25 40
+B) 40 40 *
+C) 40 25
+D) Address of x followed by 40
+E) Compilation Error
+EXP: [Unverified: answer worked out by Claude, not given in the source] *p updates x to 40; both print 40.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Which type of inheritance occurs when a child class inherits from multiple classes
+that share a common base superclass, forming a diamond-shaped inheritance
+hierarchy?
+A) Hybrid Inheritance *
+B) Hierarchical Inheritance
+C) Static Polymorphic Inheritance
+D) Single Inheritance
+E) Multilevel Inheritance
+EXP: [Unverified: answer worked out by Claude, not given in the source] A diamond (multiple plus hierarchical) is hybrid inheritance.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A machine learning model performs extremely well on training data but produces
+poor predictions on unseen customer records. What is the most likely problem?
+A) Underfitting
+B) Overfitting *
+C) Data normalization
+D) Feature scaling
+E) Data encryption
+EXP: [Unverified: answer worked out by Claude, not given in the source] Great on training data, poor on unseen data = overfitting.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A bank analyses structured transaction tables, unstructured customer emails, audio
+recordings and social media information. Which Big Data characteristic is most directly
+illustrated?
+A) Volume
+B) Variety *
+C) Velocity
+D) Veracity
+E) Value
+EXP: [Unverified: answer worked out by Claude, not given in the source] Mixed data types = variety.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Consider the following code:
+```
+class Parent {
+    Parent() {
+        System.out.print("Parent ");
+    }
+}
+
+class Child extends Parent {
+    Child() {
+        System.out.print("Child ");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Child obj = new Child();
+    }
+}
+```
+What will be the output?
+A) Child Parent
+B) Parent Child *
+C) Child
+D) Parent
+E) Compilation Error
+EXP: [Unverified: answer worked out by Claude, not given in the source] The parent constructor runs first: Parent Child.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A bank wants to rent scalable virtual computing instances from Amazon Web
+Services (AWS) to host its banking application.
+Which AWS service should it use?
+A) Amazon S3
+B) Amazon EC2 *
+C) Amazon RDS
+D) Amazon Route 53
+E) Amazon CloudFront
+EXP: [Unverified: answer worked out by Claude, not given in the source] EC2 provides virtual compute instances.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: In a blockchain, what is the primary role of a cryptographic hash associated
+with a block?
+A) To increase the physical storage capacity of a computer
+B) To generate a fixed-length digital fingerprint of data *
+C) To convert every transaction into an image
+D) To assign IP addresses to network nodes
+E) To replace the consensus mechanism
+EXP: [Unverified: answer worked out by Claude, not given in the source] A hash is a fixed-length fingerprint of the block data.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A processor uses a small set of simple instructions, most of which execute
+in a single clock cycle. It also follows a load-store architecture, where only load
+and store instructions access memory.
+Which architecture does it most likely use?
+A) CISC
+B) RISC *
+C) VLIW
+D) EPIC
+E) SIMD
+EXP: [Unverified: answer worked out by Claude, not given in the source] Simple single-cycle instructions with load-store = RISC.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A CPU frequently accesses the same instructions and data while executing a
+program. Which memory principle helps explain why cache memory improves
+performance in this situation?
+A) Fragmentation
+B) Locality of reference *
+C) Deadlock
+D) Paging only
+E) Encryption
+EXP: [Unverified: answer worked out by Claude, not given in the source] Repeated access to the same data = locality of reference.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Consider the following Java code:
+```
+class A {
+    static void display() {
+        System.out.println("A");
+    }
+}
+
+class B extends A {
+    static void display() {
+        System.out.println("B");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        A obj = new B();
+        obj.display();
+    }
+}
+```
+What will be the output?
+A) A *
+B) B
+C) A B
+D) Compilation Error
+E) Runtime Error
+EXP: [Unverified: answer worked out by Claude, not given in the source] Static methods bind to the reference type A, so it prints A.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A bank wants to introduce an AI-powered chatbot. However, management is uncertain
+about the interface, expected features and interaction flow. Developers create an initial
+working version and demonstrate it to bank employees to gather feedback before
+developing the final system.
+Which model is being used?
+A) Waterfall
+B) Prototyping *
+C) V-Model
+D) Big Bang
+E) Formal Methods
+EXP: [Unverified: answer worked out by Claude, not given in the source] A working model shown for feedback = prototyping.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A financial institution needs an internal loan-processing application within a very
+short deadline. The requirements are reasonably understood, reusable software
+components are available, and users can actively participate in development
+workshops.
+Which model is most appropriate?
+A) Spiral
+B) Waterfall
+C) RAD *
+D) Big Bang
+E) Formal Methods
+EXP: [Unverified: answer worked out by Claude, not given in the source] A tight deadline, reusable components and user workshops = RAD.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A bank is developing two independent systems:
+System X: A regulatory reporting application with fixed requirements and strict documentation.
+System Y: A customer-facing mobile application with frequently changing features and continuous user
+feedback.
+Which combination is most appropriate?
+A) Agile for X and Waterfall for Y
+B) Spiral for X and Big Bang for Y
+C) Waterfall for X and Agile for Y *
+D) RAD for X and V-Model for Y
+E) Big Bang for both
+EXP: [Unverified: answer worked out by Claude, not given in the source] Waterfall for fixed requirements; Agile for changing ones.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: In the traditional V-Model, which testing level is most directly associated with the
+architectural or high-level design phase?
+A) Unit Testing
+B) Integration Testing *
+C) System Testing
+D) Acceptance Testing
+E) Regression Testing
+EXP: [Unverified: answer worked out by Claude, not given in the source] High-level/architectural design pairs with integration testing.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Several public sector banks collaborate to establish a shared cloud infrastructure.
+All participating banks have similar regulatory, security and compliance requirements.
+The infrastructure is accessible only to these participating organizations.
+Which deployment model is most suitable?
+A) Public Cloud
+B) Private Cloud
+C) Community Cloud *
+D) Hybrid Cloud
+E) Multi-Cloud
+EXP: [Unverified: answer worked out by Claude, not given in the source] Shared by organisations with common requirements = community cloud.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A developer wants to apply the same visual styling to multiple HTML pages of an
+Internet banking application. Which approach is most appropriate?
+A) Inline CSS
+B) Internal CSS
+C) External CSS *
+D) HTML comments
+E) JavaScript variables
+EXP: [Unverified: answer worked out by Claude, not given in the source] An external stylesheet styles many pages.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A customer enters a bank's website address into a browser. Which sequence most
+accurately describes the simplified request-response process involved in accessing the
+website?
+A) Browser → HTTP request → DNS resolution → Server authentication → HTTP response
+B) Browser → DNS resolution → Server connection → HTTP request → HTTP response *
+C) DNS resolution → Web server processing → Browser connection → HTTP request → Database response
+D) Browser → DNS resolution → Database connection → HTTP response → Web server processing
+E) Browser → TCP connection → DNS resolution → HTTP request → Application server response
+EXP: [Unverified: answer worked out by Claude, not given in the source] DNS → connection → HTTP request → response.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A banking chatbot is designed specifically to answer questions about account balance,
+loan eligibility and transaction status. It cannot independently perform unrelated
+intellectual tasks.
+Which type of AI does it represent?
+A) Artificial General Intelligence
+B) Artificial Superintelligence
+C) Narrow AI *
+D) Strong AI
+E) Human-level universal intelligence
+EXP: [Unverified: answer worked out by Claude, not given in the source] A task-specific chatbot is narrow AI.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A bank wants to reduce the risk of JavaScript accessing its authentication session
+cookie. Which cookie attribute should it enable?
+A) Secure
+B) HttpOnly *
+C) SameSite=None
+D) Domain
+E) Path
+EXP: [Unverified: answer worked out by Claude, not given in the source] HttpOnly blocks JS access to cookies.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: In a typical client-server architecture, which component primarily processes business
+logic and communicates with the database?
+A) Web browser
+B) Client-side HTML
+C) Application server *
+D) CSS stylesheet
+E) DNS resolver
+EXP: [Unverified: answer worked out by Claude, not given in the source] The application server runs business logic and talks to the DB.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: An automated trading system learns to select actions based on rewards received for
+profitable decisions and penalties for poor decisions. Which learning approach is
+represented?
+A) Supervised learning
+B) Unsupervised learning
+C) Reinforcement learning *
+D) Batch learning only
+E) Linear regression
+EXP: [Unverified: answer worked out by Claude, not given in the source] Rewards and penalties = reinforcement learning.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A bank wants to segment customers into groups based on spending patterns without
+providing predefined group labels. Which algorithm is commonly suitable?
+A) Linear regression
+B) K-means *
+C) Logistic regression
+D) Naive Bayes
+E) Decision tree classification
+EXP: [Unverified: answer worked out by Claude, not given in the source] K-means groups unlabelled data.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A group of banks wants to maintain a shared ledger for trade finance transactions.
+Only approved banks should be allowed to participate in the network. Which
+blockchain type is most appropriate?
+A) Public blockchain
+B) Private or permissioned blockchain *
+C) Open public blockchain without access restrictions
+D) Traditional standalone text file
+E) Peer-to-peer file-sharing network without access control
+EXP: [Unverified: answer worked out by Claude, not given in the source] Approved participants only = permissioned/consortium blockchain.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Which of the following is a potential application of blockchain technology in banking?
+A) Eliminating the need for all banking regulations
+B) Improving transparency and traceability in trade finance transactions *
+C) Increasing monitor refresh rates
+D) Replacing every operating system
+E) Automatically guaranteeing that all submitted data is correct
+EXP: [Unverified: answer worked out by Claude, not given in the source] Blockchain improves trade-finance transparency.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A bank has ten physical servers, each running a separate application but using only
+a small percentage of its available CPU and memory. The IT department wants to
+consolidate workloads onto fewer physical servers while maintaining isolation
+between applications.
+Which technology is most appropriate?
+A) Data Mining
+B) Virtualization *
+C) Load Balancing only
+D) Encryption
+E) Data Deduplication
+EXP: [Unverified: answer worked out by Claude, not given in the source] Virtualization consolidates isolated workloads.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A bank's database server has 32 GB of RAM and a 2 TB SSD. Which statement
+correctly distinguishes these two memory/storage components?
+A) Both are volatile primary memory.
+B) RAM provides working memory, while the SSD provides non-volatile persistent storage. *
+C) SSD is always faster than CPU cache.
+D) RAM retains all data after power failure.
+E) SSD is used exclusively to store CPU registers.
+EXP: [Unverified: answer worked out by Claude, not given in the source] RAM is working memory; SSD is persistent storage.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Which of the following correctly represents the general memory hierarchy from fastest to
+slowest?
+A) Hard disk → RAM → Cache → Registers
+B) Registers → Cache → RAM → Secondary storage *
+C) RAM → Hard disk → Registers → Cache
+D) Cache → Hard disk → Registers → RAM
+E) Secondary storage → Registers → RAM → Cache
+EXP: [Unverified: answer worked out by Claude, not given in the source] Registers → Cache → RAM → Secondary storage.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Which of the following represents a commonly taught sequence of compiler phases?
+A) Code generation → Lexical analysis → Syntax analysis → Semantic analysis
+B) Lexical analysis → Syntax analysis → Semantic analysis → Intermediate code generation → Code optimization → Target code generation *
+C) Linking → Loading → Lexical analysis → Parsing
+D) Execution → Compilation → Tokenization → Linking
+E) Semantic analysis → Execution → Lexical analysis → Loading
+EXP: [Unverified: answer worked out by Claude, not given in the source] Lexical → Syntax → Semantic → IR → Optimisation → Code generation.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A CPU performs an arithmetic operation and temporarily stores its intermediate
+result before using it in another operation. Which register is traditionally associated
+with this role?
+A) Accumulator *
+B) Program Counter
+C) Instruction Register
+D) Memory Address Register
+E) Stack Pointer
+EXP: [Unverified: answer worked out by Claude, not given in the source] The accumulator holds intermediate results.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Which component of the Hadoop ecosystem is responsible for distributed storage
+of large datasets across multiple machines?
+A) MapReduce
+B) HDFS *
+C) Power BI
+D) Tableau
+E) DAX
+EXP: [Unverified: answer worked out by Claude, not given in the source] HDFS provides distributed storage.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Which of the following algorithms is primarily used for predicting a continuous
+numerical value, such as the estimated amount of a customer's future expenditure?
+A) K-means
+B) Linear regression *
+C) Apriori
+D) DBSCAN
+E) Association rule mining
+EXP: [Unverified: answer worked out by Claude, not given in the source] Linear regression predicts continuous values.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A REST API allows a client to replace the complete representation of an existing
+customer profile. Which HTTP method is most appropriate?
+A) GET
+B) PUT *
+C) HEAD
+D) OPTIONS
+E) TRACE
+EXP: [Unverified: answer worked out by Claude, not given in the source] PUT replaces the full representation.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A software company develops a class SmartDevice that needs to acquire network
+functionality from NetworkDevice and camera functionality from CameraDevice.
+Which inheritance approach is most appropriate in a language supporting multiple inheritance?
+A) Single Inheritance
+B) Multilevel Inheritance
+C) Hierarchical Inheritance
+D) Multiple Inheritance *
+E) Hybrid Inheritance only
+EXP: [Unverified: answer worked out by Claude, not given in the source] Inheriting from two classes = multiple inheritance.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A Java application contains a superclass in package bank and a subclass in another
+package finance. Which access modifier allows a subclass to access an inherited
+member even when the subclass belongs to a different package?
+A) private
+B) default (package-private)
+C) protected *
+D) public only
+E) No access modifier
+EXP: [Unverified: answer worked out by Claude, not given in the source] protected allows subclass access across packages.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A payment application supports multiple payment providers. Every provider must
+implement processPayment(), but each provider can have its own implementation. The
+application also needs to support a common contract across unrelated classes.
+Which Java feature is most appropriate?
+A) Constructor
+B) Interface *
+C) Static variable
+D) Private method
+E) Final class
+EXP: [Unverified: answer worked out by Claude, not given in the source] An interface defines a common contract.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A banking software system has a base class Employee. Three classes — Manager,
+Clerk, and ITOfficer — independently inherit from Employee.
+Which inheritance type is represented?
+A) Single Inheritance
+B) Multiple Inheritance
+C) Multilevel Inheritance
+D) Hierarchical Inheritance *
+E) Hybrid Inheritance
+EXP: [Unverified: answer worked out by Claude, not given in the source] Several subclasses of one base = hierarchical inheritance.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Which cache mapping technique generally offers the simplest hardware
+implementation but can suffer from conflict misses when multiple memory blocks map to
+the same cache line?
+A) Fully associative mapping
+B) Direct mapping *
+C) Four-way set-associative mapping
+D) Virtual memory mapping
+E) Page replacement mapping
+EXP: [Unverified: answer worked out by Claude, not given in the source] Direct mapping is simplest but prone to conflict misses.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: What is the primary purpose of cache mapping in computer architecture?
+A) To decide how blocks of main memory are placed into cache lines *
+B) To translate domain names into IP addresses
+C) To allocate CPU time among processes
+D) To convert source code into machine code
+E) To encrypt files stored on secondary storage
+EXP: [Unverified: answer worked out by Claude, not given in the source] Cache mapping places memory blocks into cache lines.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Consider the following C++ code:
+```
+class Base {
+public:
+    virtual void display() {
+        cout << "Base ";
+    }
+};
+
+class Derived : public Base {
+public:
+    void display() override {
+        cout << "Derived ";
+    }
+};
+
+int main() {
+    Base *ptr;
+    Derived obj;
+    ptr = &obj;
+    ptr->display();
+    return 0;
+}
+```
+What will be the output?
+A) Base
+B) Derived *
+C) Base Derived
+D) Compilation Error
+E) Runtime Error
+EXP: [Unverified: answer worked out by Claude, not given in the source] The virtual function dispatches to Derived.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2

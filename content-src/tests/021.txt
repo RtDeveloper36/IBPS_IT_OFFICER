@@ -1,0 +1,611 @@
+TITLE: IBPS SO IT Prelims – Marathon 4 (Top 50 MCQs)
+SUBJECT: it-knowledge
+
+Q: A banking system executes transaction T1 which transfers $500 from Account A to
+Account B. Midway through the transaction, after deducting $500 from Account A but
+before adding it to Account B, a system power outage occurs. Upon recovery, the
+system uses write-ahead logging (WAL) to restore Account A to its original balance.
+Which ACID property directly guarantees that Account A is restored to its pre-
+transaction state rather than leaving the system in a partially updated state?
+A) Serializability
+B) Durability
+C) Consistency
+D) Atomicity *
+E) Isolation
+EXP: [Unverified: answer worked out by Claude, not given in the source] All-or-nothing rollback of a partial transaction is atomicity.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: If a relation has a single-attribute candidate key, which type of dependency cannot
+occur?
+A) Functional dependency
+B) Transitive dependency
+C) Partial dependency *
+D) Trivial dependency
+E) Non-trivial dependency
+EXP: [Unverified: answer worked out by Claude, not given in the source] Partial dependency needs a composite key, so it cannot occur.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A security analyst is auditing an internal payment gateway that validates software
+installation files. The gateway calculates 128-bit MD5 checksums to verify file integrity
+during download. The analyst flags this mechanism as vulnerable to collision attacks
+where an attacker creates two distinct files that yield the identical hash value.
+Which cryptographic hash function should replace MD5 to provide collision resistance
+and secure digest length?
+A) AES-CBC
+B) DES
+C) RSA-2048
+D) Base64
+E) SHA-256 *
+EXP: [Unverified: answer worked out by Claude, not given in the source] SHA-256 is collision-resistant with a 256-bit digest.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Consider two concurrent transactions: T1 reads data item X, updates X, and then
+writes X. Before T1 commits, transaction T2 reads X, modifies X, and successfully
+commits. Subsequently, T1 encounters an error and executes a ROLLBACK. The system
+is forced to abort T2 after T2 has already committed, violating durability.
+What type of concurrency anomaly has occurred here, and what schedule property
+prevents it?
+A) Lost Update anomaly, prevented by View Serializability.
+B) Unrecoverable Schedule anomaly prevented by Recoverable Schedules. *
+C) Dirty Read anomaly, prevented by Recoverable Schedules.
+D) Non-repeatable Read anomaly, prevented by Strict Schedules.
+E) Dirty Read anomaly, prevented by Cascadeless Schedules.
+EXP: [Unverified: answer worked out by Claude, not given in the source] T2 committed after reading T1's uncommitted data, so the schedule is unrecoverable; recoverable schedules prevent this.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Which of the following correctly represents the three levels of DBMS architecture
+from highest abstraction to lowest abstraction?
+A) Internal → Conceptual → External
+B) Conceptual → External → Internal
+C) External → Conceptual → Internal *
+D) External → Internal → Conceptual
+E) Internal → External → Conceptual
+EXP: [Unverified: answer worked out by Claude, not given in the source] External → Conceptual → Internal.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Consider the following C code:
+\#include int main() {
+int arr\[\] = {5, 10, 15, 20};
+int \*p = arr + 2;
+printf("%d", \*p);
+return 0;
+}
+What will be displayed?
+A) 5
+B) 10
+C) 15 *
+D) 20
+E) Address of arr[2]
+EXP: [Unverified: answer worked out by Claude, not given in the source] arr + 2 points to arr[2] = 15.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A database table StudentGrades
+(StudentID, CourseID, Department, HeadOfDept, Grade) has primary key
+(StudentID, CourseID). The following functional dependencies hold:
+• (StudentID, CourseID) -> Grade
+• CourseID -> Department
+• Department -> HeadOfDept
+Which normal form does StudentGrades currently satisfy, and what anomaly occurs upon
+inserting a new department before assigning any course to students?
+A) 1NF; Insertion Anomaly because a new department cannot be inserted without a valid StudentID and CourseID. *
+B) 2NF; Transitive Anomaly because Department transitively determines HeadOfDept.
+C) 3NF; Deletion Anomaly when deleting a student record removes the department information.
+D) BCNF; Modification Anomaly when changing the HeadOfDept requires updating multiple rows.
+E) Unnormalized (0NF); Update Anomaly due to repeated department names across courses.
+EXP: [Unverified: answer worked out by Claude, not given in the source] CourseID → Department is a partial dependency, so the table is only in 1NF; a department can't be added without a key.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: In 2-Phase Locking (2PL), suppose transaction T1 holds a Shared Lock (S) on item
+X. Transaction T2 requests an Exclusive Lock (X) on item X. Subsequently, transaction
+T3 requests a Shared Lock (S) on item X. If the system grants T3's request immediately
+because T1 already holds an S-lock, and continuously grants subsequent read
+requests ahead of T2, what anomaly does T2 suffer from?
+A) Dirty Read
+B) Phantom Read
+C) Cascading Abort
+D) Deadlock
+E) Starvation *
+EXP: [Unverified: answer worked out by Claude, not given in the source] T2 waits indefinitely as reads keep being granted: starvation.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Which normal form primarily eliminates transitive dependencies of non-prime attributes
+on candidate keys?
+A) 1NF
+B) 2NF
+C) 3NF *
+D) 4NF
+E) 5NF
+EXP: [Unverified: answer worked out by Claude, not given in the source] 3NF removes transitive dependencies.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Consider the statement:
+“An attribute is dependent on the key through another non-key attribute.”
+This statement most directly describes:
+A) Partial dependency
+B) Functional dependency
+C) Transitive dependency *
+D) Multivalued dependency
+E) Trivial dependency
+EXP: [Unverified: answer worked out by Claude, not given in the source] Dependency through a non-key attribute is transitive.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: An organization uses the subnet 172.16.32.0/20. A network engineer needs to
+determine the network portion, host portion, and number of usable hosts supported by
+each subnet.
+Which option is correct?
+A) Network bits = 20, Host bits = 12, Usable hosts = 4094 *
+B) Network bits = 20, Host bits = 12, Usable hosts = 4096
+C) Network bits = 16, Host bits = 16, Usable hosts = 65534
+D) Network bits = 12, Host bits = 20, Usable hosts = 1,048,574
+E) Network bits = 24, Host bits = 8, Usable hosts = 254
+EXP: [Unverified: answer worked out by Claude, not given in the source] /20 → 12 host bits → 2¹² − 2 = 4094 usable hosts.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: An enterprise host needs to resolve the IP address for mail.internal.bank.com.
+Assuming the local client cache and host file are empty,
+which of the following sequences accurately describes the iterative DNS query
+resolution process initiated by the local Recursive DNS resolver?
+A) Local Gateway Router → ISP Edge Router → .com TLD Server.
+B) Authoritative DNS Server → .com TLD Server → Root DNS Server.
+C) Root DNS Server → Local DHCP Server → bank.com Authoritative DNS Server.
+D) Root DNS Server → .com TLD Server → bank.com Authoritative DNS Server. *
+E) .com TLD Server → Root DNS Server → Local Recursive DNS Server.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Root → .com TLD → authoritative server for bank.com.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: An IT security auditor conducts a vulnerability assessment on network
+administration access controls. The report highlights that legacy remote
+administration tools transmit authentication credentials in cleartext over the wire,
+whereas secure alternatives protect management sessions using strong encryption.
+Which pair of protocols represents the insecure legacy tool and its secure
+replacement respectively?
+A) TFTP (UDP Port 69) replaced by HTTP (TCP Port 80).
+B) SFTP (TCP Port 20) replaced by FTP (TCP Port 21).
+C) HTTP (TCP Port 8080) replaced by SNMPv1 (UDP Port 161).
+D) SSH (TCP Port 22) replaced by Telnet (TCP Port 23).
+E) Telnet (TCP Port 23) replaced by SSH (TCP Port 22). *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Telnet (cleartext, port 23) is replaced by SSH (encrypted, port 22).
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: An enterprise network topology connects multiple branches across different
+geographical locations running distinct IP subnets. To route traffic between these subnets,
+translate protocol formats at network boundaries,
+and isolate broadcast domains, which combination of OSI Layer 3 and higher devices is
+required?
+A) Layer 2 Switch for broadcast domain separation and Hub for cross-subnet path determination.
+B) Router (Layer 3) for IP path selection and Gateway (Layer 4–7) for protocol conversion. *
+C) Bridge (Layer 1) for physical signal boosting and Switch (Layer 2) for packet routing.
+D) Hub (Layer 2) for MAC filtering and Repeater (Layer 3) for routing path optimization.
+E) Access Point (Layer 1) for packet translation and Router (Layer 2) for collision separation.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Routers route between subnets; gateways convert protocols.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: During a TCP connection teardown, host A sends a segment with the FIN flag set to
+Host B. Host B acknowledges this with an ACK segment but continues sending pending
+data payload segments to Host A.
+What state is Host A in during this phase, and what final step completes the TCP four-way
+handshake?
+A) Host A enters ESTABLISHED; termination completes when Host B drops all active socket descriptors without responding.
+B) Host A enters CLOSED immediately; connection teardown completes when Host B sends a RST control packet.
+C) Host A enters SYN-RECEIVED; termination completes when Host B sends a SYN-ACK handshake frame.
+D) Host A enters LAST-ACK; termination completes when Host B issues a DHCP release request.
+E) Host A enters FIN-WAIT-1 then FIN-WAIT-2; termination completes when Host B sends a FIN and Host A responds with a final ACK before entering TIME-WAIT. *
+EXP: [Unverified: answer worked out by Claude, not given in the source] A goes FIN-WAIT-1 → FIN-WAIT-2; B's FIN and A's final ACK lead to TIME-WAIT.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A bank's customer-management API receives:
+PUT /customers/200
+with a complete representation of customer 200. The intention is to make the resource at
+URI /customers/200 match the supplied representation.
+Which statement is most appropriate?
+A) PUT is generally used for complete replacement of the target resource representation *
+B) PUT is used only for retrieving resources
+C) PUT always creates a duplicate resource
+D) PUT is equivalent to GET
+E) PUT is designed exclusively for deleting resources
+EXP: [Unverified: answer worked out by Claude, not given in the source] PUT replaces the target resource with the supplied representation.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A network administrator configures a boundary stateless packet-filtering firewall on a
+edge router. A rule is added to inspect incoming traffic on port 80. What network layer
+header information does this stateless packet filter inspect when evaluating incoming IP
+packets against its access control list?
+A) User authentication credentials and HTTP URL paths.
+B) Source and destination IP addresses, protocol type (TCP/UDP), and source/destination port numbers. *
+C) Dynamic TCP connection state tables and SYN-ACK sequence number history.
+D) Source and destination MAC addresses exclusively.
+E) Application layer payload contents, active HTTP session tokens, and SSL handshake signatures.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Stateless filters check IPs, protocol and ports.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Analyst is evaluating security solutions to protect a datacenter network. The
+organization wants a solution that not only monitors network traffic to detect
+suspicious signatures and anomalies, but can also actively drop malicious packets
+inline in real time before they reach target servers.
+Which system must be deployed inline?
+A) Intrusion Prevention System (IPS) deployed inline with traffic flow. *
+B) Honeypot trap system placed inside the demilitarized zone (DMZ).
+C) Network Tap monitor connected to a SIEM logging platform.
+D) Intrusion Detection System (IDS) operating via a mirror/SPAN port.
+E) Stateless Syslog collector with SNMP trap triggers.
+EXP: [Unverified: answer worked out by Claude, not given in the source] An inline IPS can drop packets in real time.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: An enterprise bank employee receives an urgent email appearing to come from the
+internal IT Support Desk, prompting them to verify their domain password immediately
+by clicking a link: http://www.bank-support-login.com. The webpage mirrors the
+legitimate corporate portal to capture login credentials.
+What type of social engineering attack is this?
+A) Watering Hole Attack
+B) Phishing *
+C) Cross-Site Request Forgery (CSRF)
+D) Man-in-the-Middle (MitM)
+E) ARP Poisoning
+EXP: [Unverified: answer worked out by Claude, not given in the source] A spoofed IT email with a fake login page is phishing.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A web server hosting a online banking portal becomes completely unresponsive to
+legitimate customer connection requests. Network traffic monitoring reveals millions of
+incoming TCP SYN packets originating from thousands of distinct botnet IP addresses
+globally, overwhelming the server's TCP connection state memory pool.
+Which specific attack type is being executed?
+A) Distributed Denial of Service (DDoS) SYN Flood *
+B) Session Hijacking
+C) SQL Injection (SQLi) exfiltration
+D) Cross-Site Scripting (XSS)
+E) Man-in-the-Middle eavesdropping
+EXP: [Unverified: answer worked out by Claude, not given in the source] Botnet SYN packets exhausting connection state = DDoS SYN flood.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Analyze the following C code snippet:
+\#include int main() {
+int arr\[\] = {10, 20, 30, 40, 50};
+int \*ptr = arr;
+printf("%d, %d", \*ptr++, \*++ptr);
+return 0;
+}
+What is the output of this code on a standard C compiler (considering evaluation
+order of function arguments)?
+A) 20, 30
+B) 10, 20
+C) Undefined or Unspecified Behavior *
+D) 10, 30
+E) Compilation Error
+EXP: [Unverified: answer worked out by Claude, not given in the source] Modifying ptr twice in one argument list is undefined/unspecified behaviour.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A developer wants to design an abstract Payment type that guarantees every
+concrete payment class provides a processPayment() operation. The developer does
+not want to create objects directly from Payment. Which statement is most
+appropriate?
+A) Use a concrete class with only static methods
+B) Use an abstract class containing an abstract method *
+C) Use a private constructor only
+D) Use method overloading in the parent class
+E) Use a final class so that subclasses cannot modify it
+EXP: [Unverified: answer worked out by Claude, not given in the source] An abstract class with an abstract method forces subclasses to implement it.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Consider the following inheritance scenario:
+A class Person has two subclasses Student and Employee. A new class WorkingStudent
+needs characteristics of both Student and Employee.
+Which statement is correct regarding inheritance?
+A) This is simple single inheritance because WorkingStudent has one immediate parent
+B) This represents multiple inheritance if WorkingStudent directly inherits from both Student and Employee *
+C) This is multilevel inheritance because three levels of classes are involved
+D) This is hierarchical inheritance because WorkingStudent has two parents
+E) Multiple inheritance is identical to method overloading
+EXP: [Unverified: answer worked out by Claude, not given in the source] Inheriting directly from two classes is multiple inheritance.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Consider the following situation:
+A Vehicle class contains a startEngine() method. A Car subclass overrides it.
+The programmer creates:
+Vehicle v = new Car();
+Later, the programmer invokes:
+v.startEngine();
+Which combination correctly identifies the concepts involved?
+A) Inheritance + runtime polymorphism *
+B) Encapsulation + constructor overloading
+C) Abstraction + multiple inheritance only
+D) Method overloading + static binding
+E) Destructor + hierarchical inheritance
+EXP: [Unverified: answer worked out by Claude, not given in the source] A subclass override called through a base reference = inheritance + runtime polymorphism.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A banking application stores customer account numbers in a collection where:
+•duplicate account numbers must automatically be eliminated,
+•membership testing should be efficient,
+•the order of elements is not important.
+Which Python data structure is most appropriate?
+A) List
+B) Tuple
+C) Dictionary
+D) Set *
+E) String
+EXP: [Unverified: answer worked out by Claude, not given in the source] A set removes duplicates and has fast membership tests.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Which of the following statements correctly compares Waterfall and Agile?
+A) Waterfall welcomes continuous requirement changes, whereas Agile discourages customer feedback
+B) Waterfall is sequential and generally less flexible toward changing requirements, whereas Agile emphasizes iterative development and continuous feedback *
+C) Both models require fixed-length Sprints
+D) Agile performs testing only after development is completely finished
+E) Waterfall is primarily a risk-driven model, whereas Agile is primarily a mathematical model
+EXP: [Unverified: answer worked out by Claude, not given in the source] Waterfall is sequential; Agile is iterative with feedback.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Which statement most accurately describes the primary function of the Control Unit
+(CU) in a CPU?
+A) It permanently stores programs and user data
+B) It performs all arithmetic calculations independently of the ALU
+C) It coordinates and directs CPU operations by generating control signals *
+D) It stores frequently accessed data permanently
+E) It replaces the need for registers during instruction execution
+EXP: [Unverified: answer worked out by Claude, not given in the source] The CU directs operations via control signals.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A CPU is executing a program. It first obtains an instruction from memory,
+determines what operation the instruction specifies, and then performs the required
+operation.
+Which sequence correctly represents the basic instruction cycle?
+A) Execute → Decode → Fetch
+B) Decode → Fetch → Execute
+C) Fetch → Decode → Execute *
+D) Fetch → Execute → Decode
+E) Decode → Execute → Fetch
+EXP: [Unverified: answer worked out by Claude, not given in the source] Fetch → Decode → Execute.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A processor repeatedly accesses the same small set of data. The system is designed
+so that frequently accessed data can be stored in a smaller, faster memory located
+closer to the CPU, reducing average memory access time.
+Which memory is primarily being utilized?
+A) Secondary Storage
+B) RAM
+C) Cache Memory *
+D) Optical Storage
+E) Virtual Memory only
+EXP: [Unverified: answer worked out by Claude, not given in the source] Cache stores frequently used data near the CPU.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A CPU is executing a machine instruction. The processor performs the following
+activities:
+1.Uses the address of the next instruction.
+2.Retrieves the instruction from memory.
+3.Places the fetched instruction into a register for interpretation.
+4.The Control Unit decodes the instruction.
+5.The ALU performs the required arithmetic operation.
+Which combination correctly identifies the relevant components?
+A) PC → Fetch → IR → CU → ALU *
+B) ALU → PC → CU → IR → RAM
+C) IR → ALU → PC → CU → Cache
+D) CU → ALU → PC → IR → Secondary Storage
+E) MAR → Cache → ALU → PC → RAM
+EXP: [Unverified: answer worked out by Claude, not given in the source] PC → fetch → IR → CU decodes → ALU executes.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: In a priority queue, elements are removed according to their priority rather than
+simply according to their arrival order.
+Which statement is correct?
+A) It always behaves exactly like a simple FIFO queue
+B) The highest- or lowest-priority element is selected according to the queue's priority convention *
+C) It must always be implemented using a linked list
+D) It cannot contain duplicate priorities
+EXP: [Unverified: answer worked out by Claude, not given in the source] Removal is by priority, according to the queue's convention.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A Binary Search Tree follows the property that for every node, values in its left
+subtree are smaller and values in its right subtree are larger, assuming distinct keys.
+Which traversal produces the keys in sorted ascending order?
+A) Preorder
+B) Postorder
+C) Level-order
+D) Inorder *
+E) Reverse level-order
+EXP: [Unverified: answer worked out by Claude, not given in the source] Inorder traversal of a BST gives sorted order.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A banking system must allow customers to transfer money between two accounts.
+This describes what the system should do.
+What type of requirement is this?
+A) Non-functional requirement
+B) Functional requirement *
+C) Hardware requirement
+D) Environmental requirement
+E) Performance constraint only
+EXP: [Unverified: answer worked out by Claude, not given in the source] What the system should do is a functional requirement.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: For the following binary tree:
+```
+      10
+     /  \
+    5    15
+   / \     \
+  2   7     20
+```
+What is the preorder traversal?
+A) 2, 5, 7, 10, 15, 20
+B) 10, 5, 2, 7, 15, 20 *
+C) 2, 7, 5, 20, 15, 10
+D) 10, 15, 20, 5, 7, 2
+E) 5, 2, 7, 10, 15, 20
+EXP: [Unverified: answer worked out by Claude, not given in the source] Root, left subtree, right subtree: 10, 5, 2, 7, 15, 20.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: During an SDLC project, the requirements identified during the earlier stage are
+transformed into system architecture, database structures, interfaces, and detailed
+technical specifications.
+Which phase is primarily responsible for this activity?
+A) Requirement Analysis
+B) Design *
+C) Maintenance
+D) Deployment
+E) Retirement
+EXP: [Unverified: answer worked out by Claude, not given in the source] The design phase turns requirements into architecture and specifications.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A one-dimensional array contains n elements stored in contiguous memory
+locations. An element must be inserted at the beginning of the array while preserving
+the order of all existing elements. Assuming sufficient space is available, what is the
+worst-case time complexity of this operation?
+A) O(1)
+B) O(log n)
+C) O(n) *
+D) O(n log n)
+E) O(n²)
+EXP: [Unverified: answer worked out by Claude, not given in the source] All n elements shift right: O(n).
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Consider a singly linked list:
+10 → 20 → 30 → 40 → NULL
+After reversing the list, what should the resulting sequence be?
+A) 10 → 20 → 30 → 40 → NULL
+B) 40 → 30 → 20 → 10 → NULL *
+C) 20 → 10 → 40 → 30 → NULL
+D) 40 → 10 → 20 → 30 → NULL
+E) 30 → 40 → 10 → 20 → NULL
+EXP: [Unverified: answer worked out by Claude, not given in the source] Reversed: 40 → 30 → 20 → 10.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A recursive function repeatedly calls itself. Which data structure is fundamentally
+associated with maintaining information about active function calls?
+A) Queue
+B) Stack *
+C) Heap
+D) Circular queue
+E) Adjacency matrix
+EXP: [Unverified: answer worked out by Claude, not given in the source] The call stack tracks active calls.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A queue follows which fundamental principle?
+A) LIFO
+B) FIFO *
+C) Random access
+D) Last inserted element is always processed first
+E) Priority-based removal in every implementation
+EXP: [Unverified: answer worked out by Claude, not given in the source] A queue is FIFO.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A JavaScript program needs to locate an HTML element using its ID and change
+its displayed text.
+Which browser-side concept is primarily involved?
+A) DOM manipulation *
+B) Database indexing
+C) CPU scheduling
+D) DNS resolution
+E) File compression
+EXP: [Unverified: answer worked out by Claude, not given in the source] getElementById and changing text is DOM manipulation.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A cloud customer can provision computing resources automatically whenever
+required without requiring direct human interaction with the service provider.
+Which characteristic is being described?
+A) On-demand self-service *
+B) Broad network access
+C) Resource pooling
+D) Measured service
+E) Fault tolerance
+EXP: [Unverified: answer worked out by Claude, not given in the source] Provisioning without human interaction is on-demand self-service.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A bank uses a cloud-hosted CRM application through a web browser. The provider
+manages the application, infrastructure, operating system, and platform.
+Which cloud service model is this?
+A) IaaS
+B) PaaS
+C) SaaS *
+D) Bare-metal hosting
+E) Private networking
+EXP: [Unverified: answer worked out by Claude, not given in the source] A browser-based app fully managed by the provider is SaaS.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Which sequence correctly represents the increasing level of application-management
+responsibility generally given to the customer?
+A) SaaS → PaaS → IaaS *
+B) IaaS → PaaS → SaaS
+C) SaaS → IaaS → PaaS
+D) PaaS → SaaS → IaaS
+E) IaaS → SaaS → PaaS
+EXP: [Unverified: answer worked out by Claude, not given in the source] The customer manages least in SaaS, more in PaaS and most in IaaS.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A financial organization keeps highly sensitive workloads within its own controlled
+cloud environment but uses a public cloud for additional capacity during periods of
+high demand.
+Which deployment model best describes this arrangement?
+A) Public Cloud
+B) Private Cloud
+C) Hybrid Cloud *
+D) Community Cloud
+E) Local-only computing
+EXP: [Unverified: answer worked out by Claude, not given in the source] Private plus public bursting = hybrid cloud.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: What is the decimal equivalent of:
+(2F)₁₆
+A) 45
+B) 46
+C) 47 *
+D) 48
+E) 49
+EXP: [Unverified: answer worked out by Claude, not given in the source] 2×16 + 15 = 47.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: In a typical web application, the browser sends a request to a web server, and the
+server processes the request and returns a response.
+Which architectural model is being described?
+A) Peer-to-peer only
+B) Client-server architecture *
+C) Token-ring architecture
+D) Compiler architecture
+E) Batch-processing architecture
+EXP: [Unverified: answer worked out by Claude, not given in the source] Request/response between browser and server = client-server.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Which pair consists of commonly used web server software?
+A) Apache and Nginx *
+B) MySQL and Oracle
+C) Python and Java
+D) HTML and CSS
+E) Linux and Windows
+EXP: [Unverified: answer worked out by Claude, not given in the source] Apache and Nginx are web servers.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A banking chatbot is designed specifically to answer customer queries, assist with
+account-related requests, and perform a predefined range of tasks. It does not
+possess general human-level intelligence across unrelated domains.
+How should this system generally be classified?
+A) Artificial General Intelligence
+B) Artificial Narrow Intelligence *
+C) Superintelligence
+D) Human intelligence
+E) Unsupervised intelligence
+EXP: [Unverified: answer worked out by Claude, not given in the source] A task-specific chatbot is narrow AI.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A data scientist has a dataset containing customer records where each record is
+labeled as either "fraud" or "not fraud." The goal is to train a model that predicts the label
+for new transactions.
+Which combination correctly identifies the learning type and a suitable algorithm?
+A) Unsupervised learning — K-means
+B) Supervised learning — Decision Tree *
+C) Reinforcement learning — K-means
+D) Unsupervised learning — Linear Regression
+E) Reinforcement learning — Decision Tree only
+EXP: [Unverified: answer worked out by Claude, not given in the source] Labelled data → supervised learning, e.g. a Decision Tree.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A bank has a large dataset of customer transaction records but no predefined labels
+or categories. The bank wants to discover natural groups of customers based on
+transaction behavior. After developing the model, the team divides labeled data into
+separate training and testing datasets for another predictive task.
+Which statement is most accurate?
+A) Customer grouping is supervised learning using linear regression
+B) Customer grouping can use unsupervised learning such as K-means; training data is used to learn patterns, while testing data evaluates performance on unseen data *
+C) Customer grouping is reinforcement learning because customers receive rewards
+D) Testing data must always be larger than training data
+E) K-means is primarily a supervised classification algorithm
+EXP: [Unverified: answer worked out by Claude, not given in the source] K-means is unsupervised; the train/test split evaluates on unseen data.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1

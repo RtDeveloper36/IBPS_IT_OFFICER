@@ -1,0 +1,403 @@
+TITLE: IBPS SO IT Mains 2026 – Memory-Based Paper (50 Qs)
+SUBJECT: it-knowledge
+
+Q: What does lossless decomposition mean in DBMS?
+A) A decomposition in which all functional dependencies are automatically removed
+B) A decomposition in which the original relation can be reconstructed by joining the decomposed relations without spurious tuples *
+C) A decomposition in which every relation must contain a single attribute
+D) A decomposition that permits some original tuples to be lost
+E) A decomposition in which all attributes become candidate keys
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: A relation is normalized into BCNF. Which type of anomaly is specifically reduced by this normalization?
+A) Insertion anomaly
+B) Update anomaly *
+C) Deletion anomaly only
+D) Concurrency anomaly
+E) Phantom-read anomaly
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: Which SQL clause is evaluated after GROUP BY to filter groups based on aggregate conditions?
+A) WHERE
+B) ORDER BY
+C) HAVING *
+D) DISTINCT
+E) LIMIT
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: In a sequence of values, insertions and deletions frequently occur in the middle. Which data structure is generally most suitable?
+A) Array
+B) Linked list *
+C) Stack
+D) Binary search tree
+E) Circular queue
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: A TCP connection operates over a network with a bandwidth of 100 Mbps and a round-trip propagation delay of 40 ms. What is the minimum TCP window size required to achieve 100% link utilization?
+A) 125 KB
+B) 250 KB
+C) 375 KB
+D) 500 KB *
+E) 625 KB
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: A search engine stores billions of URLs and wants to check whether a URL is definitely absent or possibly present before a database lookup. Which data structure is most suitable?
+A) Bloom filter *
+B) AVL tree
+C) Stack
+D) Adjacency matrix
+E) Priority queue
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: Which indexing technique primarily uses a tree structure to organize search keys?
+A) Hash indexing
+B) Bitmap indexing
+C) B-tree indexing *
+D) Inverted-file indexing
+E) Direct-address indexing
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: A BST contains 1023 nodes. One node is inserted at the rightmost position. What is the maximum height of the resulting tree, considering height in terms of edges?
+A) 9
+B) 10 *
+C) 11
+D) 12
+E) 1024
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: An AVL tree initially contains the keys 40, 20, 60, 30, 50 and 70. A new key 10 is inserted. What restructuring operation is required to maintain AVL balance?
+A) LL rotation
+B) RR rotation
+C) LR rotation
+D) RL rotation
+E) No rotation is required *
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: A min heap contains 127 elements. How many key comparisons are required to delete the minimum element, assuming the last element is moved to the root and sifted down?
+A) 5
+B) 6
+C) 7 *
+D) 8
+E) 9
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: Given a binary search tree containing 40, 20, 60, 30, 50 and 70, which traversal visits the keys in ascending order?
+A) Preorder traversal
+B) Postorder traversal
+C) Inorder traversal *
+D) Level-order traversal
+E) Reverse level-order traversal
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: Which algorithm can find a path more efficiently than Dijkstra's algorithm when a suitable consistent heuristic function is available?
+A) Bellman–Ford algorithm
+B) Floyd–Warshall algorithm
+C) A* search algorithm *
+D) Kruskal's algorithm
+E) Prim's algorithm
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: Which Linux command searches recursively for the word 'error' in files under the current directory?
+A) find . -name error
+B) grep -rn "error" . *
+C) pwd -r error
+D) cat -R error
+E) ls -grep error
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: Which Linux command records a terminal session, including input and output, into a file?
+A) history
+B) script *
+C) log
+D) record
+E) screenlog
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: A processor operates at 500 MHz and has a memory bandwidth of 4 GB/s. Approximately how many bytes are transferred per clock cycle, using 1 GB = 10^9 bytes?
+A) 2 bytes
+B) 4 bytes
+C) 8 bytes *
+D) 16 bytes
+E) 32 bytes
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: A processor has a 32 KB cache and a cache-block size of 64 bytes. How many cache lines are present?
+A) 128
+B) 256
+C) 512 *
+D) 1024
+E) 2048
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: Which term describes a group of CUDA GPU threads that execute together?
+A) Block
+B) Warp *
+C) Grid
+D) Kernel
+E) Stream
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: In a sliding-window protocol, frames 0, 1, 2, 3 and 4 are transmitted. Acknowledgements for frames 0, 1 and 2 are received. Assuming the sender's window advances normally, which new frame can be transmitted next?
+A) Frame 0
+B) Frame 2
+C) Frame 3
+D) Frame 5 *
+E) Frame 6
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: Given the network address 192.23.20.0/24, what subnet mask is required to create 8 equal-sized subnets?
+A) 255.255.255.128
+B) 255.255.255.192
+C) 255.255.255.224 *
+D) 255.255.255.240
+E) 255.255.255.248
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: What is the primary purpose of CRC (Cyclic Redundancy Check) in data communication?
+A) Encrypting transmitted data
+B) Detecting accidental errors in transmitted data *
+C) Correcting and detecting errors
+D) Compressing data packets
+E) Correcting all burst errors automatically
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: Which type of attack is HTTPS designed to help prevent or mitigate by protecting communication in transit?
+A) SQL injection
+B) Man-in-the-middle attack *
+C) Cross-site scripting
+D) Denial-of-service attack
+E) Directory traversal
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: What security risk can arise when session cookies are stored in Browser Local storage?
+A) Cross site Scripting *
+B) ARP poisoning
+C) DNS amplification
+D) Buffer overflow
+E) Race condition
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: What is commonly used in blockchain to maintain the integrity and tamper-evidence of linked records?
+A) Plain-text passwords
+B) Cryptographic hash functions and hash chaining *
+C) Round-robin scheduling
+D) Lossless compression
+E) Symmetric key exchange alone
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: Which principle is most closely associated with Zero Trust security?
+A) Trust devices inside the corporate network by default
+B) Verify every access request explicitly *
+C) Allow permanent access after the first login
+D) Disable identity checks for internal users
+E) Use one shared administrator account
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: Which of the following correctly describes the difference between UMA and NUMA architectures?
+A) UMA provides equal memory access time to all processors, whereas NUMA provides different access times depending on whether memory is local or remote. *
+B) UMA uses separate memory for each processor, whereas NUMA uses a single shared memory accessible equally by all processors.
+C) UMA allows only one processor to access memory at a time, whereas NUMA allows simultaneous access by all processors.
+D) UMA uses distributed memory with local access, whereas NUMA uses centralized memory with uniform access time.
+E) Both UMA and NUMA provide equal memory access time, but differ in processor scheduling.
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: What properties can a properly implemented digital signature provide?
+A) Confidentiality only
+B) Authentication, integrity and non-repudiation *
+C) Availability and compression
+D) Anonymity and encryption only
+E) Error correction and routing
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: Under India's Digital Personal Data Protection framework, which legislation is associated with the Data Protection Board's powers resembling those of a civil court?
+A) Information Technology Act, 2000
+B) Digital Personal Data Protection Act, 2023 *
+C) Indian Evidence Act, 1872
+D) Payment and Settlement Systems Act, 2007
+E) Copyright Act, 1957
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: A password storage system generates a unique random value for every password before computing its hash. What is the main purpose of this additional value (salt)?
+A) To make password hashes shorter
+B) To ensure identical passwords produce different stored hashes and hinder precomputed attacks *
+C) To make the password reversible
+D) To eliminate the need for a password-hashing algorithm
+E) To encrypt the database connection
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: Which Java keyword prevents a class from being subclassed?
+A) static
+B) abstract
+C) final *
+D) private
+E) volatile
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: What will be the output of the following C statement?
+printf("%d", 12 % 5 + 12 / 5);
+A) 2
+B) 3
+C) 4 *
+D) 5
+E) 7
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: Which of the following are valid types of constructors in C++?
+A) Default, parameterized and copy constructors *
+B) Friend, virtual and static constructors
+C) Default, friend and destructor
+D) Parameterized, abstract and inline constructors
+E) Friend function, operator and copy function
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: What is the purpose of the async keyword in C#?
+A) It makes a method execute on the GPU
+B) It marks a method as asynchronous and enables use of await within it *
+C) It converts every method into a constructor
+D) It prevents a method from returning a value
+E) It guarantees that code runs on a separate processor core
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: In ASP.NET Core, a controller requires a service managed by the dependency-injection container. Which approach is generally preferred for injecting a mandatory dependency?
+A) Field injection
+B) Constructor injection *
+C) Global-variable injection
+D) Manual service creation inside every action
+E) Static method injection
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: Which HTML input declaration creates a radio button?
+A) <input type="checkbox">
+B) <input type="radio">M<br> *
+C) <radio input="true">
+D) <select type="button">
+E) None of the above
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: Which software development model is appropriate when software is delivered in small, frequent increments?
+A) Waterfall model
+B) Big Bang model
+C) Agile model *
+D) Prototype Model
+E) Code-and-fix model
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: A control-flow graph has 18 edges and 14 nodes. Assuming one connected component, what is its cyclomatic complexity?
+A) 4
+B) 5
+C) 6 *
+D) 7
+E) 8
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: Which testing technique uses cyclomatic complexity to identify a set of independent program execution paths?
+A) Boundary-value analysis
+B) Basis path testing *
+C) Usability testing
+D) Acceptance testing
+E) Mutation testing
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: Which compiler optimization replaces a constant expression such as 8 \* 5 with 40 at compile time?
+A) Loop unrolling
+B) Constant folding *
+C) Dead-code elimination
+D) Register allocation
+E) Common subexpression elimination
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: Which AWS service allows users to create an isolated virtual network in the AWS cloud?
+A) Amazon S3
+B) Amazon VPC *
+C) Amazon CloudFront
+D) AWS Lambda
+E) Amazon Route 53
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: A system must recover from a crash within 45 minutes, and the maximum acceptable data loss is 10 minutes. Which pair correctly represents these requirements?
+A) RTO = 10 minutes; RPO = 45 minutes
+B) RTO = 45 minutes; RPO = 10 minutes *
+C) RTO = 45 minutes; RPO = 45 minutes
+D) RTO = 10 minutes; RPO = 10 minutes
+E) RTO = 55 minutes; RPO = 0 minutes
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: A Kubernetes cluster must automatically increase the number of application pods when CPU utilization exceeds a threshold. Which component is responsible?
+A) kubelet
+B) Horizontal Pod Autoscaler *
+C) kube-proxy
+D) etcd
+E) Container Runtime Interface
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: A development team configures its source-code repository so that every commit automatically triggers a build and automated tests before merging. Which practice is being implemented?
+A) Continuous Integration *
+B) Continuous Deployment
+C) Manual release management
+D) Blue-green deployment
+E) Infrastructure scaling
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: An online banking portal receives a sudden increase in HTTP requests. Which technology distributes incoming traffic across multiple backend servers?
+A) Load balancer *
+B) Compiler
+C) Message serializer
+D) DNSSEC
+E) Database index
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: Which platform is associated with VMware for managing virtualized infrastructure and virtual machines?
+A) Hyper-V
+B) vSphere *
+C) V Machine
+D) KVM
+E) Compose
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: In a distributed database with multiple replicas, which mechanism helps nodes agree on a consistent/valid value or state?
+A) Consensus protocol *
+B) Round-robin DNS
+C) Local caching only
+D) Lossy compression
+E) Static linking
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: A machine-learning model has TP = 90, FP = 30 and FN = 10. What is its precision?
+A) 0.60
+B) 0.70
+C) 0.75 *
+D) 0.80
+E) 0.90
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: A machine-learning model has hundreds of correlated input features. Which dimensionality-reduction technique transforms the data into fewer components while retaining as much variance as possible?
+A) K-means clustering
+B) Principal Component Analysis *
+C) Apriori algorithm
+D) Linear regression
+E) Decision tree pruning
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: Which statement best describes API banking?
+A) Banks expose controlled APIs so authorized applications can access banking services or data *
+B) Banks replace all databases with public websites
+C) APIs are used only to encrypt ATM PINs
+D) It allows any application to access customer accounts without authorization
+E) It is a method of physically transferring cash between branches
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: What is meant by resilience in business or IT systems?
+A) The ability to prevent every possible failure
+B) The ability to withstand disruption, adapt and recover while maintaining or restoring operations *
+C) The ability to increase processor clock speed
+D) The process of deleting backup data
+E) The use of a single server for all services
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based
+
+Q: In a university database, one student can enrol in multiple courses, and each course can have multiple students. What type of relationship exists?
+A) One-to-one
+B) One-to-many
+C) Many-to-one
+D) Many-to-many *
+E) Recursive one-to-one
+EXP: Source: IBPS SO IT Mains 2026 Memory-Based

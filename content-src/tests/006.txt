@@ -1,0 +1,262 @@
+TITLE: IBPS SO IT Prelims – Mock Test 6 (Top 25 MCQs)
+SUBJECT: it-knowledge
+
+Q: An employee receives an email attachment appearing to be an invoice. After opening
+it, attackers gain unauthorized remote access without the software replicating itself.
+The malware is MOST likely
+A) Worm
+B) Virus
+C) Trojan Horse *
+D) Spyware
+E) Adware
+EXP: Source: Mock Test 6
+
+Q: Consider the following statements regarding arrays:
+1.Elements of an array are stored in contiguous memory locations.
+2.Random access to any element in an array takes O(1) time.
+3.Inserting an element at the beginning of a fixed-size array generally requires shifting
+existing elements.
+4.Deleting an element from the end of an array always requires shifting all remaining
+elements.
+Which of the above statements are correct?
+A) 1 and 2 only
+B) 2 and 3 only
+C) 1, 2 and 3 only *
+D) 1, 2, 3 and 4
+E) 1 and 4 only
+EXP: Source: Mock Test 6
+
+Q: Which indexing structure is most efficient for executing the following
+SQL query?
+SELECT \* FROM Employee WHERE Salary BETWEEN 50000 AND 80000;
+A) Static Hash Index
+B) Dynamic Hash Index
+C) B+ Tree Index *
+D) Linear Search
+E) Heap File
+EXP: Source: Mock Test 6
+
+Q: Consider the following schedule:
+T1 : Read(A)
+T2 : Read(A)
+T1 : Write(A)
+T2 : Write(A)
+Which statement is most appropriate?
+A) Schedule is serial.
+B) Schedule is conflict serializable.
+C) Schedule contains conflicting operations requiring precedence analysis. *
+D) Schedule is view serializable but never conflict serializable.
+E) Schedule is recoverable by default.
+EXP: Source: Mock Test 6
+
+Q: Which Data Mining technique is most appropriate for the following scenarios?
+1.Predict whether a loan applicant will default.
+2.Group customers having similar purchasing behavior.
+3.Find products frequently bought together.
+Choose the correct sequence.
+A) Clustering → Classification → Association
+B) Association → Classification → Clustering
+C) Classification → Clustering → Association *
+D) Classification → Association → Clustering
+E) Clustering → Association → Classification
+EXP: Source: Mock Test 6
+
+Q: Consider the following program:
+def modify(lst):
+lst.append(100)
+numbers = \[10,20,30\]
+modify(numbers)
+print(numbers)
+What will be the output?
+A) [10,20,30]
+B) [100]
+C) [10,20,30,100] *
+D) Error
+E) None
+EXP: Source: Mock Test 6
+
+Q: Which protocol provides secure remote login by encrypting communication?
+A) Telnet
+B) FTP
+C) SSH *
+D) HTTP
+E) SMTP
+EXP: Source: Mock Test 6
+
+Q: A banking application is developed in multiple phases.
+•Individual functions such as Login(), Deposit(), and Withdraw() are tested separately.
+•Later, the interaction between Login and Transaction modules is tested.
+•Afterwards, the complete banking application is tested in an environment similar to
+production.
+•Finally, bank employees test the software to verify whether it satisfies business
+requirements before deployment.
+The correct sequence of testing levels is
+A) System → Unit → Integration → Acceptance
+B) Unit → Integration → System → Acceptance *
+C) Integration → Unit → Acceptance → System
+D) Unit → System → Integration → Acceptance
+E) Acceptance → System → Integration → Unit
+EXP: Source: Mock Test 6
+
+Q: Consider the following situation.
+Transaction T1 holds Lock X on Record A and requests Lock Y on Record B.
+Transaction T2 holds Lock Y on Record B and requests Lock X on Record A.
+This situation is an example of
+A) Lost Update
+B) Dirty Read
+C) Deadlock *
+D) Phantom Read
+E) Write Skew
+EXP: Source: Mock Test 6
+
+Q: A banking software contains separate modules for:
+•Customer Registration
+•Loan Processing
+•ATM Transactions
+•Report Generation
+Each module performs only its assigned task and communicates with other modules
+through well-defined interfaces.
+Which software design principle is BEST illustrated?
+A) Low Cohesion and High Coupling
+B) High Cohesion and Low Coupling *
+C) High Coupling and Functional Cohesion
+D) Content Coupling
+E) Common Coupling
+EXP: Source: Mock Test 6
+
+Q: Which statement regarding Timestamp Ordering Protocol is FALSE?
+A) Every transaction receives a unique timestamp.
+B) Older transactions generally receive higher priority. *
+C) Transactions violating timestamp order are rolled back.
+D) It avoids deadlocks because transactions never wait.
+E) Timestamp ordering is a concurrency control mechanism.
+EXP: Source: Mock Test 6
+
+Q: A customer digitally signs an online loan agreement using their private key.
+The bank verifies the signature using the customer's public key.
+Which security services are primarily achieved?
+1.Authentication
+2.Integrity
+3.Non-repudiation
+4.Confidentiality
+A) 1 and 2 only
+B) 2 and 3 only
+C) 1,2,3 only *
+D) 1,2,3,4
+E) 1 and 4 only
+EXP: Source: Mock Test 6
+
+Q: An array contains n elements stored in contiguous memory.
+What is the worst-case time complexity of inserting an element at the beginning
+of the array?
+A) O(1)
+B) O(log n)
+C) O(n) *
+D) O(n log n)
+E) O(n²)
+EXP: Source: Mock Test 6
+
+Q: Backtracking algorithms such as maze solving and depth-first search
+primarily depend on
+A) Queue
+B) Heap
+C) Stack *
+D) Array
+E) Hash Table
+EXP: Source: Mock Test 6
+
+Q: Which algorithm is specifically associated with Deadlock Avoidance?
+A) Resource Allocation Graph (RAG) Algorithm
+B) Banker's Algorithm *
+C) Wait-For Graph Algorithm
+D) Round Robin Algorithm
+E) Priority Scheduling Algorithm
+EXP: Source: Mock Test 6
+
+Q: Employees working from home securely connect to the bank's internal
+network over the Internet.
+Which technology is primarily used?
+A) LAN
+B) VPN *
+C) PAN
+D) MAN
+E) WAN
+EXP: Source: Mock Test 6
+
+Q: A banking database stores customer records ordered by Customer\_ID, but branch
+managers frequently search customers using City.
+Which index would most effectively improve these searches?
+A) Primary Index on Customer_ID
+B) Secondary Index on City *
+C) Clustering Index on Customer_ID
+D) Static Hash Index
+E) Dense Index on City.
+EXP: Source: Mock Test 6
+
+Q: Why are B+ Trees preferred over B-Trees in most database indexing implementations?
+A) B+ Trees are always binary.
+B) Internal nodes store complete records.
+C) Leaf nodes are linked, enabling efficient sequential range queries. *
+D) They require more disk accesses than B-Trees.
+E) They cannot support range searches.
+EXP: Source: Mock Test 6
+
+Q: A banking application frequently executes the following query:
+SELECT \* FROM Customer WHERE Customer\_ID = 100458;
+Which indexing technique is generally the MOST efficient?
+A) Sequential File
+B) B+ Tree
+C) Static/Dynamic Hashing *
+D) Heap File
+E) Bitmap Index
+EXP: Source: Mock Test 6
+
+Q: A banking application stores transaction records that should never be modified after
+creation.
+Which Python data structure is most appropriate?
+A) List
+B) Dictionary
+C) Tuple *
+D) Set
+E) Bytearray
+EXP: Source: Mock Test 6
+
+Q: Match the following access specifiers with their accessibility.
+1.Public
+2.Protected
+3.Private
+P. Accessible only within the class.
+Accessible within the class and derived classes.
+R. Accessible from anywhere.
+Choose the correct option.
+A) 1-R, 2-Q, 3-P *
+B) 1-P, 2-R, 3-Q
+C) 1-Q, 2-P, 3-R
+D) 1-R, 2-P, 3-Q
+E) 1-P, 2-Q, 3-R
+EXP: Source: Mock Test 6
+
+Q: Which statement correctly differentiates static and instance members?
+A) Static members belong to individual objects only.
+B) Instance members are shared by all objects.
+C) Static members belong to the class and are shared among all instances. *
+D) Instance methods cannot access instance variables.
+E) Static variables cannot be accessed without creating an object in any language.
+EXP: Source: Mock Test 6
+
+Q: A class Vehicle is inherited by Car, and Car is further inherited by ElectricCar.
+Which type of inheritance is illustrated?
+A) Multiple Inheritance
+B) Hybrid Inheritance
+C) Hierarchical Inheritance
+D) Multilevel Inheritance *
+E) Single Inheritance
+EXP: Source: Mock Test 6
+
+Q: Which protocol automatically assigns IP addresses to hosts in a network?
+A) HTTP
+B) FTP
+C) DHCP *
+D) SMTP
+E) DNS
+EXP: Source: Mock Test 6

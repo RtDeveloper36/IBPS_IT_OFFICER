@@ -1,0 +1,275 @@
+TITLE: IBPS SO IT Prelims – Mock Test 11 (Top 25 MCQs)
+SUBJECT: it-knowledge
+
+Q: A program has been compiled into object code. Some functions used by the program
+are present in external libraries, and the program cannot execute until the required
+references are resolved and the executable is placed appropriately in memory.
+Which sequence correctly identifies the major responsibilities?
+A) Loader resolves external symbols, while linker loads the executable into memory.
+B) Linker resolves external references, while loader prepares the executable for execution in memory. *
+C) Compiler resolves libraries, while assembler loads the executable into memory.
+D) Assembler resolves external functions, while compiler performs memory loading.
+E) Linker translates machine code into source code, while loader performs compilation.
+EXP: Source: Mock Test 11
+
+Q: A fixed-size array contains n elements. An element must be inserted at the beginning
+while preserving the relative order of all existing elements. Subsequently, an element at a
+known index is deleted.
+What is the overall worst-case time complexity of these two operations?
+A) O(1)
+B) O(log n)
+C) O(n) *
+D) O(n log n)
+E) O(n²)
+EXP: Source: Mock Test 11
+
+Q: A system uses paging in which a logical address is divided into a page number and an
+offset. The page number is used to locate an entry in a page table, while the entry
+identifies the physical frame containing the required page.
+Which statement is correct?
+A) The offset identifies the physical frame, while the page number identifies the byte within the frame.
+B) The page number identifies the page-table entry, while the offset identifies the location within the selected frame. *
+C) Both page number and offset are used to identify the page-table entry.
+D) The page table stores only offsets and does not associate pages with frames.
+E) The offset determines which process owns the physical frame.
+EXP: Source: Mock Test 11
+
+Q: An organization initially stores employee information in separate files maintained by
+different departments. Over time, the same employee data appears in multiple files,
+updates are not consistently reflected, and applications become dependent on the
+exact structure of stored files. The organization decides to migrate to a DBMS.
+Which combination of DBMS characteristics most directly addresses these problems?
+A) Data independence, controlled redundancy, and centralized integrity management *
+B) File duplication, program dependence, and unrestricted data access
+C) Physical storage dependence, isolated files, and manual consistency
+D) Separate schemas, repeated data, and application-specific storage
+E) Direct file access, duplicated records, and independent application formats
+EXP: [Corrected by Claude: the source key gave B, which is wrong] 
+Source: Mock Test 11
+
+Q: A binary max-heap contains n elements. An operation removes the maximum
+element and restores the heap property.
+Which complexity is correct?
+A) O(1)
+B) O(log n) *
+C) O(n)
+D) O(n log n)
+E) O(n²)
+EXP: [Corrected by Claude: the source key gave D, which is wrong] 
+Source: Mock Test 11
+
+Q: A system has one CPU but rapidly switches between multiple runnable applications.
+Another system has four processor cores executing different threads at the same time.
+Which classification is most appropriate?
+A) First—multiprocessing; Second—batch processing
+B) First—multitasking; Second—multiprocessing *
+C) First—distributed; Second—time-sharing
+D) First—real-time; Second—batch
+E) First—multiprocessing; Second—multitasking
+EXP: Source: Mock Test 11
+
+Q: A traditional Ethernet hub receives an incoming signal and forwards it to all connected
+ports, whereas a switch attempts to forward frames only toward the appropriate
+destination port.
+Which statement best explains the fundamental difference?
+A) A hub operates using MAC addresses, while a switch operates using IP addresses.
+B) A hub broadcasts incoming signals to its ports, while a switch uses MAC-address information for forwarding. *
+C) Both devices maintain identical MAC address tables.
+D) A switch operates only at the Physical layer.
+E) A hub performs routing between different IP networks.
+EXP: Source: Mock Test 11
+
+Q: An employee database contains the following information:
+•Employee\_ID
+•Name
+•Address
+•Date\_of\_Birth
+•Phone\_Numbers
+Here, Name consists of First\_Name and Last\_Name, Age can be calculated from
+Date\_of\_Birth, and an employee may have multiple phone numbers.
+Which classification is correct?
+A) Name—Composite, Age—Derived, Phone_Numbers—Multivalued *
+B) Name—Derived, Age—Composite, Phone_Numbers—Simple
+C) Name—Simple, Age—Multivalued, Phone_Numbers—Derived
+D) Name—Multivalued, Age—Simple, Phone_Numbers—Composite
+E) Name—Composite, Age—Multivalued, Phone_Numbers—Derived
+EXP: Source: Mock Test 11
+
+Q: In a university database, each Department can have many Students, while each Student
+belongs to exactly one Department.
+Which cardinality correctly represents the relationship between Department and Student?
+A) One-to-one
+B) One-to-many *
+C) Many-to-one only
+D) Many-to-many
+E) Zero-to-zero
+EXP: Source: Mock Test 11
+
+Q: EMPLOYEE(Emp\_ID, Emp\_Name, Dept\_ID, Dept\_Name)
+with:
+•Emp\_ID → Dept\_ID
+•Dept\_ID → Dept\_Name
+Assume Emp\_ID is the candidate key.
+Why can this structure violate 3NF?
+A) Dept_ID → Dept_Name is a partial dependency because Dept_ID is a proper subset of the candidate key.
+B) Dept_Name is transitively dependent on Emp_ID through the non-key attribute Dept_ID, violating the requirement that every non-trivial functional dependency have a superkey determinant or a prime dependent attribute. *
+C) Emp_ID → Dept_Name represents a partial dependency because Dept_Name is functionally determined by an attribute other than the candidate key.
+D) Dept_ID → Dept_Name violates 3NF because Dept_ID must itself be a candidate key whenever it determines any non-key attribute.
+E) Emp_ID → Dept_ID → Dept_Name indicates a multivalued dependency in which Dept_Name is independently associated with multiple Dept_ID values.
+EXP: [Corrected by Claude: the source key gave C, which is wrong] 
+Source: Mock Test 11
+
+Q: Which characteristic most clearly distinguishes a router from a traditional Layer-2 switch?
+A) A router forwards packets based on network-layer addressing. *
+B) A router forwards frames using only destination MAC addresses.
+C) A router regenerates signals without examining addresses.
+D) A router connects only devices within one broadcast domain.
+E) A router operates exclusively at the Physical layer.
+EXP: Source: Mock Test 11
+
+Q: In a star topology, every end device is connected to a central device. A failure of one
+individual cable generally affects only the corresponding device, while failure of the
+central device can affect the entire network.
+Which statement correctly describes this topology?
+A) It requires every node to connect directly with every other node.
+B) It provides centralized connectivity but creates dependence on the central device. *
+C) It requires a closed physical loop between all devices.
+D) It uses a single shared backbone as its defining feature.
+E) It always requires fewer cables than a bus topology.
+EXP: [Corrected by Claude: the source key gave C, which is wrong] 
+Source: Mock Test 11
+
+Q: A hash table normally provides O(1) average-case search. However, in the worst case,
+multiple keys may repeatedly map to the same location.
+What is the resulting worst-case search complexity?
+A) O(1)
+B) O(log n)
+C) O(n) *
+D) O(n log n)
+E) O(n²)
+EXP: [Corrected by Claude: the source key gave A, which is wrong] 
+Source: Mock Test 11
+
+Q: A system has one processor, keeps several programs in memory, switches execution
+when one program waits for I/O, and uses preemptive time slices for interactive
+applications.
+Which combination best describes the system?
+A) Multiprocessing and batch processing
+B) Multiprogramming and time-sharing *
+C) Distributed processing and real-time processing
+D) Multiprocessing and distributed processing
+E) Batch processing and real-time processing
+EXP: Source: Mock Test 11
+
+Q: A developer requires:
+•an ordered collection whose elements can be modified,
+•an ordered collection whose structure cannot be modified,
+•a collection containing unique elements,
+•and a mapping between unique keys and values.
+Which sequence correctly matches these requirements?
+A) List, Tuple, Set, Dictionary *
+B) Tuple, List, Dictionary, Set
+C) Set, Tuple, List, Dictionary
+D) Dictionary, Set, Tuple, List
+E) List, Set, Tuple, Dictionary
+EXP: [Corrected by Claude: the source key gave D, which is wrong] 
+Source: Mock Test 11
+
+Q: Consider an operating system used in an industrial control system where certain
+operations must complete within strict timing constraints. Producing the correct result
+after the required deadline may be considered a system failure even if the result itself is
+correct.
+Which characteristic is most important?
+A) Maximum CPU utilization
+B) High throughput
+C) Guaranteed response within timing constraints *
+D) Maximum number of concurrent users
+E) Large batch-processing capacity
+EXP: [Corrected by Claude: the source key gave B, which is wrong] 
+Source: Mock Test 11
+
+Q: A stack and a properly implemented queue both contain n elements.
+Which statement correctly compares their fundamental insertion and deletion
+operations?
+A) Stack push is O(n), queue enqueue is O(log n)
+B) Stack pop is O(n), queue dequeue is O(n)
+C) Stack push/pop and queue enqueue/dequeue can all be O(1) *
+D) Stack operations are O(log n), queue operations are O(n)
+E) All operations require O(n) because elements must be searched
+EXP: Source: Mock Test 11
+
+Q: Suppose a Python program can generate either a ValueError or a ZeroDivisionError,
+and separate handlers are written for both exceptions.
+What determines which handler is selected?
+A) The exception type raised by the operation is matched against the applicable except clauses. *
+B) Python always executes the first handler regardless of the exception type.
+C) Python selects the handler based on the variable name used inside try.
+D) The finally block determines which exception handler executes.
+E) Python executes every except block after an exception is raised.
+EXP: Source: Mock Test 11
+
+Q: A development team delivers software in short development cycles and continuously
+incorporates changing customer feedback into subsequent releases.
+Which characteristic is most strongly associated with this approach?
+A) Iterative and incremental delivery with continuous stakeholder feedback *
+B) Adaptive planning with requirements being refined primarily between major release milestones
+C) Incremental development with customer validation deferred until each iteration reaches completion
+D) Time-boxed development cycles in which requirements remain stable throughout each iteration
+E) Progressive implementation in which customer feedback is mainly incorporated during final system acceptance
+EXP: [Corrected by Claude: the source key gave C, which is wrong] 
+Source: Mock Test 11
+
+Q: A memory-management scheme first divides a process's logical address space into
+meaningful variable-sized segments and then divides each segment into fixed-sized pages
+before mapping them to physical frames.
+Which statement best describes this approach?
+A) Segmentation is applied after physical frame allocation to eliminate page faults.
+B) Paging is applied within segments, combining logical segmentation with fixed-size page mapping. *
+C) The entire process must occupy one contiguous physical partition before paging begins.
+D) Segmentation replaces page tables because each segment directly identifies a physical frame.
+E) Paging eliminates the need for segment information because all segments become physically contiguous.
+EXP: Source: Mock Test 11
+
+Q: An operating system allows several interactive users to work on the same computer
+system. Each user receives CPU time for a small interval before the processor is given to
+another user, creating the impression that users are executing simultaneously.
+Which OS type best represents this system?
+A) Batch operating system
+B) Distributed operating system
+C) Time-sharing operating system *
+D) Real-time operating system
+E) Multiprocessing operating system
+EXP: [Corrected by Claude: the source key gave A, which is wrong] 
+Source: Mock Test 11
+
+Q: For a weighted graph represented using an adjacency list, Dijkstra's algorithm is
+implemented with a binary heap priority queue.
+Which commonly accepted complexity is appropriate?
+A) O(V)
+B) O(E)
+C) O(V²)
+D) O((V + E) log V) *
+E) O(VE)
+EXP: [Corrected by Claude: the source key gave C, which is wrong] 
+Source: Mock Test 11
+
+Q: A VPN creates a protected logical communication path over an underlying public or
+shared network.
+Which statement best describes the purpose of a VPN?
+A) It physically separates two networks using dedicated cables.
+B) It provides a secure logical connection over an existing network infrastructure. *
+C) It replaces all routing protocols inside an organization.
+D) It converts a WAN into a LAN physically.
+E) It eliminates the requirement for IP addressing.
+EXP: [Corrected by Claude: the source key gave D, which is wrong] 
+Source: Mock Test 11
+
+Q: A relation has a composite candidate key (Student\_ID, Course\_ID). The attribute
+Student\_Name depends only on Student\_ID and not on the complete composite key.
+Which type of dependency exists?
+A) Transitive dependency
+B) Partial dependency *
+C) Multivalued dependency
+D) Join dependency
+E) Functional independence
+EXP: Source: Mock Test 11

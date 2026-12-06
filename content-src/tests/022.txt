@@ -1,0 +1,832 @@
+TITLE: IBPS SO IT Prelims – Final Marathon
+SUBJECT: it-knowledge
+
+Q: Which of the following is NOT typically a responsibility of a Database Administrator
+(DBA)?
+A) Managing database security and authorization
+B) Performing backup and recovery
+C) Defining storage structures and access methods
+D) Writing every application program that accesses the database *
+E) Monitoring database performance
+EXP: [Unverified: answer worked out by Claude, not given in the source] A DBA does not write every application program.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Consider an entity EMPLOYEE having the attribute:
+Address = {House\_No, Street, City, PIN\_Code}
+The attribute Address is best classified as:
+A) Simple attribute
+B) Derived attribute
+C) Composite attribute *
+D) Multivalued attribute
+E) Key attribute
+EXP: [Unverified: answer worked out by Claude, not given in the source] Address made of sub-parts is composite.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: A Linux administrator wants to display all files, including hidden files, in the current
+directory in a detailed/list format. Which command should be used?
+A) ls -h
+B) ls -a
+C) ls -l
+D) ls -la *
+E) dir -all
+EXP: [Unverified: answer worked out by Claude, not given in the source] ls -la lists all files, including hidden ones, in long format.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Consider the following situations:
+1.A transaction either completes completely or has no effect.
+2.Database constraints remain satisfied after a transaction.
+3.Concurrent transactions do not improperly interfere with each other.
+4.Committed changes survive a system crash.
+Which option correctly matches them?
+A) 1-Atomicity, 2-Consistency, 3-Isolation, 4-Durability *
+B) 1-Consistency, 2-Atomicity, 3-Durability, 4-Isolation
+C) 1-Isolation, 2-Durability, 3-Atomicity, 4-Consistency
+D) 1-Durability, 2-Isolation, 3-Consistency, 4-Atomicity
+E) 1-Atomicity, 2-Isolation, 3-Consistency, 4-Durability
+EXP: [Unverified: answer worked out by Claude, not given in the source] Atomicity, Consistency, Isolation, Durability.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which command creates a new directory named reports?
+A) new reports
+B) mkdir reports *
+C) makedir reports
+D) md reports.txt
+E) create reports
+EXP: [Unverified: answer worked out by Claude, not given in the source] mkdir creates a directory.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Consider the following traversal characteristics:
+1.Root → Left → Right
+2.Left → Root → Right
+3.Left → Right → Root
+4.Visit nodes level by level
+Which option correctly matches them?
+A) 1-Level-order, 2-Inorder, 3-Preorder, 4-Postorder
+B) 1-Inorder, 2-Preorder, 3-Postorder, 4-BFS
+C) 1-Postorder, 2-Inorder, 3-Preorder, 4-DFS
+D) 1-Preorder, 2-Postorder, 3-Inorder, 4-BFS
+E) 1-Preorder, 2-Inorder, 3-Postorder, 4-Level-order *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Preorder, Inorder, Postorder, Level-order.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which command is commonly used to display the contents of a text file directly in
+the terminal?
+A) cat *
+B) show
+C) display
+D) readfile
+E) viewcat
+EXP: [Unverified: answer worked out by Claude, not given in the source] cat prints file contents.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: A system administrator wants to search for the word ERROR inside server.log.
+Which command is most appropriate?
+A) find ERROR server.log
+B) grep "ERROR" server.log *
+C) search "ERROR" server.log
+D) locate ERROR server.log
+E) scan ERROR server.log
+EXP: [Unverified: answer worked out by Claude, not given in the source] grep searches text in files.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: What is the output?
+print(True + True + False)
+A) True
+B) False
+C) 2 *
+D) 1
+E) TypeError
+EXP: [Unverified: answer worked out by Claude, not given in the source] True + True + False = 1 + 1 + 0 = 2.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Consider the following situations:
+1.Software secretly monitors a user's activities and collects information.
+2.Software primarily displays unwanted advertisements to the user.
+3.Software encrypts files and demands a ransom.
+4.Software disguises itself as a legitimate application.
+Which option correctly matches them?
+A) 1-Spyware, 2-Adware, 3-Ransomware, 4-Trojan *
+B) 1-Adware, 2-Spyware, 3-Trojan, 4-Worm
+C) 1-Spyware, 2-Ransomware, 3-Adware, 4-Trojan
+D) 1-Trojan, 2-Adware, 3-Spyware, 4-Worm
+E) 1-Worm, 2-Virus, 3-Ransomware, 4-Spyware
+EXP: [Unverified: answer worked out by Claude, not given in the source] Spyware, Adware, Ransomware, Trojan.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Consider the following situations:
+1.A firewall examines packets mainly using source/destination IP addresses, ports, and
+protocols.
+2.A firewall maintains information about active connections and uses connection state
+when making filtering decisions.
+3.A firewall acts as an intermediary between clients and destination servers.
+4.A firewall provides traditional filtering along with advanced application awareness,
+intrusion prevention, and other security capabilities.
+Which option correctly matches them?
+A) 1-Packet-filtering, 2-Stateful, 3-Proxy, 4-NGFW *
+B) 1-Stateful, 2-Packet-filtering, 3-NGFW, 4-Proxy
+C) 1-Proxy, 2-Stateful, 3-Packet-filtering, 4-NGFW
+D) 1-NGFW, 2-Proxy, 3-Stateful, 4-Packet-filtering
+E) 1-Packet-filtering, 2-Proxy, 3-NGFW, 4-Stateful
+EXP: [Unverified: answer worked out by Claude, not given in the source] Packet-filtering, Stateful, Proxy, NGFW.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Consider:
+class Account {
+Account() {}
+Account(int x) {}
+Account(int x, int y) {}
+}
+What does this demonstrate?
+A) Method overriding
+B) Constructor overriding
+C) Constructor overloading *
+D) Runtime polymorphism
+E) Multiple inheritance
+EXP: [Unverified: answer worked out by Claude, not given in the source] Multiple constructors with different parameters = constructor overloading.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Consider a 2D array:
+A\[3\]\[4\]
+Assuming zero-based indexing, how many elements does it contain?
+A) 7
+B) 21
+C) 16
+D) 12 *
+E) 24
+EXP: [Unverified: answer worked out by Claude, not given in the source] 3 × 4 = 12 elements.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Consider the relationship:
+DEPARTMENT — Employs — EMPLOYEE
+Each employee must belong to exactly one department, but a department may have zero
+or many employees.
+Which of the following is correct?
+A) 1:1 relationship with total participation of both entities
+B) 1:N relationship with total participation of EMPLOYEE *
+C) M:N relationship with partial participation of EMPLOYEE
+D) N:1 relationship with total participation of DEPARTMENT
+E) 1:1 relationship with partial participation of both entities
+EXP: [Unverified: answer worked out by Claude, not given in the source] One department to many employees; every employee must participate (total).
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Consider the relation:
+STUDENT(RollNo, Email, AadhaarNo, Name, Department)
+Assume that RollNo, Email, and AadhaarNo are each unique and minimal identifiers.
+If RollNo is selected as the primary key, then Email and AadhaarNo are:
+A) Foreign keys
+B) Composite keys
+C) Alternate keys *
+D) Surrogate keys
+E) Partial keys
+EXP: [Unverified: answer worked out by Claude, not given in the source] Unchosen candidate keys are alternate keys.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Consider:
+SELECT Department, AVG(Salary) FROM Employee WHERE Salary > 30000 GROUP BY
+Department HAVING AVG(Salary) > 50000;
+Which statement is correct?
+A) WHERE filters groups after aggregation.
+B) HAVING filters individual rows before grouping.
+C) WHERE filters rows before grouping, while HAVING filters groups after aggregation. *
+D) WHERE and HAVING are completely interchangeable.
+E) HAVING must always be used without GROUP BY.
+EXP: [Unverified: answer worked out by Claude, not given in the source] WHERE filters rows before grouping; HAVING filters groups.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which of the following best describes the purpose of a checkpoint in log-based
+database recovery?
+A) It permanently deletes all transaction logs.
+B) It reduces recovery time by recording a consistent recovery point and limiting the amount of log processing required. *
+C) It prevents all transaction failures.
+D) It automatically converts uncommitted transactions into committed transactions.
+E) It eliminates the need for backup and recovery mechanisms.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Checkpoints limit how much log must be replayed during recovery.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: What is the output?
+def test():
+print("Hello")
+x = test()
+print(x)
+A) Hello Hello
+B) None None
+C) Hello None *
+D) None Hello
+E) Error
+EXP: [Unverified: answer worked out by Claude, not given in the source] The call prints Hello; the function returns None, which is then printed.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Consider the following sequence:
+INSERT INTO Accounts VALUES (101, 'A', 5000);
+SAVEPOINT S1;
+UPDATE Accounts SET Balance = 7000 WHERE AccountID = 101;
+ROLLBACK TO S1; COMMIT;
+What will be the final state?
+A) The inserted row and updated balance are both rolled back.
+B) The inserted row remains, but the balance update is rolled back. *
+C) The inserted row is rolled back, but the update remains.
+D) Both insert and update remain permanently.
+E) The entire transaction automatically fails.
+EXP: [Unverified: answer worked out by Claude, not given in the source] The rollback to S1 undoes only the update; COMMIT keeps the insert.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which command is used to modify existing records in a table?
+A) ALTER
+B) MODIFY
+C) UPDATE *
+D) INSERT
+E) CHANGE
+EXP: [Unverified: answer worked out by Claude, not given in the source] UPDATE modifies existing rows.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which command is used to undo changes made during the current transaction
+before they are committed?
+A) REVOKE
+B) CANCEL
+C) ROLLBACK *
+D) DROP
+E) UNDO
+EXP: [Unverified: answer worked out by Claude, not given in the source] ROLLBACK undoes uncommitted changes.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which of the following is generally the least expensive and most commonly used
+medium in traditional Ethernet LANs?
+A) Fiber Optic
+B) Twisted Pair *
+C) Satellite
+D) Microwave
+E) Infrared
+EXP: [Unverified: answer worked out by Claude, not given in the source] Twisted pair is the cheap, common Ethernet medium.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: In paging, logical memory is divided into \_\_\_\_\_\_ and physical memory is divided
+into \_\_\_\_\_\_.
+A) Segments, pages
+B) Pages, frames *
+C) Frames, pages
+D) Blocks, segments
+E) Segments, frames
+EXP: [Unverified: answer worked out by Claude, not given in the source] Logical memory is split into pages, physical memory into frames.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which transmission medium is most suitable for long-distance, high-speed
+communication with very low signal attenuation?
+A) UTP
+B) Coaxial Cable
+C) Fiber Optic Cable *
+D) Infrared
+E) Radio Wave
+EXP: [Unverified: answer worked out by Claude, not given in the source] Fiber suits long-distance, high-speed links.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: A banking application provides a withdraw() method to customers. The customer
+knows what the method does but does not need to know the internal validation,
+database queries, and transaction-processing logic.
+This primarily demonstrates:
+A) Encapsulation
+B) Abstraction *
+C) Inheritance
+D) Method overloading
+E) Constructor chaining
+EXP: [Unverified: answer worked out by Claude, not given in the source] Hiding internal details behind withdraw() is abstraction.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: The Protocol Data Unit (PDU) at the Transport Layer is generally called:
+A) Bits
+B) Frames
+C) Packets
+D) Segments *
+E) Messages
+EXP: [Unverified: answer worked out by Claude, not given in the source] The Transport-layer PDU is a segment.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which error-detection technique is commonly associated with the Data Link Layer?
+A) Routing Table
+B) CRC *
+C) TCP Handshake
+D) DNS Resolution
+E) Encryption
+EXP: [Unverified: answer worked out by Claude, not given in the source] CRC is Data Link error detection.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which pair of devices primarily operates at the Physical Layer?
+A) Router and Gateway
+B) Switch and Bridge
+C) Hub and Repeater *
+D) Router and Switch
+E) Bridge and Repeater
+EXP: [Unverified: answer worked out by Claude, not given in the source] Hubs and repeaters work at Layer 1.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which OSI layer is responsible for end-to-end communication, flow
+control, and error control?
+A) Session
+B) Transport *
+C) Network
+D) Data Link
+E) Presentation
+EXP: [Unverified: answer worked out by Claude, not given in the source] The Transport layer handles end-to-end, flow and error control.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which application is generally more suitable for UDP due to its low overhead and
+preference for speed over guaranteed delivery?
+A) File transfer using FTP
+B) Email transfer using SMTP
+C) Web browsing using TCP
+D) Live audio/video streaming *
+E) Reliable database transaction
+EXP: [Unverified: answer worked out by Claude, not given in the source] Live streaming prefers UDP's low overhead.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which of the following protocols is correctly matched with the Application Layer?
+A) TCP
+B) UDP
+C) IP
+D) HTTP *
+E) Ethernet
+EXP: [Unverified: answer worked out by Claude, not given in the source] HTTP is an Application-layer protocol.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which IPv4 address class traditionally has the default subnet mask 255.255.0.0?
+A) Class A
+B) Class B *
+C) Class C
+D) Class D
+E) Class E
+EXP: [Unverified: answer worked out by Claude, not given in the source] Class B default mask is 255.255.0.0.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which IPv6 address type is intended for communication with the nearest one among
+multiple possible interfaces?
+A) Unicast
+B) Broadcast
+C) Anycast *
+D) Multicast
+E) Loopback
+EXP: [Unverified: answer worked out by Claude, not given in the source] Anycast delivers to the nearest interface.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which device primarily forwards packets between different networks based
+on logical (IP) addresses?
+A) Hub
+B) Bridge
+C) Switch
+D) Router *
+E) Repeater
+EXP: [Unverified: answer worked out by Claude, not given in the source] Routers forward by IP address.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which topology has a central connecting device, such as a switch or hub, and failure of
+that central device can affect the entire network?
+A) Bus
+B) Star *
+C) Ring
+D) Mesh
+E) Point-to-Point
+EXP: [Unverified: answer worked out by Claude, not given in the source] A star topology depends on its central device.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which topology is generally considered the most reliable because multiple paths may
+exist between devices, but is expensive to implement?
+A) Bus
+B) Star
+C) Ring
+D) Mesh *
+E) Tree
+EXP: [Unverified: answer worked out by Claude, not given in the source] Mesh is the most reliable but expensive.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which network type is most suitable for connecting personal devices such as a
+smartphone, smartwatch, and wireless earbuds over a short range?
+A) LAN
+B) MAN
+C) WAN
+D) PAN *
+E) VPN
+EXP: [Unverified: answer worked out by Claude, not given in the source] A PAN connects personal devices over a short range.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which protocol is primarily used for sending email from a client to a mail server or
+between mail servers?
+A) POP3
+B) IMAP
+C) SMTP *
+D) FTP
+E) Telnet
+EXP: [Unverified: answer worked out by Claude, not given in the source] SMTP sends email.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which statement correctly differentiates POP3 and IMAP?
+A) POP3 is used for sending emails, while IMAP resolves domain names.
+B) IMAP generally keeps and synchronizes email with the server, while POP3 traditionally downloads email to the client. *
+C) POP3 provides encryption, while IMAP performs routing.
+D) IMAP is used to assign IP addresses automatically.
+E) Both are primarily used for sending email.
+EXP: [Unverified: answer worked out by Claude, not given in the source] IMAP syncs with the server; POP3 downloads to the client.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which protocol automatically assigns IP configuration information, such as an IP
+address, subnet mask, default gateway, and often DNS server details, to a host?
+A) DNS
+B) DHCP *
+C) FTP
+D) SSH
+E) SMTP
+EXP: [Unverified: answer worked out by Claude, not given in the source] DHCP assigns IP configuration.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: In DHCP communication, which port is normally used by the DHCP client?
+A) 25
+B) 53
+C) 67
+D) 68 *
+E) 443
+EXP: [Unverified: answer worked out by Claude, not given in the source] DHCP clients use UDP port 68 (servers use 67).
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: A network administrator wants to provide secure remote login to a server. Which
+protocol and default port should be used?
+A) Telnet — 23
+B) FTP — 21
+C) SSH — 22 *
+D) HTTP — 80
+E) SMTP — 25
+EXP: [Unverified: answer worked out by Claude, not given in the source] SSH on port 22 provides secure remote login.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: A sender calculates a hash of a file and provides the hash value to the receiver.
+The receiver calculates the hash again and compares both values.
+The primary purpose of this process is to verify:
+A) Confidentiality
+B) Availability
+C) Data integrity *
+D) Authorization
+E) Non-repudiation
+EXP: [Unverified: answer worked out by Claude, not given in the source] Comparing hashes verifies data integrity.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: A financial institution wants to establish secure communication with another
+organization without first having to exchange a single shared secret key over a
+secure physical channel. It decides to use a public/private key pair.
+Which cryptographic technique BEST matches this requirement?
+A) Symmetric encryption using AES
+B) Symmetric encryption using DES
+C) Asymmetric encryption using RSA *
+D) Hashing using MD5
+E) Hashing using SHA-256
+EXP: [Unverified: answer worked out by Claude, not given in the source] Asymmetric (RSA) avoids pre-sharing a secret key.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which option contains only correctly matched protocol-port pairs?
+A) HTTP–80, HTTPS–443, SSH–22 *
+B) HTTP–443, HTTPS–80, SSH–23
+C) FTP–22, Telnet–21, SMTP–53
+D) DNS–25, SMTP–53, POP3–143
+E) IMAP–110, POP3–143, HTTPS–80
+EXP: [Unverified: answer worked out by Claude, not given in the source] HTTP 80, HTTPS 443, SSH 22.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which OS type is specifically designed to respond to events within a strictly
+defined time constraint?
+A) Batch OS
+B) Time-sharing OS
+C) Real-time OS *
+D) Distributed OS
+E) Multiprogramming OS
+EXP: [Unverified: answer worked out by Claude, not given in the source] A real-time OS meets strict timing constraints.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which data structure contains information such as process state, program
+counter, CPU registers, and scheduling information?
+A) Page Table
+B) File Control Block
+C) Process Control Block *
+D) Interrupt Vector
+E) Semaphore Table
+EXP: [Unverified: answer worked out by Claude, not given in the source] The PCB holds process state, PC, registers and scheduling information.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which CPU scheduling algorithm is non-preemptive by default and selects the
+process with the smallest CPU burst time?
+A) FCFS
+B) Round Robin
+C) SJF *
+D) Priority Scheduling
+E) Multilevel Queue
+EXP: [Unverified: answer worked out by Claude, not given in the source] SJF picks the smallest burst and is non-preemptive by default.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: In Round Robin scheduling, the main parameter that determines how long a process
+can execute before being preempted is:
+A) Burst time
+B) Arrival time
+C) Time quantum *
+D) Waiting time
+E) Turnaround time
+EXP: [Unverified: answer worked out by Claude, not given in the source] The time quantum limits each RR turn.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: If a process has arrival time = 2 and completion time = 12, its turnaround time is:
+A) 8
+B) 10 *
+C) 12
+D) 14
+E) 24
+EXP: [Unverified: answer worked out by Claude, not given in the source] TAT = 12 − 2 = 10.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which of the following is NOT one of the four necessary conditions for deadlock?
+A) Mutual exclusion
+B) Hold and wait
+C) No preemption
+D) Circular wait
+E) Resource sharing *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Resource sharing is not one of the Coffman conditions.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which page replacement algorithm is theoretically optimal because it replaces the
+page that will not be used for the longest period in the future?
+A) FIFO
+B) LRU
+C) LFU
+D) Optimal *
+E) Second Chance
+EXP: [Unverified: answer worked out by Claude, not given in the source] The Optimal (Belady's) algorithm replaces the page used farthest in the future.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which operation generally has O(1) time complexity in an array but may require O(n)
+time in a singly linked list?
+A) Accessing an element by index *
+B) Inserting at the beginning
+C) Deleting the first node
+D) Traversing all elements
+E) Searching for a value
+EXP: [Unverified: answer worked out by Claude, not given in the source] Index access is O(1) in an array but O(n) in a linked list.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: In a singly linked list, insertion of a new node immediately after a given node whose
+address/reference is already available takes:
+A) O(1) *
+B) O(log n)
+C) O(n)
+D) O(n log n)
+E) O(n²)
+EXP: [Unverified: answer worked out by Claude, not given in the source] Insertion after a known node is O(1).
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: When reversing a singly linked list iteratively, which set of references/pointers is
+typically sufficient?
+A) Only head
+B) Only tail
+C) prev, current, and next *
+D) Two stacks and one queue
+E) Only next
+EXP: [Unverified: answer worked out by Claude, not given in the source] prev, current and next pointers are enough.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which data structure is commonly used by an algorithm for converting an infix
+expression to postfix?
+A) Queue
+B) Stack *
+C) Heap
+D) Linked list only
+E) Graph
+EXP: [Unverified: answer worked out by Claude, not given in the source] Infix-to-postfix conversion uses an operator stack.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Why are B-Trees particularly useful in database systems and file systems?
+A) They require all data to be stored in RAM.
+B) They reduce the height of the tree and minimize disk I/O operations. *
+C) They can contain only two children per node.
+D) They are identical to linked lists.
+E) They cannot support searching.
+EXP: [Unverified: answer worked out by Claude, not given in the source] B-trees are short and wide, minimising disk I/O.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: In BFS, when should a vertex ideally be marked as visited to avoid unnecessary
+repeated processing?
+A) Only after all its descendants are processed
+B) When it is discovered/enqueued *
+C) Only when it is dequeued for the second time
+D) After the entire BFS finishes
+E) Never; BFS does not require visited tracking
+EXP: [Unverified: answer worked out by Claude, not given in the source] Mark a vertex when it is enqueued to avoid duplicates.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Recursive DFS internally relies on which mechanism to keep track of unfinished
+function calls?
+A) Queue
+B) Call Stack *
+C) Heap
+D) Hash Table
+E) Circular Buffer
+EXP: [Unverified: answer worked out by Claude, not given in the source] Recursive DFS uses the call stack.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which statement correctly distinguishes method overloading and method
+overriding?
+A) Overloading occurs only at runtime, whereas overriding occurs only at compile time
+B) Overloading generally involves same method name with different parameter lists, whereas overriding involves a subclass providing a new implementation of an inherited method *
+C) Both require inheritance
+D) Overriding changes only the return type while keeping everything else identical
+E) Overloading and overriding are exactly the same mechanism
+EXP: [Unverified: answer worked out by Claude, not given in the source] Overloading: same name, different parameters; overriding: subclass reimplements.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Consider the following statements:
+1.Encapsulation primarily deals with bundling data and methods and controlling access.
+2.Abstraction focuses on exposing essential behavior while hiding unnecessary
+implementation details.
+3.Runtime polymorphism is commonly achieved through method overriding.
+4.Method overloading generally requires inheritance.
+5.Static members are associated with the class rather than individual objects.
+Which statements are correct?
+A) 1, 2 and 3 only
+B) 1, 2, 3 and 5 only *
+C) 2, 3 and 4 only
+D) 1, 3, 4 and 5 only
+E) All are correct
+EXP: [Unverified: answer worked out by Claude, not given in the source] Statement 4 is false; overloading doesn't need inheritance.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: What is the output?
+def fun(x=10):
+return x \* 2
+print(fun())
+print(fun(5))
+A) 10 5
+B) 20 10 *
+C) 20 5
+D) 10 10
+E) Error
+EXP: [Unverified: answer worked out by Claude, not given in the source] fun() → 20; fun(5) → 10.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: At which SDLC phase are the identified and analyzed requirements incorporated
+into the new system's design?
+A) Requirement Gathering
+B) Analysis
+C) Design *
+D) Testing
+E) Maintenance
+EXP: [Unverified: answer worked out by Claude, not given in the source] Requirements become the system design in the Design phase.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which of the following is NOT a standard component of a Data Flow Diagram (DFD)?
+A) Process
+B) Data Flow
+C) Data Store
+D) External Entity
+E) Class *
+EXP: [Unverified: answer worked out by Claude, not given in the source] A class is UML, not a DFD component.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which sequence correctly represents common testing levels from smallest scope to
+largest scope?
+A) System → Unit → Integration → Acceptance
+B) Unit → Integration → System → Acceptance *
+C) Acceptance → Unit → System → Integration
+D) Integration → Unit → Acceptance → System
+E) Unit → System → Integration → Acceptance
+EXP: [Unverified: answer worked out by Claude, not given in the source] Unit → Integration → System → Acceptance.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: A developer fixes a defect in the fund-transfer module. Testers then execute previously
+working test cases in other related modules to ensure the change has not introduced new
+problems.
+A) Unit testing
+B) Acceptance testing
+C) Regression testing *
+D) Black-box testing only
+E) Prototyping
+EXP: [Unverified: answer worked out by Claude, not given in the source] Re-running earlier tests after a fix is regression testing.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: A bank's IT administrator provisions additional virtual machines from a cloud portal
+without contacting the cloud provider's staff.
+Which cloud characteristic is primarily demonstrated?
+A) Broad network access
+B) Resource pooling
+C) On-demand self-service *
+D) Measured service
+E) Community cloud
+EXP: [Unverified: answer worked out by Claude, not given in the source] Self-provisioning without provider staff = on-demand self-service.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: A company rents virtual machines, storage and networking from a cloud provider.
+The company installs and manages its own operating system and applications.
+Which service model is this?
+A) SaaS
+B) PaaS
+C) IaaS *
+D) Community Cloud
+E) FaaS only
+EXP: [Unverified: answer worked out by Claude, not given in the source] Renting VMs and managing the OS yourself = IaaS.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Google App Engine is commonly classified as:
+A) IaaS
+B) PaaS *
+C) SaaS
+D) Private cloud
+E) Community cloud
+EXP: [Unverified: answer worked out by Claude, not given in the source] Google App Engine is PaaS.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: A large bank operates a cloud infrastructure exclusively for its own organizational
+use, with resources dedicated to that organization.
+This is:
+A) Public cloud
+B) Private cloud *
+C) Community cloud
+D) Hybrid cloud
+E) Multi-cloud by definition
+EXP: [Unverified: answer worked out by Claude, not given in the source] Infrastructure dedicated to one organisation = private cloud.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which register generally holds the instruction currently being decoded/executed?
+A) Program Counter
+B) Memory Address Register
+C) Instruction Register *
+D) Stack Pointer
+E) Status Register
+EXP: [Unverified: answer worked out by Claude, not given in the source] The IR holds the current instruction.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: During the fetch phase, the CPU primarily:
+A) Performs the arithmetic operation specified by the instruction
+B) Determines the meaning of the opcode only
+C) Retrieves the instruction from memory and loads it into the appropriate CPU register *
+D) Stores the final result permanently on disk
+E) Compiles the instruction into machine code
+EXP: [Unverified: answer worked out by Claude, not given in the source] Fetch retrieves the instruction into the IR.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which ordering is generally correct from fastest and most expensive per bit to
+slower and cheaper per bit?
+A) Secondary Storage → RAM → Cache → Registers
+B) Registers → Cache → RAM → Secondary Storage *
+C) RAM → Registers → Cache → Secondary Storage
+D) Cache → Registers → RAM → Secondary Storage
+E) Registers → RAM → Cache → Secondary Storage
+EXP: [Unverified: answer worked out by Claude, not given in the source] Registers → Cache → RAM → Secondary storage.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which task is MOST commonly associated with the server side of a web application?
+A) Rendering CSS styles in the browser
+B) Processing a database query requested by the client *
+C) Displaying a webpage on the user's screen
+D) Executing browser UI interactions only
+E) Reading the user's monitor resolution
+EXP: [Unverified: answer worked out by Claude, not given in the source] Servers process database queries for clients.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: A banking website wants to maintain a user's login state across multiple HTTP
+requests. Which statement is MOST appropriate?
+A) HTTP is inherently stateful, so no mechanism is needed
+B) A server-side session can maintain state, with a session identifier commonly associated with the client *
+C) Sessions can only exist inside HTML
+D) Cookies and sessions are exactly the same thing
+E) Sessions eliminate the need for authentication
+EXP: [Unverified: answer worked out by Claude, not given in the source] Server-side sessions tracked by a session ID maintain state over stateless HTTP.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: An attacker obtains a valid authenticated user's session identifier and uses it to
+impersonate that user.
+This attack is commonly known as:
+A) XSS
+B) Session hijacking *
+C) SQL normalization
+D) DNS poisoning
+E) Buffer overflow
+EXP: [Unverified: answer worked out by Claude, not given in the source] Using a stolen session ID is session hijacking.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which characteristic is most closely associated with REST?
+A) It requires XML for every request
+B) It commonly uses HTTP methods and resource-oriented URLs *
+C) It can only be used for local applications
+D) It requires SMTP
+E) It eliminates HTTP status codes
+EXP: [Unverified: answer worked out by Claude, not given in the source] REST uses HTTP methods on resource URLs.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: A bank has historical loan applications where each record is labeled "Default" or "No
+Default." A model is trained using these labeled examples.
+Which type of machine learning is being used?
+A) Unsupervised learning
+B) Reinforcement learning
+C) Supervised learning *
+D) Clustering only
+E) Generative learning only
+EXP: [Unverified: answer worked out by Claude, not given in the source] Labelled examples → supervised learning.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2
+
+Q: Which algorithm is primarily associated with unsupervised learning?
+A) Linear Regression
+B) Decision Tree
+C) K-Means *
+D) Support Vector Machine
+E) Logistic Regression
+EXP: [Unverified: answer worked out by Claude, not given in the source] K-Means is unsupervised.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 2

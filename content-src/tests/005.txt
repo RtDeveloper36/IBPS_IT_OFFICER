@@ -1,0 +1,284 @@
+TITLE: IBPS SO IT Prelims – Mock Test 5 (Top 25 MCQs)
+SUBJECT: it-knowledge
+
+Q: A bank maintains a table Employee(EmpID, AadhaarNo, PANNo, Email, Name, Branch).
+The following attributes are unique for every employee:
+•EmpID
+•AadhaarNo
+•PANNo
+•Email
+Which of the following is the Super Key?
+A) {Name}
+B) {Branch}
+C) {EmpID, Name} *
+D) {Name, Branch}
+E) None
+EXP: [Unverified: answer worked out by Claude, not given in the source] {EmpID, Name} contains the key EmpID, so it is a super key.
+Source: Mock Test 5
+
+Q: Consider the relation
+Enrollment(StudentID, CourseID, Semester)
+A student can enroll in the same course only once.
+Which is the most appropriate Primary Key?
+A) StudentID
+B) CourseID
+C) Semester
+D) (StudentID, CourseID) *
+E) (CourseID, Semester)
+EXP: [Unverified: answer worked out by Claude, not given in the source] (StudentID, CourseID) uniquely identifies an enrollment.
+Source: Mock Test 5
+
+Q: Consider
+EMPLOYEE (EmpID, EmpName, DeptID, DeptName, Manager)
+FDs(Functional Dependencies)
+EmpID → EmpName, DeptID
+DeptID → DeptName, Manager
+The relation violates:
+A) 1NF
+B) 2NF
+C) 3NF *
+D) BCNF
+E) 4NF
+EXP: [Unverified: answer worked out by Claude, not given in the source] EmpID → DeptID → DeptName/Manager is transitive, which violates 3NF.
+Source: Mock Test 5
+
+Q: Which OSI layer is responsible for converting encrypted binary data into a
+readable format, performing compression, and translating different character
+encoding formats (ASCII, Unicode, EBCDIC)?
+A) Session Layer
+B) Presentation Layer *
+C) Transport Layer
+D) Data Link Layer
+E) Application Layer
+EXP: [Unverified: answer worked out by Claude, not given in the source] The Presentation layer handles translation, encryption and compression.
+Source: Mock Test 5
+
+Q: Which one of the following devices works without examining MAC addresses or IP
+addresses, simply regenerating electrical or optical signals?
+A) Router
+B) Bridge
+C) Layer-3 Switch
+D) Repeater *
+E) Gateway
+EXP: [Unverified: answer worked out by Claude, not given in the source] A repeater just regenerates signals at Layer 1.
+Source: Mock Test 5
+
+Q: Which protocol is primarily responsible for reliable, ordered, connectionoriented communication, acknowledgments, retransmission, and congestion
+control?
+A) UDP
+B) HTTP
+C) TCP *
+D) IP
+E) FTP
+EXP: [Unverified: answer worked out by Claude, not given in the source] TCP is reliable, ordered and connection-oriented with congestion control.
+Source: Mock Test 5
+
+Q: An organization processes millions of salary records every month. The jobs are
+collected throughout the day and executed automatically during the night without
+requiring user interaction.
+Which type of Operating System is most suitable?
+A) Time-Sharing OS
+B) Real-Time OS
+C) Batch Operating System *
+D) Distributed OS
+E) Multiprocessing OS
+EXP: [Unverified: answer worked out by Claude, not given in the source] Jobs collected and run without interaction = batch OS.
+Source: Mock Test 5
+
+Q: Consider the relation:
+STUDENT(RollNo, Name, Branch, PhoneNo)
+Assume:
+•Every RollNo uniquely identifies a student.
+•No two students share the same RollNo.
+Which of the following functional dependencies is valid?
+A) Name → RollNo
+B) Branch → RollNo
+C) RollNo → Name, Branch, PhoneNo *
+D) PhoneNo → Branch
+E) Name → PhoneNo
+EXP: [Unverified: answer worked out by Claude, not given in the source] RollNo is the key, so it determines all other attributes.
+Source: Mock Test 5
+
+Q: Which scheduling algorithm may suffer from indefinite blocking (starvation)
+of low-priority processes?
+A) FCFS
+B) Round Robin
+C) Priority Scheduling *
+D) FIFO
+E) SJF
+EXP: [Unverified: answer worked out by Claude, not given in the source] Priority scheduling can starve low-priority processes (solved by aging).
+Source: Mock Test 5
+
+Q: Which type of fragmentation occurs when allocated memory contains unused
+space inside the allocated block?
+A) External Fragmentation
+B) Internal Fragmentation *
+C) Logical Fragmentation
+D) Physical Fragmentation
+E) Dynamic Fragmentation
+EXP: [Unverified: answer worked out by Claude, not given in the source] Unused space inside an allocated block is internal fragmentation.
+Source: Mock Test 5
+
+Q: A Binary Search Tree currently stores the keys:
+40, 20, 60, 10, 30, 50, 70
+Where will key 25 be inserted?
+A) Left child of 20
+B) Right child of 20
+C) Left child of 30 *
+D) Right child of 30
+E) Left child of 40
+EXP: [Unverified: answer worked out by Claude, not given in the source] 25 < 40 → left to 20; 25 > 20 → right to 30; 25 < 30 → left child of 30.
+Source: Mock Test 5
+
+Q: A banking application defines a class Account containing account number,
+customer name, and balance. Thousands of customer accounts are created from this
+class.
+In this scenario, which statement is correct?
+A) Account is an object and each customer is a class.
+B) Every customer account is a separate class.
+C) Account is a class and each customer account is an object. *
+D) Account is an interface.
+E) Account is an abstract class.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Account is the class; each account is an object (instance).
+Source: Mock Test 5
+
+Q: Which of the following statements correctly distinguishes Method Overloading
+and Method Overriding?
+A) Both occur only at runtime.
+B) Overloading is compile-time polymorphism, while overriding is runtime polymorphism. *
+C) Overloading requires inheritance.
+D) Overriding occurs without inheritance.
+E) Both are compile-time polymorphism.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Overloading is resolved at compile time, overriding at run time.
+Source: Mock Test 5
+
+Q: Consider the following statements:
+1.Private members cannot be directly accessed outside the class.
+2.Protected members are accessible in derived classes.
+3.Public members are accessible from anywhere according to language access rules.
+4.Constructors can be overloaded.
+5.Destructors cannot be overloaded in most object-oriented languages.
+Which statements are correct?
+A) 1,2,3 only
+B) 2,3,4 only
+C) 1,3,5 only
+D) 1,2,3,4,5 *
+E) 1,2,4 only
+EXP: [Unverified: answer worked out by Claude, not given in the source] All five statements are correct.
+Source: Mock Test 5
+
+Q: Which document primarily contains functional requirements, non-functional
+requirements, assumptions, constraints, and system interfaces?
+A) Project Charter
+B) SRS Document *
+C) Test Plan
+D) Source Code
+E) User Manual
+EXP: [Unverified: answer worked out by Claude, not given in the source] The SRS documents functional and non-functional requirements, constraints and interfaces.
+Source: Mock Test 5
+
+Q: During the Software Development Life Cycle (SDLC), the project team conducts
+interviews with stakeholders, distributes questionnaires, observes existing business
+processes, and studies current system documents to understand business needs before
+preparing the Software Requirement Specification (SRS).
+This activity is known as
+A) Requirement Validation
+B) Requirement Elicitation *
+C) Requirement Verification
+D) Software Testing
+E) Requirement Implementation
+EXP: [Unverified: answer worked out by Claude, not given in the source] Interviews, questionnaires and observation are requirement elicitation.
+Source: Mock Test 5
+
+Q: Which CPU component is responsible for performing operations such as
+addition, subtraction, AND, OR, XOR, and comparison?
+A) Cache Memory
+B) Control Unit
+C) Arithmetic Logic Unit (ALU) *
+D) Program Counter
+E) Memory Management Unit
+EXP: [Unverified: answer worked out by Claude, not given in the source] The ALU performs arithmetic and logic operations.
+Source: Mock Test 5
+
+Q: Arrange the following memory components in decreasing order of speed:
+1.Registers
+2.Cache Memory
+3.Main Memory (RAM)
+4.Secondary Storage (SSD/HDD)
+A) 1 → 2 → 3 → 4 *
+B) 2 → 1 → 3 → 4
+C) 3 → 2 → 1 → 4
+D) 1 → 3 → 2 → 4
+E) 4 → 3 → 2 → 1
+EXP: [Unverified: answer worked out by Claude, not given in the source] Registers > Cache > RAM > Secondary storage.
+Source: Mock Test 5
+
+Q: Consider the recursive function
+def fun(n):
+if n == 1:
+return 1
+return n \* fun(n-1)
+The function computes
+A) Fibonacci Number
+B) Factorial *
+C) Sum of Natural Numbers
+D) Power Function
+E) GCD
+EXP: [Unverified: answer worked out by Claude, not given in the source] n * fun(n-1) with base 1 computes n!.
+Source: Mock Test 5
+
+Q: Which of the following problems is naturally suited for recursion?
+A) Factorial
+B) Fibonacci
+C) Tree Traversal
+D) Divide and Conquer Algorithms
+E) All of the Above *
+EXP: [Unverified: answer worked out by Claude, not given in the source] All are naturally recursive problems.
+Source: Mock Test 5
+
+Q: Arrange the following time complexities in increasing order of growth.
+1.O(log n)
+2.O(n)
+3.O(n²)
+4.O(n log n)
+A) 1 → 2 → 3 → 4
+B) 1 → 2 → 4 → 3 *
+C) 2 → 1 → 4 → 3
+D) 1 → 4 → 2 → 3
+E) 2 → 3 → 4 → 1
+EXP: [Unverified: answer worked out by Claude, not given in the source] log n < n < n log n < n².
+Source: Mock Test 5
+
+Q: Which feature allows multiple constructors within the same class having
+different parameter lists?
+A) Method Overriding
+B) Dynamic Binding
+C) Constructor Overloading *
+D) Constructor Chaining
+E) Multiple Inheritance
+EXP: [Unverified: answer worked out by Claude, not given in the source] Multiple constructors with different parameters = constructor overloading.
+Source: Mock Test 5
+
+Q: Which statement correctly differentiates an Abstract Class from an Interface?
+A) Abstract classes cannot contain implemented methods.
+B) Interfaces primarily define behavior contracts, whereas abstract classes may provide partial implementation. *
+C) Interfaces allow object creation.
+D) Abstract classes cannot contain variables.
+E) Both are exactly identical.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Interfaces define contracts; abstract classes may include partial implementation.
+Source: Mock Test 5
+
+Q: Consider the following statements:
+1.Every Candidate Key is a Super Key.
+2.Every Super Key is a Candidate Key.
+3.Primary Key is selected from Candidate Keys.
+4.Alternate Keys are Candidate Keys not chosen as the Primary Key.
+5.Foreign Keys enforce referential integrity.
+Choose the correct answer.
+A) 1,2,3 only
+B) 2,3,4 only
+C) 1,3,4,5 only *
+D) 1,2,3,4 only
+E) All statements are correct.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Statement 2 is false (a super key need not be minimal); the rest are true.
+Source: Mock Test 5

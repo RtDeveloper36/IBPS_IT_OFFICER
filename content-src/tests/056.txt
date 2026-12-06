@@ -1,0 +1,510 @@
+TITLE: IBPS SO IT – Practice Set 25 (Extreme Hard)
+SUBJECT: it-knowledge
+
+Q: Why do B+ tree leaves commonly contain sibling links in key order?
+A) To make point lookup O(1)
+B) To support efficient sequential range scans after the first key is located *
+C) To remove all separator keys
+D) To avoid internal nodes
+E) To guarantee constant-time insertion
+EXP: Leaf links allow a range scan to proceed through adjacent keys without restarting a root-to-leaf search.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: A model has high training error and similarly high validation error. Which diagnosis is most consistent?
+A) High variance
+B) High bias/underfitting *
+C) Data leakage
+D) Overfitting
+E) Perfect generalization
+EXP: High error on both training and validation data is characteristic of underfitting/high bias.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: A service must remain correct when multiple threads invoke the same operation concurrently. Which concern is central?
+A) Thread safety and synchronization of shared mutable state *
+B) HTML semantics
+C) DNS TTL
+D) Disk formatting
+E) Static linking
+EXP: Concurrent access to shared mutable state requires synchronization or a correct lock-free design.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: A disk head services requests upward and then returns to the lowest cylinder without serving requests on the return sweep. Which policy is this?
+A) LOOK
+B) SCAN
+C) C-SCAN *
+D) SSTF
+E) FCFS
+EXP: C-SCAN services in one direction and returns circularly without servicing on the return sweep.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: A /20 network starts at 10.10.32.0 where the third octet is aligned to a 16-address block. Which is the first address outside the prefix?
+A) 10.10.48.0 *
+B) 10.10.47.255
+C) 10.10.32.1
+D) 10.10.40.1
+E) 10.10.33.1
+EXP: A /20 spans 16 consecutive /24-sized third-octet values; the next third-octet boundary is outside the prefix.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: If \`salary\` is NULL, what is the truth value of \`salary > 75000\`?
+A) TRUE
+B) FALSE
+C) UNKNOWN *
+D) ERROR
+E) NULL is treated as zero
+EXP: SQL comparisons with NULL generally evaluate to UNKNOWN rather than TRUE or FALSE.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: A 32-bit ISA has 16 registers. An instruction uses 2 register operands and a 6-bit opcode. How many bits remain?
+```
+registers=16; register bits=4; operands=2; opcode=6
+```
+A) 18 *
+B) 19
+C) 20
+D) 21
+E) 22
+EXP: Each register field needs log2(regs) bits; subtract all register fields and opcode bits from 32.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: A process has 10 actively referenced pages but only 4 frames. What phenomenon is most directly indicated?
+A) Thrashing *
+B) Deadlock
+C) Starvation
+D) Priority inversion
+E) Spooling
+EXP: When the working set exceeds the allocated frames, repeated page faults can dominate execution, causing thrashing.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: What is printed by the following program when a=413 and b=17?
+```
+int a=413, b=17;
+printf("%d %d",a/b,a%b);
+```
+A) 24 6
+B) 25 6
+C) 23 5
+D) 24 5 *
+E) 25 5
+EXP: Both operands are integers, so division truncates toward zero and modulo gives the remainder.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: How many traditionally usable hosts are in a /25 IPv4 subnet?
+```
+prefix=/25
+```
+A) 130
+B) 128
+C) 132
+D) 124
+E) 126 *
+EXP: The host field has 32−p bits, giving 2^(32−p) addresses; subtract network and broadcast addresses.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: What does the function return for n=5?
+```
+int f(int n){if(n<2)return n;return f(n-1)+f(n-2);}
+```
+A) 4
+B) 3
+C) 6
+D) 5 *
+E) 8
+EXP: The recurrence is Fibonacci: f(n)=f(n−1)+f(n−2) with f(0)=0 and f(1)=1.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: During a network partition, a distributed system cannot guarantee both strong consistency and availability for all requests. Which principle explains this trade-off?
+A) CAP theorem *
+B) Moore’s law
+C) Amdahl’s law
+D) Little’s law
+E) Dennard scaling
+EXP: CAP identifies the consistency/availability trade-off under partition.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: If \`score\` is NULL, what is the truth value of \`score > 50000\`?
+A) TRUE
+B) FALSE
+C) UNKNOWN *
+D) ERROR
+E) NULL is treated as zero
+EXP: SQL comparisons with NULL generally evaluate to UNKNOWN rather than TRUE or FALSE.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: For the non-negative integer x=45, what is printed?
+```
+int x=45; printf("%d %d",x>>1,x<<2);
+```
+A) 22 180 *
+B) 11 90
+C) 180 22
+D) 22 90
+E) 45 180
+EXP: For a non-negative integer, right shift by one corresponds to integer division by two; left shift by two multiplies by four.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: An AVL tree stores n keys. What is the asymptotic worst-case search time?
+A) Θ(1)
+B) Θ(log n) *
+C) Θ(n)
+D) Θ(n log n)
+E) Θ(2^n)
+EXP: AVL balancing keeps height logarithmic, so search is Θ(log n).
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: How many traditionally usable hosts are in a /25 IPv4 subnet?
+```
+prefix=/25
+```
+A) 132
+B) 124
+C) 126 *
+D) 128
+E) 130
+EXP: The host field has 32−p bits, giving 2^(32−p) addresses; subtract network and broadcast addresses.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: For R(A,B,C,D,E), F={A→BC, C→D, BD→E}, what is A+?
+A) {A,B,C}
+B) {A,B,C,D}
+C) {A,B,C,D,E} *
+D) {A,C,D,E}
+E) {A,B,D,E}
+EXP: A determines B and C; C determines D; B and D together determine E, so all attributes are in A+.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: A precedence graph has edges T1→T2, T2→T4, T4→T1. What follows?
+A) Conflict-serializable
+B) Acyclic but not serializable
+C) Not conflict-serializable *
+D) Strict 2PL
+E) Necessarily serial
+EXP: A directed cycle in the precedence graph means the schedule is not conflict-serializable.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: How many traditionally usable hosts are in a /20 IPv4 subnet?
+```
+prefix=/20
+```
+A) 4092
+B) 4094 *
+C) 4096
+D) 4098
+E) 4100
+EXP: The host field has 32−p bits, giving 2^(32−p) addresses; subtract network and broadcast addresses.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: Why does a consensus system such as Raft replicate an ordered log?
+A) To make state-machine commands appear in the same order on correct replicas *
+B) To compress all traffic
+C) To eliminate leader election
+D) To replace authentication
+E) To avoid persistence
+EXP: Replicated ordered commands allow correct replicas to apply the same deterministic state transitions.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: What values are printed?
+```
+int a[]={3,7}; int *p=a; printf("%d ",*p++); printf("%d",*p);
+```
+A) 3 4 *
+B) 4 4
+C) 4 3
+D) 3 3
+E) 5 4
+EXP: The dereference observes the current value before the pointer itself is incremented.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: A dynamic array doubles capacity whenever it becomes full. What is the amortized cost per append?
+A) Θ(n)
+B) Θ(log n)
+C) Θ(1) *
+D) Θ(n log n)
+E) Θ(n²)
+EXP: Geometric growth makes the total cost of resizing over n appends Θ(n), giving O(1) amortized cost.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: TLB=10 ns, memory=100 ns, hit ratio=0.7. On a miss, an extra memory access reads the page-table entry. What is EAT?
+```
+TLB=10 ns; memory=100 ns; hit=0.7
+```
+A) 140 ns *
+B) 150 ns
+C) 130 ns
+D) 160 ns
+E) 200 ns
+EXP: EAT = TLB lookup + hit×memory + miss×two memory accesses.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: An array contains 100 elements. What is the asymptotic running time of bottom-up binary-heap construction?
+A) Θ(1)
+B) Θ(log n)
+C) Θ(n) *
+D) Θ(n log n)
+E) Θ(n²)
+EXP: Bottom-up heap construction runs in linear time; it does not require n separate log n insertions.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: In an authenticated TLS connection, certificate validation primarily establishes what?
+A) The server identity is bound to an authenticated public key *
+B) The server private key is revealed
+C) The network uses UDP
+D) The payload is compressed
+E) The client CPU is trusted
+EXP: Certificate validation checks that the expected identity is associated with the presented public key under a trusted chain.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: A single-level page table has 524,288 entries and each PTE is 4 bytes. How much memory does it occupy?
+```
+entries=524288; PTE=4 bytes
+```
+A) 2 MiB *
+B) 6 MiB
+C) 5 MiB
+D) 3 MiB
+E) 4 MiB
+EXP: Multiply the number of entries by the bytes per entry, then convert to MiB.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: In directed DFS, an edge from a vertex to an ancestor in the active recursion stack is called what?
+A) Tree edge
+B) Forward edge
+C) Back edge *
+D) Cross edge
+E) Bridge
+EXP: An edge to an ancestor is a back edge and indicates a directed cycle.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: P1 starts at t=0 with burst 8. P2 arrives at t=4 with burst 4. Under SRTF, is P1 preempted at arrival?
+```
+P1 burst=8; P2 arrival=4; P2 burst=4; P1 remaining=4
+```
+A) Yes, because P2’s burst is shorter than P1’s remaining time
+B) No, SRTF never preempts *
+C) Yes, because P2 arrived later
+D) No, FCFS is being used
+E) Only if P1 is I/O-bound
+EXP: At arrival compare P2’s burst with P1’s remaining burst. SRTF preempts only if the new remaining time is smaller.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: Access depends on role, resource classification, device posture, and time. Which model best fits?
+A) RBAC only
+B) ABAC *
+C) DAC only
+D) MAC filtering
+E) Port ACL only
+EXP: ABAC evaluates subject, resource, action, and environmental attributes.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: Mutation testing evaluates a test suite by what mechanism?
+A) Injecting small code changes and checking whether tests detect them *
+B) Encrypting source code
+C) Running only production tests
+D) Measuring CPU usage
+E) Replacing unit tests with manual testing
+EXP: Mutation testing creates small faults (mutants); effective tests should kill them.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: A /20 network starts at 10.10.128.0 where the third octet is aligned to a 16-address block. Which is the first address outside the prefix?
+A) 10.10.144.0 *
+B) 10.10.143.255
+C) 10.10.128.1
+D) 10.10.136.1
+E) 10.10.129.1
+EXP: A /20 spans 16 consecutive /24-sized third-octet values; the next third-octet boundary is outside the prefix.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: P1 starts at t=0 with burst 7. P2 arrives at t=2 with burst 1. Under SRTF, is P1 preempted at arrival?
+```
+P1 burst=7; P2 arrival=2; P2 burst=1; P1 remaining=5
+```
+A) Yes, because P2’s burst is shorter than P1’s remaining time *
+B) No, SRTF never preempts
+C) Yes, because P2 arrived later
+D) No, FCFS is being used
+E) Only if P1 is I/O-bound
+EXP: At arrival compare P2’s burst with P1’s remaining burst. SRTF preempts only if the new remaining time is smaller.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: An edge of weight 52 is the unique heaviest edge on a cycle. What must be true?
+A) It belongs to every MST
+B) It belongs to no MST *
+C) It belongs to exactly one MST
+D) It is a bridge
+E) It is always a cut minimum
+EXP: The unique heaviest edge on a cycle is excluded from every minimum spanning tree by the cycle property.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: A query must retain every row of relation R and attach matching attributes from S when available. Which operation has this row-preserving behavior?
+A) INNER JOIN
+B) LEFT OUTER JOIN *
+C) RIGHT OUTER JOIN
+D) CROSS JOIN
+E) INTERSECT
+EXP: A left outer join preserves all rows of its left input and adds matches from the right.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: Which selector has greater specificity than \`div.menu ul li a:hover\`?
+A) .header .item a
+B) #nav .item a *
+C) div ul li a
+D) a:hover
+E) ul li a
+EXP: The selector containing an ID has greater specificity than combinations of classes/elements without an ID.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: A 32-bit ISA has 32 registers. An instruction uses 3 register operands and a 6-bit opcode. How many bits remain?
+```
+registers=32; register bits=5; operands=3; opcode=6
+```
+A) 11 *
+B) 12
+C) 13
+D) 14
+E) 15
+EXP: Each register field needs log2(regs) bits; subtract all register fields and opcode bits from 32.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: Why do secure protocols commonly combine asymmetric and symmetric cryptography?
+A) Asymmetric methods help establish/protect keys; symmetric methods efficiently encrypt bulk data *
+B) Symmetric encryption cannot encrypt data
+C) Asymmetric encryption is always faster for bulk data
+D) They are identical
+E) It removes authentication
+EXP: Public-key methods solve key-establishment/authentication problems; symmetric ciphers efficiently protect bulk traffic.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: A 32-bit byte-addressable cache is 32 KB, block size 32 B, 1-way set associative. How many tag bits are used?
+```
+cache=32KB; block=32B; ways=1; sets=1024; offset=5; index=10
+```
+A) 17 *
+B) 18
+C) 19
+D) 20
+E) 21
+EXP: Compute lines=capacity/block, sets=lines/ways, then tag bits=32−index bits−offset bits.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: For R(A,B,C,D,E), F={A→B, B→C, CD→E}, what is A+?
+A) {A,B}
+B) {A,B,C} *
+C) {A,B,C,D}
+D) {A,B,C,D,E}
+E) {A,D,E}
+EXP: A gives B, then C. D is absent, so CD→E cannot fire.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: For the non-negative integer x=22, what is printed?
+```
+int x=22; printf("%d %d",x>>1,x<<2);
+```
+A) 22 88
+B) 11 44
+C) 5 44
+D) 88 11
+E) 11 88 *
+EXP: For a non-negative integer, right shift by one corresponds to integer division by two; left shift by two multiplies by four.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: Which IPsec protocol provides integrity/authentication for IP packets but not confidentiality?
+A) AH *
+B) ESP
+C) TLS
+D) SSH
+E) DNSSEC
+EXP: AH provides integrity/authentication and anti-replay but does not encrypt the payload.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: With an 5-bit sequence number field, what is the maximum Selective Repeat sender window?
+```
+m=5
+```
+A) 32
+B) 16 *
+C) 19
+D) 18
+E) 17
+EXP: Selective Repeat needs a sequence space at least twice the window size, so W≤2^(m−1).
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: An attacker infers secret-dependent information from execution-time differences. What class of attack is this?
+A) Side-channel attack *
+B) SQL injection
+C) Phishing
+D) CSRF
+E) ARP poisoning
+EXP: Timing leakage is a side-channel attack.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: Which browser mechanism restricts a script from reading responses from another origin unless explicitly permitted?
+A) Same-origin policy *
+B) DNSSEC
+C) ARP
+D) HSTS only
+E) SMTP
+EXP: The same-origin policy restricts cross-origin script access; CORS can selectively relax it.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: On a system where \`sizeof(int)=2\`, what is \`sizeof(a)/sizeof(a\[0\])\` for \`int a\[9\];\`?
+```
+int a[9];
+```
+A) 9 *
+B) 18
+C) 8
+D) 10
+E) 11
+EXP: For an actual array, sizeof(a) is the complete array size; dividing by one element size gives the element count.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: Mutation testing evaluates a test suite by what mechanism?
+A) Injecting small code changes and checking whether tests detect them *
+B) Encrypting source code
+C) Running only production tests
+D) Measuring CPU usage
+E) Replacing unit tests with manual testing
+EXP: Mutation testing creates small faults (mutants); effective tests should kill them.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: For the non-negative integer x=35, what is printed?
+```
+int x=35; printf("%d %d",x>>1,x<<2);
+```
+A) 8 70
+B) 35 140
+C) 140 17
+D) 17 70
+E) 17 140 *
+EXP: For a non-negative integer, right shift by one corresponds to integer division by two; left shift by two multiplies by four.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: In Linux containers, which mechanism primarily constrains CPU and memory resource usage?
+A) Namespaces
+B) cgroups *
+C) DNS
+D) iptables only
+E) system calls only
+EXP: cgroups control and account for resource usage; namespaces isolate views/resources.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: An edge of weight 97 is the unique heaviest edge on a cycle. What must be true?
+A) It belongs to every MST
+B) It belongs to no MST *
+C) It belongs to exactly one MST
+D) It is a bridge
+E) It is always a cut minimum
+EXP: The unique heaviest edge on a cycle is excluded from every minimum spanning tree by the cycle property.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)
+
+Q: For the non-negative integer x=41, what is printed?
+```
+int x=41; printf("%d %d",x>>1,x<<2);
+```
+A) 164 20
+B) 41 164
+C) 20 82
+D) 10 82
+E) 20 164 *
+EXP: For a non-negative integer, right shift by one corresponds to integer division by two; left shift by two multiplies by four.
+Source: IBPS SO IT Practice Set 25 (Extreme Hard)

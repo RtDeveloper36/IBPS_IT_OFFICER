@@ -1,0 +1,269 @@
+TITLE: IBPS SO IT Prelims – Mock Test 19 (Top 25 MCQs)
+SUBJECT: it-knowledge
+
+Q: What is the primary operational distinction between an Intrusion Detection System
+(IDS) and an Intrusion Prevention System (IPS)?
+A) Signature-based rules vs anomaly-based rules
+B) Layer 2 filtering vs Layer 3 routing
+C) Hardware deployment vs software-based operation
+D) Symmetric encryption vs asymmetric encryption
+E) Passive detection and alerting vs active prevention and blocking *
+EXP: [Unverified: answer worked out by Claude, not given in the source] An IDS detects and alerts passively; an IPS actively blocks.
+Source: Mock Test 19
+
+Q: Which JavaScript method selects all HTML elements with the CSS class .financialrecord from the DOM as a static NodeList?
+A) document.querySelector('.financial-record')
+B) document.getElementsByClassName('.financial-record')
+C) document.getAttribute('.financial-record')
+D) document.getElementById('.financial-record')
+E) document.querySelectorAll('.financial-record') *
+EXP: [Unverified: answer worked out by Claude, not given in the source] querySelectorAll returns a static NodeList for a CSS selector.
+Source: Mock Test 19
+
+Q: A malicious code infection spreads aggressively across a bank's corporate network
+by exploiting a zero-day RPC vulnerability without requiring any human interaction or
+host file attachment.
+How is this malware classified?
+A) Trojan Horse
+B) Spyware
+C) Network Worm *
+D) Macro Virus
+E) Adware
+EXP: [Unverified: answer worked out by Claude, not given in the source] Self-propagating malware needing no host or user action is a worm.
+Source: Mock Test 19
+
+Q: In an OS kernel, when an executing process issues an I/O request via a system call,
+through
+which state transition sequence does its Process Control Block (PCB) move?
+A) Waiting (Blocked) → Running → Ready
+B) Running → Terminated → Ready
+C) Running → Waiting (Blocked) → Ready *
+D) Ready → Running → Terminated
+E) Running → Ready → Waiting (Blocked)
+EXP: [Unverified: answer worked out by Claude, not given in the source] An I/O request blocks the process (Running → Waiting); on completion it goes to Ready.
+Source: Mock Test 19
+
+Q: A web application vulnerability allows an attacker to inject OR 1=1 -\- into a user login
+field, bypassing authentication and potentially accessing unauthorized database
+records.
+What category of web security flaw is being exploited?
+A) Cross-Site Scripting
+B) Cross-Site Request Forgery
+C) SQL Injection *
+D) Insecure Direct Object Reference
+E) Directory Traversal
+EXP: [Unverified: answer worked out by Claude, not given in the source] Injecting OR 1=1 -- into input is SQL injection.
+Source: Mock Test 19
+
+Q: What is the result of evaluating the SQL statement containing a subquery?
+SELECT \* FROM Accounts WHERE Balance > ALL (SELECT Balance FROM Accounts
+WHERE Branch = 'Mumbai');
+Assume that the subquery returns an empty set.
+A) All rows from the Accounts table are returned *
+B) Zero rows are returned
+C) A runtime SQL evaluation error is raised
+D) Only rows with NULL Balance values are returned
+E) Only rows with non-zero Balance values are returned
+EXP: [Unverified: answer worked out by Claude, not given in the source] "> ALL" over an empty set is vacuously true, so all rows are returned.
+Source: Mock Test 19
+
+Q: In asymmetric cryptography, if User A wants to send a confidential encrypted message
+to User B so that ONLY User B can read it, which key must User A use to encrypt the
+payload?
+A) User A's private key
+B) User B's private key
+C) Certificate Authority key
+D) User B's public key *
+E) User A's public key
+EXP: [Unverified: answer worked out by Claude, not given in the source] Encrypt with the recipient's public key; only B's private key decrypts.
+Source: Mock Test 19
+
+Q: A cryptographic hash algorithm produces a fixed-size message digest of 256 bits,
+regardless of the length of the original input.
+Which cryptographic hashing standard family does such an algorithm belong to?
+A) SHA-1 family
+B) SHA-2 family *
+C) CRC-32 standard
+D) MD5 family
+E) NTLM hash suite
+EXP: [Unverified: answer worked out by Claude, not given in the source] SHA-256 belongs to the SHA-2 family.
+Source: Mock Test 19
+
+Q: A Next-Generation Firewall (NGFW) differs fundamentally from a traditional stateful
+firewall because it includes which advanced capability?
+A) Basic Layer 4 port filtering
+B) Routing Information Protocol support
+C) Hardware MAC address translation
+D) Stateless packet matching logic
+E) Deep Packet Inspection at Layer 7 *
+EXP: [Unverified: answer worked out by Claude, not given in the source] NGFWs add application-layer (Layer 7) deep packet inspection.
+Source: Mock Test 19
+
+Q: How do access specifiers (private, protected, public) behave in C++ versus member
+access conventions in Python?
+A) Both C++ and Python treat single underscore (_) as strictly private compile-time variables
+B) C++ enforce static compile-time access controls; Python uses name mangling for double underscore (__) attributes *
+C) Protected members in C++ are accessible only within the exact same class definition
+D) Python does not support any access controls or privacy mechanics whatsoever
+E) Python strictly enforces private attributes at the compiler level using double underscores
+EXP: [Unverified: answer worked out by Claude, not given in the source] C++ enforces access at compile time; Python only name-mangles __attributes.
+Source: Mock Test 19
+
+Q: A bank models a customer entity with attributes: Customer\_ID, Full\_Name,
+Address, Phone\_Numbers, and Age. The Phone\_Numbers attribute can store multiple
+contact numbers for a single customer, while Age is calculated from the customer's
+Date\_of\_Birth.
+How are Phone\_Numbers and Age classified in an ER diagram?
+A) Multivalued and Composite attributes respectively
+B) Composite and Multivalued attributes respectively
+C) Multivalued and Derived attributes respectively *
+D) Complex and Simple attributes respectively
+E) Derived and Composite attributes respectively
+EXP: [Unverified: answer worked out by Claude, not given in the source] Phone_Numbers is multivalued; Age (computed from DOB) is derived.
+Source: Mock Test 19
+
+Q: Consider relation R(A, B, C, D) with the functional dependency set
+F = {A → B, B → C, C → D}.
+What is the highest normal form satisfied by relation R?
+A) BCNF
+B) 3NF
+C) 1NF
+D) 2NF *
+E) 4NF
+EXP: [Unverified: answer worked out by Claude, not given in the source] Key A; B → C and C → D are transitive dependencies, so R is in 2NF but not 3NF.
+Source: Mock Test 19
+
+Q: Consider schedule S involving two transactions T1 and T2: S: r1(X); w1(X); r2(X);
+w2(X); r1(Y); w1(Y);
+Is schedule S conflict serializable?
+A) Yes, with equivalent serial order T1 → T2 *
+B) No, because T1 reads Y after T2 writes X
+C) No, because its precedence graph contains a cycle T1 → T2 and T2 → T1
+D) Cannot be determined without explicit commit statements
+E) Yes, with equivalent serial order T2 → T1
+EXP: [Unverified: answer worked out by Claude, not given in the source] Only conflicts are T1 → T2 on X; the precedence graph is acyclic, equivalent to T1 → T2.
+Source: Mock Test 19
+
+Q: A view Branch\_Summary is defined as: SELECT Branch\_ID, SUM(Balance) AS
+Total\_Bal FROM Accounts GROUP BY Branch\_ID;. Why will executing UPDATE
+Branch\_Summary SET Total\_Bal = 100000 WHERE Branch\_ID = 'B1'; fail?
+A) Views containing aggregate functions and GROUP BY clauses are non-updatable *
+B) WHERE clauses are prohibited on SQL views
+C) The view must be compiled into a stored procedure before updating
+D) Views cannot be queried or modified using DML statements
+E) Only database administrators are granted view modification permissions
+EXP: [Unverified: answer worked out by Claude, not given in the source] Views with aggregates/GROUP BY are not updatable.
+Source: Mock Test 19
+
+Q: Consider three processes P₁, P₂, P₃ arriving at time 0 with burst times of 24, 3, and 3
+ms.
+Under First-Come, First-Served (FCFS) scheduling in order P₁, P₂, P₃, what is the average
+waiting time?
+A) 17 ms *
+B) 10 ms
+C) 12 ms
+D) 30 ms
+E) 27 ms
+EXP: [Unverified: answer worked out by Claude, not given in the source] Waiting times 0, 24, 27 → average 17 ms.
+Source: Mock Test 19
+
+Q: During a context switch between two processes, what critical hardware-level overhead
+can degrade system performance?
+A) Translation Lookaside Buffer (TLB) flushing *
+B) Kernel code segment recompilation
+C) Direct Memory Access (DMA) channel reset
+D) Hard disk page file re-indexing
+E) Physical RAM memory contents wiping
+EXP: [Unverified: answer worked out by Claude, not given in the source] Switching address spaces may flush the TLB, causing extra misses.
+Source: Mock Test 19
+
+Q: When deleting a node with two children from a Binary Search Tree (BST), which node
+can replace the deleted node to preserve the BST property?
+A) Root node of the tree
+B) Rightmost leaf node of the whole tree
+C) Parent node of the deleted node
+D) Lowest Common Ancestor node
+E) Inorder Predecessor or Inorder Successor *
+EXP: [Unverified: answer worked out by Claude, not given in the source] The inorder predecessor or successor replaces a node with two children.
+Source: Mock Test 19
+
+Q: Why are B-Trees and B+ Trees preferred over standard binary trees for disk-based
+Database Management Systems (DBMS)?
+A) They minimize tree height to reduce expensive disk I/O operations *
+B) They execute in-memory searches in O(1) time
+C) They prevent leaf splits during record insertion
+D) They require less main RAM memory than binary trees
+E) They eliminate leaf node storage pointers completely
+EXP: [Unverified: answer worked out by Claude, not given in the source] High fan-out keeps tree height small, minimising disk reads.
+Source: Mock Test 19
+
+Q: In a Stack implemented using a Singly Linked List, which position represents the
+optimal Top location for O(1) Push and Pop operations?
+A) Middle node of the linked list
+B) Tail node of the linked list
+C) Random index node position
+D) Both Head and Tail simultaneously
+E) Head of the linked list *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Push/pop at the head of a singly linked list are O(1).
+Source: Mock Test 19
+
+Q: What is the execution order of blocks in a complete Python exception-handling
+structure: try, except, else, finally?
+A) If an exception occurs, both except and else blocks execute sequentially
+B) try executes → else executes → except executes → finally executes only on error
+C) finally executes before except when catching standard system exceptions
+D) try executes → if exception, except executes → if no exception, else executes → finally ALWAYS executes *
+E) else executes prior to try to validate input parameters
+EXP: [Unverified: answer worked out by Claude, not given in the source] try → except (if error) or else (if none) → finally always.
+Source: Mock Test 19
+
+Q: Which statement correctly differentiates Verification and Validation?
+A) Verification checks whether the software is built correctly, whereas Validation checks whether the correct software has been built. *
+B) Verification is performed only after deployment.
+C) Validation never involves customers.
+D) Verification is Black-box Testing only.
+E) Validation replaces System Testing.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Verification: built right; Validation: built the right product.
+Source: Mock Test 19
+
+Q: In Static Hashing, repeated insertions eventually cause multiple records to map to
+an already full bucket.
+What is the most likely consequence?
+A) Deadlock
+B) Overflow Chain Formation *
+C) Data Redundancy
+D) Normalization Failure
+E) Serialization Failure
+EXP: [Unverified: answer worked out by Claude, not given in the source] Full buckets in static hashing lead to overflow chains.
+Source: Mock Test 19
+
+Q: Consider an array \[12, 11, 13, 5, 6\]. After building an initial Max-Heap from this
+array, what element is located at array index 0?
+A) 6
+B) 12
+C) 11
+D) 5
+E) 13 *
+EXP: [Unverified: answer worked out by Claude, not given in the source] The max-heap root is the maximum element, 13.
+Source: Mock Test 19
+
+Q: Which CPU hardware mechanism allows the operating system kernel to protect
+system resources by preventing user-level programs from directly executing
+privileged instructions?
+A) Interrupt Vector Table (IVT)
+B) Symmetric Multiprocessing (SMP)
+C) Direct Memory Access (DMA) controllers
+D) Translation Lookaside Buffer (TLB)
+E) Dual-mode operation (User mode vs Kernel mode) *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Dual-mode (user/kernel) operation restricts privileged instructions.
+Source: Mock Test 19
+
+Q: What happens when an UPDATE statement modifies a primary key value in a parent
+table referenced by a foreign key configured with ON UPDATE CASCADE?
+A) Foreign key values in child table rows are set to NULL
+B) Referenced foreign key values in matching child table rows automatically update to the new value *
+C) Matching child table rows are automatically deleted
+D) The parent table update succeeds while leaving child table rows untouched, producing orphan records
+E) The update operation fails and throws a foreign key constraint violation
+EXP: [Unverified: answer worked out by Claude, not given in the source] ON UPDATE CASCADE propagates the new key value to child rows.
+Source: Mock Test 19

@@ -1,0 +1,191 @@
+TITLE: IBPS SO IT Mains 2026 – Mock Test 3
+SUBJECT: it-knowledge
+
+Q: When generating an RSA-based digital signature for a document, which key and
+operation sequence does the sender use to create the signature?
+A) Encrypt the entire document using the Certificate Authority's private key.
+B) Apply a hash function to the document and sign the resulting hash using the sender's private key. *
+C) Encrypt the entire document using the sender's public key.
+D) Encrypt the document hash using the receiver's public key.
+E) Encrypt the document hash using the receiver's private key.
+EXP: [Unverified: answer worked out by Claude, not given in the source] The sender hashes the document and signs the hash with its private key.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 3
+
+Q: A stateful inspection firewall receives an incoming TCP packet with the ACK flag set.
+Which approach does it use to determine whether the packet should be permitted or
+blocked?
+A) It checks its connection state table to verify that the packet matches an established session using relevant connection details, such as IP addresses and port numbers. *
+B) It permits the packet unconditionally because ACK packets always belong to legitimate active connections.
+C) It forwards the packet to an internal proxy server to rewrite the source IP address in the packet header.
+D) It drops the packet because incoming TCP connections must begin with a SYN-ACK flag combination.
+E) It checks whether the packet payload matches a known malicious signature before making any decision.
+EXP: [Unverified: answer worked out by Claude, not given in the source] A stateful firewall checks its state table for a matching established session.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 3
+
+Q: Consider this table definition:
+CREATE TABLE Student ( StudentID INT PRIMARY KEY, Email VARCHAR(100) UNIQUE, Age INT
+CHECK (Age >= 18), City VARCHAR(30) DEFAULT 'Delhi', Name VARCHAR(50) NOT NULL );
+Which insertion violates a constraint, assuming the table is empty and the DBMS
+enforces these constraints as written?
+A) INSERT INTO Student VALUES (1, 'a@example.com', 20, 'Mumbai', 'Aman');
+B) INSERT INTO Student VALUES (2, 'b@example.com', 18, DEFAULT, 'Sara');
+C) INSERT INTO Student VALUES (3, 'c@example.com', 16, 'Pune', 'Ravi'); *
+D) INSERT INTO Student VALUES (4, 'd@example.com', 25, 'Delhi', 'Mina');
+E) INSERT INTO Student VALUES (5, 'e@example.com', 30, 'Jaipur', 'Kabir');
+EXP: [Unverified: answer worked out by Claude, not given in the source] Age 16 violates CHECK (Age >= 18).
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 3
+
+Q: A relation R(A, B, C) has {A} as its candidate key. Based on this information, which
+of the following attribute sets is definitely a superkey of the relation?
+A) {B}
+B) {C}
+C) {A, B} *
+D) {B, C}
+E) None of the above
+EXP: [Unverified: answer worked out by Claude, not given in the source] Any set containing the key A is a superkey, so {A, B}.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 3
+
+Q: Which type of firewall operates at Layer 7 of the OSI model, terminates incoming
+client connections, inspects complete request headers and payloads, and establishes a
+separate connection to the destination server on behalf of the client?
+A) Stateless Packet-Filtering Firewall
+B) Dynamic Packet Filter
+C) Application-Level Gateway (Proxy Firewall) *
+D) Circuit-Level Gateway
+E) Stateful Inspection Firewall
+EXP: [Unverified: answer worked out by Claude, not given in the source] An application-level gateway (proxy) works at Layer 7 and makes a separate connection for the client.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 3
+
+Q: What are the worst-case time complexities of Linear Search and Binary Search,
+respectively, when searching for an element in an array of (n) elements?
+A) (O(log n)) and (O(n))
+B) (O(n)) and (O(log n)) *
+C) (O(n)) and (O(n))
+D) (O(1)) and (O(log n))
+E) (O(nlog n)) and (O(n))
+EXP: [Unverified: answer worked out by Claude, not given in the source] Linear search is O(n); binary search is O(log n).
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 3
+
+Q: A security standard requires a cryptographic hash function that produces a fixed-
+length digest of exactly 256 bits.
+Which of the following algorithms satisfies this requirement?
+A) SHA-1
+B) MD5
+C) AES-256
+D) SHA-256 *
+E) HMAC-SHA-512
+EXP: [Unverified: answer worked out by Claude, not given in the source] SHA-256 produces a 256-bit digest.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 3
+
+Q: Which statement most accurately describes the security limitations of DES and the
+advantages of AES?
+A) DES uses a 128-bit key, whereas AES uses a 56-bit key; AES is therefore less secure against brute-force attacks.
+B) DES and AES are hashing algorithms, but AES generates a longer digest than DES.
+C) DES uses an effective 56-bit key and is vulnerable to exhaustive key search; AES supports 128-, 192-, and 256-bit keys. *
+D) DES is an asymmetric algorithm, while AES uses a public-private key pair.
+E) AES-128 is vulnerable to practical exhaustive key search because it uses a 128-bit block and a 128-bit key interchangeably.
+EXP: [Unverified: answer worked out by Claude, not given in the source] DES has an effective 56-bit key and is brute-forceable; AES supports 128/192/256-bit keys.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 3
+
+Q: During a man-in-the-middle (MITM) attack, an adversary intercepts and potentially
+modifies communications between a customer and a banking server.
+Which control most directly helps prevent server impersonation in a correctly
+implemented HTTPS connection?
+A) Disabling server certificate validation so connections never fail.
+B) Using MD5 to hash the server's IP address without authenticating the hash.
+C) Relying only on the secrecy of the server's public key.
+D) Replacing TLS with unencrypted HTTP to avoid certificate errors.
+E) Proper TLS certificate and hostname validation, together with secure protocol configuration and trusted certificate verification. *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Proper certificate and hostname validation stops server impersonation.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 3
+
+Q: Which algorithmic approach is traditionally associated with distance-vector routing
+protocols, in which routers periodically exchange routing information with their
+directly connected neighbors to determine the best paths to destination networks?
+A) Dijkstra’s shortest-path algorithm using a complete link-state database
+B) Bellman–Ford-style iterative distance calculations using information received from neighboring routers *
+C) Kruskal’s minimum spanning tree algorithm for selecting network links
+D) RSA public-key cryptography for establishing secure routing information exchange
+E) Binary search on a sorted routing table to identify the shortest path
+EXP: [Unverified: answer worked out by Claude, not given in the source] Distance-vector protocols use Bellman–Ford-style updates from neighbours.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 3
+
+Q: A system administrator needs to establish an encrypted remote shell session with
+another machine to execute commands securely over a network.
+Which Linux command is commonly used for this purpose?
+A) ftp
+B) telnet
+C) ssh *
+D) ping
+E) traceroute
+EXP: [Unverified: answer worked out by Claude, not given in the source] ssh gives an encrypted remote shell.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 3
+
+Q: Consider the following Linux shell command:
+mkdir backup && cd backup
+Under which condition will the shell execute the cd backup command?
+A) Always, even if the mkdir backup command fails.
+B) Only if the mkdir backup command completes successfully. *
+C) Only if the mkdir backup command fails.
+D) Only after the computer restarts.
+E) Never, because && is an invalid shell operator.
+EXP: [Unverified: answer worked out by Claude, not given in the source] && runs the second command only if the first succeeds.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 3
+
+Q: A Linux administrator executes the command chmod 754 script.sh to assign file
+permissions.
+Which combination of permissions is granted to the owner, group, and others,
+respectively?
+A) Owner: rwx, Group: r-x, Others: r-- *
+B) Owner: rwx, Group: rw-, Others: r--
+C) Owner: rw-, Group: r-x, Others: --x
+D) Owner: rwx, Group: r--, Others: r-x
+E) Owner: r-x, Group: rwx, Others: r--
+EXP: [Unverified: answer worked out by Claude, not given in the source] 7 = rwx, 5 = r-x, 4 = r--.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 3
+
+Q: Consider the following database tables:
+Department ( DeptID PRIMARY KEY, DeptName ) Employee ( EmpID PRIMARY KEY, DeptID
+FOREIGN KEY )
+Which of the following statements is correct regarding the relationship between these two
+tables?
+A) Employee.DeptID must contain unique values for every employee.
+B) Multiple employees can reference the same department through Employee.DeptID. *
+C) Department.DeptID can contain duplicate values because it is referenced by a foreign key.
+D) Every employee must belong to a different department.
+E) A foreign key must always be the primary key of its own table.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Many employees can reference the same department (1:N).
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 3
+
+Q: Assume Employee.DeptID is a foreign key referencing Department.DeptID.
+The foreign-key column has no NOT NULL constraint.
+Which statement is correct under standard SQL referential-integrity rules?
+A) A foreign-key column can never contain NULL values.
+B) A NULL value is valid only if the referenced department contains a NULL key.
+C) A NULL value may be allowed in the foreign-key column, subject to any other applicable constraints. *
+D) A foreign-key column must always contain unique values.
+E) A foreign key must reference a non-key column in the parent table.
+EXP: [Unverified: answer worked out by Claude, not given in the source] A nullable foreign key may hold NULL.
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 3
+
+Q: A network administrator configures a static route to reach a remote network. Later, the
+next-hop router fails, but the static route remains configured, and no route-tracking or
+automatic failover mechanism is enabled.
+What is the most likely consequence for traffic destined for the remote network?
+A) The router automatically discovers a replacement route using RIP.
+B) The router automatically recalculates the route using Dijkstra’s algorithm.
+C) Traffic may continue to be forwarded toward the failed next hop, resulting in a routing black hole. *
+D) The router automatically converts the static route into a BGP route.
+E) The static route is automatically removed immediately upon next-hop failure in all implementations.
+EXP: [Unverified: answer worked out by Claude, not given in the source] With no failover, traffic keeps going to the dead next hop (a black hole).
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 3
+
+Q: What is the time complexity of constructing a binary heap from an unsorted array
+using the standard bottom-up Build-Heap procedure?
+A) (O(1))
+B) (O(log n))
+C) (O(n)) *
+D) (O(nlog n))
+E) (O(n^2))
+EXP: [Unverified: answer worked out by Claude, not given in the source] Bottom-up build-heap is O(n).
+Source: IBPS SO IT 2026MAINS - YT- MOCK TEST - 3

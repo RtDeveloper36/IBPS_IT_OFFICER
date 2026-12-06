@@ -1,0 +1,435 @@
+TITLE: IBPS SO IT Mains 2021 – Memory-Based Paper
+SUBJECT: it-knowledge
+
+Q: Which of the following is usually performed after a build or version of the software is received, to ensure that the most crucial functions work as expected?
+A) Unit Testing
+B) Integration Testing
+C) System Testing
+D) Sanity Testing *
+E) Load Testing
+EXP: [Unverified: answer worked out by Claude, not given in the source] A quick check of crucial functions on a new build is sanity testing.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which of the following is an example of an authentication factor based on "something you have"?
+A) Password
+B) Fingerprint
+C) RFID Card *
+D) Security Question
+E) Captcha
+EXP: [Unverified: answer worked out by Claude, not given in the source] An RFID card is something you have.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which of the following statements is true about Python lists?
+A) Python lists must contain elements of the same type.
+B) Python lists can only contain numeric values.
+C) Python lists are immutable.
+D) Python lists can contain different element types. *
+E) Python lists cannot be nested.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Python lists can hold mixed types.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which of the following statements about private members in a base class is correct?
+A) Private members of a base class are accessible directly by the derived class.
+B) Private members can be accessed directly by derived classes through object instances.
+C) Private members of a base class cannot be accessed by any derived class directly. *
+D) Private members are inherited as public members in the derived class.
+E) None of the above
+EXP: [Unverified: answer worked out by Claude, not given in the source] Derived classes cannot access a base class's private members directly.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which of the following IPv6 addresses represents the loopback address?
+A) fe80::1
+B) 2001:0db8:85a3::8a2e:0370:7334
+C) ff02::1
+D) ::1/128 *
+E) 2400:cb00:2048:1::c629:d7a2
+EXP: [Unverified: answer worked out by Claude, not given in the source] ::1/128 is the IPv6 loopback address.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Given two inputs, 1 and 1, which logic gate(s) will produce an output of 1?
+A) AND
+B) NAND
+C) NOR
+D) OR and XNOR
+E) both a and d *
+EXP: [Unverified: answer worked out by Claude, not given in the source] For inputs 1,1, AND, OR and XNOR all give 1.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which of the following statements about weak entities is incorrect?
+A) Weak entities are dependent on a strong entity to have a meaningful existence.
+B) A weak entity does not have a primary key of its own.
+C) A weak entity is identified by a combination of its attributes and the primary key of a related strong entity.
+D) A weak entity depends on a foreign key that uniquely identifies it in the database. *
+E) Weak entities are used to represent entities that cannot be uniquely identified without another entity.
+EXP: [Unverified: answer worked out by Claude, not given in the source] A weak entity is identified by its partial key plus the owner's key, not by a foreign key alone.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which of the following does not use datasets to learn in an unsupervised manner?
+A) Reinforcement Learning *
+B) K-Means Clustering
+C) Hierarchical Clustering
+D) Principal Component Analysis (PCA)
+E) Self-Organizing Maps
+EXP: [Unverified: answer worked out by Claude, not given in the source] Reinforcement learning learns from rewards, not unlabelled datasets.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: What is the range of the header size in an IPv4 packet?
+A) 10-40 bytes
+B) 20-60 bytes *
+C) 30-80 bytes
+D) 40-100 bytes
+E) 50-120 bytes
+EXP: [Unverified: answer worked out by Claude, not given in the source] The IPv4 header is 20–60 bytes.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which of the following correctly lists the precedence of operators in ascending order (from lowest to highest) in C?
+A) Logical AND (&&), Addition (+), Multiplication (*), Parentheses (()) *
+B) Addition (+), Multiplication (*), Logical AND (&&), Parentheses (())
+C) Logical AND (&&), Multiplication (*), Addition (+), Parentheses (())
+D) Parentheses (()), Multiplication (*), Addition (+), Logical AND (&&)
+E) Logical AND (&&), Addition (+), Parentheses (()), Multiplication (*)
+EXP: [Unverified: answer worked out by Claude, not given in the source] From lowest to highest precedence: && < + < * < ().
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Given a temperature value of -90.75 degrees, which of the following represents the floor and ceiling values respectively?
+A) -90, -90
+B) -91, -91
+C) -91, -90 *
+D) -90, -91
+E) -92, -89
+EXP: [Unverified: answer worked out by Claude, not given in the source] floor(−90.75) = −91; ceil(−90.75) = −90.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: In Java, which primitive data type would have approximately half the size of an int?
+A) byte
+B) short *
+C) float
+D) long
+E) char
+EXP: [Unverified: answer worked out by Claude, not given in the source] short is 16 bits, half of int's 32.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which of the following statements correctly describes a scenario where a Network Interface Card (NIC) and cable type significantly influence network performance and reliability?
+A) An Ethernet NIC and Cat5 cable will always provide better performance than a fiber optic NIC and cable.
+B) A NIC with a higher bandwidth capability connected to a Cat6 cable can achieve greater data transfer rates compared to the same NIC connected to a Cat5 cable. *
+C) A wireless NIC and an Ethernet cable connection can improve network speed and reliability simultaneously.
+D) A NIC connected to a coaxial cable is ideal for achieving the highest possible network speeds.
+E) The type of NIC used does not affect the network performance as long as a high-quality cable is used.
+EXP: [Unverified: answer worked out by Claude, not given in the source] A higher-bandwidth NIC on Cat6 can outperform the same NIC on Cat5.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which of the following statements best describes MongoDB and its capabilities?
+A) MongoDB is a relational database that supports ACID transactions.
+B) MongoDB is a NoSQL database that uses a flexible, schema-less data model. *
+C) MongoDB is a columnar database that excels in analytical queries.
+D) MongoDB is a graph database optimized for traversing relationships.
+E) MongoDB requires all documents in a collection to have the same schema.
+EXP: [Unverified: answer worked out by Claude, not given in the source] MongoDB is a schema-less NoSQL document database.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: If a channel has a bandwidth of 20 Mbps, how much data can be transmitted over this channel in 5 seconds?
+A) 5 MB
+B) 10 MB
+C) 12.5 MB *
+D) 100 MB
+E) 20 MB
+EXP: [Unverified: answer worked out by Claude, not given in the source] 20 Mbps × 5 s = 100 Mb = 12.5 MB.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: What is the postfix form of the following expression A \* (B + (C + D) \* (E + F) / G) \* H?
+A) ABC+D+EF+*G/+H*∗
+B) ABCD+EF+*G/+*H∗ *
+C) AB+CDEF+*G/+H∗
+D) ABCD+EFG/+*+H∗
+E) None of these
+EXP: [Unverified: answer worked out by Claude, not given in the source] A*(B+(C+D)*(E+F)/G)*H → ABCD+EF+*G/+*H*.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which of the following RAID levels does not use parity for data redundancy?
+A) RAID 0 *
+B) RAID 3
+C) RAID 4
+D) RAID 5
+E) RAID 6
+EXP: [Unverified: answer worked out by Claude, not given in the source] RAID 0 has no parity.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which of the following best describes the advantage of using Bayesian methods in machine learning?
+A) Bayesian methods guarantee the highest accuracy compared to other methods.
+B) Bayesian methods can update model parameters based on new data, improving predictions over time. *
+C) Bayesian methods require less computational power than traditional methods.
+D) Bayesian methods do not require prior knowledge about the data.
+E) Bayesian methods always provide deterministic results.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Bayesian methods update beliefs as new data arrives.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which of the following is not a CPU scheduling algorithm used in Operating Systems?
+A) Round Robin
+B) Shortest Job First (SJF)
+C) Banker's Algorithm *
+D) First-Come, First-Serve (FCFS)
+E) Priority Scheduling
+EXP: [Unverified: answer worked out by Claude, not given in the source] The Banker's algorithm is for deadlock avoidance, not CPU scheduling.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which of the following options is a correctly formatted variable name in most programming languages?
+A) 123abc
+B) abc!123
+C) abc_123 *
+D) abc-123
+E) abc 123
+EXP: [Unverified: answer worked out by Claude, not given in the source] abc_123 is a valid identifier.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which of the following IP addresses is not a private IP address?
+A) 172.10.0.1 *
+B) 172.16.5.20
+C) 172.20.250.10
+D) 172.31.255.255
+E) None of the above
+EXP: [Unverified: answer worked out by Claude, not given in the source] Private 172 addresses are 172.16–172.31, so 172.10.0.1 is public.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Ethernet operates at which layer of the OSI model?
+A) Physical Layer
+B) Data Link Layer *
+C) Network Layer
+D) Transport Layer
+E) Application Layer
+EXP: [Unverified: answer worked out by Claude, not given in the source] Ethernet is mainly a data link layer technology (it also defines the physical layer).
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which of the following statements about Python data types is correct?
+A) Python lists are immutable, unlike strings which are mutable.
+B) Both Python lists and strings are immutable.
+C) Python lists are mutable, whereas strings are immutable. *
+D) Both Python lists and strings are mutable.
+E) Python strings can be modified directly, whereas lists cannot.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Lists are mutable; strings are immutable.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which IEEE standard is associated with wireless LANs?
+A) 802.3
+B) 802.5
+C) 802.11 *
+D) 802.15
+E) 802.16
+EXP: [Unverified: answer worked out by Claude, not given in the source] IEEE 802.11 is wireless LAN.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: In HTML programming, after the <html> tag, which of the following is considered the second most important tag for structuring the document?
+A) body
+B) title
+C) meta
+D) head *
+E) footer
+EXP: [Unverified: answer worked out by Claude, not given in the source] <head> comes after <html> and before <body>.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which of the following statements correctly describes the lower bound of time complexity represented by the Omega (Ω) notation?
+A) It gives the maximum running time for an algorithm.
+B) It defines the worst-case time complexity.
+C) It represents the lower bound for an algorithm's running time. *
+D) It is used to express space complexity.
+E) None of the above.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Ω gives a lower bound.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: In the context of dynamic arrays or vectors in data structures, which of the following statements is true regarding the amortized time complexity of appending an element to the vector?
+A) Appending an element always takes O(1) time.
+B) Appending an element always takes O(n) time, where n is the number of elements in the vector.
+C) Appending an element has an amortized time complexity of O(1), but individual operations can occasionally take O(n) time. *
+D) The time complexity of appending an element depends on the programming language used.
+E) Appending an element can only be done if the vector has enough pre-allocated memory.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Appending is amortised O(1), with occasional O(n) resizes.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which of the following properties is always true for a Red-Black Tree?
+A) The root node is always red.
+B) Every leaf (NIL) node is red.
+C) The root node is always black. *
+D) The tree must be a complete binary tree.
+E) Every internal node has exactly two children.
+EXP: [Unverified: answer worked out by Claude, not given in the source] The root of a red-black tree is always black.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which of the following statements about graphs in graph theory is incorrect?
+A) In a directed graph, each edge has a direction associated with it, indicating a one-way relationship between two vertices.
+B) In an undirected graph, edges have no direction, implying a two-way relationship between connected vertices.
+C) The degree of a vertex in a graph is the number of edges incident to it.
+D) A complete graph is one in which there is a unique path between any pair of vertices. *
+E) A graph with V vertices and E edges can be represented using an adjacency matrix or adjacency list.
+EXP: [Unverified: answer worked out by Claude, not given in the source] A complete graph has an edge between every pair of vertices, not a unique path.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which of the following accurately describes the primary security services provided by the Authentication Header (AH) protocol in IPsec?
+A) Encryption and availability
+B) Authentication and integrity *
+C) Confidentiality and access control
+D) Encryption and confidentiality
+E) Non-repudiation and key exchange
+EXP: [Unverified: answer worked out by Claude, not given in the source] AH provides authentication and integrity (no encryption).
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which of the following correctly describes the key length and security features of AES-128 bit encryption?
+A) AES-128 uses a 128-bit block size and a 128-bit key length, providing strong encryption but is susceptible to brute-force attacks.
+B) AES-128 uses a 128-bit block size and a 256-bit key length, providing the highest level of security among AES variants.
+C) AES-128 uses a 128-bit block size and a 128-bit key length, providing a balanced combination of security and performance. *
+D) AES-128 uses a 128-bit block size and a 512-bit key length, ensuring maximum security but with significant performance overhead.
+E) AES-128 uses a variable block size and a 128-bit key length, allowing flexibility in encryption strength.
+EXP: [Unverified: answer worked out by Claude, not given in the source] AES-128 uses a 128-bit block and a 128-bit key.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which of the following statements about SSL tunneling is NOT correct?
+A) SSL tunneling is used to secure the transmission of data between a client and server.
+B) SSL tunneling encrypts both the header and body of the packet to ensure data confidentiality.
+C) SSL tunneling can be used to bypass network restrictions by encapsulating other protocols.
+D) SSL tunneling requires the use of a digital certificate issued by a trusted Certificate Authority (CA).
+E) SSL tunneling is exclusively used for securing HTTP traffic (HTTPS). *
+EXP: [Unverified: answer worked out by Claude, not given in the source] SSL tunnels can carry protocols other than HTTP.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which of the following is an example of inline CSS in HTML?
+A) <style> h1 {color: blue;} </style>
+B) <link rel="stylesheet" href="styles.css">
+C) <h1 style="color: blue;">This is a heading</h1> *
+D) <h1 class="blue-heading">This is a heading</h1>
+E) None of these
+EXP: [Unverified: answer worked out by Claude, not given in the source] Inline CSS uses the style attribute.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: What is the primary function of the services.msc command in Windows operating systems?
+A) To manage user accounts and passwords.
+B) To open the Services management console for managing Windows services. *
+C) To monitor system performance and resource usage.
+D) To configure network settings and connections.
+E) To access the Windows Registry for editing system settings.
+EXP: [Unverified: answer worked out by Claude, not given in the source] services.msc opens the Services console.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: In a QAM system, the signal constellation uses a combination of 16 different amplitude and phase shifts. If the symbol rate of this QAM system is 15,000 symbols per second, what is the resulting bit rate?
+A) 30,000 bps
+B) 60,000 bps *
+C) 90,000 bps
+D) 120,000 bps
+E) 240,000 bps
+EXP: [Unverified: answer worked out by Claude, not given in the source] 16-QAM carries 4 bits per symbol: 15,000 × 4 = 60,000 bps.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which of the following is not a service model of Cloud Computing?
+A) Infrastructure as a Service (IaaS)
+B) Platform as a Service (PaaS)
+C) Software as a Service (SaaS)
+D) Data as a Service (DaaS) *
+E) None of the above
+EXP: [Unverified: answer worked out by Claude, not given in the source] The standard NIST service models are IaaS, PaaS and SaaS.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: \_\_\_\_\_\_\_\_ is intended to show that a system both conforms to its specifications and meets the expectations of the system customer.
+A) Software specification
+B) Software design
+C) Software evaluation
+D) Software validation *
+E) None of the above
+EXP: [Unverified: answer worked out by Claude, not given in the source] Validation shows the system meets its specification and the customer's expectations.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: In a Unix environment, what does the chmod command do?
+A) Changes the owner of a file
+B) Changes file permissions *
+C) Moves a file to another directory
+D) Creates a new directory
+E) Deletes a file
+EXP: [Unverified: answer worked out by Claude, not given in the source] chmod changes file permissions.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: In Unix, which of the following commands would you use to terminate a specific process by its process ID (PID)?
+A) kill *
+B) halt
+C) ps
+D) top
+E) chmod
+EXP: [Unverified: answer worked out by Claude, not given in the source] kill sends a signal (default TERM) to a PID.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which of the following protocols divides a transaction’s locking behavior into two distinct phases?
+A) Optimistic Concurrency Control
+B) Two-Phase Locking *
+C) Timestamp Ordering Protocol
+D) Multiversion Concurrency Control
+E) Graph-Based Deadlock Prevention
+EXP: [Unverified: answer worked out by Claude, not given in the source] Two-phase locking has a growing phase and a shrinking phase.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Ability to change conceptual schema without changing user views is \_\_\_\_\_\_ independence.
+A) Physical
+B) Logical *
+C) External
+D) Transaction
+E) None of the above
+EXP: [Unverified: answer worked out by Claude, not given in the source] Changing the conceptual schema without affecting views is logical independence.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Referential integrity constraints work on the concept of:
+A) Primary Key
+B) Foreign Key *
+C) Unique Key
+D) Check Constraint
+E) None of the above
+EXP: [Unverified: answer worked out by Claude, not given in the source] Referential integrity is built on foreign keys.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: In ACID properties, which property is responsible for maintaining data integrity after a transaction is completed, even in the event of a power failure?
+A) Isolation
+B) Durability *
+C) Atomicity
+D) Consistency
+E) None of the above
+EXP: [Unverified: answer worked out by Claude, not given in the source] Durability keeps committed data safe through failures.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which of the following tools is commonly used for distributed storage and processing of large datasets in Big Data applications?
+A) PostgreSQL
+B) MongoDB
+C) Apache Hadoop *
+D) MySQL
+E) SQLite
+EXP: [Unverified: answer worked out by Claude, not given in the source] Hadoop provides distributed storage (HDFS) and processing (MapReduce).
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: What does polymorphism in OOP allow a programmer to do?
+A) Define multiple classes with the same name
+B) Use a single function name to operate differently on different data types *
+C) Combine multiple classes into one
+D) Hide class data from other classes
+E) Access private members of a class
+EXP: [Unverified: answer worked out by Claude, not given in the source] Polymorphism lets one name behave differently for different types.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Consider the following postorder traversal of a Binary Search Tree (BST): Postorder: 3, 5, 4, 8, 10, 9, 7
+Which of the following is the correct preorder traversal of the BST?
+A) 7, 9, 10, 8, 4, 5, 3
+B) 7, 4, 5, 3, 9, 10, 8
+C) 7, 4, 3, 5, 10, 9, 8
+D) 7, 4, 3, 5, 9, 8, 10 *
+E) 7, 9, 8, 10, 4, 5, 3
+EXP: [Unverified: answer worked out by Claude, not given in the source] Root 7; the left subtree {3,4,5} has root 4 and the right subtree {8,9,10} has root 9, so preorder is 7,4,3,5,9,8,10.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which of the following techniques allows files to be opened or code to be executed within a secure, isolated environment that simulates an end-user operating system?
+A) Web Security
+B) IPS
+C) Firewall Security
+D) Sandboxing *
+E) VPN Security
+EXP: [Unverified: answer worked out by Claude, not given in the source] Sandboxing runs code in an isolated environment.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)
+
+Q: Which exception is thrown in Java when an array is accessed with an invalid index?
+A) ArrayIndexOutOfRangeException
+B) ArrayOutOfBoundsException
+C) NullPointerException
+D) ArrayIndexOutOfBoundsException *
+E) None of the above
+EXP: [Unverified: answer worked out by Claude, not given in the source] Java throws ArrayIndexOutOfBoundsException.
+Source: IBPS SO IT Mains 2021 (Memory-Based, Question Bank console)

@@ -1,0 +1,73 @@
+{
+ "version": "ea3c3f300c",
+ "generated": "2026-12-06",
+ "total": 6985,
+ "subjects": [
+  {
+   "subject": "computer-awareness",
+   "count": 1576,
+   "file": "computer-awareness.764dd52d40.json",
+   "topics": {
+    "basics": 109,
+    "hardware": 165,
+    "memory": 157,
+    "software": 217,
+    "ms-office": 323,
+    "internet": 92,
+    "networking": 45,
+    "security": 128,
+    "number-systems": 110,
+    "shortcuts": 82,
+    "abbreviations": 20,
+    "emerging-tech": 128
+   },
+   "titles": {
+    "basics": "Computer Basics",
+    "hardware": "Hardware & I/O Devices",
+    "memory": "Memory & Storage",
+    "software": "Software & Operating Systems",
+    "ms-office": "MS Office",
+    "internet": "Internet & Web",
+    "networking": "Networking",
+    "security": "Computer Security",
+    "number-systems": "Number Systems & Logic Gates",
+    "shortcuts": "Keyboard Shortcuts",
+    "abbreviations": "Abbreviations",
+    "emerging-tech": "Emerging Technologies"
+   }
+  },
+  {
+   "subject": "it-knowledge",
+   "count": 5409,
+   "file": "it-knowledge.31b0ff08e2.json",
+   "topics": {
+    "dbms": 581,
+    "sql": 201,
+    "networking": 866,
+    "os": 723,
+    "dsa": 480,
+    "software-engineering": 229,
+    "programming-oop": 1055,
+    "web": 170,
+    "security": 450,
+    "cloud-emerging": 188,
+    "data-warehousing": 121,
+    "computer-organization": 345
+   },
+   "titles": {
+    "dbms": "DBMS",
+    "sql": "SQL",
+    "networking": "Computer Networks",
+    "os": "Operating Systems",
+    "dsa": "Data Structures & Algorithms",
+    "software-engineering": "Software Engineering",
+    "programming-oop": "Programming & OOP",
+    "web": "Web Technologies",
+    "security": "Information Security",
+    "cloud-emerging": "Cloud & Emerging Technologies",
+    "data-warehousing": "Data Warehousing, Data Mining & ML",
+    "computer-organization": "Computer Organization & Architecture"
+   }
+  }
+ ]
+}

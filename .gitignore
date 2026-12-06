@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dev-dist/
+*.local
+.DS_Store
+.vite/
+coverage/
+__pycache__/
+*.pyc
+# source PDFs and OCR working files for the content pipeline stay out of the repo
+tools/**/work/
+tools/**/peek/
+*.pdf
+.wrangler/

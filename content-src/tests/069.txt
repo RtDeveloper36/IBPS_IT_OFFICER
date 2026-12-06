@@ -1,0 +1,1262 @@
+TITLE: IBPS SO IT Officer – PK Mock 5
+SUBJECT: it-knowledge
+
+Q: A database enforces the rule Account\_Balance ≥ 0. A transaction tries to withdraw an amount that would make the balance negative, and the DBMS rejects it before committing. Which ACID property is primarily responsible?
+A) Consistency *
+B) Isolation
+C) Atomicity
+D) Durability
+E) None of these
+EXP: Balance ≥ 0 is an integrity constraint. Consistency guarantees a transaction moves the database from one valid state to another, so a write that would break the constraint is rejected before commit. (Atomicity = all-or-nothing; Isolation = concurrent txns don't interfere; Durability = committed data survives crashes.)
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A transaction acquires all the locks it needs before releasing any lock. Which concurrency-control protocol is being followed?
+A) Multiversion Concurrency Control (MVCC)
+B) Two-Phase Locking (2PL) *
+C) Validation-Based (Optimistic) Concurrency Control
+D) Timestamp Ordering
+E) None of these
+EXP: 2PL has a growing phase (only acquire locks) then a shrinking phase (only release locks). Acquiring every lock before releasing any is exactly the 2PL rule, which guarantees conflict-serializable schedules.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Two transactions simultaneously update the same customer balance, yet the DBMS ensures each behaves as if it were executing alone even though execution overlaps. Which property is primarily responsible?
+A) Consistency
+B) Durability
+C) Isolation *
+D) Atomicity
+E) None of these
+EXP: Isolation ensures concurrent transactions produce the same result as if they had run serially, even when their execution overlaps.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A transaction with timestamp 50 attempts to write a data item that was already written by a transaction with timestamp 100. Under the basic Timestamp Ordering protocol, what generally happens?
+A) Both transactions wait
+B) The newer transaction (timestamp 100) is rolled back
+C) A deadlock occurs
+D) The older transaction (timestamp 50) is rolled back *
+E) None of these
+EXP: A write by TS=50 on an item already written by TS=100 is a late/obsolete write (its 50 < the item's write-timestamp 100), so the older transaction is aborted and restarted. (Thomas' Write Rule instead simply ignores the obsolete write.)
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Transaction T1 updates an employee's salary but has not committed. T2 tries to read the updated salary but is prevented until T1 completes. Which ACID property causes this?
+A) Consistency
+B) Atomicity
+C) Isolation *
+D) Durability
+E) None of these
+EXP: Blocking T2 from reading T1's uncommitted change (avoiding a dirty read) is enforced by Isolation: T1 holds an exclusive lock until it finishes.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Once a transaction commits, its effects survive even if the server loses power immediately afterwards. Which property guarantees this?
+A) Consistency
+B) Atomicity
+C) Isolation
+D) Durability *
+E) None of these
+EXP: Durability guarantees that a committed transaction's effects persist through crashes, typically via write-ahead logging and flushing to non-volatile storage.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A fund transfer debits the source account but the system fails before crediting the destination, so the DBMS rolls back the debit entirely. Which property is responsible?
+A) Isolation
+B) Consistency
+C) Durability
+D) Atomicity *
+E) None of these
+EXP: Atomicity makes a transaction all-or-nothing. A transfer that debited but failed before crediting is rolled back completely so no partial effect remains.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Two transactions each hold a lock the other needs and neither can proceed. What is this situation called?
+A) Livelock
+B) Starvation
+C) Race condition
+D) Deadlock *
+E) None of these
+EXP: A deadlock is a circular wait where each transaction holds a lock the other needs. DBMSs resolve it via wait-die/wound-wait schemes or a wait-for-graph victim rollback.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A recovery scheme requires the log record describing a change to reach stable storage BEFORE the corresponding data page is written to disk. This rule is:
+A) Shadow paging
+B) Two-phase commit
+C) Write-Ahead Logging (WAL) *
+D) Checkpointing only
+E) None of these
+EXP: The WAL rule forces the log record to be persisted before the data page it describes, which is what makes crash recovery (undo for atomicity, redo for durability) possible.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A schedule's precedence (conflict) graph is drawn and found to contain no cycle. What can you conclude?
+A) The schedule is conflict-serializable *
+B) The schedule violates atomicity
+C) The schedule suffers from a deadlock
+D) The schedule is guaranteed recoverable
+E) None of these
+EXP: A schedule is conflict-serializable if and only if its precedence graph is acyclic. Serializability and recoverability are independent — an acyclic graph says nothing about recoverability.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: T2 reads a value written by T1, and T2 is allowed to commit only after T1 commits. What kind of schedule is this?
+A) A cascadeless schedule
+B) A non-serializable schedule
+C) A recoverable schedule *
+D) A strict schedule
+E) None of these
+EXP: In a recoverable schedule, if T2 reads data written by T1 then T2 commits only after T1 commits, so a later abort of T1 never leaves T2's commit depending on lost data.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Two transactions both read balance = 100, each add 50, and write back; the final stored balance is 150 instead of 200. Which concurrency problem occurred?
+A) Phantom read
+B) Lost update problem *
+C) Dirty read
+D) Unrepeatable read
+E) None of these
+EXP: Both transactions read the same initial value and overwrite each other's result, so one update is lost. Proper isolation (locking or higher isolation levels) prevents it.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A table ORDER\_DETAILS stores Order\_ID, Product\_ID and Quantity, and one order may contain multiple products. Which key is most appropriate?
+A) Foreign Key (Quantity)
+B) Super Key (Order_ID)
+C) Composite Primary Key (Order_ID, Product_ID) *
+D) Candidate Key (Product_ID)
+E) None of these
+EXP: Because an order contains many products, neither Order_ID nor Product_ID alone is unique per row; the pair (Order_ID, Product_ID) together uniquely identifies each line item, so it is the composite primary key.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: An employee row references Department\_ID = 20, but no such department exists in the DEPARTMENT table. Which integrity constraint is violated?
+A) Entity Integrity
+B) Key Integrity
+C) Referential Integrity *
+D) Domain Integrity
+E) None of these
+EXP: Referential integrity requires a foreign-key value to match an existing primary-key value in the referenced table (or be NULL). Pointing to a non-existent Department_ID violates it.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: In a banking schema, each ACCOUNT has a unique Account\_Number and a Customer\_ID that references the CUSTOMER table. Which statement is correct?
+A) Account_Number is a Foreign Key
+B) Customer_ID is a Candidate Key of ACCOUNT
+C) CUSTOMER and ACCOUNT have an M:N relationship
+D) Customer_ID acts as a Foreign Key ensuring Referential Integrity *
+E) None of these
+EXP: Account_Number is ACCOUNT's primary key (unique per account); Customer_ID references CUSTOMER, so it is a foreign key enforcing referential integrity. Each account maps to one customer, making it 1:N, not M:N.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: EMPLOYEE(Emp\_ID, Aadhaar\_No, Email, Name, Department) where every employee has a unique Emp\_ID, a unique Aadhaar\_No and a unique official Email. Which correctly identifies the candidate keys?
+A) Emp_ID and Aadhaar_No only
+B) Emp_ID, Aadhaar_No and Email *
+C) Name and Department
+D) Emp_ID only
+E) None of these
+EXP: A candidate key is any minimal attribute set that is unique for every row. Emp_ID, Aadhaar_No and Email are each independently unique, so all three are candidate keys; one becomes the primary key and the rest are alternate keys.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: BANK\_CUSTOMER has Customer\_ID, PAN\_Number, Aadhaar\_No and Email, all unique. If Customer\_ID is chosen as the Primary Key, then PAN\_Number, Aadhaar\_No and Email become:
+A) Super Keys only, but not Candidate Keys
+B) A Composite Candidate Key
+C) Foreign Keys referencing another table
+D) Candidate Keys that function as Alternate Keys *
+E) None of these
+EXP: Since all four are individually unique, all are candidate keys. Once Customer_ID is chosen as the primary key, the remaining candidate keys (PAN, Aadhaar, Email) are called alternate keys.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: An attempt to set a value of the primary-key column to NULL is rejected by the DBMS. Which rule enforces this?
+A) Cascading action
+B) Domain Integrity
+C) Referential Integrity
+D) Entity Integrity *
+E) None of these
+EXP: Entity integrity states that no part of a primary key may be NULL, so every row stays uniquely identifiable. Rejecting a NULL primary key enforces it.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Inserting 'M' into a Gender column defined to allow only 'Male' or 'Female' is rejected. Which integrity constraint is violated?
+A) Entity Integrity
+B) Key Integrity
+C) Referential Integrity
+D) Domain Integrity *
+E) None of these
+EXP: Domain integrity restricts a column's values to its declared domain / data type / CHECK set. A value outside the permitted set violates domain integrity.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Any attribute set that uniquely identifies rows but is not necessarily minimal is called:
+A) A super key *
+B) A foreign key
+C) A candidate key
+D) An alternate key
+E) None of these
+EXP: A super key is any set of attributes that uniquely identifies rows. A candidate key is a minimal super key; adding extra attributes to a candidate key gives a (non-minimal) super key.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A bank wants deleting a customer to automatically delete all of that customer's account rows. Which referential action achieves this?
+A) ON DELETE SET NULL
+B) ON DELETE RESTRICT
+C) ON DELETE NO ACTION
+D) ON DELETE CASCADE *
+E) None of these
+EXP: ON DELETE CASCADE propagates a parent-row deletion to all child rows referencing it, so deleting a customer removes their dependent account rows automatically.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A designer maps each improvement to a normal form: eliminates partial dependencies, then removes transitive dependencies, then removes repeating (non-atomic) values, then ensures every determinant is a candidate key. In that listed order, which sequence of normal forms is correct?
+A) 3NF → 2NF → 1NF → BCNF
+B) BCNF → 3NF → 2NF → 1NF
+C) 2NF → 3NF → 1NF → BCNF *
+D) 1NF → 2NF → 3NF → BCNF
+E) None of these
+EXP: Mapping each stated improvement to its normal form in the order given: eliminating partial dependencies = 2NF, removing transitive dependencies = 3NF, removing repeating values = 1NF, making every determinant a candidate key = BCNF. (Note the natural progression a table actually goes through is 1NF→2NF→3NF→BCNF.)
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Relation TEACHES(Student, Course, Instructor) is in 3NF, but every instructor teaches exactly one course, giving Instructor → Course where Instructor is not a candidate key. Which normal form is violated?
+A) 2NF
+B) 3NF
+C) 1NF
+D) BCNF *
+E) None of these
+EXP: BCNF requires every determinant (left side of a functional dependency) to be a candidate key. Instructor → Course holds but Instructor is not a candidate key, so BCNF is violated even though the relation is in 3NF.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: ORDER(Order\_ID, Product\_ID, Product\_Name, Quantity) has composite primary key (Order\_ID, Product\_ID), and Product\_Name depends only on Product\_ID. Into which normal form must it first be transformed to remove this dependency?
+A) BCNF
+B) 2NF *
+C) 3NF
+D) 1NF
+E) None of these
+EXP: Product_Name depends on only part of the composite key (Product_ID) — a partial dependency. Removing partial dependencies is done by converting to Second Normal Form (2NF).
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A column stores multiple phone numbers separated by commas in a single cell. Which normal form does this violate?
+A) BCNF
+B) Third Normal Form (3NF)
+C) First Normal Form (1NF) *
+D) Second Normal Form (2NF)
+E) None of these
+EXP: 1NF requires every attribute to hold a single atomic value with no repeating groups. Several phone numbers in one cell violate 1NF.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A non-key attribute depends on another non-key attribute (a transitive dependency). Converting to which normal form removes this?
+A) First Normal Form (1NF)
+B) Fourth Normal Form (4NF)
+C) Second Normal Form (2NF)
+D) Third Normal Form (3NF) *
+E) None of these
+EXP: A transitive dependency (non-key → non-key) is removed by 3NF, which requires non-key attributes to depend only on the whole candidate key and nothing else.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A reporting database deliberately reintroduces redundancy (e.g. storing a pre-computed total) to make reads faster. This is called:
+A) Normalization to BCNF
+B) Vertical fragmentation
+C) Denormalization *
+D) Referential integrity
+E) None of these
+EXP: Denormalization intentionally adds redundancy to cut join cost and speed up reads, trading storage and consistency-maintenance effort for query performance.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A company changes the length of the Employee\_Name column from 30 to 60 characters without modifying any stored rows. Which SQL command category is primarily involved?
+A) TCL
+B) DML
+C) DDL *
+D) DCL
+E) None of these
+EXP: ALTER TABLE ... MODIFY changes the table's structure (schema), a Data Definition Language (DDL) operation. DML changes data, DCL manages permissions, TCL manages transactions.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: After merging, management wants a report of employees in both databases, employees only in the first, and employees only in the second. Which join satisfies this?
+A) LEFT OUTER JOIN
+B) INNER JOIN
+C) CROSS JOIN
+D) FULL OUTER JOIN *
+E) None of these
+EXP: A FULL OUTER JOIN returns matching rows plus unmatched rows from both sides (NULL-padded), giving employees in both databases as well as those in only one side.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A column is defined with DEFAULT 'General'. An INSERT statement explicitly passes NULL for that (nullable) column. What value is stored?
+A) An empty string ''
+B) NULL *
+C) 'General'
+D) A syntax error is raised
+E) None of these
+EXP: A DEFAULT is used only when the column is omitted from the INSERT. Explicitly supplying NULL overrides the default, so NULL is stored.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A nullable column has CHECK (Salary > 5000). Which of these operations will successfully execute?
+A) Inserting a row where Salary is 4000
+B) Inserting a row where Salary is -1000
+C) Inserting a row where Salary is NULL *
+D) Updating an existing salary from 6000 to 3000
+E) None of these
+EXP: A CHECK rejects a row only when the condition is FALSE. NULL > 5000 evaluates to UNKNOWN (not FALSE), so a NULL salary is accepted; 4000 and -1000 are FALSE and rejected, and updating 6000→3000 also fails the check.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A DBA runs GRANT SELECT ON accounts TO clerk. Which SQL command category is this?
+A) TCL
+B) DCL *
+C) DDL
+D) DML
+E) None of these
+EXP: GRANT and REVOKE manage privileges and belong to the Data Control Language (DCL) category.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: COMMIT, ROLLBACK and SAVEPOINT belong to which SQL command category?
+A) DML
+B) DCL
+C) TCL *
+D) DDL
+E) None of these
+EXP: COMMIT, ROLLBACK and SAVEPOINT control transaction boundaries and are Transaction Control Language (TCL) statements.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: You need to remove all rows from a large table quickly, keep the table structure, and reset the identity counter, without a WHERE clause. Which command fits best?
+A) ALTER
+B) DELETE
+C) DROP
+D) TRUNCATE *
+E) None of these
+EXP: TRUNCATE (DDL) removes all rows quickly without logging each row and cannot be filtered; DELETE (DML) removes rows row-by-row, can be filtered and rolled back; DROP removes the whole table.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: You want only those customers who have placed at least one matching order. Which join returns exactly this?
+A) CROSS JOIN
+B) LEFT OUTER JOIN
+C) INNER JOIN *
+D) FULL OUTER JOIN
+E) None of these
+EXP: An INNER JOIN returns only rows that have a match in both tables — i.e., customers who have at least one order.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A column holds the values 100, 200 and NULL. What does AVG(column) return?
+A) 100
+B) 150 *
+C) NULL
+D) 300
+E) None of these
+EXP: Aggregate functions ignore NULLs. AVG counts only non-NULL values: (100 + 200) / 2 = 150. (SUM would be 300; COUNT(column) would be 2.)
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: You want to list only branches whose total deposits exceed 1 crore — a condition on an aggregate after grouping. Which clause do you use?
+A) HAVING *
+B) WHERE
+C) GROUP BY alone
+D) ORDER BY
+E) None of these
+EXP: WHERE filters individual rows before grouping; HAVING filters groups after GROUP BY / aggregation, so a condition on SUM(...) must use HAVING.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: You want to combine two SELECT result sets and eliminate duplicate rows. Which operator do you use?
+A) UNION ALL
+B) JOIN
+C) UNION *
+D) INTERSECT
+E) None of these
+EXP: UNION merges two result sets and removes duplicates; UNION ALL keeps duplicates (and is faster because it skips de-duplication).
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: An inner query that references a column from the outer query and is re-evaluated once per outer row is called:
+A) A common table expression
+B) A correlated subquery *
+C) A non-correlated (simple) subquery
+D) A cross join
+E) None of these
+EXP: A correlated subquery depends on the outer query's current row and runs once per outer row; a non-correlated subquery runs once independently.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A payroll app stores records in an array; frequent insertions between existing records degrade performance because many elements shift each time. Which data structure most effectively reduces this overhead?
+A) Queue
+B) Stack
+C) Heap
+D) Singly Linked List *
+E) None of these
+EXP: Inserting in the middle of an array shifts all following elements (O(n)). A linked list inserts by relinking pointers in O(1) once the position is known, avoiding shifts.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: An airport check-in line serves passengers strictly in arrival order: new passengers join one end while service happens at the opposite end. Which operations describe this?
+A) Insert Anywhere and Delete Anywhere
+B) Push at Front and Pop at Rear on a stack
+C) Enqueue at Rear and Dequeue from Front *
+D) Push and Pop at the same end
+E) None of these
+EXP: Serving in arrival order with additions at one end and removals at the other is a queue (FIFO): enqueue at the rear, dequeue at the front.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: During recursion, the parameters, return address and local variables of each active function call are primarily stored in the:
+A) Heap Memory
+B) CPU Cache
+C) Secondary Storage
+D) Call Stack *
+E) None of these
+EXP: Each active call pushes an activation record (stack frame) with its parameters, return address and locals onto the call stack; returning pops it.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Which pairing between a data structure and its typical system application is INCORRECT?
+A) Queue — Breadth-First Search (BFS)
+B) Queue — CPU process scheduling (FCFS)
+C) Stack — Print Spooler management *
+D) Stack — Recursion / function-call management
+E) None of these
+EXP: Print spooling serves jobs in arrival order, which is a Queue (FIFO), not a Stack. The other three pairings are correct, so the Stack–Print Spooler pairing is the wrong one.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A traversal visits nodes level by level, starting at the root and moving left to right within each level. Which auxiliary data structure is primarily required?
+A) Queue *
+B) Heap
+C) Hash Table
+D) Stack
+E) None of these
+EXP: Level-order (breadth-first) traversal uses a queue to hold the next level's nodes in FIFO order. (DFS / preorder / postorder use a stack.)
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Technique X probes the next adjacent slot; Technique Y uses quadratic increments; Technique Z uses a second hash function for the probe step. Identify X, Y, Z.
+A) Linear Probing – Quadratic Probing – Double Hashing *
+B) Separate Chaining – Linear Probing – Double Hashing
+C) Quadratic Probing – Double Hashing – Linear Probing
+D) Double Hashing – Linear Probing – Quadratic Probing
+E) None of these
+EXP: Linear probing checks the next adjacent slot; quadratic probing uses quadratic increments (i²); double hashing uses a second hash function to compute the probe interval.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A company's record count grows unpredictably and it wants collision handling where each bucket expands dynamically without depending on empty table slots. Which technique is most suitable?
+A) Quadratic Probing
+B) Double Hashing
+C) Linear Probing
+D) Separate Chaining *
+E) None of these
+EXP: Separate chaining stores collisions in a per-bucket linked list, so each bucket grows dynamically and the table never 'fills up' — unlike open addressing (probing), which needs empty slots.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Traversal X = Root→Left→Right, Y = Left→Root→Right, Z = Left→Right→Root, W = nodes visited level by level. Identify X, Y, Z, W.
+A) Inorder, Preorder, Postorder, Level-order
+B) Level-order, Preorder, Postorder, Inorder
+C) Preorder, Postorder, Inorder, BFS
+D) Preorder, Inorder, Postorder, Level-order *
+E) None of these
+EXP: Root→Left→Right = Preorder, Left→Root→Right = Inorder, Left→Right→Root = Postorder, and visiting nodes level by level = Level-order (BFS).
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Which statement about Inorder, Preorder and Postorder traversals is correct?
+A) Only Inorder visits the left subtree before the right
+B) All three visit the left subtree before the right; they differ only in where the root is processed *
+C) They differ in which subtree is visited first, not in root position
+D) Postorder visits the right subtree before the left
+E) None of these
+EXP: Inorder (L-Root-R), Preorder (Root-L-R) and Postorder (L-R-Root) all recurse into the left subtree before the right; they only disagree on when the root is processed.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A road network is a connected weighted graph with all non-negative edge weights, and a navigation system must compute the shortest distance from one city to every other city as efficiently as possible. Which algorithm is most appropriate?
+A) Dijkstra's Algorithm using a priority queue *
+B) Floyd–Warshall, because it computes all-pairs paths
+C) Bellman–Ford, because it is faster on sparse graphs
+D) Depth-First Search, because every vertex is visited once
+E) None of these
+EXP: Single-source shortest paths with non-negative weights is solved most efficiently by Dijkstra with a min-priority queue (O(E log V)). Bellman–Ford is slower (needed only for negative edges); Floyd–Warshall solves the larger all-pairs problem.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: An in-order traversal of a Binary Search Tree produces the keys in what order?
+A) Descending order
+B) Random order
+C) Level order
+D) Ascending sorted order *
+E) None of these
+EXP: For a BST, an in-order traversal (Left–Root–Right) visits keys in ascending sorted order — a common way to output BST data sorted.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: In a structure where every parent is greater than or equal to its children and the maximum element is always at the root, the structure is a:
+A) Max-Heap *
+B) Binary Search Tree
+C) AVL Tree
+D) Min-Heap
+E) None of these
+EXP: In a max-heap every parent is ≥ its children, so the maximum element is always at the root — used for priority queues and Heap Sort.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Using a stack, evaluate the postfix expression: 5 3 + 2 \*
+A) 25
+B) 13
+C) 40
+D) 16 *
+E) None of these
+EXP: Postfix evaluation: 5 3 + = 8, then 8 2 * = 16.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: In a heap stored in a 0-indexed array, the children of the node at index i are at indices:
+A) i + 1 and i + 2
+B) 2i + 1 and 2i + 2 *
+C) i/2 and i/2 + 1
+D) 2i and 2i + 1
+E) None of these
+EXP: In a 0-indexed array heap, node i's left child is at 2i+1, right child at 2i+2, and parent at ⌊(i−1)/2⌋.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: You must connect all vertices of a weighted graph with the minimum total edge weight and no cycle. Which algorithms solve this?
+A) A Minimum Spanning Tree algorithm (Prim's or Kruskal's) *
+B) Dijkstra's shortest-path algorithm
+C) Depth-First Search
+D) Topological sort
+E) None of these
+EXP: Connecting all vertices with minimum total weight and no cycle is the Minimum Spanning Tree problem, solved by Prim's or Kruskal's — different from shortest paths.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: You need shortest paths in a graph that contains some negative edge weights (but no negative cycle). Which algorithm is appropriate?
+A) Bellman–Ford Algorithm *
+B) Prim's Algorithm
+C) Dijkstra's Algorithm
+D) Breadth-First Search
+E) None of these
+EXP: Bellman–Ford handles negative edge weights and can detect negative cycles; Dijkstra fails when edges are negative.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Depth-First Search explores as deep as possible before backtracking. Which auxiliary mechanism does it use?
+A) A heap
+B) A stack (explicit stack or recursion) *
+C) A hash table
+D) A queue
+E) None of these
+EXP: DFS goes deep first, backtracking via a stack — an explicit stack or the call stack through recursion. BFS uses a queue.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A hospital system declares patient records private and allows access only through controlled methods that verify authorization. What is the primary objective?
+A) Protect data integrity by preventing unauthorized direct access *
+B) Improve recursion performance
+C) Increase inheritance depth
+D) Reduce method overloading
+E) None of these
+EXP: Declaring data private and exposing it only through controlled methods (checked getters/setters) is encapsulation; its goal is to protect data integrity by preventing uncontrolled direct access.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: In the context of inheritance, the Diamond Problem is primarily associated with:
+A) Memory leakage from repeated constructor calls in a deep hierarchy
+B) Ambiguity caused when a class inherits the same member through multiple inheritance paths *
+C) Inability of a derived class to override a superclass method
+D) A runtime exception when an abstract class is instantiated through a subclass
+E) None of these
+EXP: The Diamond Problem arises in multiple inheritance when a class inherits the same member from two paths back to a common ancestor, making it ambiguous. (Resolved by virtual inheritance in C++ or interfaces/MRO elsewhere.)
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Which Java access modifier allows a class member to be accessible within its own package AND by subclasses in different packages?
+A) protected *
+B) default (package-private)
+C) private
+D) public
+E) None of these
+EXP: protected members are accessible within the same package and by subclasses in other packages. default (package-private) is limited to the same package; private is limited to the class itself; public is everywhere.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: When a member is declared static within a class, how is its memory allocated?
+A) Memory is allocated on the stack each time a method runs
+B) A single shared copy is allocated at class-loading time and shared by all instances *
+C) A new copy is allocated for every subclass
+D) A separate copy is created for every object when its constructor runs
+E) None of these
+EXP: A static member belongs to the class, not to objects: one shared copy is created when the class is loaded and all instances share it.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A single method call behaves differently depending on the actual object type at run time (method overriding). Which OOP principle is this?
+A) Encapsulation
+B) Composition
+C) Polymorphism *
+D) Abstraction
+E) None of these
+EXP: Polymorphism lets one interface/method call produce different behaviour depending on the actual object type (run-time method overriding / dynamic dispatch).
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Hiding internal implementation details and exposing only essential behaviour, typically via abstract classes or interfaces, is called:
+A) Encapsulation
+B) Polymorphism
+C) Inheritance
+D) Abstraction *
+E) None of these
+EXP: Abstraction hides internal implementation and exposes only essential features/behaviour. (Encapsulation bundles data with methods and controls access to it.)
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A subclass reuses and extends the fields and methods of a superclass, modelling an IS-A relationship. Which OOP principle is this?
+A) Encapsulation
+B) Abstraction
+C) Inheritance *
+D) Aggregation
+E) None of these
+EXP: Inheritance models an IS-A relationship, letting a subclass reuse and extend a superclass's members.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Two methods in the same class share a name but have different parameter lists, and the compiler chooses which to call. This is:
+A) Abstraction
+B) Method overriding (run-time polymorphism)
+C) Method overloading (compile-time polymorphism) *
+D) Method hiding
+E) None of these
+EXP: Overloading defines multiple methods with the same name but different parameter lists in one class; the compiler picks the right one (static binding). Overriding replaces a superclass method at run time.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Which keyword prevents a class from being subclassed or a method from being overridden?
+A) protected
+B) final *
+C) static
+D) abstract
+E) None of these
+EXP: A final class cannot be extended and a final method cannot be overridden; a final variable cannot be reassigned.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A class that cannot be instantiated directly and may contain both implemented and unimplemented methods is:
+A) An abstract class *
+B) A static class
+C) A final class
+D) An interface containing only default methods
+E) None of these
+EXP: An abstract class cannot be instantiated directly and can contain both abstract (unimplemented) and concrete methods; subclasses provide the missing implementations.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A computer has 8 GB RAM but runs applications needing over 20 GB combined, yet all keep executing with degraded performance. Which OS concept primarily makes this possible?
+A) Virtual Memory *
+B) Register Allocation
+C) DMA
+D) Cache Memory
+E) None of these
+EXP: Virtual memory lets total address space exceed physical RAM by keeping inactive pages on disk and paging them in on demand; heavy paging degrades performance but execution continues.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A process is loaded but only the pages actually referenced are brought into RAM; a reference to a page not in memory triggers a load from secondary storage. Which technique is this?
+A) Demand Paging *
+B) Segmentation
+C) Static Partitioning
+D) Memory Compaction
+E) None of these
+EXP: Demand paging loads a page into RAM only when first referenced; accessing a page not in memory causes a page fault that fetches it from disk.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Algorithm X replaces the oldest page in memory; Algorithm Y replaces the page unused for the longest time; Algorithm Z replaces the page not needed for the longest period in the future. Identify X, Y, Z.
+A) Optimal – FIFO – LRU
+B) LRU – FIFO – Optimal
+C) FIFO – LRU – Optimal *
+D) FIFO – LFU – Optimal
+E) None of these
+EXP: Replacing the oldest page = FIFO; replacing the least-recently-used = LRU; replacing the page not needed for the longest future time = Optimal (Belady's, a theoretical benchmark).
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A page-replacement algorithm never replaces a page expected to be referenced again soon. Which fundamental property is it exploiting?
+A) Temporal Locality *
+B) External Fragmentation
+C) Mutual Exclusion
+D) Deadlock Prevention
+E) None of these
+EXP: Temporal locality is the tendency to reuse recently accessed data soon; keeping such pages in memory exploits it to reduce page faults.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A process finishes I/O and is eligible to execute again, but the CPU is busy with another process. Which state does it enter immediately after the I/O completes?
+A) Terminated
+B) Waiting
+C) Running
+D) Ready *
+E) None of these
+EXP: After I/O completes the process can run but must wait for the CPU, so it moves from Waiting to Ready (Ready → Running only when the scheduler dispatches it).
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A timer interrupt occurs, so the OS saves the current process's execution information and loads another process for execution. Which activity is this?
+A) Fragmentation
+B) Paging
+C) Deadlock Recovery
+D) Context Switching *
+E) None of these
+EXP: Saving the running process's state (registers, PC) into its PCB and loading another process's state is a context switch, here triggered by the timer interrupt (preemption).
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Consider: (1) Paging uses fixed-size pages, (2) Segmentation uses variable-size segments, (3) Paging eliminates external fragmentation, (4) Segmentation may suffer external fragmentation. Which are correct?
+A) All four statements are correct *
+B) Only statements 1, 3 and 4 are correct
+C) Only statements 1 and 2 are correct
+D) Only statements 2 and 3 are correct
+E) None of these
+EXP: Paging uses fixed-size pages and eliminates external fragmentation (but has internal fragmentation); segmentation uses variable-size segments and can suffer external fragmentation. All four hold.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A scheduling algorithm always executes the process with the highest priority. Which disadvantage is commonly associated with it?
+A) Paging
+B) Deadlock
+C) Fragmentation
+D) Starvation *
+E) None of these
+EXP: Strict priority scheduling can starve low-priority processes indefinitely if higher-priority ones keep arriving; aging (gradually raising a waiting process's priority) is the usual fix.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Multiple threads access and update a shared bank account balance without proper synchronization. Which problem is most likely to occur?
+A) Deadlock only
+B) Race Condition *
+C) Paging
+D) Thrashing
+E) None of these
+EXP: Unsynchronized read-modify-write on shared data makes the final result depend on thread interleaving — a race condition. A lock/semaphore around the critical section prevents it.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Which information is typically stored in the Process Control Block (PCB)?
+A) Process ID, Program Counter, CPU registers, Scheduling info and Memory-management info (all of them) *
+B) Process ID and Program Counter only
+C) Process ID, CPU registers and Scheduling info only
+D) Program Counter, CPU registers and Memory info only
+E) None of these
+EXP: The PCB stores all per-process state the OS needs: PID, program counter, CPU registers, scheduling information and memory-management information (plus accounting and I/O status).
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A user application tries to access a privileged hardware device directly; the OS blocks it and requires a system call instead. Which concept is primarily involved?
+A) Page replacement only
+B) User mode and kernel mode separation *
+C) Static linking
+D) Database normalization
+E) None of these
+EXP: Privileged operations run only in kernel mode; a user-mode application must request them via a system call that traps into the kernel. This protection boundary is the user/kernel mode separation.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A Linux administrator wants to continuously monitor running processes, CPU usage and memory utilization in real time. Which command is most appropriate?
+A) who
+B) jobs
+C) top *
+D) ps
+E) None of these
+EXP: top gives a live, continuously updating view of processes with CPU and memory usage; ps is a one-time snapshot.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A process has stopped responding but its PID is known. Which command is primarily used to terminate it?
+A) logout
+B) shutdown
+C) kill *
+D) exit
+E) None of these
+EXP: kill <PID> sends a signal (default SIGTERM) to terminate that process; kill -9 sends SIGKILL for a forced stop.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A log file has millions of records and the administrator wants only the lines containing the word ERROR. Which command is most appropriate?
+A) grep *
+B) cat
+C) head
+D) tail
+E) None of these
+EXP: grep filters lines matching a pattern, e.g. grep "ERROR" logfile prints only lines containing ERROR. cat dumps the whole file; head/tail show the start/end.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: The system spends most of its time swapping pages in and out instead of executing processes, and throughput collapses. This condition is called:
+A) Thrashing *
+B) External fragmentation
+C) Deadlock
+D) Starvation
+E) None of these
+EXP: Thrashing occurs when the page-fault rate is so high that the CPU spends most of its time paging rather than doing useful work. Reducing multiprogramming or using working-set control helps.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: The four necessary conditions for deadlock are mutual exclusion, hold-and-wait, no preemption and:
+A) Starvation
+B) Circular wait *
+C) Aging
+D) Thrashing
+E) None of these
+EXP: The four Coffman conditions necessary for deadlock are mutual exclusion, hold-and-wait, no preemption and circular wait; breaking any one prevents deadlock.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Using FIFO page replacement with 3 frames on the reference string 1, 2, 3, 4, 1, 2, 5, how many page faults occur?
+A) 6
+B) 7 *
+C) 5
+D) 8
+E) None of these
+EXP: FIFO, 3 frames: the first three references fault to fill the frames, then 4 evicts 1, 1 evicts 2, 2 evicts 3, and 5 evicts 4 — every reference is a miss, giving 7 page faults.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A scheduler gives each ready process a fixed time slice in circular order, preempting on expiry. Which scheduling algorithm is this?
+A) Priority (non-preemptive)
+B) Round Robin *
+C) First-Come First-Served (FCFS)
+D) Shortest Job First (SJF)
+E) None of these
+EXP: Round Robin assigns each process a fixed time quantum in circular order, preempting on expiry — good for time-sharing responsiveness. FCFS and non-preemptive SJF are not time-sliced.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Running chmod 755 on a file sets its permission bits to:
+A) r-xr-xr-x
+B) rwxr-xr-x *
+C) rwxrwxrwx
+D) rw-r--r--
+E) None of these
+EXP: 755 octal = owner 7 (rwx), group 5 (r-x), others 5 (r-x) → rwxr-xr-x. (644 would be rw-r--r--.)
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Which protocol pair operates primarily at the Application Layer of the OSI model?
+A) HTTP and SMTP *
+B) IP and ICMP
+C) TCP and UDP
+D) Ethernet and PPP
+E) None of these
+EXP: HTTP (web) and SMTP (email) are application-layer protocols. TCP/UDP are transport-layer, IP/ICMP network-layer, Ethernet/PPP data-link-layer.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Which IPv6 address type identifies a group of interfaces and delivers a packet to all members of that group?
+A) Unicast
+B) Anycast
+C) Loopback
+D) Multicast *
+E) None of these
+EXP: A multicast address identifies a group of interfaces; a packet sent to it is delivered to all members. (IPv6 has no broadcast; anycast delivers to the nearest single member.)
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A switch receives an Ethernet frame whose destination MAC already exists in its MAC address table. What is it most likely to do?
+A) Send the frame to the default gateway
+B) Broadcast the frame to every connected port
+C) Forward the frame only to the port associated with the destination MAC address *
+D) Convert the frame into an IP packet before forwarding
+E) None of these
+EXP: A switch consults its MAC table; if the destination MAC is known it forwards the frame out only that port (unicast). It floods only when the MAC is unknown.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A router consults its routing table before forwarding a packet to a remote network. What is the primary purpose of the routing table?
+A) Translate IP addresses into MAC addresses
+B) Maintain DNS records
+C) Determine the best next hop or outgoing interface toward the destination network *
+D) Store MAC addresses of connected hosts
+E) None of these
+EXP: A routing table maps destination networks to the best next hop and outgoing interface. (ARP maps IP→MAC; DNS maps name→IP.)
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A branch router has a default route plus routes for its directly connected networks. When is the default route typically used?
+A) Whenever a packet is received
+B) Only for broadcast traffic
+C) Only during routing protocol failures
+D) When no more specific route exists for the destination network *
+E) None of these
+EXP: The default route (0.0.0.0/0) is the route of last resort, used only when the destination matches no more-specific entry (longest-prefix match).
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Which sequence lists the OSI Reference Model from the lowest layer to the highest?
+A) Data Link → Physical → Network → Transport → Session → Presentation → Application
+B) Physical → Data Link → Network → Transport → Session → Presentation → Application *
+C) Application → Presentation → Session → Transport → Network → Data Link → Physical
+D) Physical → Network → Data Link → Transport → Session → Presentation → Application
+E) None of these
+EXP: Bottom to top: Physical, Data Link, Network, Transport, Session, Presentation, Application (mnemonic: Please Do Not Throw Sausage Pizza Away).
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A network engineer captures binary electrical signals transmitted through a copper cable connecting two switches. Which OSI layer is primarily responsible for transmitting these raw bits?
+A) Transport
+B) Physical *
+C) Data Link
+D) Network
+E) None of these
+EXP: Transmitting raw bits as electrical/optical signals over the physical medium is the job of the Physical layer (Layer 1). Data Link works with frames, Network with packets, Transport with segments.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Which class of IPv4 addresses has a first octet ranging from 192 to 223?
+A) Class C *
+B) Class A
+C) Class B
+D) Class D
+E) None of these
+EXP: Classful first-octet ranges: A = 1–126, B = 128–191, C = 192–223, D = 224–239 (multicast), E = 240–255.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Which of the following IPv4 addresses belongs to a private address range?
+A) 172.20.5.10 *
+B) 150.20.10.5
+C) 203.45.12.1
+D) 8.8.8.8
+E) None of these
+EXP: Private ranges are 10.0.0.0/8, 172.16.0.0–172.31.255.255 (/12) and 192.168.0.0/16. 172.20.5.10 falls in the 172.16/12 block; 8.8.8.8 is Google public DNS.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A workstation needs to communicate with a host on a completely different IP network. Which device is contacted first?
+A) Switch
+B) Repeater
+C) Default Gateway *
+D) Hub
+E) None of these
+EXP: To reach a host on a different IP network, the sender forwards the packet to its default gateway (router), which routes it onward. Hubs/switches/repeaters operate within the local network only.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Which transport-layer protocol is connection-oriented and reliable, providing sequencing, acknowledgements and retransmission?
+A) UDP
+B) ICMP
+C) IP
+D) TCP *
+E) None of these
+EXP: TCP is connection-oriented and reliable (sequencing, ACKs, retransmission, flow/congestion control). UDP is connectionless and unreliable but low-overhead.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A client sends SYN, the server replies SYN-ACK, and the client sends ACK to open a connection. What is this?
+A) An ARP request/reply
+B) DNS resolution
+C) The TCP three-way handshake *
+D) The DHCP DORA exchange
+E) None of these
+EXP: TCP opens a connection with a three-way handshake: client SYN → server SYN-ACK → client ACK, synchronizing sequence numbers on both sides.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Which protocol resolves a human-readable domain name into an IP address?
+A) DHCP
+B) ARP
+C) ICMP
+D) DNS *
+E) None of these
+EXP: The Domain Name System maps names (e.g. bank.example.com) to IP addresses. ARP maps IP→MAC; DHCP assigns IPs; ICMP reports errors/diagnostics.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Which protocol resolves a known IPv4 address to a MAC address on the local link?
+A) DHCP
+B) DNS
+C) RARP
+D) ARP *
+E) None of these
+EXP: The Address Resolution Protocol finds the MAC address for a known IPv4 address on the local link. RARP does the reverse (MAC→IP) and is largely replaced by DHCP.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: How many usable host addresses are available in a /26 subnet?
+A) 62 *
+B) 64
+C) 30
+D) 126
+E) None of these
+EXP: A /26 leaves 6 host bits: 2^6 = 64 addresses, minus the network and broadcast address = 62 usable hosts.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: What is the length of an IPv6 address?
+A) 64 bits
+B) 32 bits
+C) 128 bits *
+D) 256 bits
+E) None of these
+EXP: IPv6 addresses are 128 bits (eight 16-bit hextets), vastly expanding the 32-bit IPv4 space.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: The IPv4 address 127.0.0.1 is a:
+A) Default gateway
+B) Loopback address *
+C) Broadcast address
+D) Private Class B address
+E) None of these
+EXP: 127.0.0.1 (the 127.0.0.0/8 block) is the IPv4 loopback used to reach the local host itself, commonly for testing.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A device that operates at the Physical layer and merely regenerates or repeats the signal, with no MAC or IP awareness, is a:
+A) Router
+B) Bridge
+C) Repeater / Hub *
+D) Switch
+E) None of these
+EXP: A repeater (and a hub, a multiport repeater) works at the Physical layer, regenerating/broadcasting signals with no MAC or IP awareness. Switches are Layer 2, routers Layer 3.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A financial institution must exchange a secret key with a party it has never communicated with, then use that shared key for all further communication for better performance. Which combination is most appropriate?
+A) Hashing followed by digital signatures
+B) Symmetric encryption for both the key exchange and the data
+C) Asymmetric encryption for key exchange, then symmetric encryption for data transfer *
+D) Digital signatures followed by hashing
+E) None of these
+EXP: Asymmetric (public-key) crypto securely exchanges a shared secret between parties with no prior contact; then fast symmetric encryption protects the bulk data. This hybrid model is how TLS works.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A hospital database performs daily backups. Which security objective is primarily achieved through the backups?
+A) Availability *
+B) Authentication
+C) Integrity
+D) Confidentiality
+E) None of these
+EXP: Backups let data be restored after loss/corruption/attack, supporting the Availability leg of the CIA triad. Encryption serves confidentiality; hashing/checks serve integrity.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: An online payment gateway verifies the server certificate, establishes a session key, encrypts payment data and detects any modification during transmission. Which technology performs all of this?
+A) TLS *
+B) SMTP
+C) HTTP
+D) DNS
+E) None of these
+EXP: TLS authenticates the server via its certificate, negotiates a session key, encrypts data (confidentiality) and uses a MAC to detect tampering (integrity) — exactly the steps described (HTTPS = HTTP over TLS).
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: In an ARP Poisoning (ARP Spoofing) attack, what critical association does the attacker alter on the local area network?
+A) Session ID to User Token
+B) IP address to Domain Name
+C) Domain Name to Port Number
+D) IP address to MAC address *
+E) None of these
+EXP: ARP spoofing sends forged ARP replies so victims map a target IP (often the gateway) to the attacker's MAC, letting the attacker intercept LAN traffic (a man-in-the-middle position).
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A web developer wants to stop session-ID cookies from being read by malicious scripts during an XSS attack. Which cookie attribute MUST be set?
+A) Secure
+B) HttpOnly *
+C) SameSite=Lax
+D) Path=/
+E) None of these
+EXP: The HttpOnly attribute stops client-side JavaScript (document.cookie) from reading the cookie, blocking session-ID theft via XSS. Secure forces HTTPS-only transmission; SameSite mitigates CSRF.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Which cryptographic hashing function produces a fixed 128-bit digest but is now considered security-compromised due to collision vulnerabilities?
+A) SHA-256
+B) SHA-1
+C) SHA-512
+D) MD5 *
+E) None of these
+EXP: MD5 produces a 128-bit digest and is broken by practical collision attacks, so it is unsafe for security use. SHA-1 is 160-bit (also deprecated); SHA-256/512 output 256/512 bits.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: The three core pillars of information security are Confidentiality, Integrity and:
+A) Accountability
+B) Authorization
+C) Availability *
+D) Authentication
+E) None of these
+EXP: The CIA triad is Confidentiality, Integrity and Availability — the core security objectives.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A sender encrypts data with the recipient's public key, and the recipient decrypts it with their private key. Which type of encryption is this?
+A) Symmetric encryption
+B) Steganography
+C) Asymmetric (public-key) encryption *
+D) Hashing
+E) None of these
+EXP: Asymmetric encryption uses a public/private key pair: encrypt with the recipient's public key, decrypt with their private key — no pre-shared secret needed.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: An algorithm uses the same secret key for both encryption and decryption and is fast enough for bulk data. Which type is it?
+A) Digital signature
+B) Hashing (SHA-256)
+C) Asymmetric encryption (RSA)
+D) Symmetric encryption (e.g. AES) *
+E) None of these
+EXP: Symmetric algorithms like AES use one shared key for both encryption and decryption and are fast, ideal for bulk data once a key is exchanged.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A one-way function that maps any input to a fixed-size fingerprint and is infeasible to reverse is a:
+A) Symmetric cipher
+B) Encoding scheme
+C) Asymmetric cipher
+D) Cryptographic hash function *
+E) None of these
+EXP: A cryptographic hash maps input of any size to a fixed-size digest, is one-way (irreversible) and collision-resistant — used for integrity checks and salted password storage.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: To provide authentication, integrity and non-repudiation for a message, the signer uses their private key to create a:
+A) A simple checksum
+B) Digital signature (verified with the signer's public key) *
+C) Symmetric ciphertext with a shared key
+D) A Base64 encoding
+E) None of these
+EXP: A digital signature is created with the signer's private key and verified with their public key, providing authentication, integrity and non-repudiation.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A digital certificate (X.509), signed by a trusted CA, binds an entity's identity to its:
+A) Public key *
+B) Symmetric session key
+C) Private key
+D) MAC address
+E) None of these
+EXP: An X.509 certificate binds an entity's identity to its public key. The matching private key is kept secret by the entity and never appears in the certificate.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Entering ' OR '1'='1 into a login form to manipulate the underlying query is which type of attack?
+A) Cross-Site Request Forgery (CSRF)
+B) SQL Injection *
+C) Cross-Site Scripting (XSS)
+D) Phishing
+E) None of these
+EXP: Injecting SQL such as ' OR '1'='1 into input that is concatenated into a query is SQL injection; parameterized queries / prepared statements prevent it.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: An online banking system is built as Phase 1 Login, Phase 2 Fund Transfer, Phase 3 Loan Management, Phase 4 Investments, and each phase becomes operational immediately after completion. Which SDLC model is illustrated?
+A) Incremental *
+B) Spiral
+C) Prototype
+D) Waterfall
+E) None of these
+EXP: The Incremental model delivers the system in successive builds, each becoming operational as it is completed (login, then transfer, then loans, ...). Waterfall delivers only once at the end.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Project A has stable requirements with strict documentation, Project B has frequently changing requirements with continuous feedback, and Project C has high technical risk needing repeated risk analysis. Which SDLC models fit A, B, C?
+A) Waterfall – Agile – Spiral *
+B) Prototype – Waterfall – V-Model
+C) Agile – Waterfall – Prototype
+D) Spiral – Agile – Waterfall
+E) None of these
+EXP: Stable requirements with heavy documentation suit Waterfall; frequently changing requirements with continuous feedback suit Agile; high technical risk needing repeated risk analysis suits Spiral.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A project manager insists that software be delivered in small working increments instead of waiting until the entire project is complete. Which Agile principle is primarily reflected?
+A) Freeze requirements before design
+B) Deliver working software frequently *
+C) Complete documentation before coding
+D) Perform testing only after development
+E) None of these
+EXP: An Agile principle is to deliver working software frequently in short increments so customers get value early and can give feedback.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Software tools that support the Analysis and Design phases of the SDLC are collectively known as:
+A) Reverse Engineering Tools
+B) Upper CASE Tools *
+C) Testing Tools
+D) Lower CASE Tools
+E) None of these
+EXP: Upper CASE tools support the early SDLC phases (planning, analysis, design — e.g. diagramming/modelling); Lower CASE tools support implementation, testing and maintenance.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: In a Data Flow Diagram (DFD), which symbol represents a data store (a file or database where information is kept)?
+A) A circle (bubble) representing a process
+B) A directed arrow indicating data movement
+C) An open-ended rectangle representing stored data *
+D) A rectangle representing an external entity
+E) None of these
+EXP: In a DFD a data store is drawn as an open-ended rectangle (or two parallel lines). Circles/bubbles are processes, arrows are data flows, and squares/rectangles are external entities.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: An SDLC model runs phases sequentially — requirements, design, implementation, testing, maintenance — each fully completed before the next, with little iteration. Which model is this?
+A) Spiral
+B) Waterfall *
+C) Incremental
+D) Agile
+E) None of these
+EXP: The classic Waterfall model runs phases sequentially, each completed before the next, with little going back — suited to stable, well-understood requirements.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A risk-driven SDLC model where each loop performs objective setting, risk analysis, engineering and evaluation, suited to large high-risk projects, is the:
+A) Spiral model *
+B) Prototype model
+C) Waterfall model
+D) V-Model
+E) None of these
+EXP: The Spiral model is risk-driven: each loop performs objective-setting, risk analysis, engineering and evaluation, making it suited to large, high-risk projects.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: In which SDLC model does every development phase have a corresponding testing phase, emphasizing verification and validation?
+A) RAD
+B) Waterfall
+C) Spiral
+D) V-Model *
+E) None of these
+EXP: The V-Model pairs every development phase with a corresponding test phase (e.g. module design ↔ unit testing, requirements ↔ acceptance testing), emphasizing verification and validation.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Which document records the agreed functional and non-functional requirements and serves as the reference for design and testing?
+A) Software Requirements Specification (SRS) *
+B) Test case document
+C) Data Flow Diagram (DFD)
+D) Software Design Document (SDD)
+E) None of these
+EXP: The SRS records the agreed functional and non-functional requirements and serves as the contract/reference for later design and testing.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Good software design aims for low coupling and high cohesion. Why is this desirable?
+A) Testing is no longer needed
+B) Modules become more independent and easier to maintain *
+C) Modules share more global data
+D) The CPU runs the program faster
+E) None of these
+EXP: Low coupling (few inter-module dependencies) and high cohesion (each module does one well-defined job) make a system easier to understand, test, change and reuse.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Testing that examines the internal code paths, branches and logic, requiring knowledge of the implementation, is called:
+A) Smoke testing
+B) Black-box testing
+C) White-box testing *
+D) Acceptance testing
+E) None of these
+EXP: White-box (structural) testing examines internal code paths and logic; black-box testing checks behaviour against requirements without knowledge of internals.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Re-running existing tests after a code change, to ensure previously working features still work, is called:
+A) Stress testing
+B) Unit testing
+C) Regression testing *
+D) Acceptance testing
+E) None of these
+EXP: Regression testing re-executes existing tests after modifications to confirm that previously working functionality has not broken.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Assume demo.txt exists.  with open("demo.txt","r") as f:  print(f.closed)  followed after the block by  print(f.closed)  — what is the output?
+A) True then True
+B) True then False
+C) False then True *
+D) False then False
+E) None of these
+EXP: Inside the with block the file is open, so f.closed is False; the with statement auto-closes the file on exit, so the second f.closed prints True.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Consider:  x = \[1,2,3\]  y = tuple(x)  x.append(4)  print(y)  — what is printed?
+A) [1, 2, 3]
+B) [1, 2, 3, 4]
+C) (1, 2, 3, 4)
+D) (1, 2, 3) *
+E) None of these
+EXP: tuple(x) makes an independent tuple copy. Appending to the list x does not affect the tuple y (tuples are immutable), so y stays (1, 2, 3).
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A browser sends an HTTP request to a web server; the server authenticates the user, keeps the login state across multiple pages, and later exposes account details via a lightweight JSON API. Which sequence identifies the technologies?
+A) SOAP → DNS → HTML
+B) Client-Server Architecture → Sessions/Cookies → REST API *
+C) Apache → SQL Injection → REST
+D) FTP → Cookies → SOAP
+E) None of these
+EXP: The browser/server interaction is client-server; login state kept across stateless HTTP pages uses sessions/cookies; the lightweight JSON API is REST.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A shopping website stores only a small identifier on the browser while all sensitive cart data stays on the server. Why is this design generally preferred?
+A) Sessions keep sensitive information on the server, reducing exposure on the client side *
+B) Cookies are always encrypted automatically
+C) Sessions eliminate the need for HTTP communication
+D) Cookies can store unlimited data
+E) None of these
+EXP: Storing only a session ID in the cookie and keeping the actual data server-side limits what an attacker can read or tamper with on the client, improving security.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A company builds mobile and web apps needing lightweight communication using JSON over HTTP with minimal overhead. Which API architecture is generally more suitable?
+A) RPC
+B) CORBA
+C) SOAP
+D) REST *
+E) None of these
+EXP: REST over HTTP with JSON is lightweight and low-overhead, ideal for mobile/web apps. SOAP is heavier (XML envelopes, strict standards).
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Which is the most commonly used Python library for general-purpose (classical) machine learning tasks?
+A) Scikit-learn *
+B) NumPy
+C) PyTorch
+D) TensorFlow
+E) None of these
+EXP: Scikit-learn is the go-to library for classical, general-purpose machine learning (classification, regression, clustering). TensorFlow/PyTorch target deep learning; NumPy is numerical arrays.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: What does the Python expression  \[x\*x for x in range(1,4)\]  evaluate to?
+A) [1, 4, 9] *
+B) [1, 4, 9, 16]
+C) [0, 1, 4]
+D) [1, 2, 3]
+E) None of these
+EXP: range(1,4) yields 1, 2, 3; squaring each gives [1, 4, 9]. (The upper bound 4 is excluded.)
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Which built-in Python data type is immutable?
+A) tuple *
+B) dict
+C) list
+D) set
+E) None of these
+EXP: Tuples are immutable (cannot be changed after creation); lists, dicts and (non-frozen) sets are mutable.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: REST APIs are described as 'stateless'. What does this mean?
+A) The server stores full session state for every client
+B) Each request is self-contained and the server keeps no client session state between requests *
+C) Only GET requests are allowed
+D) Requests must be sent in a fixed order
+E) None of these
+EXP: REST is stateless: every request carries all information needed to process it, and the server retains no client context between requests — improving scalability.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Which HTTP status code indicates that the requested resource was not found?
+A) 301
+B) 404 *
+C) 200
+D) 500
+E) None of these
+EXP: 404 means Not Found. 200 = OK, 301 = Moved Permanently, 500 = Internal Server Error.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: A Python collection that stores key→value pairs and is accessed by key is a:
+A) stack
+B) dictionary (dict) *
+C) list
+D) tuple
+E) None of these
+EXP: A Python dict stores key→value pairs and is accessed by key; lists and tuples are index-based sequences.
+Source: IBPS SO IT Officer PK Mock 5
+
+Q: Which lightweight, human-readable text format is most commonly used as the data-interchange format by REST APIs?
+A) CSV only
+B) JSON *
+C) A binary Protocol Buffer
+D) An XML SOAP envelope
+E) None of these
+EXP: JSON (JavaScript Object Notation) is a lightweight, human-readable text format widely used by REST APIs; SOAP uses heavier XML envelopes.
+Source: IBPS SO IT Officer PK Mock 5

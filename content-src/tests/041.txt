@@ -1,0 +1,485 @@
+TITLE: IBPS SO IT – Practice Set 10 (Medium)
+SUBJECT: it-knowledge
+
+Q: What is printed?
+```
+class A{public:A(){cout<<"A";}~A(){cout<<"a";}};
+class B:public A{public:B(){cout<<"B";}~B(){cout<<"b";}};
+B x;
+```
+A) ABba *
+B) ABab
+C) BAab
+D) BAba
+E) Aabb
+EXP: Construction runs base then derived; destruction runs derived then base.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: An IPv4 network uses prefix /22. How many traditionally usable host addresses are available?
+A) 1022 *
+B) 1024
+C) 1021
+D) 1025
+E) 511
+EXP: A /p network has 2^(32−p) total addresses; subtract network and broadcast addresses under the conventional rule.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: A larger sender window in a reliable sliding-window protocol primarily allows what?
+A) More unacknowledged data in flight *
+B) Smaller IP addresses
+C) Lower propagation delay
+D) More DNS records
+E) Automatic encryption
+EXP: A larger window permits more outstanding unacknowledged data.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: What is printed after \`p += 1\`?
+```
+int a[]={10,20,30,40,50};
+int *p=a; p+=1;
+printf("%d",*p);
+```
+A) 60
+B) 0
+C) 30
+D) 20 *
+E) 10
+EXP: Pointer arithmetic advances by elements of the pointed-to type.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: What is the worst-case time of Quicksort with maximally unbalanced partitions at every step?
+A) Θ(log n)
+B) Θ(n)
+C) Θ(n log n)
+D) Θ(n²) *
+E) Θ(2ⁿ)
+EXP: The recurrence T(n)=T(n−1)+Θ(n) gives Θ(n²).
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: What is printed?
+```
+console.log(0.1+0.2===0.3,"5"==5,"5"===5);
+```
+A) false true false *
+B) true true false
+C) false false true
+D) true false true
+E) false true true
+EXP: `===` does not coerce types, while `==` may coerce; 0.1+0.2 is not exactly 0.3 in binary floating point.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: Which attribute associates a label with a specific form control?
+A) for *
+B) src
+C) href
+D) target
+E) rel
+EXP: The label for attribute matches the form control id.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: Which selector has higher specificity than a class selector?
+A) Element selector
+B) Universal selector
+C) ID selector *
+D) Pseudo-element only
+E) Tag selector
+EXP: An ID selector has higher specificity than a class selector.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: Where are record pointers/search entries typically stored in a B+ tree?
+A) Only the root
+B) Only internal nodes
+C) Leaf nodes *
+D) Parent stack
+E) Hash buckets
+EXP: B+ tree leaves hold the searchable entries and record pointers; internal nodes guide traversal.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: Which predicate finds rows where city contains \`Patna\` anywhere?
+A) city = '%Patna%'
+B) city LIKE '%Patna%' *
+C) city IN '%Patna%'
+D) city MATCH '%Patna%'
+E) city CONTAINS '%Patna%'
+EXP: LIKE with `%` matches any sequence of characters.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: Determine the output.
+```
+int a=52,b=8; int c=a++*--b; printf("%d %d %d",a,b,c);
+```
+A) 53 7 364 *
+B) 52 7 364
+C) 53 8 416
+D) 52 8 416
+E) 53 7 416
+EXP: The post-increment uses the old a, while pre-decrement changes b before multiplication.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: What information does Banker's algorithm need to test whether granting resources is safe?
+A) Only process IDs
+B) Maximum claims, allocations, and available resources *
+C) Only CPU bursts
+D) Only page faults
+E) Only priorities
+EXP: The safety test compares each process’s remaining need with currently available resources.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: A receiver advertises a smaller TCP window than the sender congestion window. What primarily limits the sender’s in-flight data?
+A) Only MSS
+B) Receiver window *
+C) DNS TTL
+D) ARP cache
+E) Ethernet MTU
+EXP: The sender is constrained by the receiver advertised window as well as congestion control.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: A binary semaphore initialized to 1 is commonly used for what?
+A) Mutual exclusion *
+B) DNS caching
+C) Disk scheduling
+D) Address translation
+E) File compression
+EXP: A binary semaphore can protect a critical section by permitting one thread at a time.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: In a direct-mapped cache, where can a given memory block be placed?
+A) Any line
+B) Exactly one line determined by the index *
+C) Only the last line
+D) Only the first line
+E) A random line
+EXP: Direct mapping assigns each memory block to exactly one cache line.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: Which predicate finds rows where city contains \`Chennai\` anywhere?
+A) city = '%Chennai%'
+B) city LIKE '%Chennai%' *
+C) city IN '%Chennai%'
+D) city MATCH '%Chennai%'
+E) city CONTAINS '%Chennai%'
+EXP: LIKE with `%` matches any sequence of characters.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: What is printed?
+```
+int f(int n){if(n<=1)return 1;return n+f(n-2);}
+int main(){printf("%d",f(5));}
+```
+A) 13 *
+B) 11
+C) 9
+D) 15
+E) 7
+EXP: The recursive call chain reaches the base case and sums the selected terms.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: How many exponent bits are used in IEEE 754 single precision?
+A) 5
+B) 8 *
+C) 11
+D) 23
+E) 24
+EXP: Single precision has 1 sign bit, 8 exponent bits, and 23 fraction bits.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: A binary semaphore initialized to 1 is commonly used for what?
+A) Mutual exclusion *
+B) DNS caching
+C) Disk scheduling
+D) Address translation
+E) File compression
+EXP: A binary semaphore can protect a critical section by permitting one thread at a time.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: Which DNS field controls how long a resolver may reuse a cached record?
+A) TTL *
+B) MSS
+C) RTT
+D) MTU
+E) CWND
+EXP: TTL controls the cache lifetime of a DNS record.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: What is printed?
+```
+String s="Hello"; s.concat(" World"); System.out.println(s);
+```
+A) Hello *
+B) Hello World
+C) null
+D) Compilation error
+E) HELLO
+EXP: String objects are immutable; concat returns a new String and does not change the original reference.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: If the Round Robin quantum becomes much larger than every CPU burst, what behavior does it approach?
+A) FCFS *
+B) SRTF
+C) Priority
+D) MLFQ
+E) EDF
+EXP: With a quantum larger than all bursts, processes effectively run to completion in arrival order.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: Which structure supports minimum lookup in O(1) and extraction in O(log n)?
+A) Max heap
+B) Min heap *
+C) Unbalanced BST
+D) Hash table
+E) Stack
+EXP: A binary min-heap stores the minimum at its root and has logarithmic height.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: Which Scrum event inspects the increment with stakeholders and adapts the backlog?
+A) Sprint Review *
+B) Daily Scrum
+C) Sprint Planning
+D) Retrospective
+E) Backlog refinement
+EXP: The Sprint Review inspects the increment and adapts the product backlog.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: What is printed after \`p += 2\`?
+```
+int a[]={10,20,30,40,50};
+int *p=a; p+=2;
+printf("%d",*p);
+```
+A) 40
+B) 20
+C) 60
+D) 30 *
+E) 0
+EXP: Pointer arithmetic advances by elements of the pointed-to type.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: Which predicate finds rows where city contains \`Kolkata\` anywhere?
+A) city = '%Kolkata%'
+B) city LIKE '%Kolkata%' *
+C) city IN '%Kolkata%'
+D) city MATCH '%Kolkata%'
+E) city CONTAINS '%Kolkata%'
+EXP: LIKE with `%` matches any sequence of characters.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: Which principle grants users only the permissions necessary for their tasks?
+A) Least privilege *
+B) Open access
+C) Default allow
+D) SSO
+E) Port forwarding
+EXP: Least privilege minimizes permissions and reduces the impact of compromise.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: An authenticated browser is tricked into sending an unwanted state-changing request. Which attack is this?
+A) XSS
+B) CSRF *
+C) SQL injection
+D) SYN flood
+E) ARP spoofing
+EXP: CSRF abuses the victim’s authenticated browser session to induce an unintended request.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: Which replacement policy can exhibit Belady’s anomaly?
+A) LRU
+B) Optimal
+C) FIFO *
+D) Clock with stack property
+E) MRU always
+EXP: FIFO can produce more page faults after increasing the number of frames.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: Given F={A→B, B→C}, which dependency follows by transitivity?
+A) C→A
+B) A→C *
+C) B→A
+D) A→B only
+E) C→B
+EXP: Armstrong transitivity gives A→C.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: A TLS certificate primarily binds which identity to a public key?
+A) Server/entity identity *
+B) CPU identity
+C) MAC table
+D) Disk sector
+E) DNS cache size
+EXP: A certificate binds an authenticated identity to a public key through a trust chain.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: Which predicate finds rows where city contains \`Delhi\` anywhere?
+A) city = '%Delhi%'
+B) city LIKE '%Delhi%' *
+C) city IN '%Delhi%'
+D) city MATCH '%Delhi%'
+E) city CONTAINS '%Delhi%'
+EXP: LIKE with `%` matches any sequence of characters.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: An IPv4 network uses prefix /21. How many traditionally usable host addresses are available?
+A) 2046 *
+B) 2048
+C) 2045
+D) 2049
+E) 1023
+EXP: A /p network has 2^(32−p) total addresses; subtract network and broadcast addresses under the conventional rule.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: A classifier has precision 0.8 and recall 0.5. What is its F1 score approximately?
+A) 0.31
+B) 0.62 *
+C) 0.65
+D) 0.80
+E) 0.90
+EXP: F1=2PR/(P+R)=0.8/1.3≈0.615.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: A classifier has precision 0.8 and recall 0.5. What is its F1 score approximately?
+A) 0.31
+B) 0.62 *
+C) 0.65
+D) 0.80
+E) 0.90
+EXP: F1=2PR/(P+R)=0.8/1.3≈0.615.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: What is printed?
+```
+def f(x,l=[]):
+    l.append(x); return l
+print(f(1),f(2))
+```
+A) [1] [1, 2] *
+B) [1] [2]
+C) [1, 2] [1, 2]
+D) [2] [1, 2]
+E) TypeError
+EXP: The default list is created once when the function is defined, so both calls mutate the same list.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: Which testing level focuses on interactions among integrated modules?
+A) Unit testing
+B) Integration testing *
+C) Acceptance testing
+D) Mutation testing
+E) Static analysis
+EXP: Integration testing verifies interactions between components.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: How does open addressing resolve a collision?
+A) Creates an external chain always
+B) Probes alternative table slots *
+C) Sorts the table
+D) Discards the key
+E) Disables the hash function
+EXP: The probing sequence searches for another slot inside the table.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: Why can dynamic programming improve an exponential recursive algorithm?
+A) It removes all recursion
+B) It stores overlapping subproblem results *
+C) It always sorts input
+D) It guarantees O(1)
+E) It uses hashing only
+EXP: Memoization or tabulation prevents repeated evaluation of overlapping subproblems.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: A development team wants a managed runtime and deployment platform while controlling application code. Which model fits?
+A) IaaS
+B) PaaS *
+C) SaaS
+D) On-premises only
+E) Bare metal
+EXP: PaaS provides a managed application platform.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: What is the worst-case time of Quicksort with maximally unbalanced partitions at every step?
+A) Θ(log n)
+B) Θ(n)
+C) Θ(n log n)
+D) Θ(n²) *
+E) Θ(2ⁿ)
+EXP: The recurrence T(n)=T(n−1)+Θ(n) gives Θ(n²).
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: What is a major difference between containers and traditional full virtual machines?
+A) Containers typically share the host OS kernel *
+B) Containers always require a guest kernel
+C) VMs cannot isolate processes
+D) Containers cannot run applications
+E) VMs use no hardware virtualization
+EXP: Containers typically isolate processes while sharing the host kernel; VMs provide a full guest OS environment.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: A TLS certificate primarily binds which identity to a public key?
+A) Server/entity identity *
+B) CPU identity
+C) MAC table
+D) Disk sector
+E) DNS cache size
+EXP: A certificate binds an authenticated identity to a public key through a trust chain.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: What does a TLB hit indicate?
+A) The virtual-to-physical translation is found in the TLB *
+B) The page is on disk
+C) The CPU skipped translation
+D) The page is dirty
+E) The process is blocked
+EXP: A TLB caches recent page-table translations.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: Which key is normally distributed publicly so others can encrypt messages to the owner?
+A) Private key
+B) Session key
+C) Public key *
+D) Hash digest
+E) Salt
+EXP: The public key can be distributed openly; the private key remains secret.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: A schedule whose precedence graph is acyclic is what?
+A) Not serializable
+B) Conflict-serializable *
+C) Only recoverable
+D) Necessarily strict
+E) Deadlock-free
+EXP: An acyclic precedence graph implies conflict serializability.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: Which IPv4 field identifies fragments belonging to the same original datagram?
+A) TTL
+B) Identification *
+C) DSCP
+D) IHL
+E) Header checksum
+EXP: The Identification field labels fragments from the same original datagram.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: Which testing level focuses on interactions among integrated modules?
+A) Unit testing
+B) Integration testing *
+C) Acceptance testing
+D) Mutation testing
+E) Static analysis
+EXP: Integration testing verifies interactions between components.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: Why does BFS find minimum-edge paths in an unweighted graph?
+A) It sorts edges
+B) It explores vertices in nondecreasing distance from the source *
+C) It chooses minimum edge weight
+D) It uses recursion only
+E) It builds an MST
+EXP: BFS discovers vertices level by level, so first discovery occurs at minimum edge distance.
+Source: IBPS SO IT Practice Set 10 (Medium)
+
+Q: A consumer instruction needs a result not yet produced by an earlier instruction. What hazard is this?
+A) Control
+B) Structural
+C) RAW *
+D) WAR
+E) WAW
+EXP: Read-after-write is the dependency where the consumer reads a value before the producer has written it.
+Source: IBPS SO IT Practice Set 10 (Medium)

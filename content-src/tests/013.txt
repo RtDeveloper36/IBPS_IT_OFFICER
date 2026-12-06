@@ -1,0 +1,268 @@
+TITLE: IBPS SO IT Prelims – Mock Test 13 (Top 25 MCQs)
+SUBJECT: it-knowledge
+
+Q: Consider the following table:
+CREATE TABLE Employee ( Emp\_ID INT PRIMARY KEY, Emp\_Name VARCHAR(50),
+Salary DECIMAL(10,2) );
+The database administrator now wants to add a new attribute called Department
+without deleting the existing records or changing the existing columns.
+Which statement correctly performs this operation?
+A) UPDATE Employee ADD Department VARCHAR(30);
+B) INSERT INTO Employee ADD Department VARCHAR(30);
+C) ALTER TABLE Employee ADD Department VARCHAR(30); *
+D) MODIFY TABLE Employee ADD Department VARCHAR(30);
+E) CREATE ALTER Employee ADD Department VARCHAR(30);
+EXP: Source: Mock Test 13
+
+Q: A singly linked list contains nodes in the form:
+\[Data | Next\]
+A pointer HEAD points to the first node.
+Which operation can generally be performed in O(1) time if a pointer to the relevant
+position/node is already available?
+A) Searching for an arbitrary value
+B) Inserting a node immediately after the given node *
+C) Finding the middle element without additional information
+D) Searching for the last node when no tail pointer exists
+E) Sorting the entire list
+EXP: Source: Mock Test 13
+
+Q: Consider the following sequence when a referenced page is absent from main memory:
+1.CPU generates a virtual address.
+2.Page-table information indicates that the page is not present.
+3.A page fault trap is generated.
+4.The operating system locates the required page on secondary storage.
+5.A free or replacement frame is selected.
+6.The required page is loaded into the selected frame.
+7.Page-table information is updated.
+8.The interrupted instruction is restarted.
+Which of the following most accurately characterizes the mechanism described above?
+A) Demand paging, in which a page is loaded into main memory only when its first reference causes a page fault. *
+B) Pre-paging, in which the operating system predicts future page references and loads the required page before the reference is executed.
+C) Page replacement, in which the operating system selects a victim page and swaps it out whenever a pagetable lookup fails.
+D) Thrashing control, in which frequent page faults trigger the operating system to dynamically reduce the number of active processes.
+E) Virtual-address translation, in which the MMU resolves a missing page by directly retrieving it from secondary storage without OS intervention.
+EXP: Source: Mock Test 13
+
+Q: Which transmission medium is particularly useful when communication is required
+over very large geographical areas without establishing a continuous physical cable
+between the communicating locations?
+A) Twisted pair
+B) Coaxial cable
+C) Satellite communication *
+D) Infrared
+E) Fiber-optic cable only
+EXP: Source: Mock Test 13
+
+Q: Suppose a table contains 10 employee records, but the Salary column contains
+NULL for 3 employees.
+What are the results of:
+SELECT COUNT(\*), COUNT(Salary) FROM Employee;
+A) 10, 10
+B) 7, 7
+C) 10, 7 *
+D) 7, 10
+E) 3, 10
+EXP: Source: Mock Test 13
+
+Q: A stack initially contains:
+10, 20, 30
+where 30 is at the top.
+The following operations are performed:
+POP
+PUSH(40)
+POP
+PUSH(50)
+What is the final top element?
+A) 10
+B) 20
+C) 30
+D) 40
+E) 50 *
+EXP: Source: Mock Test 13
+
+Q: A table contains thousands of rows. An administrator wants to remove all rows while
+retaining the table structure for future use.
+Which statement is generally associated with removing all rows while retaining the table
+definition?
+A) DROP TABLE
+B) DELETE DATABASE
+C) TRUNCATE TABLE *
+D) REMOVE TABLE
+E) ALTER TABLE ... DROP
+EXP: Source: Mock Test 13
+
+Q: In a circular singly linked list, the next pointer of the final node points back to the first
+node.
+Which statement is correct?
+A) The final node's next pointer is always NULL.
+B) Traversal can continue indefinitely unless a suitable stopping condition is used. *
+C) Circular lists cannot be traversed from the head.
+D) Circular lists require two head pointers.
+E) Circular lists cannot support insertion.
+EXP: Source: Mock Test 13
+
+Q: A database administrator wants to allow a user to retrieve data from the Employee
+table but does not want that user to modify the table.
+Which statement is most appropriate?
+A) GRANT SELECT ON Employee TO User1; *
+B) GRANT UPDATE ON Employee TO User1;
+C) GRANT ALTER ON Employee TO User1;
+D) REVOKE SELECT ON Employee FROM User1;
+E) COMMIT SELECT ON Employee TO User1;
+EXP: Source: Mock Test 13
+
+Q: A communication system represents information using continuous waveforms
+whose amplitude, frequency, or phase can vary continuously with time. Another system
+represents information using discrete signal levels.
+Which option correctly identifies these two signal types?
+A) First is digital and second is analog
+B) Both are analog
+C) First is analog and second is digital *
+D) First is simplex and second is duplex
+E) First is broadband and second is narrowband
+EXP: Source: Mock Test 13
+
+Q: Which combination consists entirely of unguided transmission media?
+A) Twisted pair, coaxial, fiber
+B) Fiber, microwave, infrared
+C) Radio, microwave, satellite *
+D) Coaxial, radio, satellite
+E) Twisted pair, microwave, fiber
+EXP: Source: Mock Test 13
+
+Q: Which set contains protocols generally associated with the Application layer of the
+OSI model?
+A) HTTP, FTP, SMTP, DNS *
+B) IP, ARP, ICMP
+C) TCP, UDP, SCTP
+D) Ethernet, PPP, HDLC
+E) RS-232, DSL, Ethernet
+EXP: Source: Mock Test 13
+
+Q: Consider the following functions:
+​A.Transmission of raw bits
+​B.Framing and MAC addressing
+​C.Logical addressing and routing
+​D.End-to-end transport and flow control
+​E.Session management
+F.Data translation, encryption, and compression
+G.Network application services
+Which sequence correctly maps these functions from Layer 1 through Layer 7?
+A) Physical → Data Link → Transport → Network → Session → Presentation → Application
+B) Physical → Data Link → Network → Session → Transport → Presentation → Application
+C) Physical → Network → Data Link → Transport → Session → Presentation → Application
+D) Physical → Data Link → Network → Transport → Presentation → Session → Application
+E) Physical → Data Link → Network → Transport → Session → Presentation → Application *
+EXP: Source: Mock Test 13
+
+Q: A system imposes a strict ordering on all resource types and requires processes
+to request resources only in increasing order.
+Which deadlock condition is directly targeted?
+A) Mutual exclusion
+B) Hold and wait
+C) Circular wait *
+D) No preemption
+E) Starvation
+EXP: Source: Mock Test 13
+
+Q: A system uses the Banker's algorithm. A resource request is made by a process, but
+granting it would cause the resulting system state to have no safe sequence.
+What should the system do?
+A) Grant the request because deadlock has not yet occurred.
+B) Reject or postpone the request so that the system remains in a safe state. *
+C) Immediately terminate every process.
+D) Convert the resource into a semaphore.
+E) Disable all interrupts permanently.
+EXP: Source: Mock Test 13
+
+Q: Consider the infix expression:
+A + B \* C
+Ignoring operands' values and assuming standard operator precedence, which
+postfix expression is correct?
+A) ABC*+ *
+B) AB+C∗
+C) +A*BC
+D) ABC+∗
+E) *+ABC
+EXP: Source: Mock Test 13
+
+Q: A two-dimensional array is stored in row-major order. Consider:
+A\[3\]\[4\]
+If indexing begins at zero, which elements are stored consecutively in memory?
+A) A[0][0], A[1][0], A[2][0]
+B) A[0][0], A[0][1], A[0][2], A[0][3] *
+C) A[0][0], A[1][1], A[2][2]
+D) A[0][3], A[1][0], A[1][1]
+E) Storage order depends only on the number of rows.
+EXP: Source: Mock Test 13
+
+Q: Consider:
+(A + B) \* (C - D)
+Which postfix representation is correct?
+A) AB+CD-∗ *
+B) AB*CD+-
+C) A+B*C-D
+D) ABCD+-∗
+E) +AB*-CD
+EXP: Source: Mock Test 13
+
+Q: Which statement is most accurate?
+A) Internal fragmentation occurs only in paging, while external fragmentation occurs only in segmentation.
+B) Fixed-size allocation tends to produce internal fragmentation, whereas variable-size contiguous allocation can produce external fragmentation. *
+C) External fragmentation means unused space inside an allocated partition.
+D) Internal fragmentation means free blocks are scattered between allocated regions.
+E) Neither paging nor segmentation is related to fragmentation.
+EXP: Source: Mock Test 13
+
+Q: A data structure system requires the following:
+•Constant-time indexed access.
+•Efficient insertion after a known linked node.
+•LIFO processing.
+•FIFO processing.
+•Priority-based removal.
+•Efficient shortest-path traversal for an unweighted graph.
+Which sequence of structures/algorithms best matches these requirements?
+A) Array, linked list, queue, stack, heap, DFS, Dijkstra
+B) Linked list, array, queue, stack, BST, DFS, Dijkstra
+C) Array, stack, linked list, queue, heap, DFS, BFS
+D) BST, linked list, stack, queue, array, DFS, Prim
+E) Array, linked list, stack, queue, priority queue, BFS *
+EXP: Source: Mock Test 13
+
+Q: Which example best represents full-duplex communication?
+A) Television broadcasting
+B) Keyboard-to-computer communication
+C) Walkie-talkie communication
+D) A telephone conversation where both parties can speak simultaneously *
+E) A one-way radio broadcast
+EXP: Source: Mock Test 13
+
+Q: Why is the Optimal page replacement algorithm generally impractical for actual
+online page replacement?
+A) It cannot operate with physical memory.
+B) It requires knowledge of future page references. *
+C) It always produces more page faults than FIFO.
+D) It replaces pages randomly.
+E) It works only with segmentation.
+EXP: Source: Mock Test 13
+
+Q: Consider the following statements:
+CREATE TABLE Employee (...); INSERT INTO Employee VALUES (...); GRANT SELECT
+ON Employee TO User1; SAVEPOINT S1; UPDATE Employee SET Salary = 50000;
+Which sequence correctly classifies the statements?
+A) DDL, DML, DCL, TCL, DML *
+B) DML, DDL, DCL, TCL, DDL
+C) DDL, DCL, DML, TCL, DML
+D) DDL, DML, TCL, DCL, DDL
+E) DCL, DML, DDL, TCL, DML
+EXP: Source: Mock Test 13
+
+Q: A system guarantees that a process holding one resource cannot
+request another resource until it releases the resource it currently holds.
+Which deadlock condition is primarily being prevented?
+A) Mutual exclusion
+B) Hold and wait *
+C) Circular wait
+D) No preemption
+E) Resource sharing
+EXP: Source: Mock Test 13

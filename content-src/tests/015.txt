@@ -1,0 +1,330 @@
+TITLE: IBPS SO IT Prelims – Mock Test 16 (Top 25 MCQs)
+SUBJECT: it-knowledge
+
+Q: A banking system stores:
+ACCOUNT(Account\_No, Customer\_ID, Customer\_Name, Branch\_ID, Branch\_Name)
+Assume:
+•Account\_No is the primary key.
+•Customer\_ID → Customer\_Name
+•Branch\_ID → Branch\_Name
+Which statement is correct?
+A) The relation violates 1NF because it contains multiple functional dependencies.
+B) The relation necessarily violates 2NF because Customer_ID and Branch_ID are non-key attributes.
+C) The relation may violate 3NF if Account_No determines Branch_ID and Branch_ID determines Branch_Name. *
+D) The relation violates BCNF because every relation with more than three attributes violates BCNF.
+E) No normalization issue can exist because Account_No is a primary key.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Account_No → Branch_ID → Branch_Name is a transitive dependency, which violates 3NF.
+Source: Mock Test 16
+
+Q: A user downloads what appears to be a legitimate banking utility. After installation,
+the program secretly performs malicious activities.
+The malware is most appropriately classified as:
+A) Virus
+B) Worm
+C) Trojan *
+D) Adware
+E) Firewall
+EXP: [Unverified: answer worked out by Claude, not given in the source] Malware disguised as legitimate software is a Trojan.
+Source: Mock Test 16
+
+Q: A bank maintains:
+CUSTOMER(Customer\_ID, Customer\_Name, Branch\_ID, Branch\_Name,
+Branch\_City)
+Dependencies:
+•Customer\_ID → Customer\_Name, Branch\_ID
+•Branch\_ID → Branch\_Name, Branch\_City
+Which normalization problem exists?
+A) Partial dependency
+B) Transitive dependency *
+C) Multivalued dependency
+D) No dependency
+E) Trivial dependency
+EXP: [Unverified: answer worked out by Claude, not given in the source] Customer_ID → Branch_ID → Branch_Name/City is a transitive dependency.
+Source: Mock Test 16
+
+Q: Process Arrival Time (AT) Burst Time (BT) Priority
+P1 0 8 2
+P2 1 4 1
+P3 2 9 3
+P4 3 5 2
+If Non-Preemptive SJF is used, which of the following is the correct execution
+order?
+A) P1 → P2 → P4 → P3 *
+B) P1 → P2 → P3 → P4
+C) P2 → P1 → P4 → P3
+D) P1 → P4 → P2 → P3
+E) P1 → P2 → P4 → P3
+EXP: [Unverified: answer worked out by Claude, not given in the source] P1 runs 0–8 (non-preemptive); then shortest first: P2 (4), P4 (5), P3 (9).
+Source: Mock Test 16
+
+Q: For relation:
+R(A,B,C)
+FDs:
+A → B
+B → A
+B → C
+Which attributes form candidate keys?
+A) A only
+B) B only
+C) A and B *
+D) A,C
+E) B,C
+EXP: [Unverified: answer worked out by Claude, not given in the source] A and B determine each other and B → C, so both A and B are candidate keys.
+Source: Mock Test 16
+
+Q: A banking database frequently executes:
+Find all transactions where Transaction\_ID
+is between 500000 and 700000.
+Which index structure is generally especially suitable?
+A) B+ tree *
+B) Static hash
+C) Stack
+D) Queue
+E) Direct file without index
+EXP: [Unverified: answer worked out by Claude, not given in the source] B+ trees keep keys sorted with linked leaves, ideal for range queries.
+Source: Mock Test 16
+
+Q: A banking application uses AES for data encryption, SHA-256 for integrity
+checking, RSA for digital signatures, an IPS at the network boundary, and a VPN for
+remote connectivity.
+Which statement most accurately describes the architecture?
+A) AES provides confidentiality, SHA-256 alone provides authentication, RSA provides symmetric encryption, IPS provides passive monitoring, and VPN provides password hashing.
+B) AES provides confidentiality, SHA-256 can support integrity verification, RSA can support digital signatures, IPS can actively block suspicious traffic, and VPN can secure communication over an untrusted network. *
+C) AES provides integrity, SHA-256 provides confidentiality, RSA provides only password hashing, IPS provides encryption, and VPN replaces all firewall controls.
+D) AES and SHA-256 both provide encryption, while RSA is used only for detecting network intrusions.
+E) IPS and VPN provide identical security functions, while SHA-256 and RSA are interchangeable mechanisms.
+EXP: [Unverified: answer worked out by Claude, not given in the source] AES = confidentiality, SHA-256 = integrity, RSA = signatures, IPS blocks, VPN secures transit.
+Source: Mock Test 16
+
+Q: A bank deploys a security device that continuously monitors network traffic. When it
+detects a known malicious packet, it automatically blocks the packet before it reaches the
+internal server.
+Which technology is primarily being described?
+A) IDS
+B) IPS *
+C) VPN
+D) Firewall proxy
+E) SIEM
+EXP: [Unverified: answer worked out by Claude, not given in the source] An IPS sits inline and actively blocks malicious traffic.
+Source: Mock Test 16
+
+Q: An attacker sends a carefully crafted fraudulent email specifically targeting the CFO
+of a company and uses information about the CFO's role.
+This is best described as:
+A) Smishing
+B) Spear phishing *
+C) Pharming
+D) DDoS
+E) Brute-force attack
+EXP: [Unverified: answer worked out by Claude, not given in the source] A targeted phishing email aimed at a specific person is spear phishing.
+Source: Mock Test 16
+
+Q: A company wants to store passwords in a way that allows verification of a
+supplied password but does not require recovering the original password.
+Which primitive is conceptually more appropriate?
+A) Reversible encryption alone
+B) Compression
+C) AES decryption
+D) RSA encryption only
+E) Cryptographic hashing *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Hashing is one-way; the stored hash is compared without recovering the password.
+Source: Mock Test 16
+
+Q: A low-priority process remains indefinitely in the ready queue because higherpriority processes continuously arrive.
+Which problem is being illustrated?
+A) Convoy effect
+B) Starvation *
+C) Thrashing
+D) Internal fragmentation
+E) Deadlock
+EXP: [Unverified: answer worked out by Claude, not given in the source] Indefinite waiting due to higher-priority arrivals is starvation.
+Source: Mock Test 16
+
+Q: A system uses non-preemptive priority scheduling, where a smaller numerical value
+means higher priority.
+Process Arrival Burst Priority
+P1 0 6 3
+P2 1 2 1
+P3 2 4 2
+What is the execution order?
+A) P1 → P2 → P3 *
+B) P2 → P3 → P1
+C) P3 → P2 → P1
+D) P1 → P3 → P2
+E) P2 → P1 → P3
+EXP: [Unverified: answer worked out by Claude, not given in the source] P1 starts at 0 and runs to 6 (non-preemptive); then P2 (priority 1), then P3.
+Source: Mock Test 16
+
+Q: A system uses paging with a TLB. A memory reference first checks the TLB. If the
+page-number mapping is found, the frame number can be obtained without accessing
+the main page table.
+Which statement is correct?
+A) A TLB replaces secondary storage.
+B) A TLB stores entire processes.
+C) A TLB eliminates physical memory.
+D) A TLB is used only in segmentation.
+E) A TLB is a cache of recently used page-table entries. *
+EXP: [Unverified: answer worked out by Claude, not given in the source] The TLB is a small cache of recent page-table entries.
+Source: Mock Test 16
+
+Q: Consider:
+1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5
+with 3 frames.
+Using the Optimal page replacement algorithm, which page should be replaced when
+page 5 is referenced?
+A) 1
+B) 2
+C) 3
+D) 4 *
+E) The page that entered memory first
+EXP: [Unverified: answer worked out by Claude, not given in the source] Frames {1,2,4} when 5 arrives; 4 is used farthest in the future, so replace 4.
+Source: Mock Test 16
+
+Q: A BST contains the keys:
+40, 20, 60, 10, 30, 50, 70
+If the nodes are visited using:
+Preorder → Inorder → Postorder
+which sequence is correct?
+A) 40,20,10,30,60,50,70 → 10,20,30,40,50,60,70 → 10,30,20,50,70,60,40 *
+B) 10,20,30,40,50,60,70 → 40,20,60,10,30,50,70 → 40,20,10,30,60,50,70
+C) 40,60,70,50,20,30,10 → 10,30,20,50,70,60,40 → 10,20,30,40,50,60,70
+D) 20,10,30,40,60,50,70 → 10,30,20,50,70,60,40 → 40,20,60,10,30,50,70
+E) None
+EXP: [Unverified: answer worked out by Claude, not given in the source] Preorder 40,20,10,30,60,50,70; inorder sorted; postorder 10,30,20,50,70,60,40.
+Source: Mock Test 16
+
+Q: Consider conceptually:
+Animal a = new Dog();
+​a.sound();
+Animal defines sound() and Dog overrides it.
+If Dog.sound() executes, what concept is responsible?
+A) Encapsulation
+B) Compile-time overloading
+C) Runtime polymorphism *
+D) Constructor overloading
+E) Static member hiding
+EXP: [Unverified: answer worked out by Claude, not given in the source] A superclass reference calling an overridden method is runtime polymorphism.
+Source: Mock Test 16
+
+Q: A BankAccount class contains balance, and every account object has a different balance
+Which type of member is appropriate?
+A) Static member
+B) Instance member *
+C) Class constant only
+D) Interface member only
+E) Global member
+EXP: [Unverified: answer worked out by Claude, not given in the source] Per-object data must be an instance member.
+Source: Mock Test 16
+
+Q: A payment system defines an abstract Payment class with a common amount field
+and an abstract processPayment() method. CreditCardPayment, UPIPayment, and
+NetBankingPayment provide their own implementations.
+A list stores references of type Payment, but each object is a different subclass.
+When:
+payment.processPayment()
+is called, the appropriate subclass implementation executes.
+Which combination best describes the design?
+A) Encapsulation only
+B) Abstraction + inheritance + method overriding + runtime polymorphism *
+C) Method overloading + static binding
+D) Multiple inheritance + constructor overloading
+E) Encapsulation + static members only
+EXP: [Unverified: answer worked out by Claude, not given in the source] Abstract class + subclasses + overriding + dynamic dispatch.
+Source: Mock Test 16
+
+Q: A bank is developing a large-scale cybersecurity platform involving significant
+technical and financial risks. The organization wants systematic risk identification and
+mitigation during successive development cycles.
+Which model is most suitable?
+A) Waterfall
+B) Spiral *
+C) V-Model
+D) Kanban
+E) Prototype-only model
+EXP: [Unverified: answer worked out by Claude, not given in the source] The Spiral model is risk-driven with repeated cycles.
+Source: Mock Test 16
+
+Q: Consider the following:
+1.User can withdraw cash.
+2.System availability must be 99.99%.
+3.System shall generate transaction receipts.
+4.Passwords must be stored securely.
+5.System must support 5,000 concurrent users.
+How many are primarily non-functional requirements?
+A) 1
+B) 2
+C) 3 *
+D) 4
+E) 5
+EXP: [Unverified: answer worked out by Claude, not given in the source] Availability, secure storage and concurrency (2, 4, 5) are non-functional.
+Source: Mock Test 16
+
+Q: A pop operation is performed on an empty stack.
+This condition is:
+A) Overflow
+B) Underflow *
+C) Collision
+D) Deadlock
+E) Starvation
+EXP: [Unverified: answer worked out by Claude, not given in the source] Popping from an empty stack is underflow.
+Source: Mock Test 16
+
+Q: A system permanently divides processes into separate queues:
+•System processes
+•Interactive processes
+•Batch processes
+Each queue has its own scheduling algorithm.
+Which scheduling approach is being described?
+A) SJF
+B) Round Robin
+C) Multilevel Queue *
+D) SRTF
+E) FCFS
+EXP: [Unverified: answer worked out by Claude, not given in the source] Fixed separate queues each with its own algorithm = multilevel queue scheduling.
+Source: Mock Test 16
+
+Q: A system receives a file together with a SHA-256 digest published by a trusted
+source.
+1.Recomputing SHA-256 on the received file can help detect accidental or malicious
+modification.
+2.Matching hashes alone necessarily proves who originally created the file.
+3.If an attacker can replace both the file and its independently supplied hash, hash verification
+may not detect the substitution.
+4.A digital signature can provide stronger authenticity guarantees than an unauthenticated
+hash.
+5.SHA-256 provides confidentiality because the original data cannot feasibly be reconstructed
+from its digest.
+Which statements are correct?
+A) 1, 3 and 4 only *
+B) 1, 2 and 3 only
+C) 2, 4 and 5 only
+D) 1, 3, 4 and 5 only
+E) All five
+EXP: [Unverified: answer worked out by Claude, not given in the source] Hashes detect modification but don't prove authorship or give confidentiality; signatures give authenticity.
+Source: Mock Test 16
+
+Q: A file uses a fixed number of buckets determined when the hashing structure is
+created.
+As more records are inserted, some buckets become overloaded.
+This is characteristic of:
+A) Dynamic hashing
+B) Static hashing *
+C) B+ tree indexing
+D) Sequential organization
+E) Clustering
+EXP: [Unverified: answer worked out by Claude, not given in the source] A fixed number of buckets is static hashing.
+Source: Mock Test 16
+
+Q: A university database has:
+TEACHING(Student, Course, Instructor)
+Assume:
+•(Student, Course) → Instructor
+•Instructor → Course
+What is the likely BCNF issue?
+A) (Student, Course) is not a key.
+B) Instructor determines Course but Instructor is not necessarily a super key. *
+C) Student must be a foreign key.
+D) The relation is not in 1NF.
+E) There is a partial dependency automatically.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Instructor → Course where Instructor is not a superkey violates BCNF.
+Source: Mock Test 16

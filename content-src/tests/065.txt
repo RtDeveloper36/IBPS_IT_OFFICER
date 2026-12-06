@@ -1,0 +1,1217 @@
+TITLE: IBPS SO IT Officer – PK Mock 1
+SUBJECT: it-knowledge
+
+Q: A bank keeps Employee(EmpID, AadhaarNo, PANNo, Email, Name, Branch). EmpID, AadhaarNo, PANNo and Email are each unique for every employee. Which of the following is a Super Key?
+A) {Name}
+B) {Name, Branch}
+C) {Branch}
+D) {EmpID, Name} *
+E) None of these
+EXP: A super key is ANY attribute set that uniquely identifies a row. Since EmpID is unique on its own, every set containing EmpID — e.g. {EmpID, Name} — is a super key. (Oliveboard's key marked 'None', which is incorrect.)
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Enrollment(StudentID, CourseID, Semester). A student may enrol in the same course only once. Which is the most appropriate Primary Key?
+A) CourseID
+B) Semester
+C) StudentID
+D) (CourseID, Semester)
+E) (StudentID, CourseID) *
+EXP: The pair (StudentID, CourseID) uniquely identifies each enrolment, since one student can take a given course only once.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: EMPLOYEE(EmpID, EmpName, DeptID, DeptName, Manager) with FDs: EmpID→EmpName,DeptID and DeptID→DeptName,Manager. The relation violates:
+A) 3NF *
+B) 2NF
+C) 4NF
+D) 1NF
+E) BCNF
+EXP: PK = EmpID (single attribute, so no partial dependency ⇒ it is in 2NF). But DeptID→DeptName,Manager is a transitive dependency (non-prime DeptID determining other non-prime attributes), which violates 3NF.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: STUDENT(RollNo, Name, Branch, PhoneNo). Every RollNo uniquely identifies a student and no two students share a RollNo. Which functional dependency is valid?
+A) Name → PhoneNo
+B) Branch → RollNo
+C) Name → RollNo
+D) RollNo → Name, Branch, PhoneNo *
+E) PhoneNo → Branch
+EXP: RollNo is the key, so it functionally determines every other attribute of the relation.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Consider: (1) Every Candidate Key is a Super Key. (2) Every Super Key is a Candidate Key. (3) Primary Key is selected from Candidate Keys. (4) Alternate Keys are Candidate Keys not chosen as Primary Key. (5) Foreign Keys enforce referential integrity. Which are correct?
+A) 2, 3 and 4 only
+B) 1, 2, 3 and 4 only
+C) 1, 2 and 3 only
+D) 1, 3, 4 and 5 only *
+E) All statements are correct
+EXP: Statement 2 is false — a super key need not be minimal, so not every super key is a candidate key. The rest are correct.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: (1) One Employee manages exactly one Department. (2) One Department is managed by exactly one Employee. (3) One Student can enrol in many Courses. (4) One Course can have many Students. Which cardinalities are represented?
+A) (N:1) and (1:1)
+B) (1:N) and (N:1)
+C) (1:1) and (1:N)
+D) (1:N) and (M:N)
+E) (1:1) and (M:N) *
+EXP: Employee↔Department is one-to-one; Student↔Course is many-to-many.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A bank uses the three-schema architecture; tellers, loan officers and DBAs each see role-specific views. Which schema primarily provides these customized user-specific views?
+A) External Schema *
+B) Relational Schema
+C) Conceptual Schema
+D) Internal Schema
+E) Physical Schema
+EXP: The external (view) schema provides customized, role-specific views to different users.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: In an ER model, Customer, Account, Branch and Loan each have independent existence and can be uniquely identified. They are classified as:
+A) Attributes
+B) Constraints
+C) Entities *
+D) Relationships
+E) Keys
+EXP: Objects with independent existence that can be uniquely identified are entities.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A customer's House Number, Street, City, State and PIN Code together form the customer's Address. 'Address' is an example of a:
+A) Multivalued Attribute
+B) Key Attribute
+C) Simple Attribute
+D) Composite Attribute *
+E) Derived Attribute
+EXP: An attribute divisible into smaller meaningful sub-parts is a composite attribute.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A Loan table has ManagerID as a foreign key referencing Employee. An attempt to delete an employee who still manages loans is rejected by the DBMS. Which is being enforced?
+A) Domain constraint
+B) Check constraint
+C) Entity integrity
+D) Referential integrity (foreign-key constraint) *
+E) Not-null constraint
+EXP: Referential integrity requires a foreign-key value to match an existing primary-key value, so such a delete is blocked (or cascaded).
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A Customer relation stores several phone numbers per customer in a single column, causing repetition. Proper design decomposes to remove which dependency?
+A) Multivalued dependency (4NF) *
+B) Partial dependency (2NF)
+C) Trivial dependency
+D) Transitive dependency (3NF)
+E) Functional dependency (BCNF)
+EXP: Multiple independent multivalued facts (phone numbers) form a multivalued dependency, resolved by 4NF decomposition.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Two tellers each read the same account balance, each add a deposit, and the second write overwrites the first — one deposit is lost. This concurrency anomaly is:
+A) Non-repeatable read
+B) Phantom read
+C) Deadlock
+D) Lost update *
+E) Dirty read
+EXP: Concurrent writes without proper locking cause the lost-update problem; isolation/locking prevents it.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A relation is in which normal form if the left side of every non-trivial functional dependency is a super key (candidate key)?
+A) 2NF
+B) 3NF
+C) BCNF *
+D) 1NF
+E) 4NF
+EXP: BCNF requires every determinant of a non-trivial FD to be a super key.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A bank's Customer table must gain a nullable column Email VARCHAR(100) while preserving all existing rows and constraints. Which statement does this?
+A) INSERT COLUMN Email INTO Customer;
+B) ALTER TABLE Customer ADD COLUMN Email VARCHAR(100); *
+C) UPDATE TABLE Customer ADD Email VARCHAR(100);
+D) MODIFY TABLE Customer ADD Email VARCHAR(100);
+E) CREATE TABLE Customer ( Email VARCHAR(100) );
+EXP: ALTER TABLE ... ADD COLUMN adds a column while keeping existing rows and constraints intact.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A transfer debits the sender, records a checkpoint, then tries to credit the receiver. If the credit fails, the debit must remain while only later operations are undone. Which TCL command should run right after the debit?
+A) COMMIT
+B) CHECKPOINT
+C) ROLLBACK
+D) RELEASE SAVEPOINT
+E) SAVEPOINT *
+EXP: SAVEPOINT marks a point so a later ROLLBACK TO SAVEPOINT undoes only subsequent work, preserving the debit.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: On every UPDATE of the Employee table, the old and new salary must be written to an Audit table automatically, without changing application code. Which object is most suitable?
+A) Stored Procedure
+B) Cursor
+C) Index
+D) View
+E) Trigger *
+EXP: A trigger fires automatically on UPDATE and can capture OLD and NEW values without touching application code.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A bank wants a reusable saved query showing only account number and balance (hiding sensitive columns) that stores no data of its own. Which object?
+A) Index
+B) Trigger
+C) View *
+D) Stored procedure
+E) Materialized view
+EXP: A (non-materialized) view is a stored query presenting selected columns and holding no data itself.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which ACID property guarantees that once a fund transfer is committed, it survives a subsequent power failure?
+A) Atomicity
+B) Consistency
+C) Serializability
+D) Isolation
+E) Durability *
+EXP: Durability ensures committed changes persist across crashes, using logs and stable storage.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A transfer must debit one account AND credit another — either both happen or neither does. Which ACID property ensures this all-or-nothing behaviour?
+A) Isolation
+B) Recoverability
+C) Consistency
+D) Durability
+E) Atomicity *
+EXP: Atomicity makes a transaction indivisible; a partial transfer is never left behind.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Transaction T1 reads a row; T2 then updates and commits that row; T1 reads it again and gets a different value. This problem is:
+A) Lost update
+B) Phantom read
+C) Deadlock
+D) Non-repeatable read *
+E) Dirty read
+EXP: A non-repeatable read occurs when a re-read within one transaction returns different committed data.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A DBA must speed up account lookups by AccountNo without altering the data. Which object helps most?
+A) Index *
+B) Cursor
+C) View
+D) Trigger
+E) Sequence
+EXP: An index provides fast key-based access, cutting lookup time (at some write/space cost).
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which command removes all rows from a table very quickly, usually cannot be rolled back, resets identity, and is classified as DDL?
+A) TRUNCATE *
+B) ERASE
+C) DELETE
+D) DROP
+E) REMOVE
+EXP: TRUNCATE (DDL) removes all rows fast and typically auto-commits; DELETE (DML) is row-by-row and rollback-able.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A switch receives an Ethernet frame for a destination MAC it has not yet learned. What does the switch do?
+A) Broadcast the frame to all ports except the incoming port *
+B) Drop the frame immediately
+C) Forward the frame to the router
+D) Convert the frame into an IP packet
+E) Send the frame only to the default gateway
+EXP: On an unknown unicast destination, a switch floods the frame out every port except the one it arrived on.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A company's network changes often as new branches are added; routers should learn new routes automatically without manual edits. Which approach fits?
+A) Default Routing only
+B) Source Routing
+C) Policy-Based Routing only
+D) Static Routing
+E) Dynamic Routing *
+EXP: Dynamic routing protocols automatically discover and update routes without manual configuration.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which metric does the Routing Information Protocol (RIP) use to choose the best path?
+A) Reliability
+B) Bandwidth
+C) Hop Count *
+D) Load
+E) Delay
+EXP: RIP is a distance-vector protocol using hop count (max 15) as its metric.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which IPv4 header field primarily prevents packets from circulating indefinitely due to routing loops?
+A) Identification
+B) TTL *
+C) Flags
+D) Protocol
+E) Version
+EXP: Time-To-Live is decremented at each hop; at 0 the packet is discarded, stopping loops.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: In data communication, the bandwidth of a channel (e.g. 20 MHz) refers to:
+A) Number of symbols transmitted per second
+B) Number of bits transmitted every second
+C) Time required to transmit one byte
+D) Difference between the highest and lowest frequencies supported by the channel *
+E) Signal propagation delay
+EXP: In signalling terms, bandwidth is the range of frequencies (in Hz) the channel supports.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: An FM station broadcasts to millions of receivers, but listeners cannot transmit back. This communication mode is:
+A) Full Duplex
+B) Multiplex
+C) Simplex *
+D) Broadcast Duplex
+E) Half Duplex
+EXP: Simplex is one-directional communication only (e.g. radio/TV broadcast).
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A bank connects two nearby buildings within a campus; the link must be inexpensive with moderate speed. Which transmission medium?
+A) Microwave
+B) Fiber Optic Cable
+C) Twisted Pair Cable *
+D) Satellite
+E) Infrared
+EXP: Twisted-pair is inexpensive with moderate speed, suitable for short campus links.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which guided transmission medium offers the highest bandwidth and is completely immune to electromagnetic interference?
+A) Coaxial Cable
+B) Fiber Optic Cable *
+C) Twisted Pair
+D) Telephone Cable
+E) Shielded Twisted Pair
+EXP: Optical fiber carries light, giving the highest bandwidth and complete EMI immunity.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which OSI layer converts encrypted binary data into a readable format, performs compression, and translates character encodings (ASCII/Unicode/EBCDIC)?
+A) Presentation Layer *
+B) Application Layer
+C) Session Layer
+D) Transport Layer
+E) Data Link Layer
+EXP: The presentation layer handles translation, compression and encryption/decryption of data.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which device works without examining MAC or IP addresses, simply regenerating electrical or optical signals?
+A) Repeater *
+B) Layer-3 Switch
+C) Gateway
+D) Bridge
+E) Router
+EXP: A repeater (Layer 1) merely regenerates/amplifies signals; it inspects no addresses.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which protocol provides reliable, ordered, connection-oriented communication with acknowledgments, retransmission and congestion control?
+A) UDP
+B) HTTP
+C) TCP *
+D) IP
+E) FTP
+EXP: TCP provides reliable, ordered, connection-oriented delivery with flow and congestion control.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A branch office must support up to 60 host devices on one subnet. Which prefix gives the smallest sufficient block?
+A) /28 (14 usable hosts)
+B) /24 (254 usable hosts)
+C) /26 (62 usable hosts) *
+D) /27 (30 usable hosts)
+E) /25 (126 usable hosts)
+EXP: /26 leaves 6 host bits → 2^6 − 2 = 62 usable addresses, the smallest block that fits 60 hosts.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: At the Transport layer, the unit of data (PDU) is called a:
+A) Frame
+B) Message
+C) Bit
+D) Packet
+E) Segment *
+EXP: Transport-layer PDU = segment; network layer = packet, data-link = frame, physical = bits.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A bank uses live video for remote KYC where occasional lost frames are acceptable but low delay is vital. Which transport protocol fits best?
+A) HTTP
+B) UDP *
+C) TCP
+D) SMTP
+E) FTP
+EXP: UDP is connectionless with no retransmission, minimizing latency for real-time media.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which of these is a private IPv4 address usable inside a bank's internal LAN?
+A) 11.10.10.10
+B) 172.16.10.5 *
+C) 200.1.1.1
+D) 8.8.8.8
+E) 172.32.10.5
+EXP: Private ranges are 10.0.0.0/8, 172.16.0.0/12 (172.16–172.31) and 192.168.0.0/16; 172.16.10.5 is private (172.32 is public).
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A host knows a destination's IP address but needs its MAC address on the same LAN. Which protocol resolves this?
+A) RARP
+B) DNS
+C) ARP *
+D) ICMP
+E) DHCP
+EXP: ARP maps a known IPv4 address to a MAC address within a broadcast domain.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Many internal hosts share a single public IP when reaching the internet. Which technique enables this?
+A) NAT (PAT) *
+B) DHCP
+C) VLAN
+D) DNS
+E) ARP
+EXP: NAT/PAT translates many private addresses to one public address using port mapping.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: During net-banking the browser shows https:// with a padlock. Which port and protocol secure this by default?
+A) Port 53 using TLS
+B) Port 443 using TLS *
+C) Port 443 using Telnet
+D) Port 21 using SSL
+E) Port 80 using TLS
+EXP: HTTPS runs over TLS on TCP port 443.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Segmenting one physical switch into several isolated broadcast domains is achieved using:
+A) Subnet masks only
+B) Straight-through cabling
+C) Repeaters
+D) VLANs *
+E) Hubs
+EXP: VLANs logically partition a switch into separate broadcast domains.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: An organization collects millions of salary jobs through the day and runs them automatically at night with no user interaction. Which OS type is most suitable?
+A) Multiprocessing OS
+B) Distributed OS
+C) Batch Operating System *
+D) Time-Sharing OS
+E) Real-Time OS
+EXP: A batch OS groups similar jobs and executes them without interactive user involvement.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which scheduling algorithm may cause indefinite blocking (starvation) of low-priority processes?
+A) FCFS
+B) SJF
+C) FIFO
+D) Priority Scheduling *
+E) Round Robin
+EXP: Pure priority scheduling can indefinitely postpone low-priority processes; aging is used to fix it.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which type of fragmentation occurs when an allocated block contains unused space inside it?
+A) Internal Fragmentation *
+B) External Fragmentation
+C) Logical Fragmentation
+D) Dynamic Fragmentation
+E) Physical Fragmentation
+EXP: Internal fragmentation is wasted space within a fixed-size allocated block.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which page-replacement algorithm always produces the minimum possible page faults but generally cannot be implemented in practice?
+A) LFU
+B) LIFO
+C) FIFO
+D) Optimal *
+E) Random
+EXP: The Optimal (Belady/MIN) algorithm replaces the page used farthest in the future — needing future knowledge, so it's only a benchmark.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which page-replacement algorithm may exhibit Belady's Anomaly, where more frames unexpectedly increase page faults?
+A) Clock
+B) LRU
+C) FIFO *
+D) Optimal
+E) LFU
+EXP: FIFO may show Belady's Anomaly; stack algorithms such as LRU and Optimal never do.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which I/O technique lets an external device notify the CPU only when service is needed, avoiding continuous status checking?
+A) DMA
+B) Interrupt-driven I/O *
+C) Memory Mapping
+D) Polling
+E) Buffering
+EXP: Interrupt-driven I/O signals the CPU on demand instead of busy-polling status.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A disk controller transfers a large block directly between storage and main memory, interrupting the CPU only after completion. Which I/O technique is this?
+A) Polling
+B) Busy Waiting
+C) Memory Paging
+D) Interrupt-driven I/O
+E) Direct Memory Access (DMA) *
+EXP: DMA moves blocks without per-word CPU involvement, interrupting only on completion.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Arrange the booting steps: (1) Load OS (2) BIOS POST (3) User Authentication (4) Power ON (5) System Configuration (6) Load System Utilities.
+A) 4 → 2 → 6 → 1 → 5 → 3
+B) 4 → 2 → 1 → 5 → 6 → 3 *
+C) 4 → 1 → 2 → 5 → 6 → 3
+D) 2 → 4 → 1 → 5 → 6 → 3
+E) 4 → 2 → 5 → 1 → 6 → 3
+EXP: Power ON → BIOS POST → load OS → system configuration → load utilities → user authentication.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Arrange in decreasing order of speed: (1) Registers (2) Cache (3) Main memory/RAM (4) Secondary storage.
+A) 1 → 2 → 3 → 4 *
+B) 3 → 2 → 1 → 4
+C) 2 → 1 → 3 → 4
+D) 4 → 3 → 2 → 1
+E) 1 → 3 → 2 → 4
+EXP: Registers > Cache > Main memory (RAM) > Secondary storage in access speed.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Two processes each hold a resource the other needs and neither releases it, so the system halts. This condition is:
+A) Race condition
+B) Context switch
+C) Deadlock *
+D) Starvation
+E) Thrashing
+EXP: Deadlock arises when the four Coffman conditions (mutual exclusion, hold-and-wait, no preemption, circular wait) all hold.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which of the following is NOT one of the four necessary conditions for deadlock (Coffman conditions)?
+A) No preemption
+B) Circular wait
+C) Hold and wait
+D) Preemption of resources *
+E) Mutual exclusion
+EXP: Deadlock requires NO preemption; allowing preemption is a way to PREVENT deadlock, not a condition for it.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which non-preemptive scheduling algorithm gives the minimum average waiting time when all burst times are known?
+A) Preemptive Priority
+B) Shortest Job First (SJF) *
+C) Round Robin
+D) FCFS
+E) LIFO
+EXP: SJF is provably optimal for minimizing average waiting time among non-preemptive schedules.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A core-banking server spends almost all its time swapping pages in and out with little useful work. This condition is:
+A) Deadlock
+B) Fragmentation
+C) Thrashing *
+D) Aging
+E) Spooling
+EXP: Thrashing is excessive paging caused by over-committed memory / poor locality.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Two ATM threads update a shared 'cash available' counter and occasionally corrupt it. Which primitive best enforces mutual exclusion?
+A) A larger time quantum
+B) Mutex / binary semaphore *
+C) A bigger page size
+D) A second CPU
+E) A priority boost
+EXP: A mutex/binary semaphore serializes access to the shared counter, preventing the race condition.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Virtual memory lets a program larger than physical RAM run by keeping only needed pages in memory. This relies on:
+A) Busy waiting
+B) Internal fragmentation
+C) Contiguous allocation
+D) Polling
+E) Demand paging *
+EXP: Demand paging loads pages only when referenced, so total program size can exceed RAM.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: For the list 10 → 20 → 30 → 40 → NULL, a pointer starts at the head. How many times does the body of  while(ptr != NULL){ ptr = ptr->next; }  execute?
+A) 4 *
+B) Infinite times
+C) 3
+D) 2
+E) 5
+EXP: The loop advances through all 4 nodes before ptr becomes NULL, so the body runs 4 times.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: On an empty queue: Enqueue(10), Enqueue(20), Enqueue(30), Dequeue(), Enqueue(40), Front(). What does Front() return?
+A) 40
+B) 10
+C) 30
+D) 20 *
+E) Queue Empty
+EXP: After removing 10 the front is 20; enqueuing 40 adds at the rear, so Front() = 20.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: In a linear array queue, after several dequeues free slots exist at the front but cannot be reused without shifting. Which structure solves this by treating the array as circular?
+A) Circular Queue *
+B) Stack
+C) Deque
+D) Linked List
+E) Heap
+EXP: A circular queue reuses freed front slots by wrapping front/rear with modulo arithmetic.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A circular queue implemented with an array of size N is considered full when:
+A) Front == Rear
+B) (Rear + 1) mod N == Front *
+C) Rear == N − 1
+D) Rear == Front − 1
+E) Front == 0
+EXP: Leaving one slot empty, fullness is detected when (Rear + 1) mod N equals Front.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: For a binary tree with root A, whose children are B (left) and C (right); B's children are D,E and C's children are F,G — what is the preorder traversal?
+A) D E B F G C A
+B) B D E A C F G
+C) A C F G B D E
+D) A B D E C F G *
+E) D B E A F C G
+EXP: Preorder = Root, Left subtree, Right subtree = A, (B D E), (C F G).
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A BST is built by inserting 40, 20, 60, 10, 30, 50, 70 in that order. Where is key 25 inserted?
+A) Right child of 30
+B) Right child of 20
+C) Left child of 40
+D) Left child of 20
+E) Left child of 30 *
+EXP: 25<40→left(20); 25>20→right(30); 25<30→left of 30 (empty). (Oliveboard's key 'right child of 30' is incorrect.)
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Arrange in increasing order of growth: (1) O(log n) (2) O(n) (3) O(n²) (4) O(n log n).
+A) 1 → 2 → 3 → 4
+B) 1 → 4 → 2 → 3
+C) 2 → 3 → 4 → 1
+D) 1 → 2 → 4 → 3 *
+E) 2 → 1 → 4 → 3
+EXP: O(log n) < O(n) < O(n log n) < O(n²).
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which of the following problems is naturally suited for recursion?
+A) Divide and Conquer Algorithms
+B) Factorial
+C) Fibonacci
+D) Tree Traversal
+E) All of the above *
+EXP: [Corrected by Claude: the source key gave B, which is wrong] Factorial, Fibonacci, tree traversal and divide-and-conquer all have natural recursive definitions.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: The function  def fun(n): if n==1: return 1; return n\*fun(n-1)  computes:
+A) Power Function
+B) Factorial *
+C) GCD
+D) Sum of Natural Numbers
+E) Fibonacci Number
+EXP: n × fun(n−1) with base case 1 computes n! (factorial).
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A browser's Back button returns to previously visited pages in reverse order. Which structure models this best?
+A) Stack (LIFO) *
+B) Circular queue
+C) Priority queue
+D) Queue (FIFO)
+E) Binary search tree
+EXP: The most recently visited page is returned first — last-in-first-out, i.e. a stack.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A shared network printer serves documents in the order they were submitted. Which structure fits?
+A) Heap
+B) Queue (FIFO) *
+C) Stack
+D) Binary tree
+E) Graph
+EXP: First job submitted is first printed — first-in-first-out (a queue).
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A bank looks up accounts by ID in near-constant time; IDs that collide are chained in per-bucket lists. This technique is:
+A) Binary search
+B) In-order traversal
+C) Hashing with separate chaining *
+D) Bubble sorting
+E) Linear search
+EXP: A hash table gives O(1) average lookup; collisions are handled by chaining (lists per bucket).
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Binary search on a sorted array of n records has worst-case time complexity:
+A) O(1)
+B) O(log n) *
+C) O(n log n)
+D) O(n²)
+E) O(n)
+EXP: Each comparison halves the search space → logarithmic time (requires a sorted array).
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: To keep search/insert/delete at O(log n) even after many insertions, a bank uses a self-balancing tree such as:
+A) AVL tree *
+B) A stack
+C) A plain (unbalanced) BST
+D) A hash of arrays
+E) A linked list
+EXP: AVL (or Red-Black) trees rebalance on insertion/deletion, guaranteeing O(log n) height.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A scheduler always runs the highest-priority ready task next. Which structure supports efficient extract-max?
+A) Hash table
+B) Stack
+C) Sorted linked list only
+D) FIFO queue
+E) Heap (priority queue) *
+EXP: A binary heap gives O(log n) insert and extract-max/min, ideal for priority scheduling.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A developer wants to open a file so existing content stays unchanged, new data is written only at the end, and the file is created if missing. Which mode?
+A) "w"
+B) "r"
+C) "r+"
+D) "a" *
+E) "w+"
+EXP: Append mode "a" preserves existing data, writes at the end, and creates the file if it does not exist.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A base class has a virtual sound(); Dog overrides it. Accessing a Dog via a base-class pointer and calling sound() runs the derived version because of:
+A) Function Overloading
+B) Dynamic Binding *
+C) Early Binding
+D) Encapsulation
+E) Static Polymorphism
+EXP: Dynamic (late) binding resolves the virtual call to the derived implementation at runtime.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A bank must store Employee ID, Name and Salary (different data types) together for each employee. Which C construct is most appropriate?
+A) Array
+B) Union
+C) Pointer
+D) Enumeration
+E) Structure *
+EXP: A struct groups variables of different types under one record.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: What is the output of  numbers = \[x\*x for x in range(5)\]; print(numbers) ?
+A) [0, 1, 4, 9, 16] *
+B) [1, 2, 3, 4, 5]
+C) Error
+D) [0, 1, 2, 3, 4]
+E) [1, 4, 9, 16, 25]
+EXP: range(5) yields 0..4; squaring gives 0,1,4,9,16.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: int x = 50; int \*p = &x; \*p = 100; printf("%d", x); — what is printed?
+A) 50
+B) Compilation Error
+C) Address of x
+D) Garbage
+E) 100 *
+EXP: *p writes through the pointer to x, so x becomes 100.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: t = (1, 2, \[3, 4\]); t\[2\].append(5); print(t) — what is the output?
+A) Error because tuples are immutable
+B) None
+C) (1, 2, 5)
+D) (1, 2, [3, 4, 5]) *
+E) (1, 2, [3, 4])
+EXP: The tuple is immutable, but its inner list is mutable; .append mutates the list in place → (1, 2, [3, 4, 5]).
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which statement about NULL pointers is correct?
+A) A NULL pointer always points to the first memory location
+B) A NULL pointer does not point to any valid object or memory location *
+C) A NULL pointer stores the value 1
+D) A NULL pointer always points to stack memory
+E) NULL pointers are used only in C++
+EXP: A NULL pointer references no valid object; dereferencing it is undefined behaviour.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A banking app defines a class Account (account number, name, balance); thousands of accounts are created from it. Which statement is correct?
+A) Account is an object and each customer is a class
+B) Account is an abstract class
+C) Account is a class and each customer account is an object *
+D) Every customer account is a separate class
+E) Account is an interface
+EXP: A class is the blueprint; each created account is an object (instance) of it.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which statement correctly distinguishes Method Overloading from Method Overriding?
+A) Overloading is compile-time polymorphism, while overriding is runtime polymorphism *
+B) Both occur only at runtime
+C) Both are compile-time polymorphism
+D) Overriding occurs without inheritance
+E) Overloading requires inheritance
+EXP: Overloading (same name, different signatures) resolves at compile time; overriding (redefining in a subclass) resolves at runtime.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: (1) Private members are not accessible outside the class. (2) Protected members are accessible in derived classes. (3) Public members are accessible per language rules. (4) Constructors can be overloaded. (5) Destructors cannot be overloaded in most OO languages. Which are correct?
+A) 1, 2 and 4 only
+B) 1, 3 and 5 only
+C) 1, 2 and 3 only
+D) 2, 3 and 4 only
+E) 1, 2, 3, 4 and 5 *
+EXP: All five statements are correct — the access rules, constructor overloading and non-overloadable destructors all hold.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which feature allows several constructors within the same class, each with a different parameter list?
+A) Method Overriding
+B) Dynamic Binding
+C) Multiple Inheritance
+D) Constructor Overloading *
+E) Constructor Chaining
+EXP: Constructor overloading = several constructors in one class differing by parameter list.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which statement correctly differentiates an Abstract Class from an Interface?
+A) Both are exactly identical
+B) Interfaces primarily define behaviour contracts, whereas abstract classes may provide partial implementation *
+C) Abstract classes cannot contain variables
+D) Abstract classes cannot contain implemented methods
+E) Interfaces allow object creation
+EXP: Interfaces specify a contract; abstract classes can supply partial (some implemented) behaviour.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A bank's Account class keeps balance private and exposes deposit() and getBalance(). Bundling data with methods and hiding internals is:
+A) Inheritance
+B) Abstraction
+C) Polymorphism
+D) Overloading
+E) Encapsulation *
+EXP: Encapsulation binds data and methods together and restricts direct access to internals.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: SavingsAccount and CurrentAccount reuse the common fields and methods of Account. Which OOP principle is used?
+A) Inheritance *
+B) Abstraction
+C) Polymorphism
+D) Composition
+E) Encapsulation
+EXP: Inheritance lets derived classes reuse and extend a base class's members.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A class that declares a pure virtual (abstract) method and therefore cannot be instantiated directly is:
+A) A concrete class
+B) An abstract class *
+C) A static class
+D) An anonymous class
+E) A final class
+EXP: A class with an unimplemented (pure virtual/abstract) method is abstract and needs a subclass to instantiate.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: In C, memory allocated with malloc() comes from the \_\_\_\_ and must be freed manually.
+A) Stack
+B) Heap *
+C) CPU registers
+D) Text/code segment
+E) Cache
+EXP: Dynamic allocation (malloc) uses the heap; local variables use the stack.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: After free(ptr), the variable ptr still holds the old address, and using it is unsafe. Such a pointer is called a:
+A) Dangling pointer *
+B) Function pointer
+C) Null pointer
+D) Void pointer
+E) Wild pointer
+EXP: A dangling pointer references memory that has already been freed/deallocated.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: An attacker sits between a customer's laptop and a public Wi-Fi router, intercepting and possibly altering the traffic without either side noticing. Which attack is this?
+A) Brute Force
+B) Ransomware
+C) Trojan Horse
+D) Man-in-the-Middle *
+E) Worm
+EXP: A man-in-the-middle attacker secretly relays and can alter traffic between two parties.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A customer gets an email seemingly from the bank warning of suspension; the link opens a fake login page, credentials are entered, and fraud follows. Which attack is most accurately illustrated?
+A) Session Hijacking
+B) Buffer Overflow
+C) SQL Injection
+D) Phishing *
+E) Cross-Site Scripting (XSS)
+EXP: Phishing lures users to a spoofed site to steal credentials via a deceptive email/link.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: (1) A virus requires a host file. (2) A worm is standalone. (3) A Trojan disguises as legitimate software. (4) Ransomware encrypts files. (5) Spyware secretly collects info. (6) Adware mainly displays ads. Which are correct?
+A) 1, 3, 5 and 6 only
+B) 1, 2, 4 and 6 only
+C) 2, 3, 4 and 5 only
+D) 1, 2 and 3 only
+E) 1, 2, 3, 4, 5 and 6 *
+EXP: All six statements correctly describe virus, worm, Trojan, ransomware, spyware and adware.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: On login, the server stores only a random Session ID in a cookie while all account data stays on the server. What is the primary security advantage?
+A) Session IDs are encrypted automatically
+B) Sensitive customer information is not stored on the client *
+C) Sessions eliminate authentication
+D) Cookies cannot be stolen
+E) Cookies become read-only
+EXP: Keeping data server-side and only a session token on the client limits exposure if the cookie is read.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A bank's website is flooded with traffic from thousands of compromised bots, making it unavailable to genuine customers. This is a:
+A) SQL injection
+B) Man-in-the-middle attack
+C) Phishing attack
+D) Privilege escalation
+E) DDoS attack *
+EXP: A Distributed Denial-of-Service uses many bots (a botnet) to exhaust the target's resources.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A login form lets an attacker enter  ' OR '1'='1  to bypass authentication. Which attack is this?
+A) Cross-Site Scripting
+B) SQL Injection *
+C) CSRF
+D) Buffer overflow
+E) Phishing
+EXP: Unsanitized input alters the SQL WHERE clause so it is always true, bypassing the password check.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Customer files are encrypted and a payment is demanded to restore them (e.g. WannaCry). This malware is:
+A) Rootkit
+B) Worm
+C) Ransomware *
+D) Spyware
+E) Adware
+EXP: Ransomware encrypts data and demands payment for the decryption key.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Net-banking asks for a password plus a one-time code sent to the registered phone. This is an example of:
+A) Single sign-on
+B) Role-based access control
+C) Two-factor authentication *
+D) Encryption at rest
+E) A firewall rule
+EXP: Combining 'something you know' (password) with 'something you have' (OTP device) is two-factor authentication.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which security service, provided by a digital signature, prevents a sender from later denying they sent a message?
+A) Availability
+B) Anonymity
+C) Non-repudiation *
+D) Confidentiality
+E) Redundancy
+EXP: A digital signature binds a message to the signer's private key, giving non-repudiation (plus integrity/authentication).
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Adding a unique random value to each password before hashing, to defeat precomputed rainbow tables, is called:
+A) Salting *
+B) Compression
+C) Encoding
+D) Tokenizing
+E) Truncating
+EXP: A per-password salt makes identical passwords hash differently, defeating rainbow-table lookups.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A fraudster phones a customer pretending to be bank staff and coaxes out an OTP. This social-engineering attack is:
+A) Tailgating
+B) Whaling
+C) Pharming
+D) Vishing *
+E) Smishing
+EXP: Vishing is voice-phishing — phone-based deception to extract sensitive information.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: During compilation of  int total = amount + 50;  the compiler first breaks the character stream into meaningful units (keywords, identifiers, operators, constants). Which phase does this?
+A) Lexical Analysis *
+B) Code Generation
+C) Semantic Analysis
+D) Code Optimization
+E) Syntax Analysis
+EXP: Lexical analysis (the scanner) converts the character stream into tokens.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: For  int x; float y; x = y + z;  where z is never declared, which compiler phase reports the first meaningful error?
+A) Lexical Analysis
+B) Semantic Analysis *
+C) Syntax Analysis
+D) Intermediate Code Generation
+E) Optimization
+EXP: An undeclared identifier is caught by semantic analysis (symbol-table/type checking), after tokens and grammar are fine.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A missing semicolon violates the grammar of the language. Which compiler phase reports it?
+A) Lexical Analysis
+B) Code Generation
+C) Syntax Analysis *
+D) Semantic Analysis
+E) Linking
+EXP: Syntax analysis (parsing) checks token order against the grammar and flags structural errors like a missing ';'.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which data structure do multiple compiler phases share to track identifiers, their types and scopes?
+A) Parse stack only
+B) Page table
+C) Frame buffer
+D) Register file
+E) Symbol table *
+EXP: The symbol table stores identifier attributes and is consulted/updated across phases.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A government body builds cloud infrastructure exclusively for its own departments due to strict security and regulatory needs. Which deployment model?
+A) Private Cloud *
+B) Hybrid Cloud
+C) Distributed Cloud
+D) Public Cloud
+E) Community Cloud
+EXP: A private cloud is dedicated to a single organization, meeting strict security/regulatory needs.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A bank subscribes to Microsoft 365 for email and office work without hosting the software itself. Which cloud service model?
+A) PaaS
+B) IaaS
+C) FaaS
+D) DaaS
+E) SaaS *
+EXP: Ready-to-use software delivered over the internet (M365) is Software-as-a-Service.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A software agent learns chess by repeatedly playing games, receiving rewards for wins and penalties for losses. Which ML paradigm is this?
+A) Regression
+B) Supervised Learning
+C) Clustering
+D) Reinforcement Learning *
+E) Association Rule Mining
+EXP: Learning from reward/penalty feedback through interaction is reinforcement learning.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which of these are examples of Supervised Learning? (1) Email spam detection (2) Customer segmentation (3) House-price prediction (4) Loan-approval prediction (5) Market-basket analysis.
+A) 1, 2 and 3 only
+B) 1, 3 and 4 only *
+C) 2, 3, 4 and 5 only
+D) 2 and 5 only
+E) All of the above
+EXP: Spam detection, house-price and loan-approval use labelled data (supervised); segmentation is clustering and market-basket is association (both unsupervised).
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A bank rents virtual machines and storage from a provider but manages the OS and applications itself. Which service model?
+A) IaaS *
+B) DaaS
+C) FaaS
+D) SaaS
+E) PaaS
+EXP: Infrastructure-as-a-Service provides raw compute/storage; the customer manages OS and applications.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Developers deploy a loan-approval app onto a managed platform without maintaining the OS or servers. Which model?
+A) DaaS
+B) SaaS
+C) IaaS
+D) PaaS *
+E) On-premises
+EXP: Platform-as-a-Service supplies a runtime/platform so developers focus on code, not infrastructure.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A bank keeps sensitive core data on its private cloud but bursts to a public cloud during peak load. This is:
+A) Hybrid cloud *
+B) Community cloud
+C) Private cloud
+D) Public cloud
+E) Multi-tenant SaaS
+EXP: A hybrid cloud combines private and public clouds, allowing 'cloud bursting' for spikes.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Predicting whether a loan applicant will default, using past labelled default/no-default outcomes, is which type of ML task?
+A) Dimensionality reduction
+B) Association rule mining
+C) Reinforcement learning
+D) Supervised classification *
+E) Unsupervised clustering
+EXP: Labelled default/no-default history trains a classifier — supervised classification.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A bank builds an AI fraud-detection system with new technology and uncertain requirements, and wants risk analysis before each cycle proceeds. Which SDLC model fits best?
+A) Spiral Model *
+B) Incremental Model
+C) V-Model
+D) Waterfall
+E) Big Bang Model
+EXP: The Spiral model performs risk analysis at each iteration, suiting high-risk, uncertain projects.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which document primarily contains functional requirements, non-functional requirements, assumptions, constraints and system interfaces?
+A) Project Charter
+B) Test Plan
+C) User Manual
+D) Source Code
+E) SRS Document *
+EXP: The Software Requirement Specification (SRS) records functional/non-functional requirements, constraints and interfaces.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: The team conducts stakeholder interviews, distributes questionnaires, observes business processes and studies current documents to understand needs before preparing the SRS. This activity is:
+A) Requirement Implementation
+B) Requirement Validation
+C) Software Testing
+D) Requirement Verification
+E) Requirement Elicitation *
+EXP: Gathering needs from stakeholders via interviews/observation is requirement elicitation.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A fintech app's requirements change frequently and it must ship in short iterations with continuous feedback. Which model fits best?
+A) Classical Waterfall only
+B) Big Bang
+C) Agile (Scrum) *
+D) V-Model
+E) Waterfall
+EXP: Agile/Scrum embraces changing requirements through short sprints and frequent delivery.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Testers validate a net-banking module against its specification without any knowledge of the internal code. This is:
+A) Unit testing
+B) Static analysis
+C) Black-box testing *
+D) White-box testing
+E) Code review
+EXP: Black-box testing checks functionality from the requirements, ignoring internal implementation.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Good modular software design aims for:
+A) High coupling and low cohesion
+B) High coupling and high cohesion
+C) No modules at all
+D) Low coupling and low cohesion
+E) Low coupling and high cohesion *
+EXP: Modules should be independent of each other (low coupling) and internally focused (high cohesion).
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: After fixing a bug in the interest module, the team re-runs older test cases to ensure nothing else broke. This is:
+A) Regression testing *
+B) Unit testing
+C) Load testing
+D) Acceptance testing
+E) Smoke testing
+EXP: Regression testing re-verifies existing functionality after a change.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A developer must change an HTML element's text after a click; JS must first locate the element. Which object represents the whole HTML document and provides methods to access its elements?
+A) Screen Object
+B) History Object
+C) Window Object
+D) Document Object (DOM) *
+E) Navigator Object
+EXP: The document object (DOM) represents the page and lets JS read/modify its elements.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which JavaScript method returns all elements matching a given CSS selector?
+A) findAll()
+B) getAllElements()
+C) querySelectorAll() *
+D) selectAll()
+E) getElementByName()
+EXP: querySelectorAll() returns a NodeList of all elements matching a CSS selector.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which attribute of the <img> tag specifies alternative text shown if the image cannot be loaded?
+A) title
+B) alt *
+C) caption
+D) name
+E) value
+EXP: The alt attribute provides alternative text shown when the image fails to load (and for accessibility).
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A banking site lets users pick a language; the choice must persist after the browser is closed and reopened days later. Which cookie type is most appropriate?
+A) Third-Party Cookie
+B) SameSite Cookie
+C) HttpOnly Cookie
+D) Session Cookie
+E) Persistent Cookie *
+EXP: A persistent cookie has an expiry date and survives browser restarts; a session cookie is deleted on close.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A banking API supports: retrieve balance, create beneficiary, update beneficiary, delete beneficiary. Which HTTP methods, respectively?
+A) POST, PUT, GET, DELETE
+B) GET, DELETE, POST, PUT
+C) GET, POST, PUT, DELETE *
+D) POST, GET, DELETE, PUT
+E) GET, PUT, POST, DELETE
+EXP: Retrieve = GET, create = POST, update = PUT, delete = DELETE (standard REST mapping).
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A login form submits a username and password. Which HTTP method keeps them out of the URL, bookmarks and server logs?
+A) OPTIONS
+B) GET
+C) POST *
+D) TRACE
+E) HEAD
+EXP: POST carries data in the request body; GET exposes it in the URL query string.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Which cookie flag blocks JavaScript from reading a cookie, mitigating session-token theft via XSS?
+A) HttpOnly *
+B) Domain
+C) SameSite
+D) Persistent
+E) Secure
+EXP: HttpOnly cookies are inaccessible to document.cookie, protecting session tokens from XSS.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A bank's REST API keeps no client session between requests; each request carries all information needed. This property is:
+A) Caching
+B) Statelessness *
+C) Idempotency
+D) Encapsulation
+E) Persistence
+EXP: REST is stateless — the server stores no per-client context between requests.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A net-banking request for a page that does not exist returns which HTTP status code?
+A) 403 Forbidden
+B) 200 OK
+C) 301 Moved Permanently
+D) 500 Internal Server Error
+E) 404 Not Found *
+EXP: 404 indicates the requested resource was not found on the server.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A bank HQ owns 172.16.0.0/16 and must carve VLSM subnets for branches needing 500, 200, 100 and 50 hosts. What is the smallest prefix that satisfies the 500-host branch?
+A) /22 (1022 usable hosts)
+B) /25 (126 usable hosts)
+C) /23 (510 usable hosts) *
+D) /24 (254 usable hosts)
+E) /21 (2046 usable hosts)
+EXP: 500 hosts need 2^h − 2 ≥ 500 ⇒ h = 9 host bits ⇒ /23 gives 510 usable, the smallest block that fits (a /24 gives only 254).
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: After actively closing a TCP connection, a host stays in the TIME\_WAIT state for twice the Maximum Segment Lifetime (2·MSL). The main purpose is to:
+A) Reduce the TCP header size
+B) Let old duplicate segments expire before the same port pair is reused *
+C) Speed up the next three-way handshake
+D) Encrypt the final ACK
+E) Increase the congestion window
+EXP: Waiting 2·MSL lets any delayed duplicate segments from the old connection die out, so a new connection on the same port pair is not corrupted by stale packets.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: For R(A, B, C, D) with functional dependencies AB→C, C→D and D→A, the candidate keys are:
+A) AB, BC and BD *
+B) AB only
+C) BC and CD
+D) ABCD only
+E) AB and CD
+EXP: B appears on no right-hand side, so B is in every key. B with any one of A, C, D closes to ABCD: (AB)+ = (BC)+ = (BD)+ = ABCD. Hence AB, BC and BD are the three candidate keys.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A concurrent schedule is conflict-serializable if and only if its precedence (serialization) graph:
+A) Contains no cycle (is acyclic) *
+B) Is a complete graph
+C) Has exactly one edge
+D) Contains at least one cycle
+E) Is disconnected
+EXP: Conflict-serializability holds exactly when the precedence graph among transactions is acyclic; a cycle means no equivalent serial order exists.
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: Using FIFO page replacement with 3 frames on the reference string 1,2,3,4,1,2,5,1,2,3,4,5, the number of page faults is:
+A) 8
+B) 12
+C) 10
+D) 7
+E) 9 *
+EXP: Tracing FIFO with 3 frames over this classic string yields 9 page faults. (With 4 frames it rises to 10 — Belady's Anomaly.)
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: The Banker's algorithm, which grants a resource request only if the system stays in a safe state, is a technique for deadlock:
+A) Recovery
+B) Ignorance
+C) Avoidance *
+D) Detection
+E) Prevention
+EXP: The Banker's algorithm permits a request only if a safe sequence still exists — it AVOIDS unsafe states, rather than breaking a Coffman condition (prevention) or spotting deadlock after it forms (detection).
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A min-heap is built by inserting 20, 15, 8, 10, 5, 7 one after another (each followed by sift-up). What is the final array in level order?
+A) [5, 7, 8, 10, 15, 20]
+B) [5, 8, 7, 20, 10, 15] *
+C) [5, 10, 7, 20, 15, 8]
+D) [8, 5, 7, 20, 10, 15]
+E) [5, 8, 7, 10, 20, 15]
+EXP: Inserting each key and sifting up gives, in order: [20] → [15,20] → [8,20,15] → [8,10,15,20] → [5,8,15,20,10] → [5,8,7,20,10,15].
+Source: IBPS SO IT Officer PK Mock 1
+
+Q: A bank needs a block-cipher mode that behaves like a stream cipher, requires no padding, and lets separate blocks be encrypted in parallel. Which mode fits best?
+A) Cipher Feedback (CFB) mode
+B) Cipher Block Chaining (CBC) mode
+C) Output Feedback (OFB) mode
+D) Counter (CTR) mode *
+E) Electronic Code Book (ECB) mode
+EXP: CTR encrypts an incrementing counter and XORs it with plaintext, so it needs no padding and its blocks are independent — allowing parallel encryption. (CFB/OFB are also stream-like but their feedback makes encryption sequential.)
+Source: IBPS SO IT Officer PK Mock 1

@@ -1,0 +1,1217 @@
+TITLE: IBPS SO IT Officer – PK Mock 7
+SUBJECT: it-knowledge
+
+Q: What type of NoSQL database is Apache Cassandra?
+A) Key-Value Store
+B) Document Store
+C) Wide-Column Store (Column-Family) *
+D) Relational-NoSQL Hybrid
+E) Graph Database
+EXP: Cassandra is a wide-column (column-family) store — data is grouped into column families and partitioned by row key, giving high write throughput and horizontal scalability. MongoDB is a document store, Redis a key-value store, Neo4j a graph store.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which metric is most critical for measuring the efficiency of disk-based index lookups?
+A) Size of the transaction log file
+B) Number of Block Accesses (Disk I/O) *
+C) Network latency over the database bus
+D) Number of CPU cycles used
+E) Memory allocation rate
+EXP: Disk I/O dominates database cost — a block access is orders of magnitude slower than a memory access. Index structures like B+ trees are designed to minimise block accesses per lookup.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: What is the spatial indexing structure used most frequently for geographical coordinates and multi-dimensional data?
+A) Trie
+B) R-Tree *
+C) Red-Black Tree
+D) AVL Tree
+E) B+ Tree
+EXP: R-Trees group nearby multi-dimensional objects using minimum bounding rectangles, making them ideal for spatial range and nearest-neighbour queries. B+ trees index only a single ordered dimension.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: In database storage, what is the purpose of a "Slotted-Page Structure"?
+A) To allow parallel execution of multiple queries on one page
+B) To assign a permanent time-slot for automated table defragmentation
+C) To manage blocks containing variable-length records within a page *
+D) To compress indexes on the fly
+E) To divide disk blocks into equal parallel tracks
+EXP: A slotted page keeps a header of slot pointers (offset + length) at the start and grows records from the end, so variable-length records can be inserted, deleted and moved within the page without leaving fragmentation.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which join algorithm is generally most efficient when joining two massive tables that are already sorted on their join keys?
+A) Merge Join (Sort-Merge Join) *
+B) Block Nested Loop Join
+C) Spatial Join
+D) Nested Loop Join
+E) Hash Join
+EXP: If both inputs are already sorted on the join key, sort-merge join reads each relation once in a single merge pass — O(M+N) — with no re-sorting or hash-build cost.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: What is the main objective of a Cost-Based Query Optimizer?
+A) To pick the query plan with the fewest SQL characters
+B) To minimise the hardware cost of the database licence
+C) To estimate the execution cost of alternative plans and choose the one with the lowest estimated cost *
+D) To avoid using indexes during complex nested-loop joins
+E) To maximise CPU utilisation regardless of memory usage
+EXP: A cost-based optimiser uses table statistics (row counts, selectivity, index availability) to estimate the I/O + CPU cost of each candidate plan and executes the cheapest one.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which type of database index does not alter the physical storage layout of the rows but builds a separate sorted structure pointing to the actual data locations?
+A) Clustered Index
+B) Non-Clustered Index *
+C) Dense Index
+D) Primary Index
+E) None of the above
+EXP: A non-clustered index is a separate B+ tree whose leaves hold row locators pointing to the data rows; the base table's physical order is unchanged. A clustered index, by contrast, sorts the actual data pages.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: A bank's fraud-check service must quickly test whether a card number has 'definitely never' been seen before, tolerating occasional false positives but never false negatives. Which structure fits best?
+A) Hash table with chaining
+B) Bloom filter *
+C) B+ tree
+D) Skip list
+E) Inverted index
+EXP: A Bloom filter answers set-membership with possible false positives but no false negatives, using very little memory — ideal for a fast 'probably-seen / definitely-new' pre-check before an expensive lookup.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which storage-engine design buffers writes in memory and flushes them as immutable sorted files, favouring write-heavy workloads (as used by Cassandra and RocksDB)?
+A) B+-Tree index
+B) ISAM
+C) Log-Structured Merge (LSM) Tree *
+D) Hash index
+E) Heap file
+EXP: LSM trees turn random writes into sequential appends (memtable → SSTables) and merge them via compaction, giving very high write throughput at the cost of read/space amplification.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: In a B+ tree, where are the actual data-record pointers stored, and how are the leaves connected?
+A) Only in the leaf nodes, which are linked together in a sorted list *
+B) Only in the root; leaves are unlinked
+C) In internal nodes only; leaves are unlinked
+D) In a separate hash table
+E) Randomly across all nodes
+EXP: A B+ tree stores keys plus record pointers only at the leaf level and chains the leaves in order, making range scans efficient; internal nodes hold only routing keys. (A plain B-tree stores data in internal nodes too.)
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which statement correctly distinguishes a dense index from a sparse index?
+A) A sparse index has one entry per record; a dense index has one per block
+B) A dense index can only be built on unsorted files
+C) Sparse indexes require the file to be a hash file
+D) A dense index has one entry per search-key value; a sparse index has one entry per data block *
+E) Both have exactly one entry per record
+EXP: A dense index stores an entry for every search-key value (so it can confirm existence without touching data); a sparse index stores one entry per block and requires the data file to be ordered on the key.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: A bank runs real-time NEFT postings on one system and heavy month-end analytical reports on another. The transactional system and the reporting system are best described, respectively, as:
+A) Both OLAP
+B) OLTP and OLAP *
+C) Data-lake and OLTP
+D) OLAP and OLTP
+E) Both OLTP
+EXP: Short, frequent read-write transactions (fund transfers) are OLTP; large read-mostly aggregate/analytical queries (month-end MIS) are OLAP, usually served from a data warehouse to avoid loading the live system.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: According to the CAP Theorem, which two properties must a distributed database choose between if a network partition \(P) occurs?
+A) Concurrency and Performance
+B) Accuracy and Scalability
+C) Consistency and Availability *
+D) Atomicity and Durability
+E) Isolation and Processing Speed
+EXP: When a partition (P) happens it is unavoidable, so the system must sacrifice one of Consistency or Availability — you cannot keep both during the partition.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: According to the CAP theorem, which two guarantees can a distributed data store simultaneously provide in the event of a network partition?
+A) Consistency, Availability and Partition Tolerance (CAP) together
+B) Consistency and Availability (CA)
+C) Either CP or AP depending on the design *
+D) Consistency and Partition Tolerance (CP) only
+E) Availability and Partition Tolerance (AP) only
+EXP: During a partition the system must keep P, so it can guarantee either CP (stay consistent, drop availability) or AP (stay available, allow stale reads) — a design choice. All three (CA + P) can never hold together under a partition.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which of the following schedules guarantees BOTH conflict serializability AND the avoidance of cascading aborts?
+A) Strict schedule
+B) Conflict-serializable schedule
+C) View-serializable schedule
+D) Serial schedule *
+E) Recoverable schedule
+EXP: A serial schedule runs one transaction fully before the next, so it is trivially conflict-serializable AND cascadeless (no one reads uncommitted data). A strict schedule is cascadeless but not necessarily conflict-serializable, so it does not guarantee both.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which DBMS component ensures the Durability property of ACID by safely recording modifications before they are applied to the database?
+A) Buffer Manager
+B) Write-Ahead Log (WAL) *
+C) Transaction Catalog
+D) Query Optimizer
+E) Lock Manager
+EXP: Under Write-Ahead Logging the log record for a change is forced to stable storage before the change reaches the data file, so committed work survives a crash — the basis of durability and redo recovery.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which transaction-log recovery technique writes all updates to the database disk only AFTER a transaction commits?
+A) Immediate Update
+B) Shadow Paging
+C) Checkpointing
+D) Deferred Update *
+E) None of the above
+EXP: In deferred update (NO-UNDO/REDO) changes are kept in the log/buffer and applied to the database only after commit, so an aborted transaction needs no undo — only redo of committed transactions is required.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: In a distributed database, which protocol is used to achieve consensus and commit data atomically across multiple isolated nodes?
+A) Vector Clock Protocol
+B) Border Gateway Protocol
+C) Sliding Window Protocol
+D) Two-Phase Commit Protocol (2PC) *
+E) Two-Phase Locking Protocol
+EXP: 2PC coordinates an atomic commit: a coordinator sends a prepare (vote) request, and only if every participant votes 'yes' does it broadcast a global commit — otherwise a global abort. (Two-Phase Locking is for concurrency, not commit.)
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which protocol guarantees both serializability and freedom from cascading rollbacks by holding all exclusive locks until transaction completion?
+A) Strict Two-Phase Locking (Strict 2PL) *
+B) Rigorous Two-Phase Locking
+C) Graph-Based Protocol
+D) Basic Two-Phase Locking (2PL)
+E) Conservative Two-Phase Locking
+EXP: Strict 2PL holds all EXCLUSIVE (write) locks until commit/abort, so no other transaction can read uncommitted data → cascadeless + serializable. (Rigorous 2PL holds ALL locks — shared and exclusive — until the end.)
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: An NEFT transfer must debit account A and credit account B such that either both happen or neither does. Which ACID property enforces this all-or-nothing rule?
+A) Serializability
+B) Isolation
+C) Consistency
+D) Atomicity *
+E) Durability
+EXP: Atomicity treats the transaction as an indivisible unit — if any step fails (e.g. the credit), the whole transaction is rolled back, so money is never lost or created.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Two ATM withdrawals on the same account both read the old balance ₹10,000, each subtract ₹6,000 and write back, leaving ₹4,000 instead of blocking the overdraft. Which concurrency anomaly is this?
+A) Deadlock
+B) Phantom read
+C) Lost update *
+D) Dirty read
+E) Non-repeatable read
+EXP: Both transactions overwrite based on the same stale read, so one update is lost. Proper locking, serializable isolation, or an atomic UPDATE ... SET balance = balance - x prevents it.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: A reporting query reads an uncommitted interim balance from a transaction that is later rolled back. This is an example of a:
+A) Phantom read
+B) Dirty read *
+C) Non-repeatable read
+D) Write skew
+E) Lost update
+EXP: Reading data written by a not-yet-committed (and later aborted) transaction is a dirty read; the READ COMMITTED isolation level and above prevent it.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which SQL isolation level is the only standard level that prevents phantom reads?
+A) Read Committed
+B) Serializable *
+C) Snapshot (dirty)
+D) Repeatable Read
+E) Read Uncommitted
+EXP: Serializable is the strictest level and the only standard level that guarantees no phantoms (new rows appearing in a repeated range query). Repeatable Read prevents non-repeatable reads but classically allows phantoms.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which concurrency-control technique lets readers see a consistent past 'version' of the data without blocking writers, as used by PostgreSQL and Oracle?
+A) Table-level locking
+B) Timestamp locking only
+C) Multi-Version Concurrency Control (MVCC) *
+D) Two-Phase Locking
+E) Strict schedule
+EXP: MVCC keeps multiple timestamped versions of a row, so a reader gets a snapshot consistent with its start time while writers create new versions — readers don't block writers and vice versa.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: In lock-based concurrency control, a deadlock is detected by finding what in the wait-for graph?
+A) A minimum spanning tree
+B) A cycle *
+C) A leaf node
+D) A bipartite partition
+E) The longest path
+EXP: A wait-for graph has an edge Ti→Tj when Ti waits for a lock held by Tj; a cycle means a set of transactions are mutually blocked — a deadlock.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: What is the primary drawback of basic Two-Phase Commit (2PC) that Three-Phase Commit (3PC) tries to fix?
+A) It does not guarantee atomicity
+B) Participants can block indefinitely if the coordinator fails after they vote 'yes' *
+C) It only works on a single machine
+D) It cannot handle more than two nodes
+E) It requires all nodes to share one clock
+EXP: In 2PC, if the coordinator crashes after participants voted 'commit' but before broadcasting the decision, participants stay locked (blocked). 3PC adds a pre-commit phase to make the protocol non-blocking in most failure cases.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which SQL construct is typically used to find the 'Nth' highest salary from an Employee table WITHOUT using built-in windowing functions?
+A) Correlated subquery *
+B) OUTER JOIN
+C) GROUP BY with HAVING
+D) UNION ALL
+E) NATURAL JOIN
+EXP: A correlated subquery counts how many distinct salaries are strictly greater than the current row's salary; the row where that count = N-1 is the Nth highest — e.g. WHERE (N-1) = (SELECT COUNT(DISTINCT s2) FROM Emp e2 WHERE e2.sal > e1.sal).
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: A bank wants branches whose TOTAL deposits exceed ₹1 crore. Which clause filters the grouped results?
+A) HAVING *
+B) GROUP BY alone
+C) WHERE
+D) DISTINCT
+E) ORDER BY
+EXP: WHERE filters rows before grouping; HAVING filters the groups after aggregation — so a condition on SUM(deposit) > 1e7 must go in HAVING.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: A column Bonus holds the values 100, 200 and NULL. What does AVG(Bonus) return?
+A) 200
+B) 100
+C) 300
+D) 150 *
+E) NULL
+EXP: Aggregate functions ignore NULLs, so AVG averages only 100 and 200 → 300/2 = 150. (COUNT(Bonus) would be 2, not 3.)
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which statement about DELETE vs TRUNCATE is correct?
+A) TRUNCATE can delete selected rows with a WHERE clause
+B) TRUNCATE fires row-level triggers for each row deleted
+C) Both are DDL and cannot be rolled back
+D) DELETE is DML (can use WHERE, is rollbackable); TRUNCATE is DDL (removes all rows, resets storage, usually non-rollbackable) *
+E) DELETE resets identity/auto-increment counters while TRUNCATE does not
+EXP: DELETE (DML) removes rows one by one, supports WHERE, fires triggers and is logged/rollbackable; TRUNCATE (DDL) deallocates whole pages, removes all rows fast, and typically cannot be filtered or rolled back the same way.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: A query must list every branch, even those with no accounts opened yet, matching accounts where they exist (branch table on the left). Which join is required?
+A) NATURAL JOIN
+B) RIGHT OUTER JOIN restricted
+C) LEFT OUTER JOIN *
+D) INNER JOIN
+E) CROSS JOIN
+EXP: A LEFT OUTER JOIN keeps all rows from the left (branch) table and fills NULLs where no matching account exists, so branches with zero accounts still appear.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: What is the key difference between UNION and UNION ALL?
+A) UNION ALL requires an ORDER BY
+B) UNION ALL removes duplicates; UNION keeps them
+C) UNION works only on two columns
+D) UNION removes duplicate rows (with a sort/hash cost); UNION ALL keeps all rows including duplicates *
+E) They are identical
+EXP: UNION eliminates duplicate rows (incurring a sort/hash cost); UNION ALL simply concatenates the result sets and is faster because it does no duplicate elimination.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: In a query with SELECT, FROM, WHERE, GROUP BY, HAVING and ORDER BY, which clause is logically evaluated FIRST?
+A) GROUP BY
+B) ORDER BY
+C) FROM *
+D) WHERE
+E) SELECT
+EXP: Logical processing order is FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY. That is why a column alias defined in SELECT can't be used in WHERE but can be used in ORDER BY.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: How does a correlated subquery differ from a plain (non-correlated) nested subquery?
+A) It is not allowed in standard SQL
+B) It references a column from the outer query and is (conceptually) re-evaluated for each outer row *
+C) It runs only once, independent of the outer query
+D) It cannot appear in a WHERE clause
+E) It always returns multiple columns
+EXP: A correlated subquery uses a value from the outer row, so it must be re-evaluated per outer row; a non-correlated subquery is self-contained and can be evaluated once.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which of the following is a DDL (Data Definition Language) command?
+A) INSERT
+B) UPDATE
+C) ALTER TABLE *
+D) SELECT
+E) COMMIT
+EXP: ALTER (like CREATE, DROP, TRUNCATE) changes schema definitions → DDL. UPDATE/INSERT are DML, SELECT is DQL, and COMMIT is TCL.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which type of network address translation lets many internal users share a single public IP by multiplexing on port numbers?
+A) LAN
+B) Static one-to-one NAT
+C) PAT (Port Address Translation) *
+D) WAN
+E) MAN
+EXP: PAT (also called NAT overload) maps many private IPs to one public IP by tracking distinct source ports, so a whole branch can reach the Internet through a single public address.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: What is the first valid usable host address in the SECOND subnet when 192.168.10.0/26 is subnetted?
+A) 192.168.10.1
+B) 192.168.10.129
+C) 192.168.10.66
+D) 192.168.10.65 *
+E) 192.168.10.64
+EXP: /26 = block size 64. Subnet 1 = .0–.63; subnet 2 network = .64, broadcast = .127, so its first usable host is 192.168.10.65.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: If the CRC generator polynomial is G(x) = x^3 + x + 1, how many redundant zero bits are appended to the message before division?
+A) 0 bits
+B) 4 bits
+C) 2 bits
+D) 3 bits *
+E) 1 bit
+EXP: The number of appended zeros equals the degree of the generator polynomial. G(x)=x^3+x+1 has degree 3, so 3 zeros (and the CRC/FCS is 3 bits).
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: What does a Layer-2 switch do with a frame whose destination MAC address is not in its MAC address table?
+A) Sends it only to the default gateway
+B) Buffers it and queries a DNS server
+C) Returns an error to the sender
+D) Floods it out of all ports except the incoming port *
+E) Drops the frame immediately
+EXP: On an unknown unicast, the switch floods the frame out every port except the one it arrived on; when the reply comes back it learns the MAC↔port mapping for next time.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which IPv6 address type is the equivalent of IPv4 private ranges such as 10.0.0.0/8?
+A) Unique Local Address (fc00::/7) *
+B) Loopback (::1/128)
+C) Global Unicast (2000::/3)
+D) Link-Local (fe80::/10)
+E) Multicast (ff00::/8)
+EXP: Unique Local Addresses (fc00::/7, commonly fd00::/8) are routable only within an organisation — the IPv6 analogue of RFC-1918 private IPv4 addresses.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which DNS record type maps a hostname to a 128-bit IPv6 address?
+A) MX
+B) A
+C) CNAME
+D) AAAA *
+E) TXT
+EXP: An A record maps to a 32-bit IPv4 address; the AAAA ('quad-A') record maps to a 128-bit IPv6 address.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which DNS resource record maps an alias name to a canonical (true) domain name?
+A) PTR Record
+B) MX Record
+C) CNAME Record *
+D) A Record
+E) SRV Record
+EXP: A CNAME (Canonical Name) record aliases one name to another (e.g. www → example.com), so a single A record can be reused. PTR does reverse lookups; MX points to mail servers.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: A \_\_\_\_\_\_ is a set of rules / contract outlining the terms and conditions of communication between two parties.
+A) Protocol *
+B) Topology
+C) Gateway
+D) Server
+E) Router
+EXP: A protocol defines the syntax, semantics and timing rules that let two devices communicate reliably (e.g. TCP/IP, HTTP).
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which device uses telephone lines to connect a computer to other computers and information services by converting digital signals to analog and back?
+A) Server
+B) Modem *
+C) Hub
+D) Router
+E) Repeater
+EXP: A modem (modulator-demodulator) modulates outgoing digital data onto an analog carrier for the phone line and demodulates incoming analog signals back to digital.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which basic device is used to connect numerous PCs together to form a single LAN (all ports in one collision domain)?
+A) Router
+B) Server
+C) Hub *
+D) Switch
+E) Repeater
+EXP: A hub is the simple multi-port device that connects many PCs into one LAN, but it is a shared medium — all ports form a single collision domain. (A switch does the same job intelligently, giving each port its own collision domain.)
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: A branch LAN must support 100 hosts. What is the smallest subnet mask (prefix) that fits them?
+A) /25 *
+B) /24
+C) /23
+D) /26
+E) /27
+EXP: 100 usable hosts need 7 host bits (2^7 - 2 = 126 ≥ 100); 32 - 7 = /25. A /26 gives only 62 hosts, which is too few.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: A bank's 10.0.0.0/8 space must be divided so each of its 200 branches gets its own subnet. What is the minimum prefix length?
+A) /13
+B) /17
+C) /15
+D) /16 *
+E) /14
+EXP: 200 subnets need ceil(log2 200) = 8 borrowed bits (2^8 = 256 ≥ 200); 8 + 8 = /16.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: How many parity (redundant) bits are needed to build a Hamming code for 8 data bits?
+A) 5
+B) 4 *
+C) 8
+D) 3
+E) 2
+EXP: The parity bits r must satisfy 2^r ≥ m + r + 1. For m = 8: r = 4 gives 16 ≥ 13 ✓, while r = 3 gives 8 ≥ 12 ✗ — so 4 parity bits.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which protocol resolves a known IPv4 address to the MAC address needed to deliver a frame on the local LAN?
+A) RARP
+B) ARP *
+C) DHCP
+D) ICMP
+E) DNS
+EXP: ARP (Address Resolution Protocol) broadcasts 'who has this IP?' and the owner replies with its MAC, so the sender can build the Layer-2 frame. (RARP does the reverse — MAC to IP.)
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: What is the broadcast address of the subnet containing host 192.168.1.200/26?
+A) 192.168.1.255 *
+B) 192.168.1.223
+C) 192.168.1.191
+D) 192.168.1.192
+E) 192.168.1.207
+EXP: /26 block size 64: .200 falls in the .192–.255 block, whose broadcast is 192.168.1.255 (last address of that block).
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: How many collision domains and broadcast domains does a single 24-port Layer-2 switch (no VLANs) create?
+A) 24 collision domains, 24 broadcast domains
+B) 12 collision domains, 2 broadcast domains
+C) 24 collision domains, 1 broadcast domain *
+D) 1 collision domain, 1 broadcast domain
+E) 1 collision domain, 24 broadcast domains
+EXP: Each switch port is its own collision domain (24 total), but without VLANs the whole switch is a single broadcast domain. A hub, by contrast, would be one big collision domain.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: What happens to a TCP sender's congestion window (cwnd) immediately after packet loss is detected via a Retransmission Timeout (RTO)?
+A) It stays unchanged
+B) It is reset to 1 MSS (Maximum Segment Size) *
+C) It doubles in capacity
+D) It increases linearly
+E) It is reduced to half of its current value
+EXP: A timeout is treated as severe congestion: ssthresh is set to cwnd/2 and cwnd collapses to 1 MSS, restarting slow start. (A triple-duplicate-ACK, by contrast, only halves cwnd — fast recovery.)
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: In TCP congestion control, what happens to cwnd when a TIMEOUT occurs during the congestion-avoidance phase?
+A) cwnd is unchanged but ssthresh is halved
+B) cwnd is set to 1 MSS (Maximum Segment Size) *
+C) cwnd is reduced to half of its current value
+D) cwnd is reduced to the ssthresh value directly
+E) cwnd is incremented linearly
+EXP: On any timeout (Tahoe/Reno alike), cwnd drops to 1 MSS and slow start restarts, with ssthresh set to half the window at the time of loss. Halving cwnd (option A) is the response to 3 duplicate ACKs, not a timeout.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which Application-Layer protocol uses two separate TCP connections — one for control commands and one for the actual data transfer?
+A) FTP *
+B) SMTP
+C) SSH
+D) DNS
+E) HTTP
+EXP: FTP keeps a persistent control connection (port 21) for commands and opens a separate data connection (port 20 in active mode) for each file/listing transfer.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which HTTP method is designed to be "idempotent", so multiple identical requests leave the server in the same state?
+A) POST
+B) PATCH
+C) GET *
+D) CONNECT
+E) None of the above
+EXP: GET is both safe and idempotent — repeating it doesn't change server state. POST is not idempotent (it may create a new resource each time); PATCH is not guaranteed idempotent. (PUT and DELETE are also idempotent but weren't listed.)
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: A \_\_\_\_\_\_ is a brief special message/frame passed between stations to control which station may transmit on the medium.
+A) Byte
+B) Bus
+C) Token *
+D) Word
+E) Ring
+EXP: In token-based MAC (Token Ring / Token Bus), only the station holding the circulating token may transmit — deterministically avoiding collisions.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: National ISP networks are interconnected with one another through private switching networks known as:
+A) Access Points
+B) National ISP
+C) Peering Points *
+D) Network Access Points
+E) None of these
+EXP: Large ISPs exchange traffic directly at peering points (private peering / IXPs), avoiding the cost and latency of routing through a third-party upstream provider.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Border Gateway Protocol (BGP) is an example of which type of routing protocol?
+A) Path Vector Routing *
+B) Link State Routing
+C) Interior Gateway Protocol
+D) Hierarchical Broadcast Routing
+E) Distance Vector Routing
+EXP: BGP is the Internet's inter-domain (EGP) path-vector protocol: it advertises the full AS-path to a destination, which lets it detect loops and apply policy. RIP is distance-vector, OSPF is link-state.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which sequence of TCP flags establishes a connection during the three-way handshake?
+A) SYN → SYN-ACK → ACK *
+B) FIN → FIN-ACK → ACK
+C) ACK → SYN → FIN
+D) SYN → SYN → SYN
+E) SYN → ACK → RST
+EXP: The client sends SYN, the server replies SYN+ACK, and the client confirms with ACK — after which data may flow. (FIN/FIN-ACK is used to tear the connection down.)
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: A bank's real-time video-KYC stream tolerates occasional loss but needs low latency and no retransmission delays. Which transport protocol suits it?
+A) TCP
+B) HTTP
+C) SCTP with full reliability
+D) UDP *
+E) FTP
+EXP: UDP is connectionless with no retransmission or ordering overhead, so it minimises latency for real-time media where a late packet is worse than a lost one. TCP's reliability adds delay.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: In recursive DNS resolution, which server is queried FIRST for a name the local resolver has never seen?
+A) A root name server *
+B) The client's browser cache
+C) The TLD (.com) server directly
+D) The MX server
+E) The authoritative name server
+EXP: A recursive resolver with an empty cache starts at a root server, which refers it to the correct TLD (.com) server, which in turn refers it to the authoritative server for the domain.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: A bank's API returns HTTP status 401. What does it indicate?
+A) The resource was moved permanently
+B) The request succeeded
+C) The server had an internal error
+D) The request is unauthorised (authentication required or failed) *
+E) Access is forbidden even with valid credentials
+EXP: 401 Unauthorized means authentication is missing or invalid. (403 Forbidden means authenticated but not permitted; 5xx are server errors; 200 is success.)
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which well-known port does HTTPS use by default?
+A) 80
+B) 53
+C) 443 *
+D) 21
+E) 25
+EXP: HTTPS (HTTP over TLS) uses TCP port 443. Port 80 is plain HTTP, 21 is FTP control, 25 is SMTP, 53 is DNS.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: At which OSI layer does a traditional protocol Gateway perform translation between completely different network architectures?
+A) Transport Layer
+B) Data Link Layer
+C) Application Layer *
+D) Session Layer
+E) Network Layer
+EXP: A traditional gateway can operate across all seven layers and does protocol translation up at the Application layer to connect fundamentally dissimilar architectures (e.g. a mainframe SNA network to TCP/IP).
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: What is the primary function of a Translation Lookaside Buffer (TLB) in the memory-management unit?
+A) To prevent buffer-overflow malware
+B) To cache data segments from hard drives
+C) To speed up virtual-to-physical address translation *
+D) To handle hardware interrupt exceptions
+E) To allocate space for system threads
+EXP: The TLB is a small associative cache of recent page-table entries, so most virtual→physical translations avoid a slow page-table walk in memory.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: What is a "zombie process" in Unix-like operating systems?
+A) A process that takes up 100% CPU cycles
+B) A process that has finished execution but still has an entry in the process table *
+C) A process forcefully terminated by the kernel
+D) A process waiting for an external network packet
+E) None of the above
+EXP: A zombie has terminated but its exit status hasn't been reaped by the parent (via wait()), so its PCB entry lingers in the process table until the parent collects it.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which mechanism prevents a lower-privilege process from directly accessing higher-privilege (kernel) operations?
+A) Context switching
+B) Dual-Mode (user/kernel) operation *
+C) Preemptive scheduling
+D) Virtual memory swapping
+E) None of the above
+EXP: A mode bit distinguishes user mode from kernel mode; privileged instructions run only in kernel mode, and user processes must request services via system calls — enforcing protection.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: For the reference string 1,2,3,4,1,2,5,1,2,3,4,5 with 3 frames using FIFO replacement, how many page faults occur?
+A) 7
+B) 10
+C) 9 *
+D) 12
+E) 8
+EXP: Tracing FIFO on this classic string with 3 frames gives 9 page faults. (Notably, using 4 frames gives 10 — an example of Belady's anomaly.)
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which page-replacement algorithm can suffer Belady's anomaly (more frames causing MORE faults)?
+A) Optimal (OPT)
+B) FIFO *
+C) Least Recently Used (LRU)
+D) LRU with aging
+E) Clock / Second-chance (stack version)
+EXP: FIFO is not a stack algorithm, so adding frames can increase faults (Belady's anomaly). Stack algorithms like LRU and OPT never exhibit it.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: The Banker's Algorithm is used for which purpose in an operating system?
+A) Deadlock detection after it occurs
+B) Deadlock avoidance by only granting requests that keep the system in a safe state *
+C) Memory compaction
+D) CPU scheduling
+E) Deadlock prevention by pre-empting resources
+EXP: The Banker's Algorithm grants a resource request only if the resulting state is 'safe' (a completion order exists for all processes), thereby avoiding deadlock in advance.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which statement best distinguishes a binary semaphore/mutex from a counting semaphore?
+A) A mutex requires no ownership
+B) They are identical
+C) A mutex allows N processes in the critical section at once
+D) A counting semaphore permits up to N concurrent accesses; a mutex/binary semaphore permits exactly one *
+E) A counting semaphore can never block
+EXP: A counting semaphore lets up to N holders (e.g. N identical resources); a mutex/binary semaphore enforces mutual exclusion for exactly one holder, and a mutex additionally has ownership (only the locker can unlock).
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: A server spends more time swapping pages in and out than executing, and CPU utilisation collapses. This condition is called:
+A) Thrashing *
+B) Context-switch storm
+C) Fragmentation
+D) Deadlock
+E) Starvation
+EXP: Thrashing occurs when the sum of processes' working sets exceeds physical memory, so the system continuously page-faults. The working-set model and load control mitigate it.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which statement about paging vs segmentation is correct?
+A) Segmentation always eliminates the need for a page table
+B) Both use fixed-size blocks
+C) Paging is visible to the programmer; segmentation is not
+D) Paging uses fixed-size blocks and suffers internal fragmentation; segmentation uses variable-size logical units and suffers external fragmentation *
+E) Paging causes external fragmentation; segmentation causes internal fragmentation
+EXP: Paging divides memory into fixed-size frames (internal fragmentation within the last frame); segmentation uses variable-length, logically meaningful segments (external fragmentation between segments).
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: After a successful fork() call, what does fork() return in the parent and child respectively?
+A) child's PID in parent, 0 in child *
+B) 0 in both
+C) child's PID in both
+D) -1 in both
+E) 0 in parent, child's PID in child
+EXP: fork() returns the new child's PID to the parent and 0 to the child, letting each branch identify itself; -1 is returned only on failure.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: During a context switch, what does the operating system primarily save and restore?
+A) Nothing — it just changes a pointer
+B) Only the program counter
+C) The process's CPU register state and PCB context *
+D) The BIOS settings
+E) The entire hard disk
+EXP: A context switch saves the running process's registers/PC/stack pointer into its PCB and loads the next process's saved context, so execution can resume correctly. It is pure overhead (no useful work).
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which of the following is NOT one of the four necessary (Coffman) conditions for deadlock?
+A) Circular wait
+B) Hold and wait
+C) Mutual exclusion
+D) Priority inversion *
+E) No pre-emption
+EXP: The four Coffman conditions are mutual exclusion, hold-and-wait, no pre-emption and circular wait — all four must hold for deadlock. Priority inversion is a separate scheduling problem.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which pattern-matching algorithm uses a prefix (failure) function to achieve O(n + m) worst-case time without backtracking the text pointer?
+A) Knuth-Morris-Pratt (KMP) Algorithm *
+B) Boyer-Moore Algorithm
+C) Rabin-Karp Algorithm
+D) Aho-Corasick Algorithm
+E) Naive String Matching
+EXP: KMP precomputes a longest-proper-prefix-suffix (failure) table for the pattern, so on a mismatch it shifts the pattern without ever moving the text pointer backward — O(n + m).
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: What is the time complexity to find the MAXIMUM element in a pre-built Min-Heap of n elements?
+A) O(n) *
+B) O(n log n)
+C) O(1)
+D) O(log n)
+E) O(sqrt n)
+EXP: In a min-heap the maximum can be any of the ceil(n/2) leaf nodes, so you must scan the leaves — O(n). Only the minimum is at the root in O(1).
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: What is the time complexity of building a heap of n elements using the bottom-up heapify (build-heap) approach?
+A) O(n) *
+B) O(log n)
+C) O(n^2)
+D) O(n log n)
+E) O(sqrt n)
+EXP: Bottom-up build-heap runs in O(n): nodes near the leaves (the majority) sift down very little, and the summed work forms a converging series bounded by O(n) — unlike inserting one-by-one which is O(n log n).
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: In a 0-indexed array representation of a binary tree, the left child of the node at index i is at:
+A) 2i + 1 *
+B) i - 1
+C) 2i + 2
+D) 2i
+E) i / 2
+EXP: For a 0-indexed array heap: left child = 2i+1, right child = 2i+2, parent = floor((i-1)/2). (In a 1-indexed array it would be 2i and 2i+1.)
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: What is the minimum number of stacks required to implement a First-In-First-Out (FIFO) queue?
+A) 4
+B) 3
+C) 2 *
+D) 1
+E) None of the above
+EXP: Two stacks suffice: an 'in' stack for enqueues and an 'out' stack for dequeues; elements are moved across only when 'out' is empty, giving amortised O(1) per operation.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: What is the maximum number of edges in a bipartite graph with n vertices?
+A) n(n-1)^2
+B) n^2 / 4 *
+C) n^2 / 2
+D) n(n-1)/2
+E) n(n+1)^2
+EXP: Maximum edges = floor(n/2) * ceil(n/2), which is maximised when the two parts are equal → about n^2/4. (n(n-1)/2 is the max for a general simple graph, not a bipartite one.)
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: In a Directed Acyclic Graph (DAG), which technique gives a linear ordering of vertices so that for every edge u→v, u appears before v?
+A) Kruskal's Algorithm
+B) Dijkstra's Algorithm
+C) Topological Sort *
+D) Floyd-Warshall Algorithm
+E) None of the above
+EXP: Topological sort (via DFS finish-times or Kahn's in-degree algorithm) orders a DAG's vertices so every directed edge points forward — used for task/dependency scheduling.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which single-source shortest-path algorithm works correctly on graphs with negative edge weights (but no negative cycles)?
+A) Prim's Algorithm
+B) Bellman-Ford Algorithm *
+C) Dijkstra's Algorithm
+D) Kruskal's Algorithm
+E) None of the above
+EXP: Bellman-Ford relaxes all edges V-1 times, so it handles negative edges and can also detect a negative cycle on the Vth pass. Dijkstra fails with negative edges; Prim/Kruskal build MSTs, not shortest paths.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which data-structure combination gives O(1) get and put for an LRU (Least Recently Used) cache?
+A) Hash Map combined with a Doubly Linked List *
+B) Queue using Arrays
+C) Stack using Linked List
+D) Binary Search Tree
+E) None of the above
+EXP: A hash map gives O(1) key lookup to a node, and a doubly linked list lets you move that node to the front / evict from the tail in O(1) — together they achieve O(1) LRU operations.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Why can Dijkstra's algorithm give a wrong answer on a graph with negative edge weights?
+A) Once it 'finalises' a vertex it never revisits it, but a later negative edge could yield a shorter path *
+B) It uses too much memory
+C) It requires the graph to be a tree
+D) It cannot handle directed graphs
+E) It only works on unweighted graphs
+EXP: Dijkstra's greedy choice assumes distances never decrease after a node is settled; a negative edge can create a cheaper path to an already-finalised node, which Dijkstra will miss.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: How many edges does a complete simple graph on n = 8 vertices have?
+A) 56
+B) 36
+C) 16
+D) 28 *
+E) 64
+EXP: A complete graph has n(n-1)/2 edges → 8*7/2 = 28.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: What is the worst-case time complexity of a search in a hash table using separate chaining?
+A) O(n^2)
+B) O(1)
+C) O(n) *
+D) O(log n)
+E) O(n log n)
+EXP: If every key hashes to the same bucket, the chain degrades to a linked list of length n, so search is O(n) in the worst case (though O(1) on average with a good hash and low load factor).
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: What is the worst-case time complexity of Quicksort, and when does it occur?
+A) O(n^2), only on arrays of equal elements with 3-way partition
+B) O(n^2), when the pivot is always the smallest or largest element *
+C) O(n log n), on a random array
+D) O(n), on a sorted array
+E) O(log n), always
+EXP: Repeatedly picking the extreme element as pivot (e.g. an already-sorted array with first-element pivot) makes partitions of size n-1 and 0 → O(n^2). Randomised/median pivots restore expected O(n log n).
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which of the following sorting algorithms is NOT stable in its standard form?
+A) Bubble Sort
+B) Merge Sort
+C) Insertion Sort
+D) Quick Sort *
+E) Counting Sort
+EXP: Standard Quicksort is not stable because its partition swaps can reorder equal keys. Merge, insertion, bubble and counting sort preserve the relative order of equal elements.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which data structures underlie Breadth-First Search and Depth-First Search respectively?
+A) Stack and Queue
+B) Both use a Stack
+C) Both use a Queue
+D) Queue and Stack (or recursion) *
+E) Priority Queue and Queue
+EXP: BFS explores level by level using a FIFO queue; DFS goes as deep as possible using a LIFO stack (often the call stack via recursion).
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: What guarantees the O(log n) height of an AVL tree that a plain BST does not?
+A) It keeps every node's left/right subtree heights within a balance factor of ±1, rebalancing with rotations *
+B) It uses hashing internally
+C) It is always a complete binary tree
+D) It never allows duplicate keys
+E) It stores data only in leaves
+EXP: An AVL tree enforces |height(left) - height(right)| ≤ 1 at every node using rotations on insert/delete, keeping height Θ(log n) — whereas an unbalanced BST can degenerate to O(n).
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which design pattern ensures a class has only ONE instance and provides a global point of access to it?
+A) Singleton Pattern *
+B) Observer Pattern
+C) Strategy Pattern
+D) Decorator Pattern
+E) Factory Method Pattern
+EXP: The Singleton restricts instantiation to a single object (e.g. a shared configuration or connection-pool manager) and exposes it through a global accessor.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which structural design pattern acts as a wrapper that lets two incompatible interfaces work together?
+A) Facade Pattern
+B) Bridge Pattern
+C) Adapter Pattern *
+D) Flyweight Pattern
+E) Proxy Pattern
+EXP: The Adapter converts one class's interface into another the client expects — like a plug adapter — so existing incompatible components can collaborate without changing their code.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which pattern lets you create families of related objects without specifying their concrete classes?
+A) Abstract Factory Pattern *
+B) Builder Pattern
+C) Singleton Pattern
+D) Prototype Pattern
+E) None of the above
+EXP: The Abstract Factory provides an interface to create a whole family of related products (e.g. a 'Dark theme' set of UI widgets) while keeping client code independent of concrete classes.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: A bank's stock-ticker screen must automatically refresh all connected dashboards whenever a price changes. Which pattern models this one-to-many notification?
+A) Observer Pattern *
+B) Command Pattern
+C) Builder Pattern
+D) Singleton Pattern
+E) Adapter Pattern
+EXP: The Observer pattern lets a subject maintain a list of dependents (observers) and notify them all automatically when its state changes — exactly a publish/subscribe update feed.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which pattern adds responsibilities to an object dynamically by wrapping it, without changing its class?
+A) Factory Method
+B) Decorator *
+C) Prototype
+D) Strategy
+E) Singleton
+EXP: The Decorator wraps an object in another object that adds behaviour (e.g. logging or encryption around a data stream) while keeping the same interface — a flexible alternative to subclassing.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which pattern lets an algorithm (e.g. the interest-calculation method) be selected and swapped at runtime behind a common interface?
+A) Singleton Pattern
+B) Strategy Pattern *
+C) Adapter Pattern
+D) Observer Pattern
+E) Facade Pattern
+EXP: The Strategy pattern encapsulates interchangeable algorithms behind one interface, so the client can switch (e.g. simple vs compound interest) at runtime without conditionals.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: How does the Facade pattern differ from the Adapter pattern?
+A) They are identical
+B) Facade provides a simplified unified interface to a complex subsystem; Adapter makes an existing incompatible interface usable *
+C) Facade converts one interface to another; Adapter simplifies a subsystem
+D) Facade is creational; Adapter is behavioural
+E) Facade always creates a single instance
+EXP: A Facade offers a simple front to a complex subsystem (convenience); an Adapter changes an existing interface into an expected one (compatibility). Different intents, both structural.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which OOP principle hides an object's internal state and exposes behaviour only through methods?
+A) Abstraction
+B) Composition
+C) Polymorphism
+D) Encapsulation *
+E) Inheritance
+EXP: Encapsulation bundles data with the methods that operate on it and restricts direct access (e.g. a private balance with deposit()/withdraw()), protecting invariants.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: A single method call debit() behaves differently for SavingsAccount and LoanAccount objects through a common base reference. This is:
+A) Runtime (dynamic) polymorphism *
+B) Multiple inheritance
+C) Aggregation
+D) Static binding
+E) Encapsulation
+EXP: Runtime polymorphism (method overriding + dynamic dispatch) resolves the actual method by the object's real type at execution time, so one call adapts to each subclass's behaviour.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: In the SOLID principles, what does the 'S' (Single Responsibility Principle) state?
+A) Many client-specific interfaces are better than one general one
+B) A class should have only one reason to change *
+C) Subtypes must be substitutable for their base types
+D) Depend on abstractions, not concretions
+E) A class should be open for extension but closed for modification
+EXP: SRP says a class should have exactly one responsibility / one reason to change. (Open-Closed is 'O', Liskov Substitution is 'L', Interface Segregation is 'I', Dependency Inversion is 'D'.)
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which metric determines the number of linearly independent paths through a program using its control-flow graph?
+A) Lines of Code (LOC)
+B) Halstead's Volume
+C) Cyclomatic Complexity *
+D) Function Points
+E) Maintainability Index
+EXP: McCabe's Cyclomatic Complexity = E - N + 2 (or decision points + 1) measures independent paths, indicating testing effort and structural complexity.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which software metric is calculated using the formula E = V x D (V = volume, D = difficulty)?
+A) Cyclomatic Complexity
+B) Maintainability Index
+C) Halstead's Effort *
+D) Function Point Cost
+E) None of the above
+EXP: Halstead's Effort E = Volume x Difficulty, derived from counts of operators and operands, estimates the mental effort to develop or understand a program.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: In Function Point Analysis, which is an example of an External Inquiry (EQ)?
+A) A user login screen matching input credentials
+B) A newly generated report with derived/computed math
+C) A user requesting the current stock price via a direct retrieval query *
+D) Configuration read from an internal file only
+E) A batch process that updates the main customer database
+EXP: An EQ is a pure input+output retrieval with no derived data or file updates — like looking up a current value. A derived report is an External Output (EO); a login updating data is an External Input (EI).
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which development approach focuses heavily on formal mathematical verification of specifications to prevent critical failures (defect prevention over testing)?
+A) Cleanroom Software Engineering *
+B) Agile Scrum
+C) Rapid Application Development
+D) V-Model
+E) Prototype Model
+EXP: Cleanroom emphasises rigorous specification, formal correctness verification and statistical usage-based testing to keep defects out from the start, used for high-reliability systems.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: During which phase of the classic Unified Process is the software architecture baselined (blueprints finalised) and the core skeleton built?
+A) Elaboration Phase *
+B) Construction Phase
+C) Requirement Analysis Phase
+D) Inception Phase
+E) Transition Phase
+EXP: In UP, the Elaboration phase pins down requirements and produces an executable architecture baseline (architectural risks are resolved here); Construction then builds out the bulk of features on that baseline.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which Agile framework uses iterative sprints, a role called 'Scrum Master' and artifacts like the Product Backlog?
+A) Rapid Application Development (RAD)
+B) Waterfall Model
+C) Scrum *
+D) Kanban
+E) Extreme Programming (XP)
+EXP: Scrum organises work into fixed-length sprints with defined roles (Product Owner, Scrum Master, Dev Team) and artifacts (Product Backlog, Sprint Backlog, Increment).
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which architectural pattern structures an application as a collection of loosely coupled, independently deployable services?
+A) Layered Architecture
+B) Client-Server Architecture
+C) Event-Driven Architecture
+D) Microservices Architecture *
+E) Monolithic Architecture
+EXP: Microservices split an application into small, independently deployable and scalable services communicating over the network — so a bank can scale, say, its payments service separately at month-end.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which cloud delivery model gives the consumer runtime environments, OS and development tools WITHOUT managing the underlying hardware?
+A) Function as a Service (FaaS)
+B) Platform as a Service (PaaS) *
+C) Software as a Service (SaaS)
+D) Infrastructure as a Service (IaaS)
+E) Database as a Service (DBaaS)
+EXP: PaaS provides a managed platform (runtime, OS, middleware, tools) so developers just deploy code; IaaS exposes raw VMs/storage, and SaaS delivers a finished application.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which essential cloud characteristic is the ability to seamlessly scale resources up or down automatically in response to demand?
+A) Broad Network Access
+B) Multi-tenancy
+C) Rapid Elasticity *
+D) Resource Pooling
+E) Measured Service
+EXP: Rapid elasticity lets capacity expand or contract automatically (often appearing unlimited) to match real-time load — e.g. auto-scaling servers during a salary-credit surge.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: In the V-Model, the module / detailed design phase is directly validated by which corresponding testing phase?
+A) Acceptance testing
+B) Regression testing
+C) Integration testing
+D) Unit testing *
+E) System testing
+EXP: The V-Model pairs each development phase with a test level: requirements↔acceptance, high-level design↔system, module/detailed design↔unit, and architecture/interface design↔integration testing.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: A well-designed module should have:
+A) Low coupling and low cohesion
+B) High coupling and high cohesion
+C) Low coupling and high cohesion *
+D) High coupling and low cohesion
+E) Coupling and cohesion are unrelated to quality
+EXP: Good design minimises inter-module dependency (low coupling) and maximises within-module focus on one task (high cohesion), improving maintainability and reuse.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: How does OS-level containerisation (e.g. Docker) primarily differ from full virtual machines?
+A) Containers cannot be deployed to the cloud
+B) Containers share the host OS kernel and isolate at the process level, so they are lighter and start faster than VMs *
+C) There is no difference
+D) VMs are always smaller than containers
+E) Containers each run a full guest OS; VMs share the host kernel
+EXP: Containers share the host kernel and package only the app + dependencies, making them lightweight and fast; VMs virtualise hardware and run a full guest OS each, adding overhead.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which is the biggest limitation of the classical Waterfall model?
+A) It skips the testing phase
+B) Requirements are frozen early and it handles late changes poorly, with working software appearing only near the end *
+C) It has no documentation
+D) It is only for small teams
+E) It cannot be used for banking projects
+EXP: Waterfall's strict sequential phases assume stable, well-understood requirements; changes discovered late are expensive, and a working product isn't available until the end — hence iterative/Agile models for volatile requirements.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: In Basic COCOMO, which project mode is used for a small team working on a well-understood, familiar application?
+A) Incremental
+B) Detached
+C) Semi-detached
+D) Organic *
+E) Embedded
+EXP: Organic mode fits small teams and familiar, in-house-style projects; semi-detached is intermediate; embedded is for tight, complex, hardware-coupled systems with the highest effort coefficients.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: In DevOps, what does 'Continuous Integration' (CI) primarily automate?
+A) Writing the requirements document
+B) Deploying to production for every user click
+C) Frequently merging developers' code into a shared branch and automatically building and testing it *
+D) Physical server procurement
+E) Manually approving each release
+EXP: CI automatically builds and runs tests every time code is merged, catching integration errors early; CD (Continuous Delivery/Deployment) then automates releasing that validated build.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which vulnerability occurs when unvalidated user input is sent directly to an interpreter and executed as a malicious command?
+A) Injection (e.g. SQL Injection) *
+B) Cross-Site Request Forgery (CSRF)
+C) Cross-Site Scripting (XSS)
+D) Security Misconfiguration
+E) Broken Authentication
+EXP: Injection (SQL/OS/LDAP) happens when input is concatenated into a command/query without sanitisation, letting an attacker alter its logic. Parameterised queries and input validation are the defence.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which web attack forces an authenticated user's browser to perform unwanted actions on a trusted site without their knowledge?
+A) Clickjacking
+B) Cross-Site Request Forgery (CSRF) *
+C) SQL Injection
+D) Cross-Site Scripting (XSS)
+E) Directory Traversal
+EXP: CSRF rides the victim's existing session cookie to submit a forged state-changing request (e.g. a fund transfer). Anti-CSRF tokens and SameSite cookies mitigate it. (XSS injects scripts; CSRF abuses trust in the user's session.)
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which cryptographic attack uses a massive precomputed lookup table of hash values for common passwords?
+A) Rainbow Table Attack *
+B) Man-in-the-Middle Attack
+C) Brute Force Attack
+D) Dictionary Attack
+E) Replay Attack
+EXP: A rainbow table trades storage for speed by precomputing hash chains, so a stolen hash can be reversed quickly. Adding a unique random salt per password defeats it.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: What is the role of a Digital Certificate issued by a Certificate Authority (CA)?
+A) To scan traffic for malware signatures
+B) To authenticate the identity of the website/server and bind it to a public key *
+C) To block DDoS requests
+D) To encrypt payload data with symmetric keys
+E) To hide the network's public IP
+EXP: An X.509 certificate binds an entity's identity to its public key and is signed by a trusted CA, so clients can verify they're talking to the genuine server. (The actual signing uses the CA's private key.)
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which protocol operates at the Network Layer to encrypt and authenticate IP packets, forming secure VPN tunnels?
+A) SSL/TLS
+B) SSH
+C) HTTPS
+D) IPsec *
+E) None of the above
+EXP: IPsec (with AH for authentication and ESP for encryption) secures traffic at Layer 3, transparently protecting all IP data in a site-to-site or remote-access VPN. TLS/SSL work higher up, per-application.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which phase of a cyber attack involves scanning a target network to map active hosts, open ports and OS vulnerabilities?
+A) Exploitation
+B) Delivery
+C) Weaponization
+D) Reconnaissance *
+E) Covering Tracks
+EXP: Reconnaissance is the information-gathering/scanning phase (footprinting, port scans, service enumeration) that precedes weaponisation and exploitation in the cyber kill chain.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which component of the CIA triad is primarily compromised when a DDoS attack takes an online banking portal offline?
+A) Authentication
+B) Confidentiality
+C) Non-repudiation
+D) Availability *
+E) Integrity
+EXP: A DDoS floods resources so legitimate users can't reach the service — a direct attack on Availability, not on the secrecy (Confidentiality) or correctness (Integrity) of the data.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which key does the sender use to create a digital signature that guarantees non-repudiation?
+A) Receiver's Private Key
+B) Receiver's Public Key
+C) Sender's Public Key
+D) Sender's Private Key *
+E) Shared Secret Key
+EXP: The sender signs (encrypts the message digest) with their own private key; anyone can verify with the sender's public key — since only the sender holds that private key, they can't deny signing (non-repudiation).
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which firewall type inspects traffic up to Layer 7 of the OSI model AND maintains connection state, adding application awareness and IPS?
+A) Stateful Inspection Firewall
+B) Next-Generation Firewall (NGFW) *
+C) Screening router
+D) Circuit-Level Gateway
+E) Packet Filtering Firewall
+EXP: An NGFW combines stateful inspection with deep packet inspection up to Layer 7, application identification and integrated intrusion prevention. A stateful firewall alone tracks connections but works mainly at L3/L4.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which security mechanism acts as an intermediary proxy between an internal private network and the public Internet, hiding internal hosts?
+A) Firewall (proxy / application gateway) *
+B) Load Balancer
+C) Intrusion Detection System
+D) Gateway Router
+E) None of the above
+EXP: A proxy (application-level gateway) firewall terminates the client's connection and makes its own on behalf of the internal host, so external parties never talk to internal machines directly.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which statement about symmetric vs asymmetric encryption is correct?
+A) Symmetric uses one shared secret key (fast); asymmetric uses a public/private key pair (slower, solves key distribution) *
+B) Symmetric uses two different keys; asymmetric uses one shared key
+C) Asymmetric is always faster than symmetric
+D) Both use exactly one key
+E) Symmetric cannot be used for bulk data
+EXP: Symmetric (AES) uses a single shared key and is fast for bulk data but needs secure key exchange; asymmetric (RSA/ECC) uses a key pair, is slower, and is used for key exchange and signatures. TLS combines both.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which property makes a cryptographic hash function suitable for password storage and integrity checks?
+A) It is one-way (pre-image resistant) and collision-resistant, producing a fixed-size digest *
+B) It encrypts the data for later decryption
+C) It always produces variable-length output
+D) It is reversible with the right key
+E) It requires a shared secret key
+EXP: A good hash (SHA-256) is deterministic, one-way and collision-resistant with a fixed-length output, so it detects tampering and stores passwords irreversibly (with salt).
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: An attacker secretly relays and can alter communication between a customer and the bank server, each believing they talk directly. This is a:
+A) SQL injection
+B) Replay attack
+C) Phishing
+D) Man-in-the-Middle (MitM) attack *
+E) Brute-force attack
+EXP: In a MitM attack the adversary sits between the two parties (e.g. via a rogue Wi-Fi AP or ARP spoofing) and can eavesdrop or modify traffic; certificate validation and TLS defend against it.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: A Context-Free Grammar (CFG) can be recognised/parsed by which type of abstract machine?
+A) Linear Bounded Automaton only
+B) Turing Machine only
+C) Finite Automaton (FA)
+D) Pushdown Automaton (PDA) *
+E) Mealy Machine
+EXP: The stack of a Pushdown Automaton gives exactly the power to recognise context-free languages; a finite automaton (no stack) can only recognise regular languages.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which grammar cannot be parsed by a standard top-down LL(1) parser without infinite loops or non-deterministic choices?
+A) Operator Grammar
+B) Right-Linear Grammar
+C) Non-Ambiguous regular grammar
+D) Left-Recursive Grammar *
+E) Context-Free Grammar without loops
+EXP: Left recursion (A → A alpha) makes a naive top-down/LL(1) parser recurse forever; it must be eliminated (rewritten as right recursion) before LL(1) parsing.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: An ML fraud model's accuracy degrades over months because fraud patterns (the target's statistical properties) shift in production. This is called:
+A) Hyperparameter Tuning
+B) Over-parameterization
+C) Under-sampling
+D) Concept Drift *
+E) Class Imbalance
+EXP: Concept drift is a change over time in the relationship between inputs and the target, degrading a deployed model — combated by monitoring and periodic retraining.
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: An ML model is too simplistic, missing the underlying structure and giving low accuracy even on the training data. This is:
+A) High Bias (underfitting) *
+B) High Variance (overfitting)
+C) Data leakage
+D) Exploding gradients
+E) Perfect fit
+EXP: Underfitting = high bias: the model is too simple to capture the pattern, so both training and test accuracy are poor. Overfitting is the opposite (high variance — great on training, poor on test).
+Source: IBPS SO IT Officer PK Mock 7
+
+Q: Which distance metric is the straight-line distance between two points in n-dimensional space?
+A) Cosine Similarity
+B) Manhattan Distance
+C) Hamming Distance
+D) Euclidean Distance *
+E) Minkowski Distance
+EXP: Euclidean distance = sqrt(sum (xi-yi)^2) is the ordinary straight-line ('as the crow flies') distance. Manhattan sums absolute differences; Hamming counts differing positions; cosine measures angle.
+Source: IBPS SO IT Officer PK Mock 7

@@ -1,0 +1,10 @@
+// Cloudflare Workers (static assets) config used by the Git build: `npm run build` then `npx wrangler deploy`.
+{
+  "name": "itprep",
+  "compatibility_date": "2025-11-01",
+  "assets": {
+    "directory": "./dist",
+    // app routes like /series or /bank load index.html; the Vue router takes over
+    "not_found_handling": "single-page-application"
+  }
+}

@@ -1,0 +1,568 @@
+TITLE: IBPS SO IT Officer – PK Mock 8
+SUBJECT: it-knowledge
+
+Q: Consider the table:
+```
+CREATE TABLE Employee (
+  Emp_ID INT PRIMARY KEY,
+  Emp_Name VARCHAR(50),
+  Salary DECIMAL(10,2)
+);
+```
+The DBA wants to add a new column Department without deleting existing records or changing the existing columns. Which statement performs this?
+A) INSERT INTO Employee ADD Department VARCHAR(30);
+B) CREATE ALTER Employee ADD Department VARCHAR(30);
+C) MODIFY TABLE Employee ADD Department VARCHAR(30);
+D) UPDATE Employee ADD Department VARCHAR(30);
+E) ALTER TABLE Employee ADD Department VARCHAR(30); *
+EXP: Adding a column is a schema change → DDL. ALTER TABLE ... ADD adds the column while all existing rows and columns stay intact. UPDATE/INSERT are DML (they touch data, not structure); MODIFY changes an existing column's definition, not add one; 'CREATE ALTER' is not valid SQL.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A table has 10 employee records, but the Salary column is NULL for 3 employees. What does this return?
+```
+SELECT COUNT(*), COUNT(Salary) FROM Employee;
+```
+A) 10, 7 *
+B) 7, 10
+C) 10, 10
+D) 3, 10
+E) 7, 7
+EXP: COUNT(*) counts all rows regardless of NULLs → 10. COUNT(column) counts only the non-NULL values in that column → 10 − 3 = 7. Result: 10, 7. (Verified in SQLite.)
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A table has thousands of rows. An administrator wants to remove all rows but keep the table structure for future use. Which statement is generally used?
+A) DELETE DATABASE
+B) TRUNCATE TABLE *
+C) ALTER TABLE ... DROP
+D) DROP TABLE
+E) REMOVE TABLE
+EXP: TRUNCATE TABLE removes all rows quickly while keeping the table definition (columns, constraints). DROP TABLE removes the whole table (structure + data). DELETE without WHERE also empties rows but is row-by-row and slower. DELETE DATABASE / REMOVE TABLE are not valid SQL.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A DBA wants to let a user read data from the Employee table but not modify it. Which statement is most appropriate?
+A) GRANT ALTER ON Employee TO User1;
+B) COMMIT SELECT ON Employee TO User1;
+C) GRANT SELECT ON Employee TO User1; *
+D) REVOKE SELECT ON Employee FROM User1;
+E) GRANT UPDATE ON Employee TO User1;
+EXP: SELECT is the read privilege. GRANT SELECT lets the user query the table but gives no INSERT/UPDATE/DELETE/ALTER rights. UPDATE/ALTER would allow modification; REVOKE removes access; COMMIT is a transaction command, not a privilege grant.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: Classify these statements in order:
+```
+1) CREATE TABLE Employee (...);
+2) INSERT INTO Employee VALUES (...);
+3) GRANT SELECT ON Employee TO User1;
+4) SAVEPOINT S1;
+5) UPDATE Employee SET Salary = 50000;
+```
+A) DDL, DML, TCL, DCL, DDL
+B) DCL, DML, DDL, TCL, DML
+C) DML, DDL, DCL, TCL, DDL
+D) DDL, DCL, DML, TCL, DML
+E) DDL, DML, DCL, TCL, DML *
+EXP: CREATE = DDL (structure), INSERT = DML (data), GRANT = DCL (permissions), SAVEPOINT = TCL (transaction control), UPDATE = DML (data). Order: DDL, DML, DCL, TCL, DML.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A company wants a report listing every employee with their department name when available, plus a separate analysis of departments whose average salary > ₹90,000. Some employees have a Dept\_ID that matches no department. Which approach is most suitable?
+A) RIGHT JOIN for both reports and apply GROUP BY Salary WHERE AVG(Salary) > 90000.
+B) RIGHT JOIN for both reports and apply WHERE AVG(Salary) > 90000.
+C) INNER JOIN for the employee report and WHERE AVG(Salary) > 90000 for department analysis.
+D) LEFT JOIN for the employee report and HAVING Dept_ID > 90000 for department analysis.
+E) LEFT JOIN for the employee report and GROUP BY Dept_ID HAVING AVG(Salary) > 90000 for department analysis. *
+EXP: 'Every employee, even those whose Dept_ID matches nothing' → a LEFT (outer) JOIN from EMPLOYEE to DEPARTMENT keeps unmatched employees (dept name NULL); an INNER JOIN would drop them. Filtering on an aggregate must use HAVING after GROUP BY — WHERE cannot reference AVG(). So: LEFT JOIN + GROUP BY Dept_ID HAVING AVG(Salary) > 90000.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: Relations: EMPLOYEE(Employee\_ID, Emp\_Name, Dept\_ID, Salary), DEPARTMENT(Dept\_ID, Dept\_Name). The DBA needs: employee IDs cannot be duplicated; department references stay valid; departments with avg salary > ₹80,000 can be identified; employees with no department still appear in a report; reduced redundancy; faster searches on employee IDs. Which combination is most appropriate?
+A) Primary Key, Foreign Key, GROUP BY + HAVING, LEFT JOIN, Normalization, Index *
+B) Primary Key, Foreign Key, HAVING, CROSS JOIN, Denormalization, View
+C) Unique Key, Candidate Key, WHERE, INNER JOIN, Denormalization, Clustered Index
+D) Super Key, DEFAULT, GROUP BY, SELF JOIN, 2NF, Stored Procedure
+E) Primary Key, CHECK, GROUP BY + WHERE, RIGHT JOIN, 1NF, Trigger
+EXP: No duplicate employee IDs → Primary Key. Valid dept references → Foreign Key. Departments with AVG(Salary) > 80,000 → GROUP BY + HAVING (aggregate filter). Employees with no department still shown → LEFT JOIN. Reduced redundancy → Normalization. Faster searches on employee ID → Index. Only option D matches all six.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A relation stores Student\_ID, Student\_Name, Course\_ID, Course\_Name, Instructor, repeating student and course information for every enrollment. Which problems can arise from this redundancy?
+A) Insertion, update, and deletion anomalies *
+B) Only insertion anomaly
+C) None, because redundancy never causes anomalies
+D) Only update anomaly
+E) Only deletion anomaly
+EXP: Unnormalized redundancy causes all three anomalies. Insertion: can't add a course with no enrolled student. Update: changing a course name means updating every enrollment row or risking inconsistency. Deletion: removing the last enrollment of a course also erases the course's info. Splitting into Student / Course / Enrollment (normalization) fixes this.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: Which statement about normal forms is correct?
+A) 3NF deals with multivalued dependencies while BCNF deals only with atomicity.
+B) Every 3NF relation is automatically in BCNF.
+C) BCNF is weaker than 3NF.
+D) Every BCNF relation is in 3NF, but every 3NF relation need not be in BCNF. *
+E) They are identical normal forms.
+EXP: BCNF is stricter than 3NF: BCNF ⊂ 3NF. Every BCNF relation is automatically in 3NF, but a 3NF relation can still violate BCNF (when a non-prime attribute determines part of a candidate key). Atomicity is 1NF; multivalued dependencies belong to 4NF — neither defines the 3NF-vs-BCNF gap.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A bank has CUSTOMER(Cust\_ID, Name) and LOAN(Loan\_ID, Cust\_ID, Amount). Management wants the list of customers who have NOT taken any loan. Which query is correct?
+A) SELECT Name FROM CUSTOMER WHERE Amount = 0;
+B) SELECT Name FROM CUSTOMER WHERE Cust_ID IN (SELECT Cust_ID FROM LOAN);
+C) SELECT Name FROM CUSTOMER WHERE Cust_ID NOT IN (SELECT Cust_ID FROM LOAN); *
+D) SELECT Name FROM CUSTOMER C JOIN LOAN L ON C.Cust_ID = L.Cust_ID;
+E) SELECT Name FROM CUSTOMER GROUP BY Name HAVING COUNT(Loan_ID) > 0;
+EXP: Customers with no loan are those whose Cust_ID does not appear in LOAN → NOT IN (equivalently NOT EXISTS, or LEFT JOIN ... WHERE L.Cust_ID IS NULL). Options A/B return customers who DO have loans; Amount isn't a column of CUSTOMER; the HAVING COUNT > 0 also returns loan holders. (In practice NOT EXISTS is safer than NOT IN when the subquery can return NULLs, but among these choices C is intended.)
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: In a core banking system, transaction T2 reads a balance that T1 has updated but not yet committed. T1 then aborts and rolls back, so T2 has used a value that never officially existed. This concurrency problem is called:
+A) Non-repeatable read
+B) Dirty read (uncommitted dependency) *
+C) Lost update
+D) Phantom read
+E) Deadlock
+EXP: Reading data written by another still-uncommitted transaction that later aborts is a dirty read (a write–read conflict / uncommitted dependency). Lost update = a write–write overwrite; non-repeatable read = re-reading a row and getting a different committed value; phantom read = new rows appearing between reads; deadlock = mutual waiting. Isolation level READ COMMITTED (or higher) prevents dirty reads.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A singly linked list stores nodes as \[Data | Next\], with HEAD pointing to the first node. Which operation is generally O(1) if a pointer to the relevant node is already available?
+A) Searching for the last node when no tail pointer exists
+B) Finding the middle element without additional information
+C) Inserting a node immediately after the given node *
+D) Sorting the entire list
+E) Searching for an arbitrary value
+EXP: If you already hold a pointer to a node, inserting a new node immediately after it is O(1): create the node and rewire two Next pointers. Searching, finding the middle, and finding the last node (no tail pointer) all need traversal → O(n); sorting is O(n log n) at best.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A stack contains 10, 20, 30 (30 on top). Perform: POP, PUSH(40), POP, PUSH(50). What is the final top element?
+A) 10
+B) 50 *
+C) 40
+D) 30
+E) 20
+EXP: [10,20,30] top=30. POP → [10,20]. PUSH(40) → [10,20,40] top=40. POP → [10,20]. PUSH(50) → [10,20,50]. Final top = 50.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: In a circular singly linked list, the Next pointer of the last node points back to the first node. Which statement is correct?
+A) Circular lists cannot support insertion.
+B) Traversal can continue indefinitely unless a suitable stopping condition is used. *
+C) Circular lists cannot be traversed from the head.
+D) The final node's Next pointer is always NULL.
+E) Circular lists require two head pointers.
+EXP: Because the last node links back to the first, there is no NULL terminator — a naive 'walk until Next == NULL' loops forever. You must stop when you return to the starting node. Circular lists are traversable from the head, need only one head pointer, and support insertion normally.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: For the infix expression A + B \* C, using standard operator precedence, the correct postfix expression is:
+A) AB+C∗
+B) ABC+∗
+C) *+ABC
+D) ABC*+ *
+E) +A*BC
+EXP: * has higher precedence than +, so B * C is done first → BC*. Then A + (BC*) → A BC* + = ABC*+. Option B (AB+C*) is the postfix of (A+B)*C, a different expression.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: Consider the binary tree:
+```
+        A
+       / \
+      B   C
+     / \   \
+    D   E   F
+```
+What is the postorder traversal?
+A) B D E C F A
+B) D E B F C A *
+C) D B E A C F
+D) A C F B D E
+E) A B D E C F
+EXP: Postorder = Left, Right, Root. Left subtree (root B): D, E, B. Right subtree (root C): F, C. Then root A. Combined: D E B F C A.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A 2-D array A\[3\]\[4\] is stored in row-major order with zero-based indexing. Which elements are stored consecutively in memory?
+A) A[0][0], A[1][0], A[2][0]
+B) A[0][0], A[0][1], A[0][2], A[0][3] *
+C) Storage order depends only on the number of rows.
+D) A[0][3], A[1][0], A[1][1]
+E) A[0][0], A[1][1], A[2][2]
+EXP: Row-major stores a full row contiguously before the next row: A[0][0], A[0][1], A[0][2], A[0][3], then A[1][0]... So row 0's four elements are consecutive (option B) — the intended answer, illustrating the row-major principle. Fine print: A[0][3], A[1][0], A[1][1] (option D) also happen to be three consecutive cells because they straddle the row boundary, so D is technically consecutive too; but B is the answer being tested. Option A (down a column) is consecutive only in COLUMN-major order.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: For the infix expression (A + B) \* (C - D), the correct postfix expression is:
+A) A+B*C-D
+B) +AB*-CD
+C) AB+CD-∗ *
+D) AB*CD+-
+E) ABCD+-∗
+EXP: Parentheses force A+B → AB+ and C−D → CD−. Multiply the two results: (AB+)(CD−)* = AB+CD-*. Option C is still infix; the others misplace operators.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A system needs: constant-time indexed access; efficient insertion after a known linked node; LIFO processing; FIFO processing; priority-based removal; efficient shortest-path traversal on an unweighted graph. Which sequence of structures/algorithms best matches, in order?
+A) BST, linked list, stack, queue, array, DFS, Prim
+B) Linked list, array, queue, stack, BST, DFS, Dijkstra
+C) Array, stack, linked list, queue, heap, DFS, BFS
+D) Array, linked list, stack, queue, priority queue, BFS *
+E) Array, linked list, queue, stack, heap, DFS, Dijkstra
+EXP: Constant-time indexed access → Array. Insert after a known node → Linked list. LIFO → Stack. FIFO → Queue. Priority-based removal → Priority queue. Shortest path on an UNWEIGHTED graph → BFS (Dijkstra is for weighted graphs). Only option E lists exactly these, in order.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: Values 50, 30, 70, 20, 40, 60, 80 are inserted into an initially empty BST in that order. What is the preorder traversal?
+A) 50, 30, 60, 80, 40, 70, 20
+B) 50, 30, 20, 40, 70, 60, 80 *
+C) 20, 30, 40, 50, 60, 70, 80
+D) 50, 70, 30, 80, 60, 40, 20
+E) 20, 40, 30, 60, 80, 70, 50
+EXP: The BST has root 50; left subtree 30 (children 20, 40); right subtree 70 (children 60, 80). Preorder = Root, Left, Right = 50, then 30,20,40, then 70,60,80 = 50, 30, 20, 40, 70, 60, 80. (Option B is the sorted/inorder output; C is postorder.) ⚠ The Oliveboard key marked D, which is incorrect.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: Which statement is correct?
+A) A heap guarantees a global sorted order when traversed inorder.
+B) In a max-heap, the left subtree contains only smaller elements and the right subtree only larger elements.
+C) A BST must always be complete.
+D) A max-heap guarantees the maximum element is at the root, while a BST provides an ordering relationship between left and right subtrees. *
+E) A BST guarantees that the root contains the maximum element.
+EXP: A max-heap only guarantees the heap property (parent ≥ children), so the maximum sits at the root — but there is no left<right ordering and inorder traversal is NOT sorted. A BST provides left < node < right (inorder gives sorted output) but its root need not be the max and it need not be complete. Only D is accurate. ⚠ The Oliveboard key marked C, which is false.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: Consider: (1) A stack can implement iterative DFS. (2) A queue can implement BFS. (3) A priority queue supports efficient selection of the next minimum-distance vertex in Dijkstra's. (4) A disjoint-set (union-find) helps Kruskal's detect whether an edge creates a cycle. (5) A heap and a BST maintain exactly the same ordering property. Which option is correct?
+A) 1, 3, 4 and 5 only
+B) 1, 2, 3 and 4 only *
+C) 2, 3, 4 and 5 only
+D) All five
+E) 1, 2 and 3 only
+EXP: Statements 1–4 are all true (stack→DFS, queue→BFS, priority queue→Dijkstra, union-find→Kruskal cycle detection). Statement 5 is false: a heap orders parent vs child only, a BST orders left < node < right — different properties. Correct set: 1, 2, 3 and 4 only. ⚠ The Oliveboard key marked A, which wrongly drops the true statement 4.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A system must insert elements in arbitrary order, quickly retrieve the minimum, and repeatedly remove the minimum — with no need to keep the whole set fully sorted. Which structure is most appropriate?
+A) Stack
+B) Singly Linked List
+C) Min-Heap *
+D) Queue
+E) Binary Search Tree only
+EXP: A min-heap gives O(1) access to the minimum and O(log n) insert and delete-min, without keeping a full sort — exactly the requirement. A plain BST can do it but isn't guaranteed balanced (worst case O(n)), and 'BST only' is weaker; stack/queue/linked list give no efficient min extraction. ⚠ The Oliveboard key marked C, but a min-heap is the standard best answer.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: Which characteristic makes a stack particularly suitable for backtracking problems such as maze solving?
+A) LIFO behavior, allowing the most recently explored state to be revisited first *
+B) Priority-based deletion
+C) FIFO behavior
+D) Random access
+E) Constant-time sorting
+EXP: Backtracking must undo the most recent choice first and return to the last decision point — that is LIFO (last-in, first-out), exactly what a stack provides (and why recursive DFS uses the call stack). FIFO / priority / random access don't give last-explored-first behavior.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: What is the worst-case time complexity of deleting the maximum element from a binary max-heap containing n elements?
+A) O(1)
+B) O(n)
+C) O(log n) *
+D) O(n log n)
+E) O(n²)
+EXP: The maximum is at the root (O(1) to read), but after removing it you move the last element to the root and 'sift down', comparing with children along one root-to-leaf path — heap height = O(log n). So delete-max is O(log n). (Merely reading the max is O(1); the deletion + reheapify is O(log n) — a common trap.)
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A hash table of size 10 uses h(k) = k mod 10 with linear probing. Keys are inserted in the order 23, 13, 33. At which index does 33 end up?
+A) 5 *
+B) 6
+C) 3
+D) 33
+E) 4
+EXP: 23 → 23 mod 10 = 3 (empty → index 3). 13 → 3 (occupied) → probe 4 (empty → index 4). 33 → 3 (occupied) → 4 (occupied) → 5 (empty → index 5). (Verified by simulation.)
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: Which transmission medium is particularly useful when communication is needed over very large geographical areas without laying a continuous physical cable between locations?
+A) Satellite communication *
+B) Infrared
+C) Coaxial cable
+D) Fiber-optic cable only
+E) Twisted pair
+EXP: Satellite communication relays signals via a satellite in orbit, spanning oceans and remote regions with no continuous cable between endpoints. Twisted pair, coaxial and fiber are guided (cabled) media; infrared is very short-range and line-of-sight.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: System 1 represents information using continuous waveforms whose amplitude, frequency, or phase vary continuously with time. System 2 represents information using discrete signal levels. These two signal types are:
+A) First is simplex and second is duplex
+B) First is analog and second is digital *
+C) First is digital and second is analog
+D) Both are analog
+E) First is broadband and second is narrowband
+EXP: A continuously varying waveform is an analog signal; discrete/finite signal levels define a digital signal. So the first is analog and the second is digital. Simplex/duplex describe direction of flow; broadband/narrowband describe bandwidth — neither fits the analog-vs-digital distinction.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: Which combination consists entirely of unguided (wireless) transmission media?
+A) Twisted pair, coaxial, fiber
+B) Twisted pair, microwave, fiber
+C) Radio, microwave, satellite *
+D) Fiber, microwave, infrared
+E) Coaxial, radio, satellite
+EXP: Unguided media transmit through free space (no physical conductor): radio, microwave, satellite, infrared. Twisted pair, coaxial and fiber are guided (cabled). Only option C is entirely unguided; the others each include a guided medium.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: Which set contains protocols generally associated with the Application layer of the OSI model?
+A) Ethernet, PPP, HDLC
+B) RS-232, DSL, Ethernet
+C) TCP, UDP, SCTP
+D) HTTP, FTP, SMTP, DNS *
+E) IP, ARP, ICMP
+EXP: HTTP, FTP, SMTP and DNS are application-layer protocols. IP/ARP/ICMP are network layer, TCP/UDP/SCTP are transport layer, Ethernet/PPP/HDLC are data-link layer (RS-232 is physical).
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: Map these functions to layers 1 → 7: raw-bit transmission; framing & MAC addressing; logical addressing & routing; end-to-end transport & flow control; session management; data translation/encryption/compression; network application services. Which sequence is correct?
+A) Physical → Data Link → Network → Transport → Presentation → Session → Application
+B) Physical → Network → Data Link → Transport → Session → Presentation → Application
+C) Physical → Data Link → Network → Session → Transport → Presentation → Application
+D) Physical → Data Link → Network → Transport → Session → Presentation → Application *
+E) Physical → Data Link → Transport → Network → Session → Presentation → Application
+EXP: OSI layers 1→7 are Physical, Data Link, Network, Transport, Session, Presentation, Application. Matching: raw bits→Physical, framing/MAC→Data Link, logical addressing/routing→Network, end-to-end transport→Transport, sessions→Session, translation/encryption→Presentation, application services→Application. Only option E has the correct order.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: Which example best represents full-duplex communication?
+A) Walkie-talkie communication
+B) Television broadcasting
+C) A one-way radio broadcast
+D) A telephone conversation where both parties can speak simultaneously *
+E) Keyboard-to-computer communication
+EXP: Full-duplex means both directions transmit at the same time — a telephone call where both people can talk and hear simultaneously. Walkie-talkie is half-duplex (one direction at a time); TV broadcast, keyboard→computer and one-way radio are simplex (single direction).
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: RIP (Routing Information Protocol) is primarily associated with which routing approach?
+A) Path-vector
+B) Flooding-only
+C) Distance-vector *
+D) Link-state
+E) Source routing
+EXP: RIP is a distance-vector protocol: routers exchange their entire routing tables with neighbors and choose routes by hop count (max 15). Link-state (OSPF) floods link states and runs Dijkstra; path-vector (BGP) tracks AS paths. ⚠ The Oliveboard key marked D, which is incorrect.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A company assigns 192.168.1.25 to an employee's laptop, which then accesses a public web server over the Internet. Which statement is most accurate?
+A) The address can never communicate with the Internet.
+B) The address belongs to Class D.
+C) The address is an IPv6 address represented in hexadecimal.
+D) 192.168.1.25 is globally routable on the Internet.
+E) The address is private and normally requires NAT or another translation mechanism to communicate through a public IPv4 network. *
+EXP: 192.168.0.0/16 is a private (RFC 1918) range — not routable on the public Internet. To reach a public server it is translated to a public address via NAT (typically at the router). It's a Class C-range IPv4 address (not Class D, not IPv6) and it CAN reach the Internet through NAT. ⚠ The Oliveboard key marked E, which is wrong.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: Computer A = 192.168.1.20/24 and Computer B = 192.168.1.50/24 are connected to the same switch. Which statement is most appropriate?
+A) They cannot communicate because 192.168.0.0/16 is not routable.
+B) They must communicate through NAT because both addresses are private.
+C) They require DNS before any IP communication is possible.
+D) They are in the same IPv4 subnet and can normally communicate directly without NAT. *
+E) They must use a default gateway for every packet exchanged between them.
+EXP: Both are in 192.168.1.0/24 (same network portion), so they're on the same subnet and — sharing a switch (same broadcast domain) — communicate directly at Layer 2 via ARP + MAC. No gateway, no NAT, no DNS needed. A default gateway is only for reaching OTHER subnets.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: An organization is assigned 192.168.10.0/27. How many total IPv4 addresses are in this block?
+A) 32 *
+B) 128
+C) 16
+D) 30
+E) 64
+EXP: A /27 leaves 32 − 27 = 5 host bits, so total addresses = 2⁵ = 32. (Usable HOST addresses = 32 − 2 = 30, after subtracting the network and broadcast addresses — but the question asks for TOTAL, which is 32.) ⚠ The Oliveboard key marked B (30), the usable count, not the total.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A bank branch LAN must support at least 500 hosts on a single subnet. What is the smallest subnet (largest prefix / mask) that still provides enough host addresses?
+A) /25
+B) /24
+C) /23 *
+D) /22
+E) /21
+EXP: Hosts per subnet = 2^(host bits) − 2. /24 → 2⁸ − 2 = 254 (too few). /23 → 2⁹ − 2 = 510 ≥ 500 (enough). /22 → 1022 (works but wastes more). The smallest subnet (largest prefix) that still fits ≥500 hosts is /23.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: OSPF floods link-state information and computes shortest paths using Dijkstra's algorithm. It is an example of which routing approach?
+A) Flooding-only
+B) Distance-vector
+C) Path-vector
+D) Static routing
+E) Link-state *
+EXP: OSPF is the classic link-state protocol: each router builds a complete map of the network from flooded link-state advertisements, then runs Dijkstra (SPF) to compute shortest paths. Distance-vector (RIP) shares full tables with neighbors by hop count; path-vector (BGP) tracks AS paths.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A referenced page is absent from memory, triggering: CPU generates a virtual address → page table shows 'not present' → page-fault trap → OS locates the page on secondary storage → a free/replacement frame is selected → page loaded → page table updated → the interrupted instruction is restarted. This mechanism is best described as:
+A) Page replacement, in which the OS selects a victim page and swaps it out whenever a page-table lookup fails.
+B) Virtual-address translation, in which the MMU retrieves a missing page from secondary storage without OS intervention.
+C) Pre-paging, in which the OS predicts future references and loads the page before it is referenced.
+D) Thrashing control, in which frequent page faults make the OS reduce the number of active processes.
+E) Demand paging, in which a page is loaded into main memory only when its first reference causes a page fault. *
+EXP: Loading a page only when it is actually referenced (its absence causing a page fault) is demand paging. Pre-paging loads pages before they're needed; page replacement is only the sub-step of picking a victim frame; thrashing control manages the multiprogramming degree; and the MMU cannot fetch from disk on its own — the OS handles the fault.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A system imposes a strict total ordering on all resource types and requires each process to request resources only in increasing order. Which deadlock condition does this directly target?
+A) Mutual exclusion
+B) Starvation
+C) Hold and wait
+D) No preemption
+E) Circular wait *
+EXP: Forcing resources to be requested in a fixed increasing order makes a circular chain of waits impossible (you can never request a lower-numbered resource while holding a higher one), so it directly attacks the circular-wait condition. It doesn't remove mutual exclusion, hold-and-wait, or no-preemption; starvation isn't one of the four Coffman conditions.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A system uses the Banker's algorithm. A process makes a resource request, but granting it would leave the system in a state with no safe sequence. What should the system do?
+A) Disable all interrupts permanently.
+B) Convert the resource into a semaphore.
+C) Reject or postpone the request so the system stays in a safe state. *
+D) Grant the request because deadlock has not yet occurred.
+E) Immediately terminate every process.
+EXP: The Banker's algorithm is deadlock avoidance: a request is granted only if the resulting state is still safe (a safe sequence exists). If granting would produce an unsafe state, the request is denied or made to wait until it can be granted safely — even though no deadlock has occurred yet.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: Which statement about fragmentation is most accurate?
+A) Fixed-size allocation tends to produce internal fragmentation, whereas variable-size contiguous allocation can produce external fragmentation. *
+B) Internal fragmentation means free blocks are scattered between allocated regions.
+C) External fragmentation means unused space inside an allocated partition.
+D) Internal fragmentation occurs only in paging, while external fragmentation occurs only in segmentation.
+E) Neither paging nor segmentation is related to fragmentation.
+EXP: Fixed-size blocks waste the leftover space inside an allocated block → internal fragmentation. Variable-size contiguous allocation leaves scattered free holes between allocations that are individually too small → external fragmentation. Options C and D swap the definitions; A is too absolute.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: Why is the Optimal (OPT/MIN) page-replacement algorithm generally impractical for real online use?
+A) It works only with segmentation.
+B) It replaces pages randomly.
+C) It always produces more page faults than FIFO.
+D) It requires knowledge of future page references. *
+E) It cannot operate with physical memory.
+EXP: Optimal replacement evicts the page that will not be used for the longest time in the future — which requires knowing the future reference string, unavailable online. So OPT is only a theoretical benchmark (it gives the fewest possible faults, never more than FIFO).
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A system guarantees that a process holding one resource cannot request another until it releases the resource it currently holds. Which deadlock condition is primarily being prevented?
+A) Resource sharing
+B) Mutual exclusion
+C) Circular wait
+D) Hold and wait *
+E) No preemption
+EXP: The hold-and-wait condition is that a process holds resources while waiting for more. Requiring a process to release what it holds before requesting anything else removes exactly that — it cannot both hold and wait. (Requesting all resources at once is the other classic way to break hold-and-wait.)
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A system uses variable-sized contiguous partitioning. Free holes are 120 KB, 80 KB, 250 KB, 60 KB, 180 KB (in that order). A process requiring 175 KB arrives. Which statement about the allocation strategies is correct?
+A) First Fit and Best Fit both allocate the process in the 180 KB hole.
+B) Best Fit allocates the process in the 250 KB hole and leaves 75 KB unused.
+C) Worst Fit allocates the process in the 180 KB hole and leaves 5 KB unused.
+D) First Fit allocates the process in the 250 KB hole and leaves 75 KB unused. *
+E) Best Fit allocates the process in the 120 KB hole because it is the first available hole.
+EXP: First Fit scans in order for the FIRST hole ≥175: 120✗, 80✗, 250✓ → 250 KB, leaving 75 KB (option A). Best Fit takes the SMALLEST hole ≥175 → 180 KB (leaves 5), not 250. Worst Fit takes the LARGEST → 250 KB. So B, C, D, E are all wrong. ⚠ The Oliveboard key marked B, but A is the correct statement. (Verified by simulation.)
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: Free holes (in order): 90 KB, 350 KB, 120 KB, 500 KB, 200 KB. Processes arrive sequentially: P1=115 KB, P2=190 KB, P3=300 KB. Using First Fit with no relocation, which statement is correct after all three allocations?
+A) P1 → 350 KB, P2 → 500 KB, P3 cannot be allocated
+B) P1 → 120 KB, P2 → 350 KB, P3 → 500 KB
+C) P1 → 120 KB, P2 → 200 KB, P3 → 350 KB
+D) P1 → 200 KB, P2 → 350 KB, P3 → 500 KB
+E) P1 → 350 KB, P2 → 235 KB remaining portion, P3 → 500 KB *
+EXP: First Fit, left to right. P1=115: 90✗, 350✓ → placed in 350, leaving a 235 KB remnant. P2=190: 90✗, 235-remnant✓ → placed there (leaves 45). P3=300: 90✗, 45✗, 120✗, 500✓ → placed in 500. So P1→350, P2→235-remnant, P3→500 = option B. (Verified by simulation.)
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A system uses variable-sized contiguous allocation. Total free memory is 400 MB but split across several non-contiguous holes. A new process needs 350 MB contiguous. Which statement is correct?
+A) Fixed partitioning must be enabled before compaction can occur.
+B) The process can always be loaded because total free memory exceeds 350 MB.
+C) Paging is automatically performed to combine all holes.
+D) Internal fragmentation must first be eliminated.
+E) Compaction may make allocation possible by relocating allocated processes and combining scattered holes. *
+EXP: This is external fragmentation: enough total space, but no single hole is big enough. Compaction relocates allocated processes to one end so the free holes merge into one contiguous region, which may then fit 350 MB. Total free space alone doesn't guarantee a contiguous fit; paging isn't turned on automatically in contiguous allocation; the problem is external, not internal. ⚠ The Oliveboard key marked B, which is wrong.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A system has 100 users connected simultaneously. The CPU rapidly switches among their processes, giving each user the impression that the system is dedicated to them. The primary concept involved is:
+A) Spooling
+B) Batch processing
+C) Static linking
+D) Multiprocessing only
+E) Time sharing *
+EXP: Rapidly switching the CPU among many users' processes so each perceives a dedicated machine is time sharing (each user gets a small time quantum in rotation). Spooling buffers I/O; batch processing runs jobs without interaction; multiprocessing means multiple physical CPUs. ⚠ The Oliveboard key marked B, which is incorrect.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: An industrial control system must respond to sensor events within strict timing constraints; a response arriving after the deadline may cause system failure. Which OS type is most appropriate?
+A) Time-sharing OS
+B) Network OS
+C) Batch OS
+D) Distributed OS only
+E) Real-time OS *
+EXP: Hard timing guarantees where a missed deadline means failure require a (hard) real-time operating system, designed for deterministic, bounded response times. Batch/time-sharing/network/distributed OSes optimize throughput or resource sharing, not deadline guarantees. ⚠ The Oliveboard key marked B, which is wrong.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A university system has hundreds of users interacting through terminals. CPU time is divided into small intervals and processes are frequently preempted so users get quick responses. Which combination best describes the system?
+A) Distributed + Hard Real-Time
+B) Batch + Multiprocessing only
+C) Batch + Hard Real-Time
+D) Single-tasking + Batch
+E) Time-Sharing + Multitasking *
+EXP: Many interactive users + CPU time sliced into small quanta + frequent preemption for responsiveness = a time-sharing system running multiple tasks concurrently (multitasking). No hard deadlines (real-time) and no non-interactive job batches (batch) are described. ⚠ The Oliveboard key marked A, which is incorrect.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A computer has four CPU cores and runs four computationally intensive threads simultaneously. Which concept is primarily responsible for actual parallel execution?
+A) Time sharing
+B) Batch processing
+C) Multiprocessing *
+D) Spooling
+E) Multiprogramming
+EXP: True simultaneous execution of multiple threads requires multiple physical processing units — multiprocessing (multiple cores/CPUs). Multiprogramming and time sharing only INTERLEAVE processes on a single CPU (concurrency, not real parallelism). With four cores, four threads genuinely run at the same instant.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: For the reference string 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 with 3 page frames using FIFO page replacement (frames initially empty), how many page faults occur?
+A) 9 *
+B) 12
+C) 7
+D) 8
+E) 10
+EXP: Tracing FIFO with 3 frames: 1(F),2(F),3(F),4(F evicts 1),1(F evicts 2),2(F evicts 3),5(F evicts 4),1(hit),2(hit),3(F evicts 5),4(F evicts 1),5(F evicts 2) → 9 faults. This is the classic string for Belady's anomaly — with 4 frames FIFO gives 10 faults, MORE than with 3. (Verified in Python.)
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: Four processes arrive at time 0 with CPU bursts P1=6, P2=8, P3=7, P4=3 (ms). Using non-preemptive Shortest-Job-First scheduling, what is the average waiting time?
+A) 5.0 ms
+B) 7.0 ms *
+C) 6.0 ms
+D) 8.0 ms
+E) 9.0 ms
+EXP: SJF runs shortest first: P4(3), P1(6), P3(7), P2(8). Start times: P4=0, P1=3, P3=9, P2=16 → waiting times 0, 3, 9, 16. Average = (0+3+9+16)/4 = 28/4 = 7.0 ms. (Verified in Python.)
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: An application designed for an old operating system must be changed so it works correctly after the organization migrates to a new OS. Which maintenance type applies?
+A) Perfective
+B) Adaptive *
+C) Preventive
+D) Regression
+E) Corrective
+EXP: Changing software to keep it working in a new/changed environment (new OS, hardware, platform) is adaptive maintenance. Corrective fixes defects; perfective adds enhancements/improves performance; preventive reduces future problems; regression is a testing activity, not a maintenance category.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A bank plans a new mobile loan app. Management can state the business objective, but users cannot agree on the exact screens, navigation flow, and interaction sequence, and the team expects several changes after users see an initial version. Which approach is most appropriate?
+A) Big Bang, because requirements are intentionally incomplete
+B) Prototyping, because early models can expose unclear user-interface and workflow requirements *
+C) V-Model, because every requirement must immediately map to a test phase
+D) Incremental Model, because every increment eliminates the need for user feedback
+E) Waterfall, because requirements can be frozen before implementation
+EXP: When UI/workflow requirements are unclear and expected to change once users react, a prototyping model is ideal: build a quick prototype, get feedback, refine requirements iteratively. Waterfall/V-Model assume stable, frozen requirements; 'Big Bang' and the incremental justification given are wrong. ⚠ The Oliveboard key marked D, which is incorrect.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A startup builds a food-delivery platform. The basic ordering functionality is understood; the company wants to release a usable system quickly, then add payment integration, delivery tracking, loyalty features, and analytics in successive releases. Which characteristic is most strongly represented?
+A) Incremental development *
+B) Strict sequential development
+C) Verification-driven development
+D) Requirements prototyping only
+E) Risk-driven spiral development
+EXP: Delivering a working core first and then adding features in successive releases is incremental development — the product grows in usable increments. It's not strictly sequential (Waterfall), not primarily risk-driven (Spiral), and not just prototyping. ⚠ The Oliveboard key marked D, which is incorrect.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: After deployment, users request faster report generation, an improved user interface, and better search functionality. No existing defect is being fixed. Which maintenance type is most appropriate?
+A) Perfective *
+B) Corrective
+C) Preventive
+D) Recovery
+E) Adaptive
+EXP: Enhancing a working system — better performance, improved UI, new/better features — with no defect to fix is perfective maintenance. Corrective fixes bugs; adaptive responds to environment changes; preventive reduces future risk; 'recovery' is not a standard maintenance category.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A banking application has passed system testing. The bank's business users now evaluate whether it meets their business requirements before production deployment. This is primarily:
+A) White-box testing only
+B) Unit testing
+C) Integration testing
+D) Acceptance testing *
+E) Mutation testing
+EXP: Evaluation by the customer / business users to confirm the system satisfies business requirements before go-live is (user) acceptance testing (UAT). Unit and integration testing happen earlier and are developer-focused; white-box and mutation testing are code-level techniques, not business-requirement validation. ⚠ The Oliveboard key marked B, which is incorrect.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A payment-systems firm must build software where every development phase (requirements, design, coding) is paired with a corresponding testing phase planned at the same time, giving strong verification and traceability for audit. Which SDLC model best fits?
+A) V-Model (Verification & Validation model) *
+B) Code-and-fix model
+C) Pure Waterfall with testing only at the end
+D) Big Bang model
+E) Throwaway prototyping only
+EXP: The V-Model pairs each development phase with a corresponding test level (requirements↔acceptance testing, high-level design↔integration testing, module design↔unit testing), planned in parallel — giving the verification, validation and traceability that audited/critical systems need. Plain Waterfall defers testing to the end; Big Bang and code-and-fix lack structured verification.
+Source: IBPS SO IT Officer PK Mock 8
+
+Q: A program's control-flow graph has 10 edges and 8 nodes. Using McCabe's formula V(G) = E − N + 2, what is its cyclomatic complexity?
+A) 3
+B) 6
+C) 4 *
+D) 5
+E) 2
+EXP: Cyclomatic complexity V(G) = E − N + 2 (for one connected program graph) = 10 − 8 + 2 = 4. This equals the number of linearly independent paths, commonly used to gauge testing effort and code complexity.
+Source: IBPS SO IT Officer PK Mock 8

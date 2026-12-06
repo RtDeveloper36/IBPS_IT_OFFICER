@@ -1,0 +1,263 @@
+TITLE: IBPS SO IT Prelims – Mock Test 10 (Top 25 MCQs)
+SUBJECT: it-knowledge
+
+Q: A recursive function correctly computes the factorial of small integers. However,
+when extremely large values are supplied, the program terminates unexpectedly with a
+runtime error despite having sufficient heap memory available.
+Which explanation is most appropriate?
+A) Heap memory is exhausted because recursive calls allocate memory on the heap.
+B) The recursive function repeatedly overwrites global variables.
+C) Every recursive invocation creates a new activation record on the call stack, eventually exhausting stack memory. *
+D) The compiler converts recursion into iteration only for small inputs.
+E) Factorial cannot be implemented recursively.
+EXP: Source: Mock Test 10
+
+Q: Although the CPU scheduler determines which process should execute next, another
+operating system component is responsible for actually transferring CPU control to that
+selected process.
+Which component performs this function?
+A) Loader
+B) Linker
+C) Scheduler
+D) Device Controller
+E) Dispatcher *
+EXP: Source: Mock Test 10
+
+Q: Which of the following is NOT a private IPv4 address range?
+A) 10.0.0.0/8
+B) 172.16.0.0/12
+C) 192.168.0.0/16
+D) 169.254.0.0/16 *
+E) All of the above are private ranges.
+EXP: Source: Mock Test 10
+
+Q: An operating system maintains several processes in different states. Some newly
+created processes are admitted into main memory, some waiting processes are
+temporarily removed from memory to reduce the degree of multiprogramming, while
+others are selected from the ready queue for immediate execution by the CPU.
+Which option correctly matches the responsibilities of the three schedulers?
+A) Long-term scheduler selects the next CPU process, short-term scheduler controls swapping, and medium-term scheduler admits new processes.
+B) Long-term scheduler admits new processes into the system, medium-term scheduler manages swapping/suspension, and short-term scheduler selects the next process for CPU execution. *
+C) Long-term scheduler performs context switching, medium-term scheduler allocates CPU registers, and short-term scheduler manages deadlocks.
+D) Long-term scheduler manages interrupts, medium-term scheduler performs paging, and short-term scheduler allocates memory.
+E) All three schedulers perform identical functions but at different priorities.
+EXP: Source: Mock Test 10
+
+Q: A database transaction performs the following operations:
+•Inserts a new customer record.
+•Creates a SAVEPOINT named S1.
+•Updates the customer's address.
+•Creates another SAVEPOINT named S2.
+•Deletes an incorrect phone number.
+•Executes ROLLBACK TO S2.
+Which operation is reversed?
+A) Only the phone number deletion. *
+B) Address update and phone number deletion.
+C) Customer insertion only.
+D) Entire transaction.
+E) Nothing is rolled back.
+EXP: Source: Mock Test 10
+
+Q: A software engineer designs a class in C++ where all data members are declared
+private, and every modification to those members must occur only through carefully
+validated public member functions.
+Later, the internal storage mechanism is completely changed without requiring any
+modifications to external programs using the class.
+Which combination of object-oriented principles primarily enables this design?
+A) Inheritance and Runtime Polymorphism
+B) Abstraction and Function Overloading
+C) Encapsulation and Data Hiding *
+D) Dynamic Binding and Multiple Inheritance
+E) Method Overriding and Composition
+EXP: Source: Mock Test 10
+
+Q: Which component stores processed web page information so that search
+results can be returned quickly?
+A) DNS Resolver
+B) Index *
+C) Firewall
+D) Proxy Server
+E) Session Cache
+EXP: Source: Mock Test 10
+
+Q: An organization maintains separate Employee and Department tables. Management
+requires a report containing only employees who are currently assigned to valid
+departments. Employees without department assignments and departments without
+employees must not appear in the report.
+Which join operation is most appropriate?
+A) LEFT OUTER JOIN
+B) RIGHT OUTER JOIN
+C) FULL OUTER JOIN
+D) INNER JOIN *
+E) CROSS JOIN
+EXP: Source: Mock Test 10
+
+Q: A database administrator is designing an online banking system where customer
+account numbers must always remain unique, account holder names cannot be left blank,
+account balances should never become negative, and newly created savings accounts
+should automatically receive an initial balance of ₹500 unless another value is explicitly
+provided.
+Which combination of SQL constraints best enforces these requirements?
+A) PRIMARY KEY, NOT NULL, CHECK (Balance >= 0), DEFAULT 500 *
+B) UNIQUE, NOT NULL, CHECK (Balance > 0), DEFAULT 500
+C) UNIQUE, NULL, CHECK (Balance >= 0), DEFAULT 500
+D) PRIMARY KEY, CHECK (Balance >= 0), AUTO_INCREMENT, DEFAULT 500
+E) UNIQUE, NOT NULL, FOREIGN KEY, DEFAULT 500
+EXP: Source: Mock Test 10
+
+Q: IPv4 addresses are broadly classified as either public or private depending on
+their intended use. Organizations commonly assign private addresses internally and
+rely on routers to communicate with external networks.
+Which of the following statements regarding private IPv4 addressing is correct?
+A) Private IPv4 addresses are globally routable and can be reached directly from any Internet host.
+B) Private IPv4 addresses require translation, typically through NAT, before communicating over the public Internet. *
+C) Every Internet Service Provider allocates private IPv4 addresses to its customers.
+D) Private IPv4 addresses are available only in Class A.
+E) IPv6 uses the same private address ranges as IPv4.
+EXP: Source: Mock Test 10
+
+Q: A programmer replaces a Structure with a Union because only one member is
+required at any given time.
+After the modification, assigning a value to one member unexpectedly changes the
+values observed through other members.
+Why does this behavior occur?
+A) Every member receives a separate memory allocation.
+B) Union members share the same memory location, so updating one member overwrites the stored representation of the others. *
+C) Structures automatically synchronize member values.
+D) Union members are stored in cache memory.
+E) The compiler performs implicit type conversion.
+EXP: Source: Mock Test 10
+
+Q: Which sequence correctly matches each malware type with its primary
+distinguishing feature?
+A) Virus—Independent Network Replication; Worm—Host File Attachment; Trojan—File Encryption; Spyware—Advertisement Display
+B) Virus—Host File Attachment; Worm—Self-Replication; Trojan—Disguised as Legitimate Software; Ransomware—File Encryption; Spyware—Information Theft; Adware— Advertisement Delivery *
+C) Virus—Credential Theft; Worm—File Encryption; Trojan—Advertisement Display; Spyware—Boot Infection
+D) Worm—Host File Attachment; Trojan—Automatic Replication; Adware—Credential Theft
+E) Virus—Advertisement Display; Spyware—Self-Replication; Ransomware—Password Recovery
+EXP: Source: Mock Test 10
+
+Q: A Python application reads a configuration file using the following design:
+•The file is opened using the with statement.
+•An exception occurs while processing the contents.
+•The exception is not handled inside the block.
+Which statement correctly describes the program's behavior?
+A) The file remains permanently open because execution terminates immediately.
+B) The file is automatically closed before the exception propagates to the caller. *
+C) Python ignores the exception because with suppresses all runtime errors.
+D) The operating system closes the file only after program termination.
+E) The file object becomes inaccessible but remains open.
+EXP: Source: Mock Test 10
+
+Q: A large enterprise application stores customer records in a binary file. The software
+frequently needs to update records located near the middle of the file without reading
+every preceding record.
+Which file operation provides the most efficient mechanism for this requirement?
+A) rewind()
+B) fgets()
+C) fseek() *
+D) fscanf()
+E) fwrite()
+EXP: Source: Mock Test 10
+
+Q: Which of the following statements regarding IPv4 address classes is correct?
+A) Class A addresses use the first 16 bits as the network portion by default.
+B) Class B addresses have a default subnet mask of 255.255.0.0. *
+C) Class C addresses begin with the binary prefix 10.
+D) Class D addresses are reserved for experimental purposes.
+E) Class E addresses are used for multicast communication.
+EXP: Source: Mock Test 10
+
+Q: Which statement regarding SQL language categories is correct?
+A) CREATE belongs to DML, COMMIT belongs to DCL, and GRANT belongs to TCL.
+B) INSERT belongs to DDL, ALTER belongs to DML, and REVOKE belongs to TCL.
+C) CREATE belongs to DDL, UPDATE belongs to DML, GRANT belongs to DCL, and SAVEPOINT belongs to TCL. *
+D) DELETE belongs to DCL, DROP belongs to TCL, and ALTER belongs to DML.
+E) SELECT belongs to DCL, while COMMIT belongs to DDL.
+EXP: Source: Mock Test 10
+
+Q: Unlike the OSI model, the TCP/IP model places several OSI layer functionalities into
+a single layer.
+Which OSI layers are combined into the Application Layer of TCP/IP?
+A) Physical, Data Link, and Network
+B) Network and Transport
+C) Session, Presentation, and Application *
+D) Data Link and Physical
+E) Transport and Session
+EXP: Source: Mock Test 10
+
+Q: A cybersecurity analyst observes the following characteristics:
+•No file encryption
+•No automatic replication
+•No visible advertisements
+•Continuous monitoring of user activity
+•Credentials transmitted to a remote server
+Which malware category best matches these observations?
+A) Virus
+B) Worm
+C) Spyware *
+D) Adware
+E) Ransomware
+EXP: Source: Mock Test 10
+
+Q: Which statement best explains the term Dispatcher Latency?
+A) Time required to execute all processes in the ready queue.
+B) Time required for a process to complete execution.
+C) Time taken to load the operating system into memory.
+D) Time required for interrupt generation.
+E) Time taken by the dispatcher to stop one process and start another. *
+EXP: Source: Mock Test 10
+
+Q: Which statement best explains why multithreading generally provides better
+performance than creating multiple processes for related tasks?
+A) Threads require completely separate address spaces.
+B) Threads never require synchronization.
+C) Threads eliminate the need for CPU scheduling.
+D) Thread creation and context switching usually incur lower overhead because threads share process resources. *
+E) Threads always execute on different processors.
+EXP: Source: Mock Test 10
+
+Q: Which statement correctly differentiates User-Level Threads (ULTs) from KernelLevel Threads (KLTs)?
+A) User-Level Threads are scheduled by the kernel, whereas Kernel-Level Threads are scheduled by the application runtime.
+B) Both User-Level Threads and Kernel-Level Threads require kernel intervention for every thread creation, scheduling, and context switch.
+C) Kernel-Level Threads are managed and scheduled by the operating system kernel, whereas User-Level Threads are managed primarily by a user-space thread library. *
+D) User-Level Threads always achieve true parallel execution across multiple CPU cores because the kernel independently schedules each user thread.
+E) Kernel-Level Threads execute only one thread per process at a time, while User-Level Threads allow simultaneous execution of all threads.
+EXP: Source: Mock Test 10
+
+Q: Which option correctly differentiates hardware interrupts and software interrupts?
+A) Hardware interrupts are generated by external devices, whereas software interrupts are generated by instructions or software-generated events. *
+B) Hardware interrupts originate only from the operating system, whereas software interrupts originate only from the CPU.
+C) Hardware interrupts occur only during booting, whereas software interrupts occur during shutdown.
+D) Hardware interrupts cannot interrupt CPU execution.
+E) There is no functional difference between the two.
+EXP: Source: Mock Test 10
+
+Q: Ransomware has become one of the most damaging forms of cyberattack against
+financial institutions, healthcare organizations, and government agencies.
+Which feature most clearly distinguishes ransomware from other malware types?
+A) It secretly monitors user browsing habits.
+B) It displays unwanted advertisements.
+C) It encrypts or blocks access to data and demands payment for restoration. *
+D) It silently replicates across removable media.
+E) It modifies network routing tables.
+EXP: Source: Mock Test 10
+
+Q: A query retrieves all departments where the average employee salary exceeds
+₹80,000. The average salary is calculated after grouping employees by department.
+Which SQL clause is specifically designed to filter groups based on aggregate values?
+A) WHERE
+B) ORDER BY
+C) GROUP BY
+D) HAVING *
+E) DISTINCT
+EXP: Source: Mock Test 10
+
+Q: Which transport-layer protocol implements mechanisms such as Slow Start,
+Congestion Avoidance, Fast Retransmit, and Fast Recovery?
+A) UDP
+B) TCP *
+C) SCTP
+D) ICMP
+E) ARP
+EXP: Source: Mock Test 10

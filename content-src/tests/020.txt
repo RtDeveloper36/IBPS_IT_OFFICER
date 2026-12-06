@@ -1,0 +1,616 @@
+TITLE: IBPS SO IT Prelims – Marathon 3 (Top 50 MCQs)
+SUBJECT: it-knowledge
+
+Q: In an e-commerce database, the Orders table contains a foreign key CustomerID
+referencing the Customers table. If a customer record is deleted, the CustomerID
+value in all related orders is automatically changed to NULL.
+Which integrity constraint and referential action enforce this behavior?
+A) User-Defined Integrity with ON DELETE CASCADE
+B) Entity Integrity with ON DELETE SET NULL
+C) Domain Integrity with CHECK constraint
+D) Referential Integrity with ON DELETE SET NULL *
+E) Referential Integrity with ON DELETE CASCADE
+EXP: [Unverified: answer worked out by Claude, not given in the source] Setting the FK to NULL on parent delete is referential integrity with ON DELETE SET NULL.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Consider the following sequence:
+1.Several processes are in the ready queue.
+2.The OS determines which process should get the CPU.
+3.The selected process's context is loaded.
+4.CPU control is transferred to that process.
+Which option correctly identifies the components primarily involved in steps 2 and 3–4,
+respectively?
+A) Dispatcher and Long-Term Scheduler
+B) Short-Term Scheduler and Dispatcher *
+C) Long-Term Scheduler and Short-Term Scheduler
+D) Dispatcher and Medium-Term Scheduler
+E) Medium-Term Scheduler and Long-Term Scheduler
+EXP: [Unverified: answer worked out by Claude, not given in the source] The short-term scheduler selects; the dispatcher loads the context and transfers control.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which RAID level is most suitable when both high performance and fault tolerance
+through mirroring are required?
+A) RAID 0
+B) RAID 1
+C) RAID 5
+D) RAID 6
+E) RAID 10 *
+EXP: [Unverified: answer worked out by Claude, not given in the source] RAID 10 combines striping (speed) with mirroring (fault tolerance).
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Analyze the following SQL query:
+SELECT DeptID, AVG(Salary) FROM Employee WHERE Salary > 30000 GROUP BY DeptID
+HAVING COUNT(\*) > 2;
+Which rows from Employee are considered when evaluating the HAVING condition?
+A) All rows belonging to the DeptID group, regardless of salary.
+B) The query will fail because WHERE cannot be used with GROUP BY.
+C) Only rows where Salary > 30000 within each DeptID group. *
+D) Only rows where Salary <= 30000 within each DeptID group.
+E) All rows in the table are combined into a single group.
+EXP: [Unverified: answer worked out by Claude, not given in the source] WHERE filters rows before grouping, so HAVING sees only Salary > 30000 rows.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A banking database stores the following information about a customer:
+•Customer\_ID
+•Name, consisting of First\_Name and Last\_Name
+•Date\_of\_Birth
+•Age, calculated from Date\_of\_Birth
+•Multiple Phone\_Numbers
+Which option correctly identifies the attribute types?
+A) Name–Simple, Age–Stored, Phone_Number–Derived
+B) Name–Composite, Age–Derived, Phone_Number–Multivalued *
+C) Name–Multivalued, Age–Composite, Phone_Number–Derived
+D) Name–Derived, Age–Simple, Phone_Number–Composite
+E) All are simple attributes
+EXP: [Unverified: answer worked out by Claude, not given in the source] Name is composite, Age derived, Phone_Number multivalued.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A bank has multiple customers, and each customer may hold multiple accounts.
+Further, a joint account may belong to multiple customers.
+What is the cardinality between CUSTOMER and ACCOUNT?
+A) 1:1
+B) 1:N
+C) N:1
+D) M:N *
+E) Cannot be represented in an ER model
+EXP: [Unverified: answer worked out by Claude, not given in the source] Many customers to many accounts = M:N.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: In RAID 1, if one disk fails, what happens to the data?
+A) All data is permanently lost
+B) The system stops immediately
+C) Data can still be accessed from the mirrored disk *
+D) Only parity information remains
+E) Half of the data is lost
+EXP: [Unverified: answer worked out by Claude, not given in the source] RAID 1 mirrors data, so the other disk still serves it.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Consider relation:
+STUDENT(Student\_ID, Aadhaar\_No, Email, Name, Department)
+Assume that:
+•Student\_ID is unique.
+•Aadhaar\_No is unique.
+•Email is unique.
+Which of the following is definitely a super key but not a candidate key?
+A) Student_ID
+B) Aadhaar_No
+C) Email
+D) {Student_ID, Name} *
+E) Name
+EXP: [Unverified: answer worked out by Claude, not given in the source] {Student_ID, Name} is a super key but not minimal.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A running process P1 is executing on the CPU. A hardware timer interrupt occurs,
+indicating that P1's time quantum has expired. The OS saves P1's context, selects P2
+from the ready queue, and then transfers CPU control to P2.
+Which option correctly identifies the major components involved?
+A) Long-term scheduler → Loader → Compiler
+B) Interrupt → Short-term scheduler → Dispatcher *
+C) Dispatcher → Long-term scheduler → Interrupt
+D) Medium-term scheduler → Dispatcher → Compiler
+E) Short-term scheduler → Long-term scheduler → Linker
+EXP: [Unverified: answer worked out by Claude, not given in the source] Timer interrupt → short-term scheduler picks P2 → dispatcher switches.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Consider:
+ENROLLMENT(Student\_ID, Course\_ID, Semester, Grade)
+A student can enroll in the same course in different semesters, but a student cannot
+enroll in the same course more than once during the same semester.
+Which is the most appropriate candidate key?
+A) Student_ID
+B) Course_ID
+C) Semester
+D) {Student_ID, Course_ID}
+E) {Student_ID, Course_ID, Semester} *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Uniqueness holds only for the (Student, Course, Semester) combination.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Consider:
+EMPLOYEE(Emp\_ID, Emp\_Name, Dept\_ID, Dept\_Name)
+Functional dependencies are:
+•Emp\_ID → Emp\_Name, Dept\_ID
+•Dept\_ID → Dept\_Name
+Assume Emp\_ID is the primary key.
+Which dependency causes a transitive dependency?
+A) Emp_ID → Emp_Name
+B) Emp_ID → Dept_ID
+C) Dept_ID → Dept_Name *
+D) Emp_Name → Emp_ID
+E) Emp_ID → Dept_Name directly
+EXP: [Unverified: answer worked out by Claude, not given in the source] Emp_ID → Dept_ID → Dept_Name; the Dept_ID → Dept_Name dependency causes it.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which RAID level uses block-level striping with distributed parity?
+A) RAID 0
+B) RAID 1
+C) RAID 3
+D) RAID 5 *
+E) RAID 10
+EXP: [Unverified: answer worked out by Claude, not given in the source] RAID 5 uses block striping with distributed parity.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A database administrator executes the following statements:
+CREATE TABLE Employee ( Emp\_ID INT PRIMARY KEY, Name VARCHAR(50) );
+ALTER TABLE Employee ADD Salary DECIMAL(10,2)
+These statements are classified as:
+A) DML
+B) DDL *
+C) DCL
+D) TCL
+E) Query Control Language
+EXP: [Unverified: answer worked out by Claude, not given in the source] CREATE and ALTER are DDL.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: The Boolean expression for a NAND gate with inputs A and B is:
+A) A · B
+B) A + B
+C) (A · B)' *
+D) (A + B)'
+E) A ⊕ B
+EXP: [Unverified: answer worked out by Claude, not given in the source] NAND = (A·B)'.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which gate produces an output of 1 when the two inputs are different?
+A) AND
+B) OR
+C) XOR *
+D) NOR
+E) NAND
+EXP: [Unverified: answer worked out by Claude, not given in the source] XOR outputs 1 when the inputs differ.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A database administrator allows user USER1 to execute SELECT queries on the
+EMPLOYEE table. Later, this permission is withdrawn.
+Which sequence is appropriate?
+A) COMMIT followed by ROLLBACK
+B) INSERT followed by DELETE
+C) GRANT SELECT followed by REVOKE SELECT *
+D) CREATE followed by DROP
+E) SAVEPOINT followed by COMMIT
+EXP: [Unverified: answer worked out by Claude, not given in the source] GRANT gives and REVOKE withdraws privileges.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: An operating system has a large pool of jobs waiting on secondary storage.
+A component periodically selects some jobs and loads them into main memory so that
+they can compete for CPU time.
+Which scheduler performs this function?
+A) Short-Term Scheduler
+B) Long-Term Scheduler *
+C) Medium-Term Scheduler
+D) Dispatcher
+E) I/O Scheduler
+EXP: [Unverified: answer worked out by Claude, not given in the source] The long-term scheduler admits jobs into memory.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A process has:
+•Arrival Time = 4 ms
+•Completion Time = 19 ms
+•CPU Burst Time = 7 ms
+What are its Turnaround Time and Waiting Time, respectively?
+A) 15 ms and 8 ms *
+B) 15 ms and 7 ms
+C) 19 ms and 12 ms
+D) 11 ms and 4 ms
+E) 23 ms and 16 ms
+EXP: [Unverified: answer worked out by Claude, not given in the source] TAT = 19 − 4 = 15; WT = 15 − 7 = 8.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A banking application transmits customer data over a network. Before transmission, the
+data is encrypted, converted into an appropriate format, and possibly compressed so that
+the receiving system can correctly interpret it.
+Which OSI layer is primarily responsible for these functions?
+A) Application Layer
+B) Session Layer
+C) Presentation Layer *
+D) Transport Layer
+E) Data Link Layer
+EXP: [Unverified: answer worked out by Claude, not given in the source] The Presentation layer handles format conversion, encryption and compression.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A firewall has the following rules evaluated from top to bottom:
+Rule 1: DENY TCP traffic from 10.0.0.0/8 to port 22
+Rule 2: ALLOW TCP traffic from 10.0.5.0/24 to port 22
+Rule 3: ALLOW all remaining traffic
+A packet originates from 10.0.5.20 and is destined for TCP port 22.
+Assuming first-match processing, what will happen?
+A) The packet is allowed by Rule 2.
+B) The packet is denied by Rule 1. *
+C) The packet is allowed by Rule 3.
+D) The packet is dropped because two rules conflict.
+E) The packet is encrypted before Rule 2.
+EXP: [Unverified: answer worked out by Claude, not given in the source] First match: 10.0.5.20 falls in 10.0.0.0/8, so Rule 1 denies it.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A software architect wants to represent the different users of a banking
+application and the interactions or functions they can perform, such as:
+•Customer → Withdraw Cash
+•Customer → Check Balance
+•Administrator → Manage Users
+Which UML diagram is most appropriate?
+A) Class Diagram
+B) Sequence Diagram
+C) Use Case Diagram *
+D) Activity Diagram
+E) Component Diagram
+EXP: [Unverified: answer worked out by Claude, not given in the source] Actors and their functions are shown in a use case diagram.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: What is the output?
+int main() {
+int x = 5;
+int y = x++ + ++x;
+printf("%d %d", x, y);
+return 0;
+}
+A) 6 11
+B) 7 12 *
+C) 7 11
+D) 6 12
+E) Compilation error
+EXP: [Unverified: answer worked out by Claude, not given in the source] Typical compiler result: x becomes 7, y = 5 + 7 = 12 (strictly, this is undefined behaviour in C).
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A graph represents a bank's network of branches. Starting from one branch, the
+system wants to visit vertices level by level, first visiting all immediate neighbors, then
+their neighbors, and so on.
+Which traversal and supporting data structure are most appropriate?
+A) DFS + Stack
+B) BFS + Queue *
+C) BFS + Stack
+D) DFS + Queue
+E) Dijkstra + Stack
+EXP: [Unverified: answer worked out by Claude, not given in the source] Level-by-level traversal is BFS using a queue.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: During TCP transmission, the sender initially increases the congestion window
+rapidly, approximately doubling it every RTT until a threshold is reached. After that,
+the growth becomes more gradual.
+Which sequence best describes this behavior?
+A) Congestion Avoidance → Slow Start
+B) Slow Start → Congestion Avoidance *
+C) Fast Retransmit → Slow Start
+D) Flow Control → Fragmentation
+E) Sliding Window → NAT
+EXP: [Unverified: answer worked out by Claude, not given in the source] Exponential growth (slow start) then linear growth (congestion avoidance).
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A routing protocol periodically exchanges routing information with neighboring
+routers and makes decisions primarily based on distance or metric information.
+This is characteristic of:
+A) Link-State Routing
+B) Distance-Vector Routing *
+C) Path Vector Routing
+D) Static Routing
+E) Flooding only
+EXP: [Unverified: answer worked out by Claude, not given in the source] Periodic exchange of distance metrics with neighbours = distance-vector routing.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A user accesses a secure banking website, while the organization uses a protocol
+to automatically assign IP configuration information such as IP address, subnet mask,
+and default gateway to new devices.
+Which pair of protocols is most appropriate?
+A) FTP and DNS
+B) HTTPS and DHCP *
+C) SMTP and ARP
+D) SSH and NAT
+E) Telnet and ICMP
+EXP: [Unverified: answer worked out by Claude, not given in the source] HTTPS for a secure website; DHCP for automatic IP configuration.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A tester validates a banking application's login functionality by providing different
+username/password combinations and checking whether the expected output is
+produced. The tester does not examine the internal source-code logic.
+Which testing approach is being used?
+A) White-box testing
+B) Black-box testing *
+C) Integration testing only
+D) Structural testing
+E) Mutation testing
+EXP: [Unverified: answer worked out by Claude, not given in the source] Testing inputs/outputs without code knowledge is black-box testing.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A bank branch has hundreds of internal devices using private IP addresses but
+accesses the Internet using a smaller number of public IP addresses.
+Which technology enables this translation?
+A) DHCP
+B) DNS
+C) NAT *
+D) ARP
+E) ICMP
+EXP: [Unverified: answer worked out by Claude, not given in the source] NAT translates private addresses to public ones.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which option correctly represents the first-octet ranges of Class A, B and C respectively?
+A) 1–126, 128–191, 192–223 *
+B) 0–127, 128–191, 192–255
+C) 1–127, 128–192, 193–223
+D) 1–126, 127–191, 192–224
+E) 0–126, 128–190, 192–222
+EXP: [Unverified: answer worked out by Claude, not given in the source] Class A 1–126, B 128–191, C 192–223 (127 is reserved for loopback).
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which option correctly classifies the following algorithms?
+•Linear Regression
+•Decision Tree
+•K-Means
+•k-NN
+A) All are unsupervised algorithms.
+B) All are supervised algorithms.
+C) Linear Regression and Decision Tree are supervised; K-Means is unsupervised; k-NN is generally supervised. *
+D) Linear Regression is unsupervised; K-Means is supervised.
+E) Only K-Means is a machine-learning algorithm.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Regression, Decision Tree and k-NN are supervised; K-Means is unsupervised.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: An array represents an unordered collection of values that needs to be converted into a
+valid heap. The heapify operation is applied to restore the heap property.
+Which statement is correct?
+A) Heapify always sorts the complete array in ascending order.
+B) Heapify establishes the heap property; it is a fundamental operation used in heap construction and heap sort. *
+C) Heapify converts a heap into a linked list.
+D) Heapify can only be performed on a BST.
+E) Heapify requires a graph adjacency matrix.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Heapify restores the heap property and is used in building heaps and heap sort.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: What will be printed?
+int main() {
+int x = 25;
+int \*p = &x;
+printf("%d", \*p);
+return 0;
+}
+A) Address of x
+B) Address of p
+C) 25 *
+D) Garbage value
+E) Compilation error
+EXP: [Unverified: answer worked out by Claude, not given in the source] *p dereferences to the value of x, 25.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Consider the IPv4 address:
+172.16.25.40
+with the default Class B subnet mask.
+Which portion represents the network portion?
+A) 172 only
+B) 16.25.40
+C) 172.16 *
+D) 25.40
+E) Entire 32-bit address
+EXP: [Unverified: answer worked out by Claude, not given in the source] The Class B default mask 255.255.0.0 makes 172.16 the network part.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: An AI agent learns to optimize ATM cash replenishment decisions. It takes an action,
+receives a reward or penalty, and gradually learns a strategy that maximizes its
+cumulative reward.
+Which learning paradigm is illustrated?
+A) Supervised learning
+B) Unsupervised learning
+C) Reinforcement learning *
+D) Batch learning only
+E) Transfer learning
+EXP: [Unverified: answer worked out by Claude, not given in the source] Learning from rewards and penalties is reinforcement learning.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Two processes simultaneously access and update a shared bank-account balance.
+Depending on the timing of their execution, the final balance may be incorrect because
+both processes can read and modify the shared data concurrently.
+This problem is primarily caused by:
+A) Starvation
+B) Race condition *
+C) Thrashing
+D) Internal fragmentation
+E) Belady's anomaly
+EXP: [Unverified: answer worked out by Claude, not given in the source] Unsynchronised concurrent updates cause a race condition.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Four processes are involved in a system. Each process holds at least one resource
+while waiting for another resource held by another process, and the resources cannot
+be forcibly taken away.
+Which combination of conditions is necessary for deadlock?
+A) Mutual exclusion, hold and wait, no preemption, circular wait *
+B) Mutual exclusion, starvation, paging, circular wait
+C) Preemption, hold and wait, starvation, paging
+D) Mutual exclusion, context switching, fragmentation, starvation
+E) Circular wait and time-sharing only
+EXP: [Unverified: answer worked out by Claude, not given in the source] The four Coffman conditions: mutual exclusion, hold and wait, no preemption, circular wait.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A bank deploys a system that analyzes customer transactions and automatically
+identifies potentially fraudulent transactions. The system performs a task that normally
+requires human-like decision-making, but it is designed specifically for fraud detection.
+Which category best describes this system?
+A) Artificial General Intelligence
+B) Artificial Narrow Intelligence *
+C) Superintelligence
+D) Natural Intelligence
+E) Strong General Intelligence
+EXP: [Unverified: answer worked out by Claude, not given in the source] A task-specific AI is narrow (weak) AI.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: What happens when the following code executes?
+data = {"A": 10, "B": 20}
+print(data\["C"\])
+A) 0
+B) None
+C) "C"
+D) KeyError *
+E) TypeError
+EXP: [Unverified: answer worked out by Claude, not given in the source] Accessing a missing dictionary key raises KeyError.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A process is temporarily removed from the CPU because the scheduler selects
+another process. To resume the original process later, the OS must preserve information
+such as the program counter, CPU registers, process state and scheduling information.
+Where is this information primarily maintained?
+A) Page Table
+B) File Allocation Table
+C) Process Control Block *
+D) Interrupt Vector Table
+E) Cache
+EXP: [Unverified: answer worked out by Claude, not given in the source] The PCB stores the process context.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A system uses paging. A logical address consists of a page number and an offset.
+The page number is used to index the page table to obtain the corresponding frame
+number.
+Which statement is correct?
+A) The offset is used to locate the page-table entry.
+B) The page number identifies the physical frame directly.
+C) The page-table entry maps the logical page to a physical frame. *
+D) Paging requires every process to occupy contiguous physical memory.
+E) The offset is replaced by the frame number.
+EXP: [Unverified: answer worked out by Claude, not given in the source] The page table maps each logical page to a physical frame.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which of the following is NOT typically considered a function of the dispatcher?
+A) Context switching
+B) Switching to user mode
+C) Jumping to the proper location in the selected process
+D) Selecting which process should run next from the ready queue *
+E) Transferring CPU control to the selected process
+EXP: [Unverified: answer worked out by Claude, not given in the source] Selecting the next process is the short-term scheduler's job, not the dispatcher's.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Process P1 is waiting for disk I/O and is therefore in the Blocked/Waiting state.
+When the disk operation completes, the device generates an interrupt.
+What is the most appropriate subsequent state transition for P1?
+A) Blocked → Ready *
+B) Blocked → Running directly in all cases
+C) Blocked → Terminated
+D) Ready → Blocked
+E) Running → Blocked
+EXP: [Unverified: answer worked out by Claude, not given in the source] When I/O completes, the process moves Blocked → Ready.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A singly linked list contains nodes:
+10 → 20 → 30 → 40 → NULL
+A pointer to node 20 is available, but there is no pointer to its predecessor.
+Under the standard singly linked-list representation, which statement is most accurate
+about deleting node 20?
+A) It can always be deleted in O(1) without modifying any other node.
+B) Its predecessor is required to directly unlink it in the conventional approach. *
+C) The entire list must be traversed twice.
+D) The head pointer must always be changed.
+E) Deletion is impossible under any implementation.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Conventional deletion needs the predecessor to relink (copying the next node is a workaround).
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A program uses an Employee reference to refer to objects of Manager and Clerk. Both
+subclasses override the calculate\_salary() method. When the method is called, the
+implementation corresponding to the actual object is executed.
+Which concept is being demonstrated?
+A) Compile-time polymorphism
+B) Runtime polymorphism *
+C) Encapsulation
+D) Constructor overloading
+E) Static binding only
+EXP: [Unverified: answer worked out by Claude, not given in the source] Calling an overridden method via a base reference is runtime polymorphism.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A Python program needs to open an existing text file, read its contents, and then
+automatically ensure that the file is properly closed after the operation.
+Which approach is most appropriate?
+A) open() without closing the file
+B) with open(...) as f: *
+C) delete open(...)
+D) try without any file operation
+E) lambda open(...)
+EXP: [Unverified: answer worked out by Claude, not given in the source] The with statement closes the file automatically.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Consider:
+```
+class Account:
+    def __init__(self, balance):
+        self.balance = balance
+
+    def display(self):
+        print(self.balance)
+
+a1 = Account(5000)
+a2 = Account(10000)
+
+a1.display()
+a2.display()
+```
+Which statement is correct?
+A) a1 and a2 share the same balance instance attribute.
+B) __init__() is a destructor and executes when the object is deleted.
+C) a1 and a2 are separate objects with their own instance attributes. *
+D) display() is automatically converted into a static method.
+E) Account is an instance of a1.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Each object has its own instance attributes.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: What is the output?
+numbers = \[10, 20, 30, 40, 50\]
+print(numbers\[1:4\])
+A) [10, 20, 30]
+B) [20, 30, 40] *
+C) [20, 30, 40, 50]
+D) [10, 20, 30, 40]
+E) [30, 40, 50]
+EXP: [Unverified: answer worked out by Claude, not given in the source] Slice [1:4] gives indices 1–3: [20, 30, 40].
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A firewall examines each packet primarily using information such as:
+•source IP address
+•destination IP address
+•protocol
+•port number
+It makes an allow/deny decision without maintaining detailed connection state.
+Which type of firewall is being described?
+A) Stateful firewall
+B) Packet-filtering firewall *
+C) Proxy firewall
+D) Application gateway only
+E) Next-generation firewall
+EXP: [Unverified: answer worked out by Claude, not given in the source] Decisions on IP/port/protocol without state = packet-filtering firewall.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A security administrator wants a firewall that acts as an intermediary between
+internal clients and external servers, potentially inspecting application-level requests
+rather than simply forwarding packets.
+Which firewall type best matches this requirement?
+A) Packet-filtering firewall
+B) Proxy/Application-level firewall *
+C) Repeater
+D) Hub
+E) Stateless router
+EXP: [Unverified: answer worked out by Claude, not given in the source] A proxy/application-level firewall mediates and inspects application requests.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: An employee receives an apparently legitimate banking software installer from an
+unknown source. The program appears useful, but after execution it secretly
+performs malicious activities.
+Unlike a worm, it does not primarily spread automatically across networks by
+exploiting vulnerabilities.
+What type of malware is most likely involved?
+A) Virus
+B) Worm
+C) Trojan *
+D) Adware
+E) Spyware
+EXP: [Unverified: answer worked out by Claude, not given in the source] Malicious software disguised as useful software is a Trojan.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3

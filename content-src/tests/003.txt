@@ -1,0 +1,292 @@
+TITLE: IBPS SO IT Prelims – Mock Test 3 (Top 25 MCQs)
+SUBJECT: it-knowledge
+
+Q: A developer wants to open a file such that:
+•Existing content remains unchanged.
+•New data is written only at the end of the file.
+•The file is created automatically if it does not already exist.
+Which file mode should be used?
+A) "r"
+B) "w"
+C) "a" *
+D) "r+"
+E) "w+"
+EXP: Source: Mock Test 3
+
+Q: A network administrator observes that a switch receives an Ethernet frame
+destined for an unknown MAC address. The switch has not yet learned the
+destination MAC address.
+What action will the switch perform?
+A) Drop the frame immediately.
+B) Broadcast the frame to all ports except the incoming port. *
+C) Send the frame only to the default gateway.
+D) Convert the frame into an IP packet.
+E) Forward the frame to the router.
+EXP: Source: Mock Test 3
+
+Q: Consider the following singly linked list:
+10 → 20 → 30 → 40 → NULL
+A pointer initially references the head node. The following loop is executed:
+while(ptr != NULL) {
+ptr = ptr->next;
+}
+How many times is the loop body executed?
+A) 2
+B) 3
+C) 4 *
+D) 5
+E) Infinite times
+EXP: Source: Mock Test 3
+
+Q: Consider the following inheritance hierarchy:
+Animal
+↓
+Dog
+The base class defines a virtual function sound(), and the derived class overrides it.
+If an object of Dog is accessed using a base class pointer and sound() is invoked, which
+concept ensures that the derived class implementation is executed?
+A) Function Overloading
+B) Early Binding
+C) Dynamic Binding *
+D) Encapsulation
+E) Static Polymorphism
+EXP: Source: Mock Test 3
+
+Q: A company's network frequently changes due to new branch offices being added.
+The network administrator wants routers to automatically learn new routes and update
+routing tables without manual intervention.
+Which routing approach is most appropriate?
+A) Static Routing
+B) Dynamic Routing *
+C) Source Routing
+D) Default Routing only
+E) Policy-Based Routing only
+EXP: Source: Mock Test 3
+
+Q: Which metric is used by the Routing Information Protocol (RIP) to
+determine the best path?
+A) Delay
+B) Bandwidth
+C) Hop Count *
+D) Reliability
+E) Load
+EXP: Source: Mock Test 3
+
+Q: Which IPv4 header field primarily helps prevent packets from circulating
+indefinitely because of routing loops?
+A) Version
+B) Protocol
+C) TTL *
+D) Identification
+E) Flags
+EXP: Source: Mock Test 3
+
+Q: During compilation, the following statement is processed:
+int total = amount + 50;
+The compiler first breaks the sequence of characters into meaningful units such as
+keywords, identifiers, operators, and constants.
+Which compiler phase performs this task?
+A) Syntax Analysis
+B) Semantic Analysis
+C) Lexical Analysis *
+D) Code Generation
+E) Code Optimization
+EXP: Source: Mock Test 3
+
+Q: A government organization builds cloud infrastructure exclusively for its
+own departments because of strict security and regulatory requirements.
+Which deployment model is most appropriate?
+A) Public Cloud
+B) Community Cloud
+C) Hybrid Cloud
+D) Private Cloud *
+E) Distributed Cloud
+EXP: Source: Mock Test 3
+
+Q: Consider the statement:
+int x;
+float y;
+x = y + z;
+Assuming z has never been declared, which compiler phase reports the
+first meaningful error?
+A) Lexical Analysis
+B) Syntax Analysis
+C) Semantic Analysis *
+D) Intermediate Code Generation
+E) Optimization
+EXP: Source: Mock Test 3
+
+Q: An attacker positions themselves between a customer's laptop and a
+public Wi-Fi router, intercepting and potentially modifying the communication
+without either party noticing.
+Which attack is being performed?
+A) Brute Force
+B) Man-in-the-Middle *
+C) Ransomware
+D) Trojan Horse
+E) Worm
+EXP: Source: Mock Test 3
+
+Q: A customer of a nationalized bank receives an email that appears to be from the
+bank's official domain. The email warns that the customer's account will be suspended
+unless they immediately verify their credentials by clicking a provided link. The link
+redirects to a fake website that closely resembles the bank's login page. After entering
+the credentials, the customer notices unauthorized transactions in the account.
+Which type of cyber attack is most accurately illustrated in this scenario?
+A) SQL Injection
+B) Phishing *
+C) Session Hijacking
+D) Cross-Site Scripting (XSS)
+E) Buffer Overflow
+EXP: Source: Mock Test 3
+
+Q: A software agent learns to play chess by repeatedly playing games,
+receiving rewards for winning and penalties for losing.
+Which Machine Learning paradigm is illustrated?
+A) Supervised Learning
+B) Reinforcement Learning *
+C) Clustering
+D) Regression
+E) Association Rule Mining
+EXP: Source: Mock Test 3
+
+Q: Consider the following Machine Learning tasks:
+1.Email Spam Detection
+2.Customer Segmentation
+3.House Price Prediction
+4.Loan Approval Prediction
+5.Market Basket Analysis
+Which of the above are examples of Supervised Learning?
+A) 1, 3 and 4 only *
+B) 2 and 5 only
+C) 1, 2 and 3 only
+D) 2, 3, 4 and 5 only
+E) All of the above
+EXP: Source: Mock Test 3
+
+Q: Consider the following statements regarding Linux commands:
+1.head displays the first few lines of a file.
+2.touch displays file contents.
+3.wc counts lines, words, and characters.
+4.rmdir can remove both empty and non-empty directories.
+5.uniq removes consecutive duplicate lines.
+Which statements are correct?
+A) 1, 2 and 3 only
+B) 1, 2, 4 and 5 only
+C) 2, 3, 4 and 5 only
+D) 1, 2, 3, 4 and 5
+E) 1, 3 and 5 only *
+EXP: Source: Mock Test 3
+
+Q: An administrator wants to locate every file named report.txt inside
+/home and all its subdirectories.
+Which command should be used?
+A) grep report.txt /home
+B) locate report.txt
+C) find /home -name report.txt *
+D) search report.txt
+E) which report.txt
+EXP: Source: Mock Test 3
+
+Q: A financial institution is developing an AI-based fraud detection system
+involving new technologies and uncertain requirements. The management wants
+each development cycle to include risk analysis before proceeding to the next
+phase.
+Which SDLC model best satisfies this requirement?
+A) Waterfall
+B) V-Model
+C) Spiral Model *
+D) Big Bang Model
+E) Incremental Model
+EXP: Source: Mock Test 3
+
+Q: A banking application provides the following operations:
+1.Retrieve account balance.
+2.Create a new beneficiary.
+3.Update beneficiary information.
+4.Delete a beneficiary.
+Which HTTP methods should be used respectively?
+A) POST, GET, DELETE, PUT
+B) GET, POST, PUT, DELETE *
+C) GET, PUT, POST, DELETE
+D) POST, PUT, GET, DELETE
+E) GET, DELETE, POST, PUT
+EXP: Source: Mock Test 3
+
+Q: A banking website allows customers to select their preferred language
+(English or Hindi). The selected language should remain available even after the
+browser is closed and reopened several days later.
+Which type of cookie is most appropriate for storing this preference?
+A) Session Cookie
+B) Persistent Cookie *
+C) HttpOnly Cookie
+D) SameSite Cookie
+E) Third-Party Cookie
+EXP: Source: Mock Test 3
+
+Q: A bank database contains a table named Customer. The DBA must add a
+nullable column Email VARCHAR(100) while preserving all existing rows and
+constraints.
+Which statement achieves this objective?
+A) CREATE TABLE Customer ( Email VARCHAR(100) );
+B) ALTER TABLE Customer ADD COLUMN Email VARCHAR(100); *
+C) UPDATE TABLE Customer ADD Email VARCHAR(100);
+D) MODIFY TABLE Customer ADD Email VARCHAR(100);
+E) INSERT COLUMN Email INTO Customer;
+EXP: Source: Mock Test 3
+
+Q: A banking transaction transfers funds between two accounts. After
+successfully debiting the sender's account, the application records a checkpoint
+before attempting to credit the receiver. If the credit operation fails, the debit should
+remain while only the later operations are undone.
+Which TCL command should have been executed immediately after the debit
+operation?
+A) COMMIT
+B) SAVEPOINT *
+C) ROLLBACK
+D) RELEASE SAVEPOINT
+E) CHECKPOINT
+EXP: Source: Mock Test 3
+
+Q: A bank wants to maintain an audit log whenever an employee's salary is
+modified. The database administrator decides that every time an UPDATE operation
+is performed on the Employee table, the old salary and new salary should
+automatically be stored in an Audit table without requiring changes to the
+application code.
+Which database object is most suitable for this requirement?
+A) Stored Procedure
+B) View
+C) Trigger *
+D) Index
+E) Cursor
+EXP: Source: Mock Test 3
+
+Q: A user logs into an Internet Banking application. The server stores only a randomly
+generated Session ID inside a cookie, while all customer account information remains on
+the server.
+What is the primary security advantage of this approach?
+A) Cookies cannot be stolen.
+B) Sensitive customer information is not stored on the client. *
+C) Session IDs are encrypted automatically.
+D) Cookies become read-only.
+E) Sessions eliminate authentication.
+EXP: Source: Mock Test 3
+
+Q: A bank subscribes to Microsoft 365 for email and office productivity
+without installing or maintaining the software on its own servers.
+Which cloud service model does this represent?
+A) IaaS
+B) PaaS
+C) SaaS *
+D) FaaS
+E) DaaS
+EXP: Source: Mock Test 3
+
+Q: Which command removes a non-empty directory named temp and all
+its contents?
+A) rm temp
+B) rmdir temp
+C) rm -r temp *
+D) delete temp
+E) erase temp
+EXP: Source: Mock Test 3

@@ -1,0 +1,529 @@
+TITLE: IBPS SO IT Mains 2024 – Memory-Based Paper
+SUBJECT: it-knowledge
+
+Q: A packet of size L bits is transmitted from a source to a destination through N intermediate routers using store-and-forward packet switching. Each link has a transmission rate of R bits per second. Ignoring propagation, processing, and queuing delays, what is the total transmission delay?
+A) R/L
+B) NL/R
+C) (N+1)L/R *
+D) (N-1)L/R
+E) L/NR
+EXP: [Unverified: answer worked out by Claude, not given in the source] Store-and-forward over N routers means N+1 links: (N+1)L/R.
+Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which of the following operations are valid on pointers in C++?
+A) Pointer multiplication
+B) Pointer division
+C) Pointer addition and pointer subtraction with integers *
+D) Pointer modulus operation
+E) Pointer exponentiation
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: What is the time complexity of the classical Dynamic Programming approach using nested loops for the LIS problem?
+A) O(n)
+B) O(n log n)
+C) O(n²) *
+D) O(log n)
+E) O(n³)
+EXP: [Unverified: answer worked out by Claude, not given in the source] The classic LIS DP with nested loops is O(n²).
+Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which file mode in Python is primarily used to append new content to an existing file without deleting the previous data?
+A) r
+B) w
+C) x
+D) a *
+E) rb
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: In C++, which of the following correctly describes the purpose of endl and setw?
+A) endl formats output width, while setw inserts a new line
+B) endl inserts a new line, while setw sets the output field width *
+C) endl reads input data, while setw displays output
+D) endl allocates memory, while setw controls loops
+E) endl performs type conversion, while setw handles exceptions
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which Linux command option is commonly used with ls to display files sorted by their last modified time?
+A) ls -a
+B) ls -l
+C) ls -r
+D) ls -t *
+E) ls -s
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which of the following is NOT a valid file system format used in operating systems?
+A) NTFS
+B) exFAT
+C) FAT32
+D) FAT84 *
+E) ReFS
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which OLAP operation is used to extract a smaller subset of data from a multidimensional data cube by selecting specific dimension values?
+A) Drill-up
+B) Roll-up
+C) Slice *
+D) Pivot
+E) Drill-through
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which type of testing in the Software Development Life Cycle (SDLC) is primarily performed to verify that the software satisfies business and compliance requirements?
+A) Unit Testing
+B) Integration Testing
+C) Blackbox Testing
+D) Acceptance Testing *
+E) Regression Testing
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which data warehouse schema is designed such that multiple fact tables share common dimension tables?
+A) Star Schema
+B) Snowflake Schema
+C) Hierarchical Schema
+D) Fact Constellation Schema *
+E) Relational Schema
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which OOP concept focuses on hiding internal implementation details and exposing only the necessary functionality to the user?
+A) Inheritance
+B) Abstraction *
+C) Encapsulation
+D) Polymorphism
+E) Overloading
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: What will be the output of the following Python code?
+```
+names = ["Aman", "Rahul", "Peter"]
+names.insert(1, "John")
+print(names[1])
+```
+A) Aman
+B) Rahul
+C) Peter
+D) John *
+E) Error
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: What will be the output of the following Python code?
+```
+a = (1,2,3,4,5)
+print(a[-4:-1])
+```
+A) (2, 3, 4) *
+B) (3, 4, 5)
+C) (3, 4)
+D) (2, 3, 4, 5)
+E) (1, 2, 3)
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which of the following statements correctly distinguishes Composition from Aggregation in Object-Oriented Programming (OOP)?
+A) Aggregation represents stronger dependency than Composition
+B) In Composition, the child object depends on the lifecycle of the parent object *
+C) Composition allows child objects to exist independently of the parent
+D) Aggregation and Composition both represent identical relationships
+E) Composition is used only for multiple inheritance relationships
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: What is the primary use of a global variable in C++?
+A) To store values that can be accessed only inside a loop
+B) To create variables that exist only during function execution
+C) To allow data to be accessed from multiple functions in a program *
+D) To permanently store data inside a file
+E) To declare variables that cannot be modified
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: What will be the output of the following C code?
+```
+#include<stdio.h>
+int main() {
+int a = 1;
+a += 3;
+printf("%d", a + a);
+return 0;
+}
+```
+A) 4
+B) 6
+C) 8 *
+D) 10
+E) 2
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which of the following is commonly used in programming languages to store and represent a sequence of characters?
+A) String *
+B) Stack
+C) Queue
+D) Tree
+E) Graph
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which of the following is syntactically valid in a standard Bash shell script for iterating through a list of values using a for loop?
+A) for(i=0; i<5; i++) { }
+B) for i in 1 2 3 4 5 do echo $i done *
+C) foreach i = 1 to 5 echo $i end
+D) loop i from 1 to 5 print $i
+E) for i = 1:5 echo $i endfor
+EXP: [Unverified: answer worked out by Claude, not given in the source] Bash uses `for i in ...; do ...; done`.
+Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which command in the Windows Recovery Environment is specifically used to repair the Master Boot Record?
+A) bootcfg /repair
+B) bootrec /fixmbr *
+C) diskpart /mbr
+D) sfc /repairboot
+E) chkdsk /fixboot
+EXP: [Unverified: answer worked out by Claude, not given in the source] bootrec /fixmbr repairs the MBR.
+Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Given Python Code
+```
+import re
+text = "IBPS_SO_IT_2024"
+result = re.findall(r'[A-Z]+', text)
+print(result[1])
+```
+What will be the output of the above code?
+A) IBPS
+B) SO *
+C) IT
+D) 2024
+E) _
+EXP: [Unverified: answer worked out by Claude, not given in the source] findall gives ['IBPS','SO','IT'], so result[1] is "SO".
+Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which operator is used in Python to directly check whether a key exists in a dictionary?
+A) find() operator
+B) search() method
+C) in operator *
+D) index() method
+E) contains() function
+EXP: [Unverified: answer worked out by Claude, not given in the source] The `in` operator checks for a key.
+Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which of the following is used in Python to access command-line arguments passed to a program?
+A) os.path
+B) sys.argv *
+C) input.argv
+D) args.sys
+E) command.line
+EXP: [Unverified: answer worked out by Claude, not given in the source] sys.argv holds command-line arguments.
+Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Next-Generation Firewalls primarily belong to which generation of firewall technology?
+A) First Generation Firewall
+B) Second Generation Firewall
+C) Third Generation Firewall *
+D) Fourth Generation Firewall
+E) Fifth Generation Firewall
+EXP: [Unverified: answer worked out by Claude, not given in the source] NGFWs are third-generation firewalls.
+Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which security approach permits only predefined approved inputs or entities while rejecting all others by default?
+A) Packet Sniffing
+B) Blacklisting
+C) Input Masking
+D) Whitelisting *
+E) Traffic Shaping
+EXP: [Unverified: answer worked out by Claude, not given in the source] Whitelisting allows only approved entities.
+Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which of the following SQL queries correctly selects records where the First\_Name contains a specific pattern, the Last\_Name also matches a pattern using LIKE, and the City does not match a given pattern using NOT LIKE?
+A) SELECT * FROM Employee WHERE First_Name LIKE '%A%' AND Last_Name LIKE '%K%' AND City NOT LIKE '%Delhi%'; *
+B) SELECT * FROM Employee WHERE First_Name = '%A%' AND Last_Name = '%K%' AND City != '%Delhi%';
+C) SELECT * FROM Employee WHERE First_Name IN '%A%' AND Last_Name IN '%K%' AND City NOT IN '%Delhi%';
+D) SELECT * FROM Employee WHERE First_Name LIKE '%A%' OR Last_Name LIKE '%K%' OR City NOT LIKE '%Delhi%';
+E) SELECT * FROM Employee WHERE First_Name NOT LIKE '%A%' AND Last_Name LIKE '%K%' AND City LIKE '%Delhi%';
+EXP: [Unverified: answer worked out by Claude, not given in the source] LIKE with AND for the two names, and NOT LIKE for the city.
+Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which networking mechanism translates private internal IP addresses into public IP addresses, allowing devices on a local network to communicate with external networks while concealing internal addressing?
+A) VPN
+B) Router
+C) Proxy Server
+D) NAT *
+E) Firewall
+EXP: [Unverified: answer worked out by Claude, not given in the source] NAT translates private addresses to public ones.
+Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: What is the primary function of the ARP in an IPv4 local network?
+A) To assign IP addresses dynamically
+B) To resolve domain names into IP addresses
+C) To determine the MAC address corresponding to an IP address *
+D) To encrypt network communication
+E) To forward packets between different networks
+EXP: [Unverified: answer worked out by Claude, not given in the source] ARP finds the MAC address for an IP address.
+Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which FTP transfer mode reduces data size during transmission to improve bandwidth efficiency?
+A) Stream Mode
+B) Compression Mode *
+C) Encapsulation Mode
+D) Multiplexing Mode
+E) Fragmentation Mode
+EXP: [Unverified: answer worked out by Claude, not given in the source] FTP's compressed mode reduces data size.
+Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: What is the correct postfix expression for the infix expression:
+(a+b)∗(c−d)
+A) ab+cd-∗ *
+B) +ab-cd∗
+C) ab*cd+-
+D) abcd+*-
+E) ab+*cd-
+EXP: [Unverified: answer worked out by Claude, not given in the source] (a+b)*(c−d) → ab+cd-*.
+Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: In a hash table, the load factor primarily represents which of the following?
+A) Number of collisions per bucket
+B) Ratio of stored elements to the total number of slots *
+C) Number of hash functions used
+D) Total memory occupied by the hash table
+E) Maximum size of a hash key
+EXP: [Unverified: answer worked out by Claude, not given in the source] Load factor = elements / slots.
+Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which of the following is commonly used to block or allow network ports such as HTTP and SSH?
+A) Compiler
+B) Firewall *
+C) Load Balancer
+D) Web Browser
+E) Database Serve
+EXP: [Unverified: answer worked out by Claude, not given in the source] Firewalls allow or block ports.
+Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which of the following correctly describes a feature of IMAP in email communication systems?
+A) Emails are automatically deleted from the server after downloading
+B) Using IMAP, users can manage server-side mailbox properties such as read status and folders. *
+C) Emails can be transferred only within local networks
+D) Emails are accessible only in offline mode
+E) IMAP allows email synchronization without user authentication
+EXP: [Unverified: answer worked out by Claude, not given in the source] IMAP manages mailbox state (read status, folders) on the server.
+Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which networking device commonly supports traffic monitoring features such as port mirroring, enabling packet analyzers operating in promiscuous mode to inspect network traffic?
+A) Repeater
+B) Hub
+C) Switch *
+D) Bridge
+E) Router
+EXP: [Unverified: answer worked out by Claude, not given in the source] Managed switches support port mirroring (SPAN).
+Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: In MySQL, which of the following statements correctly creates a trigger that executes automatically before inserting a row into the Employee table?
+A) CREATE TRIGGER trg_before_insert BEFORE INSERT ON Employee FOR EACH ROW SET @x = 1; *
+B) CREATE TABLE trg_before_insert BEFORE INSERT ON Employee;
+C) TRIGGER trg_before_insert ON Employee BEFORE INSERT;
+D) CREATE VIEW trg_before_insert BEFORE INSERT ON Employee;
+E) CREATE INDEX trg_before_insert ON Employee(Before_Insert);
+EXP: [Unverified: answer worked out by Claude, not given in the source] CREATE TRIGGER ... BEFORE INSERT ON ... FOR EACH ROW.
+Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: What is the name of the cyber attack in which an attacker overwhelms a web server by sending a very large number of HTTP requests?
+A) Packet Sniffing
+B) HTTP Flooding *
+C) DNS Spoofing
+D) Session Hijacking
+E) Port Scanning
+EXP: [Unverified: answer worked out by Claude, not given in the source] Overwhelming a server with HTTP requests is HTTP flooding.
+Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: When a foreign key constraint is enforced in a relational database, which condition must normally be satisfied while inserting a non-NULL value into the foreign key column?
+A) The value can be inserted without checking the referenced table.
+B) The value must match an existing value in the referenced primary key or unique key column. *
+C) A new primary key value is automatically generated in the parent table.
+D) The foreign key checks only uniqueness of the inserted value.
+E) The foreign key column must always contain NULL values.
+EXP: [Unverified: answer worked out by Claude, not given in the source] A foreign key value must match an existing parent key.
+Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which of the following threats is least effectively controlled by a traditional hardware firewall?
+A) Unauthorized port access
+B) Malicious inbound traffic
+C) External intrusion attempts
+D) Data theft by authorized internal users *
+E) Unauthorized external network access
+EXP: [Unverified: answer worked out by Claude, not given in the source] Firewalls do not stop data theft by authorised insiders.
+Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: In TRC, which of the following expressions correctly retrieves all tuples from the Employee relation where the attribute salary is strictly greater than 50,000?
+A) {t∣Employee(t)∨t.salary>50000}
+B) σ_(salary>50000) (Employee)
+C) {t.salary>50000∣Employee(t)}
+D) {t∣Employee(t)→t.salary>50000}
+E) {t∣Employee(t)∧t.salary>50000} *
+EXP: [Unverified: answer worked out by Claude, not given in the source] In TRC: {t | Employee(t) ∧ t.salary > 50000}.
+Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: What is the primary purpose of the GROUP BY clause in SQL?
+A) To sort rows in ascending or descending order
+B) To group rows with identical values in specified columns for aggregate processing *
+C) To permanently remove duplicate rows from a table
+D) To filter rows before retrieval
+E) To combine records from multiple tables
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which of the following sorting algorithms has the same time complexity in the best, average, and worst cases?
+A) Merge Sort *
+B) Quick Sort
+C) Bubble Sort
+D) Insertion Sort
+E) None of the above
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: In the Cyber Kill Chain model, which phase involves combining a malicious payload with a specific exploit or vulnerability to prepare for attack delivery?
+A) Footprinting
+B) Weaponization *
+C) Enumeration
+D) Hardening
+E) Sandboxing
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which web security attack causes a logged-in user’s browser to send unauthorized requests to a trusted web application without the user’s intentional consent?
+A) Phishing
+B) SQL Injection
+C) CSRF *
+D) Spoofing
+E) Session Hijacking
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which type of SQL JOIN automatically matches rows from two tables using columns that have the same name in both tables?
+A) Inner Join
+B) Cross Join
+C) Self Join
+D) Natural Join *
+E) Left Join
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Among the following in-place comparison-based sorting algorithms, which algorithm generally performs the minimum number of swaps in the worst case?
+A) Bubble Sort
+B) Quick Sort
+C) Selection Sort *
+D) Insertion Sort
+E) Merge Sort
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which SQL feature allows calculations to be performed across a group of related rows while still returning each individual row separately, typically using the PARTITION BY clause?
+A) Nested Query
+B) Window Function *
+C) Trigger Function
+D) Scalar Function
+E) Aggregate Constraint
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: What is the hexadecimal equivalent of the binary number: 10111010
+A) BA *
+B) 9A
+C) A9
+D) AB
+E) B8
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: What is the primary purpose of the $ symbol in Unix/Linux shell scripting?
+A) To terminate a running process
+B) To define comments in a shell script
+C) To access the value of a variable or perform command substitution *
+D) To declare loop variables in Bash
+E) To redirect output to another file
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: What is the primary purpose of /bin/bash in Linux systems?
+A) To manage disk partitions
+B) To execute shell commands and shell scripts *
+C) To configure network interfaces
+D) To store system log files
+E) To compile C programs automatically
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: What is the primary purpose of memoization in Dynamic Programming?
+A) To reduce memory allocation during execution
+B) To store intermediate results of repeated subproblems *
+C) To increase recursion depth in algorithms
+D) To execute multiple functions simultaneously
+E) To convert iterative solutions into recursive solutions
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: In MySQL, which query correctly returns the salary appearing in the nth row after sorting all salaries in descending order from the Employees table?
+A) SELECT SALARY FROM Employees ORDER BY SALARY DESC LIMIT n, 1;
+B) SELECT SALARY FROM Employees ORDER BY SALARY ASC LIMIT n-1, 1;
+C) SELECT SALARY FROM Employees ORDER BY SALARY DESC LIMIT 1, n-1;
+D) SELECT SALARY FROM Employees ORDER BY SALARY DESC LIMIT n-1, 1; *
+E) SELECT MAX(SALARY) FROM Employees WHERE SALARY < n;
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which of the following firewall monitors the state of every connection on the network and allows or blocks packets according to this context, providing stronger security?
+A) Proxy Firewall
+B) Static Packet Firewall
+C) Circuit-Level Gateway
+D) Dynamic Packet Filtering Firewall *
+E) Application Gateway
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: In SQL implementations that support the INSTR() function, what is the default starting index for the first character, and what value is returned if the specified substring is not found in the target string?
+A) Starts from 1; returns NULL if not found
+B) Starts from 0; returns -1 if not found
+C) Starts from 1; returns -1 if not found
+D) Starts from 0; returns 0 if not found
+E) Starts from 1; returns 0 if not found *
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Consider the following transactions operating on database items X and Y with initial values: X=200,Y=100
+Transaction T₁
+· Read X
+· X := X − 10
+· Write X
+Transaction T₂
+· Read Y
+· Y := Y + 20
+· Write Y
+Both transactions execute completely and exactly once in any serial order without rollback or failure. What will be the final values of X and Y?
+A) X = 190, Y = 120 *
+B) X = 210, Y = 120
+C) X = 190, Y = 100
+D) X = 200, Y = 100
+E) X = 210, Y = 80
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Which ACID property ensures that a transaction is executed entirely or not executed at all, so that partial updates are not permanently applied if a failure occurs during execution?
+A) Consistency
+B) Isolation
+C) Recoverability
+D) Atomicity *
+E) Durability
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: Consider the relation: R(Roll\_No, Student\_ID, Course\_ID) with the following functional dependencies:
+· {Roll\_No, Course\_ID} → {Student\_ID}
+· {Student\_ID, Course\_ID} → {Roll\_No}
+· Student\_ID → Roll\_No
+The above dependencies completely describe all functional dependencies of the relation. Identify the highest normal form satisfied by the relation.
+A) First Normal Form
+B) Second Normal Form
+C) Third Normal Form *
+D) Boyce-Codd Normal Form
+E) Fourth Normal Form
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: In TRC, which of the following mathematical notations is used as a quantifier to express that at least one tuple in the relation satisfies a specific condition?
+A) ∀
+B) ∃ *
+C) σ
+D) π
+E) ∪
+EXP: [Unverified: answer worked out by Claude, not given in the source] ∃ is the existential quantifier.
+Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: In most standard SQL implementations, which of the following statements regarding DROP and TRUNCATE commands is incorrect?
+A) DROP removes both the table structure and table data.
+B) TRUNCATE removes all rows while preserving the table structure.
+C) TRUNCATE is generally faster than DELETE for removing all rows from a table.
+D) TRUNCATE can always be reversed using ROLLBACK regardless of the DBMS implementation. *
+E) DROP removes associated indexes and constraints along with the table.
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)
+
+Q: In DBMS, which referential integrity action of a foreign key constraint automatically deletes related child records when the corresponding parent record is deleted?
+A) Restrict
+B) Commit
+C) Rollback
+D) Cascade *
+E) Savepoint
+EXP: Source: IBPS SO IT Mains 2024 (Memory-Based, Question Bank console)

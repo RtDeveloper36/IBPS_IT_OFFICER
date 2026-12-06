@@ -1,0 +1,297 @@
+TITLE: IBPS SO IT Prelims – Mock Test 12 (Top 25 MCQs)
+SUBJECT: it-knowledge
+
+Q: In a system using FCFS scheduling, a very long CPU-bound process obtains the
+CPU before several short processes. As a result, many short processes remain waiting
+even though their CPU bursts are very small.
+Which phenomenon is most closely associated with this situation?
+A) Starvation
+B) Aging
+C) Convoy effect *
+D) Thrashing
+E) Priority inversion
+EXP: Source: Mock Test 12
+
+Q: A firewall examines packets based on source/destination addresses, ports, and
+protocols but does not maintain information about previous packets or connection states.
+Which firewall is being described?
+A) Stateful firewall
+B) Proxy firewall
+C) Packet-filtering firewall *
+D) Next-generation firewall
+E) Application gateway
+EXP: Source: Mock Test 12
+
+Q: Two transactions concurrently modify the same bank balance.
+Initial Balance = ₹10,000
+T1: Read Balance = ₹10,000
+T2: Read Balance = ₹10,000
+T1: Add ₹2,000 → Write ₹12,000
+T2: Subtract ₹1,000 → Write ₹9,000
+After both transactions complete, the database contains ₹9,000. The update performed by
+T1 has effectively disappeared.
+Which anomaly best describes this situation?
+A) Dirty read
+B) Non-repeatable read
+C) Lost update *
+D) Phantom read
+E) Cascading rollback
+EXP: Source: Mock Test 12
+
+Q: A Level-0 DFD provides a high-level representation of a system, while lower-level
+DFDs decompose processes into greater detail.
+Which statement is most appropriate?
+A) Level-1 DFDs always eliminate all external entities.
+B) Level-0 DFDs necessarily contain every database table.
+C) Lower-level DFDs can decompose higher-level processes into more detailed subprocesses and data flows. *
+D) Level-0 DFDs are equivalent to UML class diagrams.
+E) Level-1 DFDs represent source code line by line.
+EXP: Source: Mock Test 12
+
+Q: For a process, the following values are known:
+•Arrival Time = 3
+•Completion Time = 20
+•Burst Time = 8
+What is the waiting time?
+A) 7 units
+B) 8 units
+C) 9 units *
+D) 10 units
+E) 11 units
+EXP: Source: Mock Test 12
+
+Q: A software vendor distributes a large application package along with a SHA-256
+digest. A user downloads the package and independently calculates its SHA-256 digest.
+The calculated digest does not match the digest published by the vendor.
+Which conclusion is most appropriate?
+A) The downloaded file may have been modified or corrupted during transmission. *
+B) The downloaded file is definitely encrypted using an incorrect key.
+C) The vendor's private key has necessarily been compromised.
+D) The difference proves that the downloaded file contains ransomware.
+E) The SHA-256 algorithm automatically decrypts the original file to verify it.
+EXP: Source: Mock Test 12
+
+Q: Transaction T1 updates the salary of an employee from ₹50,000 to ₹70,000 but has
+not yet committed. Transaction T2 reads the salary and obtains ₹70,000. T1 subsequently
+encounters an error and rolls back, restoring the salary to ₹50,000.
+T2 has therefore used a value that never became part of the committed database state.
+What anomaly has occurred?
+A) Lost update
+B) Dirty read *
+C) Phantom read
+D) Non-repeatable read
+E) Cascading commit
+EXP: Source: Mock Test 12
+
+Q: Two customers simultaneously attempt to purchase the last available unit of a
+product. Both transactions read the inventory value as 1 before either transaction updates
+it. Both then attempt to purchase the product.
+Which ACID property is primarily concerned with preventing one transaction from
+observing or being affected by the intermediate execution of another transaction?
+A) Atomicity
+B) Consistency
+C) Isolation *
+D) Durability
+E) Recoverability
+EXP: Source: Mock Test 12
+
+Q: An employee-management API provides these endpoints:
+GET /employees/25 POST /employees PUT /employees/25 DELETE /employees/25
+A client wants to change the employee's complete representation, including name,
+department, designation, and salary, and the client knows the employee's resource URI.
+Which request is most appropriate?
+A) GET /employees/25 with the updated employee information
+B) POST /employees/25 with the updated employee information
+C) PUT /employees/25 with the updated employee representation *
+D) DELETE /employees/25 followed by GET
+E) GET /employees followed by POST /employees/25
+EXP: Source: Mock Test 12
+
+Q: A VPN encapsulates an original IP packet inside another packet so that private
+network traffic can traverse an intermediate public network. Encryption may additionally
+be applied to protect the encapsulated data.
+Which statement is most accurate?
+A) Tunneling itself necessarily guarantees confidentiality even without encryption.
+B) Encapsulation allows the original traffic to traverse the intermediate network using the tunnel mechanism. *
+C) Tunneling eliminates the need for authentication because the outer packet identifies the sender.
+D) VPN tunneling converts all private addresses into globally routable public addresses.
+E) Encapsulation permanently removes the original packet's addressing information.
+EXP: Source: Mock Test 12
+
+Q: Two users have never communicated previously and therefore do not possess a
+common secret key. One user wants to send confidential information to the other using
+asymmetric cryptography.
+Which key should normally be used by the sender to encrypt the information so that
+only the intended recipient can decrypt it?
+A) Sender's private key
+B) Sender's public key
+C) Recipient's private key
+D) Recipient's public key *
+E) Certificate Authority's private key
+EXP: Source: Mock Test 12
+
+Q: A priority-based CPU scheduler uses aging, gradually increasing the priority of
+processes that have remained in the ready queue for a long time.
+What is the primary purpose of this mechanism?
+A) To increase the burst time of CPU-bound processes
+B) To prevent starvation of waiting processes *
+C) To eliminate all context switches
+D) To guarantee that FCFS becomes preemptive
+E) To reduce the physical memory requirement
+EXP: Source: Mock Test 12
+
+Q: A process has an arrival time of 4 and completes execution at time 17.
+What is its turnaround time?
+A) 11 units
+B) 12 units
+C) 13 units *
+D) 14 units
+E) 21 units
+EXP: Source: Mock Test 12
+
+Q: A university wants to deploy an operating system for its computer laboratories. The
+institution wants the ability to inspect the source code, modify certain components
+according to its requirements, and redistribute modified versions subject to the applicable
+license terms.
+Which option best satisfies these requirements?
+A) A proprietary operating system whose executable binaries are publicly downloadable
+B) An open-source operating system such as Ubuntu, Fedora, or Debian *
+C) Any operating system that provides a graphical user interface
+D) Any operating system that supports commercial software applications
+E) A closed-source operating system with a free trial license
+EXP: Source: Mock Test 12
+
+Q: A software team wants to model the interactions between customers, bank
+employees, and an ATM system. The goal is to identify what functions users can
+perform, such as withdrawing cash, checking balance, and changing PIN.
+Which UML diagram is most appropriate?
+A) Class diagram
+B) Sequence diagram
+C) Use case diagram *
+D) Component diagram
+E) Deployment diagram
+EXP: Source: Mock Test 12
+
+Q: In a directed graph, DFS maintains information indicating whether a vertex is
+currently present on the active recursion path. During traversal, an edge is encountered
+from the current vertex to another vertex that is already on this active path.
+What does this situation indicate?
+A) The graph necessarily contains a negative-weight edge.
+B) The graph must be a complete graph.
+C) The graph contains a minimum spanning tree.
+D) The graph has no reachable vertices remaining.
+E) The graph contains a cycle. *
+EXP: Source: Mock Test 12
+
+Q: Consider the following requirements:
+1.Find minimum-edge paths in an unweighted graph.
+2.Explore a graph deeply before backtracking.
+3.Find shortest weighted paths when edge weights are non-negative.
+Which sequence of algorithms best matches these requirements?
+A) DFS, BFS, Dijkstra
+B) Dijkstra, DFS, BFS
+C) BFS, DFS, Dijkstra *
+D) BFS, Dijkstra, DFS
+E) DFS, Dijkstra, BFS
+EXP: Source: Mock Test 12
+
+Q: An online ticketing system expects most transactions to access different records
+and therefore assumes that conflicts will be relatively uncommon. Transactions are
+allowed to perform their work without acquiring traditional locks. Before committing, the
+system checks whether the transaction's operations conflict with transactions that have
+executed concurrently.
+Which concurrency-control technique best matches this design?
+A) Two-phase locking
+B) Basic timestamp ordering
+C) Optimistic concurrency control *
+D) Wait-for graph detection
+E) Conservative two-phase locking
+EXP: Source: Mock Test 12
+
+Q: A client already knows that the customer resource has the URI:
+/api/customers/105
+The client sends a complete new representation of that customer to that URI and intends the
+resource at that URI to be created or replaced with the supplied representation.
+Which HTTP method is generally the best fit?
+A) GET
+B) POST
+C) PATCH
+D) DELETE
+E) PUT *
+EXP: Source: Mock Test 12
+
+Q: A financial institution is evaluating four proposed solutions:
+•Solution P: Uses explicitly encoded rules from financial experts to determine whether certain transactions
+should be flagged.
+•Solution Q: Learns from historical transactions labeled as fraudulent or legitimate.
+•Solution R: Groups customers according to similarities without predefined labels.
+•Solution S: Uses a multilayer neural network to process image-based identity documents.
+Which option correctly classifies these solutions?
+A) P — Expert System, Q — Supervised Learning, R — Unsupervised Learning, S — Deep Learning *
+B) P — Reinforcement Learning, Q — Unsupervised Learning, R — Supervised Learning, S — Expert System
+C) P — Expert System, Q — Reinforcement Learning, R — Supervised Learning, S — CNN exclusively
+D) P — Deep Learning, Q — Expert System, R — Reinforcement Learning, S — Unsupervised Learning
+E) P — Supervised Learning, Q — Expert System, R — Deep Learning, S — Reinforcement Learning
+EXP: Source: Mock Test 12
+
+Q: Consider a hypothetical AI system capable of learning and performing a broad range
+of intellectual tasks across unrelated domains. Without being specifically redesigned for
+every task, it can reason about unfamiliar problems, learn new skills, understand natural
+language, and transfer knowledge between different situations.
+Which concept does this hypothetical system most closely represent?
+A) Narrow AI
+B) Rule-based automation
+C) Artificial General Intelligence *
+D) Supervised learning
+E) Expert system
+EXP: Source: Mock Test 12
+
+Q: Consider the following schedule:
+T1: W(A) T2: R(A) T1: COMMIT T2: COMMIT
+T2 reads a value written by T1 before T1 commits. However, T2 commits only after T1
+commits.
+Which statement is most accurate?
+A) The schedule is unrecoverable because T2 reads an uncommitted value.
+B) The schedule is recoverable because T2 commits only after the transaction whose value it read has committed. *
+C) The schedule is cascadeless because T2 reads the value before T1 commits.
+D) The schedule is strict because T1 immediately releases its lock after writing A.
+E) The schedule is necessarily serial because T2 depends on T1.
+EXP: Source: Mock Test 12
+
+Q: Consider the following statements:
+1.Ubuntu is a Linux distribution.
+2.Fedora is a Linux distribution.
+3.Debian is a Linux distribution.
+4.Linux distributions can include the Linux kernel plus user-space utilities and applications.
+5.macOS is developed and distributed by Apple.
+6.Windows is generally proprietary software.
+7.Open-source software necessarily means software that has zero purchase cost.
+Which option contains the incorrect statement only?
+A) Statement 1
+B) Statement 3
+C) Statement 5
+D) Statement 6
+E) Statement 7 *
+EXP: Source: Mock Test 12
+
+Q: For a CPU-bound process, which relationship is generally used to calculate
+waiting time from turnaround time and CPU burst time?
+A) Waiting Time = Turnaround Time + Burst Time
+B) Waiting Time = Burst Time − Turnaround Time
+C) Waiting Time = Turnaround Time − Burst Time *
+D) Waiting Time = Completion Time + Arrival Time
+E) Waiting Time = Arrival Time − Completion Time
+EXP: Source: Mock Test 12
+
+Q: A system needs to provide:
+•secrecy of transmitted information,
+•detection of unauthorized modification,
+•verification of sender identity,
+•protection against denial of having signed a transaction.
+Which combination best addresses these requirements?
+A) Encryption, hashing, digital signatures, and PKI *
+B) Hashing, NAT, firewalling, and compression
+C) VPN, DNS, DHCP, and ARP
+D) Packet filtering, routing, switching, and NAT
+E) AES, DNS, DHCP, and CRC
+EXP: Source: Mock Test 12

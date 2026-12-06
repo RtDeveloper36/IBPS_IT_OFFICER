@@ -1,0 +1,508 @@
+TITLE: IBPS SO IT – Practice Set 21 (Hard)
+SUBJECT: it-knowledge
+
+Q: What does an OAuth access token primarily represent to a resource server?
+A) A delegated authorization credential *
+B) A user password
+C) A DNS record
+D) A TLS private key
+E) A database primary key
+EXP: An access token authorizes access to specified resources/scopes on behalf of a resource owner.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: Branch coverage requires the test suite to exercise what?
+A) Every statement exactly once
+B) Each branch outcome of control decisions *
+C) Every input value
+D) Every machine instruction
+E) Every database row
+EXP: Branch coverage requires both outcomes/branches of control decisions to be exercised.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: Branch coverage requires the test suite to exercise what?
+A) Every statement exactly once
+B) Each branch outcome of control decisions *
+C) Every input value
+D) Every machine instruction
+E) Every database row
+EXP: Branch coverage requires both outcomes/branches of control decisions to be exercised.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: What is the value of \`a+b<<2\` for a=4, b=6?
+```
+int a=4,b=6; int z=a+b<<2;
+```
+A) 40 *
+B) 20
+C) 1024
+D) 28
+E) 12
+EXP: Additive operators have higher precedence than shift operators, so the expression is parsed as (a+b)<<c.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: What is printed by the following program when a=775 and b=21?
+```
+int a=775, b=21;
+printf("%d %d",a/b,a%b);
+```
+A) 35 19
+B) 37 20
+C) 37 19
+D) 36 19 *
+E) 36 20
+EXP: Both operands are integers, so division truncates toward zero and modulo gives the remainder.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: What does a MAC primarily provide for a message shared between parties holding the secret?
+A) Integrity and authenticity *
+B) Public verifiability without a key
+C) Compression
+D) Anonymity
+E) Routing
+EXP: A MAC lets holders of the shared secret verify integrity and origin authenticity.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: TLB=5 ns, memory=100 ns, hit ratio=0.8. On a miss, an extra memory access reads the page-table entry. What is EAT?
+```
+TLB=5 ns; memory=100 ns; hit=0.8
+```
+A) 125 ns *
+B) 135 ns
+C) 115 ns
+D) 145 ns
+E) 200 ns
+EXP: EAT = TLB lookup + hit×memory + miss×two memory accesses.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: During a network partition, a distributed datastore continues serving requests while replicas may temporarily diverge. Which CAP choice is represented?
+A) CP
+B) CA
+C) AP *
+D) ACID
+E) None
+EXP: The system chooses availability and partition tolerance, accepting temporary consistency loss.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: An edge of weight 84 is the unique heaviest edge on a cycle. What must be true?
+A) It belongs to every MST
+B) It belongs to no MST *
+C) It belongs to exactly one MST
+D) It is a bridge
+E) It is always a cut minimum
+EXP: The unique heaviest edge on a cycle is excluded from every minimum spanning tree by the cycle property.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: If \`score\` is NULL, what is the truth value of \`score > 50000\`?
+A) TRUE
+B) FALSE
+C) UNKNOWN *
+D) ERROR
+E) NULL is treated as zero
+EXP: SQL comparisons with NULL generally evaluate to UNKNOWN rather than TRUE or FALSE.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: A process has 4 actively referenced pages but only 3 frames. What phenomenon is most directly indicated?
+A) Thrashing *
+B) Deadlock
+C) Starvation
+D) Priority inversion
+E) Spooling
+EXP: When the working set exceeds the allocated frames, repeated page faults can dominate execution, causing thrashing.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: An AVL tree stores n keys. What is the asymptotic worst-case search time?
+A) Θ(1)
+B) Θ(log n) *
+C) Θ(n)
+D) Θ(n log n)
+E) Θ(2^n)
+EXP: AVL balancing keeps height logarithmic, so search is Θ(log n).
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: For R(A,B,C,D,E), F={A→B, B→C, CD→E}, what is A+?
+A) {A,B}
+B) {A,B,C} *
+C) {A,B,C,D}
+D) {A,B,C,D,E}
+E) {A,D,E}
+EXP: A gives B, then C. D is absent, so CD→E cannot fire.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: What additional information does a stateful firewall track compared with a simple stateless filter?
+A) Connection/session state *
+B) CPU cache state
+C) DNS recursion only
+D) Disk allocation
+E) Compiler state
+EXP: Stateful firewalls track active sessions and permit packets according to connection state.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: A DAG has negative edges but no cycles. Which method computes single-source shortest paths in Θ(V+E)?
+A) Dijkstra
+B) Topological-order relaxation *
+C) Prim
+D) Kruskal
+E) BFS only
+EXP: Topological order lets every predecessor relax before its successor, and negative edges are safe because there are no cycles.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: An array contains 1,000 elements. What is the asymptotic running time of bottom-up binary-heap construction?
+A) Θ(1)
+B) Θ(log n)
+C) Θ(n) *
+D) Θ(n log n)
+E) Θ(n²)
+EXP: Bottom-up heap construction runs in linear time; it does not require n separate log n insertions.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: On a system where \`sizeof(int)=2\`, what is \`sizeof(a)/sizeof(a\[0\])\` for \`int a\[9\];\`?
+```
+int a[9];
+```
+A) 9 *
+B) 18
+C) 8
+D) 10
+E) 11
+EXP: For an actual array, sizeof(a) is the complete array size; dividing by one element size gives the element count.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: A disk head services requests upward and then returns to the lowest cylinder without serving requests on the return sweep. Which policy is this?
+A) LOOK
+B) SCAN
+C) C-SCAN *
+D) SSTF
+E) FCFS
+EXP: C-SCAN services in one direction and returns circularly without servicing on the return sweep.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: A 32-bit byte-addressable cache is 32 KB, block size 32 B, 4-way set associative. How many tag bits are used?
+```
+cache=32KB; block=32B; ways=4; sets=256; offset=5; index=8
+```
+A) 19 *
+B) 20
+C) 21
+D) 22
+E) 23
+EXP: Compute lines=capacity/block, sets=lines/ways, then tag bits=32−index bits−offset bits.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: Why do B+ tree leaves commonly contain sibling links in key order?
+A) To make point lookup O(1)
+B) To support efficient sequential range scans after the first key is located *
+C) To remove all separator keys
+D) To avoid internal nodes
+E) To guarantee constant-time insertion
+EXP: Leaf links allow a range scan to proceed through adjacent keys without restarting a root-to-leaf search.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: If \`p=&a\[3\]\`, which expression accesses \`a\[4\]\`?
+```
+int a[9]={0}; int *p=&a[3];
+```
+A) *(p+0)
+B) *(p+1) *
+C) *(p+4)
+D) p[4]
+E) &p[1]
+EXP: Pointer arithmetic is measured in elements. Moving from a[k] to a[target] requires target−k increments.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: A model performs very well on training data but poorly on unseen validation data. What is the likely issue?
+A) Underfitting
+B) Overfitting *
+C) Normalization
+D) High recall only
+E) Deterministic inference
+EXP: Overfitting occurs when a model captures training-specific patterns that do not generalize.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: A query must retain every row of relation R and attach matching attributes from S when available. Which operation has this row-preserving behavior?
+A) INNER JOIN
+B) LEFT OUTER JOIN *
+C) RIGHT OUTER JOIN
+D) CROSS JOIN
+E) INTERSECT
+EXP: A left outer join preserves all rows of its left input and adds matches from the right.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: A single-level page table has 2,097,152 entries and each PTE is 2 bytes. How much memory does it occupy?
+```
+entries=2097152; PTE=2 bytes
+```
+A) 7 MiB
+B) 5 MiB
+C) 4 MiB *
+D) 8 MiB
+E) 6 MiB
+EXP: Multiply the number of entries by the bytes per entry, then convert to MiB.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: Available=(3,3,2). P1 Need=(1,2,2), P2 Need=(2,1,0), P3 Need=(2,2,2). Which processes can be selected first?
+A) P1 only
+B) P2 only
+C) P3 only
+D) P1 or P2 *
+E) None
+EXP: Both P1 and P2 have needs no greater than Available, so either can be selected first in a safety sequence.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: A CRC generator polynomial has degree 10. How many zero bits are appended before polynomial division?
+```
+generator degree=10
+```
+A) 10 *
+B) 9
+C) 11
+D) 20
+E) 1024
+EXP: A generator of degree r requires r appended zero bits before computing the remainder.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: For IEEE 754 single precision, what stored exponent corresponds to an unbiased exponent of 14?
+A) 141 *
+B) 142
+C) 140
+D) 127
+E) 14
+EXP: Single precision uses a bias of 127, so stored exponent = unbiased exponent + 127.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: Which selector has higher specificity?
+A) .menu a
+B) #nav a *
+C) div.menu a
+D) a:hover
+E) ul li a
+EXP: An ID selector has greater specificity than class/element combinations without an ID.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: With an 7-bit sequence number field, what is the maximum Selective Repeat sender window?
+```
+m=7
+```
+A) 67
+B) 128
+C) 64 *
+D) 66
+E) 65
+EXP: Selective Repeat needs a sequence space at least twice the window size, so W≤2^(m−1).
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: What distinguishes an inline IPS from a passive IDS?
+A) An IPS can actively block or prevent detected traffic *
+B) An IPS cannot inspect traffic
+C) An IDS always encrypts traffic
+D) An IDS is always inline
+E) An IPS only logs DNS
+EXP: An inline IPS can take preventive action; a passive IDS primarily detects and alerts.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: Which principle says a module should have one reason to change?
+A) Open/Closed
+B) Single Responsibility *
+C) Liskov Substitution
+D) Dependency Inversion
+E) Interface Segregation
+EXP: Single Responsibility assigns a focused reason to change.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: A process has 8 actively referenced pages but only 2 frames. What phenomenon is most directly indicated?
+A) Thrashing *
+B) Deadlock
+C) Starvation
+D) Priority inversion
+E) Spooling
+EXP: When the working set exceeds the allocated frames, repeated page faults can dominate execution, causing thrashing.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: A /20 network starts at 10.10.32.0 where the third octet is aligned to a 16-address block. Which is the first address outside the prefix?
+A) 10.10.48.0 *
+B) 10.10.47.255
+C) 10.10.32.1
+D) 10.10.40.1
+E) 10.10.33.1
+EXP: A /20 spans 16 consecutive /24-sized third-octet values; the next third-octet boundary is outside the prefix.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: For the non-negative integer x=57, what is printed?
+```
+int x=57; printf("%d %d",x>>1,x<<2);
+```
+A) 14 114
+B) 228 28
+C) 57 228
+D) 28 228 *
+E) 28 114
+EXP: For a non-negative integer, right shift by one corresponds to integer division by two; left shift by two multiplies by four.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: A divide-and-conquer algorithm satisfies T(n)=2T(n/2)+Θ(n). What is the tight bound?
+```
+T(n)=2T(n/2)+Θ(n)
+```
+A) Θ(n)
+B) Θ(log n)
+C) Θ(n log n) *
+D) Θ(n²)
+E) Θ(2^n)
+EXP: With a subproblems of size n/a and linear combine work, the recurrence is Θ(n log n).
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: How many traditionally usable hosts are in a /28 IPv4 subnet?
+```
+prefix=/28
+```
+A) 18
+B) 14 *
+C) 16
+D) 20
+E) 12
+EXP: The host field has 32−p bits, giving 2^(32−p) addresses; subtract network and broadcast addresses.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: A path has RTT 40 ms and capacity 125 Mbps. Ignoring overhead/loss, what in-flight data is required to keep the link full?
+```
+BDP=125e6 bit/s × 40/1000 s
+```
+A) 0.3125 MB
+B) 5 MB
+C) 1.25 MB
+D) 1.625 MB
+E) 0.625 MB *
+EXP: Bandwidth-delay product = bandwidth × RTT; divide bits by 8 to obtain bytes.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: For R(A,B,C,D,E), F={A→BC, C→D, BD→E}, what is A+?
+A) {A,B,C}
+B) {A,B,C,D}
+C) {A,B,C,D,E} *
+D) {A,C,D,E}
+E) {A,B,D,E}
+EXP: A determines B and C; C determines D; B and D together determine E, so all attributes are in A+.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: A dynamic array doubles capacity whenever it becomes full. What is the amortized cost per append?
+A) Θ(n)
+B) Θ(log n)
+C) Θ(1) *
+D) Θ(n log n)
+E) Θ(n²)
+EXP: Geometric growth makes the total cost of resizing over n appends Θ(n), giving O(1) amortized cost.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: A 32-bit byte-addressable cache is 64 KB, block size 64 B, 1-way set associative. How many tag bits are used?
+```
+cache=64KB; block=64B; ways=1; sets=1024; offset=6; index=10
+```
+A) 16 *
+B) 17
+C) 18
+D) 19
+E) 20
+EXP: Compute lines=capacity/block, sets=lines/ways, then tag bits=32−index bits−offset bits.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: What does the function return for n=5?
+```
+int f(int n){if(n<2)return n;return f(n-1)+f(n-2);}
+```
+A) 4
+B) 6
+C) 5 *
+D) 8
+E) 3
+EXP: The recurrence is Fibonacci: f(n)=f(n−1)+f(n−2) with f(0)=0 and f(1)=1.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: A precedence graph has edges T1→T2, T2→T3, T3→T1. What follows?
+A) Conflict-serializable
+B) Acyclic but not serializable
+C) Not conflict-serializable *
+D) Strict 2PL
+E) Necessarily serial
+EXP: A directed cycle in the precedence graph means the schedule is not conflict-serializable.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: A datastore guarantees that after a write is acknowledged, subsequent reads immediately see that write. Which property is this?
+A) Eventual consistency
+B) Strong consistency *
+C) Read-your-writes only
+D) Best effort
+E) Causal compression
+EXP: Strong consistency provides an up-to-date view after a completed write.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: What is printed by the following program when a=974 and b=24?
+```
+int a=974, b=24;
+printf("%d %d",a/b,a%b);
+```
+A) 40 15
+B) 39 14
+C) 40 14 *
+D) 41 15
+E) 41 14
+EXP: Both operands are integers, so division truncates toward zero and modulo gives the remainder.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: If \`p=&a\[6\]\`, which expression accesses \`a\[7\]\`?
+```
+int a[8]={0}; int *p=&a[6];
+```
+A) *(p+0)
+B) *(p+1) *
+C) *(p+7)
+D) p[7]
+E) &p[1]
+EXP: Pointer arithmetic is measured in elements. Moving from a[k] to a[target] requires target−k increments.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: A datastore guarantees that after a write is acknowledged, subsequent reads immediately see that write. Which property is this?
+A) Eventual consistency
+B) Strong consistency *
+C) Read-your-writes only
+D) Best effort
+E) Causal compression
+EXP: Strong consistency provides an up-to-date view after a completed write.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: How many traditionally usable hosts are in a /27 IPv4 subnet?
+```
+prefix=/27
+```
+A) 28
+B) 30 *
+C) 34
+D) 32
+E) 36
+EXP: The host field has 32−p bits, giving 2^(32−p) addresses; subtract network and broadcast addresses.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: What additional information does a stateful firewall track compared with a simple stateless filter?
+A) Connection/session state *
+B) CPU cache state
+C) DNS recursion only
+D) Disk allocation
+E) Compiler state
+EXP: Stateful firewalls track active sessions and permit packets according to connection state.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: Which attribute provides alternative text for an informative image?
+A) alt *
+B) href
+C) srcset
+D) target
+E) rel
+EXP: The alt attribute supplies alternative text.
+Source: IBPS SO IT Practice Set 21 (Hard)
+
+Q: R(A,B,C) has AB→C and C→B. If C is not a superkey, which conclusion follows?
+A) R is necessarily BCNF
+B) C→B violates BCNF *
+C) AB→C violates 3NF
+D) C→B is impossible
+E) Foreign keys determine BCNF
+EXP: BCNF requires every determinant of a non-trivial FD to be a superkey.
+Source: IBPS SO IT Practice Set 21 (Hard)

@@ -1,0 +1,736 @@
+{
+ "version": "c6847fe60b",
+ "generated": "2026-12-06",
+ "total": 5093,
+ "tests": [
+  {
+   "test": 1,
+   "title": "IBPS SO IT Prelims – Mock Test 1 (Top 25 MCQs)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 25,
+   "scored": 25,
+   "file": "t001.6568b33798.json"
+  },
+  {
+   "test": 2,
+   "title": "IBPS SO IT Prelims – Mock Test 2 (Top 25 MCQs)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 25,
+   "scored": 25,
+   "file": "t002.77d3956a00.json"
+  },
+  {
+   "test": 3,
+   "title": "IBPS SO IT Prelims – Mock Test 3 (Top 25 MCQs)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 25,
+   "scored": 25,
+   "file": "t003.d54249232c.json"
+  },
+  {
+   "test": 4,
+   "title": "IBPS SO IT Prelims – Mock Test 4 (Top 25 MCQs)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 22,
+   "scored": 22,
+   "file": "t004.74c2aa19ea.json"
+  },
+  {
+   "test": 5,
+   "title": "IBPS SO IT Prelims – Mock Test 5 (Top 25 MCQs)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 24,
+   "scored": 24,
+   "file": "t005.c19274e8ef.json"
+  },
+  {
+   "test": 6,
+   "title": "IBPS SO IT Prelims – Mock Test 6 (Top 25 MCQs)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 24,
+   "scored": 24,
+   "file": "t006.a13c95104b.json"
+  },
+  {
+   "test": 7,
+   "title": "IBPS SO IT Prelims – Mock Test 7 (Top 25 MCQs)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 25,
+   "scored": 25,
+   "file": "t007.a5f137b010.json"
+  },
+  {
+   "test": 8,
+   "title": "IBPS SO IT Prelims – Mock Test 8 (Top 25 MCQs)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 25,
+   "scored": 25,
+   "file": "t008.1a62412c30.json"
+  },
+  {
+   "test": 9,
+   "title": "IBPS SO IT Prelims – Mock Test 9 (Top 25 MCQs)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 25,
+   "scored": 25,
+   "file": "t009.23512aa434.json"
+  },
+  {
+   "test": 10,
+   "title": "IBPS SO IT Prelims – Mock Test 10 (Top 25 MCQs)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 25,
+   "scored": 25,
+   "file": "t010.8969a5bb85.json"
+  },
+  {
+   "test": 11,
+   "title": "IBPS SO IT Prelims – Mock Test 11 (Top 25 MCQs)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 24,
+   "scored": 24,
+   "file": "t011.db7c277b73.json"
+  },
+  {
+   "test": 12,
+   "title": "IBPS SO IT Prelims – Mock Test 12 (Top 25 MCQs)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 25,
+   "scored": 25,
+   "file": "t012.f4526b7f99.json"
+  },
+  {
+   "test": 13,
+   "title": "IBPS SO IT Prelims – Mock Test 13 (Top 25 MCQs)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 24,
+   "scored": 24,
+   "file": "t013.e636787817.json"
+  },
+  {
+   "test": 14,
+   "title": "IBPS SO IT Prelims – Mock Test 15 (Top 25 MCQs)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 25,
+   "scored": 25,
+   "file": "t014.90d92baded.json"
+  },
+  {
+   "test": 15,
+   "title": "IBPS SO IT Prelims – Mock Test 16 (Top 25 MCQs)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 25,
+   "scored": 25,
+   "file": "t015.c210cc044c.json"
+  },
+  {
+   "test": 16,
+   "title": "IBPS SO IT Prelims – Mock Test 17 (Top 25 MCQs)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 25,
+   "scored": 25,
+   "file": "t016.fc25402f0b.json"
+  },
+  {
+   "test": 17,
+   "title": "IBPS SO IT Prelims – Mock Test 18 (Top 25 MCQs)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 25,
+   "scored": 25,
+   "file": "t017.e7e85a1e33.json"
+  },
+  {
+   "test": 18,
+   "title": "IBPS SO IT Prelims – Mock Test 19 (Top 25 MCQs)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 25,
+   "scored": 25,
+   "file": "t018.7cdf407ec5.json"
+  },
+  {
+   "test": 19,
+   "title": "IBPS SO IT Prelims – Mock Test 20 (Top 25 MCQs)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 25,
+   "scored": 25,
+   "file": "t019.5f96729f96.json"
+  },
+  {
+   "test": 20,
+   "title": "IBPS SO IT Prelims – Marathon 3 (Top 50 MCQs)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t020.7d7ff2cd34.json"
+  },
+  {
+   "test": 21,
+   "title": "IBPS SO IT Prelims – Marathon 4 (Top 50 MCQs)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t021.a775e93392.json"
+  },
+  {
+   "test": 22,
+   "title": "IBPS SO IT Prelims – Final Marathon",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 79,
+   "scored": 79,
+   "file": "t022.831afe5d9e.json"
+  },
+  {
+   "test": 23,
+   "title": "IBPS SO IT Mains – Day 2: 50 PK MCQs",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t023.e3a2541eb2.json"
+  },
+  {
+   "test": 24,
+   "title": "IBPS SO IT Mains 2026 – Marathon",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t024.cd5ced5e1e.json"
+  },
+  {
+   "test": 25,
+   "title": "IBPS SO IT Mains 2026 – Mini Marathon 1",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t025.b6f296702c.json"
+  },
+  {
+   "test": 26,
+   "title": "IBPS SO IT Mains 2026 – Mini Marathon 2",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t026.242f9223bf.json"
+  },
+  {
+   "test": 27,
+   "title": "IBPS SO IT Mains 2026 – Memory-Based Paper (50 Qs)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t027.6e3cc394a9.json"
+  },
+  {
+   "test": 28,
+   "title": "IBPS SO IT Mains 2026 – Mock Test 1",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 19,
+   "scored": 19,
+   "file": "t028.aba277c273.json"
+  },
+  {
+   "test": 29,
+   "title": "IBPS SO IT Mains 2026 – Mock Test 2",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 19,
+   "scored": 19,
+   "file": "t029.2ec6f294af.json"
+  },
+  {
+   "test": 30,
+   "title": "IBPS SO IT Mains 2026 – Mock Test 3",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 17,
+   "scored": 17,
+   "file": "t030.5a055c7b77.json"
+  },
+  {
+   "test": 31,
+   "title": "IBPS SO IT Mains 2026 – Mock Test 4",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 19,
+   "scored": 19,
+   "file": "t031.8732014d70.json"
+  },
+  {
+   "test": 32,
+   "title": "IBPS SO IT – Practice Set 1 (Easy)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t032.42be35189d.json"
+  },
+  {
+   "test": 33,
+   "title": "IBPS SO IT – Practice Set 2 (Easy)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t033.62ac728288.json"
+  },
+  {
+   "test": 34,
+   "title": "IBPS SO IT – Practice Set 3 (Easy)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t034.1d08592c23.json"
+  },
+  {
+   "test": 35,
+   "title": "IBPS SO IT – Practice Set 4 (Easy)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t035.64358bf669.json"
+  },
+  {
+   "test": 36,
+   "title": "IBPS SO IT – Practice Set 5 (Easy)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t036.9b9d47c2bc.json"
+  },
+  {
+   "test": 37,
+   "title": "IBPS SO IT – Practice Set 6 (Easy)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t037.8b6d7e37a6.json"
+  },
+  {
+   "test": 38,
+   "title": "IBPS SO IT – Practice Set 7 (Easy)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t038.cdca0e94cc.json"
+  },
+  {
+   "test": 39,
+   "title": "IBPS SO IT – Practice Set 8 (Easy)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t039.673c27f865.json"
+  },
+  {
+   "test": 40,
+   "title": "IBPS SO IT – Practice Set 9 (Medium)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t040.865261af07.json"
+  },
+  {
+   "test": 41,
+   "title": "IBPS SO IT – Practice Set 10 (Medium)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t041.f9660fdf14.json"
+  },
+  {
+   "test": 42,
+   "title": "IBPS SO IT – Practice Set 11 (Medium)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t042.dfd144d1a6.json"
+  },
+  {
+   "test": 43,
+   "title": "IBPS SO IT – Practice Set 12 (Medium)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t043.5d95618dd1.json"
+  },
+  {
+   "test": 44,
+   "title": "IBPS SO IT – Practice Set 13 (Medium)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t044.461cd00c4c.json"
+  },
+  {
+   "test": 45,
+   "title": "IBPS SO IT – Practice Set 14 (Medium)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t045.a7f72ca070.json"
+  },
+  {
+   "test": 46,
+   "title": "IBPS SO IT – Practice Set 15 (Medium)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t046.ce8dd1bae3.json"
+  },
+  {
+   "test": 47,
+   "title": "IBPS SO IT – Practice Set 16 (Hard)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t047.77258a8b96.json"
+  },
+  {
+   "test": 48,
+   "title": "IBPS SO IT – Practice Set 17 (Hard)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t048.219a88a478.json"
+  },
+  {
+   "test": 49,
+   "title": "IBPS SO IT – Practice Set 18 (Hard)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t049.c1a5441049.json"
+  },
+  {
+   "test": 50,
+   "title": "IBPS SO IT – Practice Set 19 (Hard)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t050.944434e922.json"
+  },
+  {
+   "test": 51,
+   "title": "IBPS SO IT – Practice Set 20 (Hard)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t051.67721762cb.json"
+  },
+  {
+   "test": 52,
+   "title": "IBPS SO IT – Practice Set 21 (Hard)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t052.585ad63a5d.json"
+  },
+  {
+   "test": 53,
+   "title": "IBPS SO IT – Practice Set 22 (Hard)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t053.022b56d6bd.json"
+  },
+  {
+   "test": 54,
+   "title": "IBPS SO IT – Practice Set 23 (Extreme Hard)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t054.18e3b0584e.json"
+  },
+  {
+   "test": 55,
+   "title": "IBPS SO IT – Practice Set 24 (Extreme Hard)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t055.a95384dd41.json"
+  },
+  {
+   "test": 56,
+   "title": "IBPS SO IT – Practice Set 25 (Extreme Hard)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t056.7f208d7d16.json"
+  },
+  {
+   "test": 57,
+   "title": "IBPS SO IT – Practice Set 26 (Extreme Hard)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t057.396d0dfc36.json"
+  },
+  {
+   "test": 58,
+   "title": "IBPS SO IT – Practice Set 27 (Extreme Hard)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t058.50590a77cc.json"
+  },
+  {
+   "test": 59,
+   "title": "IBPS SO IT – Practice Set 28 (Extreme Hard)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t059.d96928ef31.json"
+  },
+  {
+   "test": 60,
+   "title": "IBPS SO IT – Practice Set 29 (Extreme Hard)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t060.0fb86d9ee7.json"
+  },
+  {
+   "test": 61,
+   "title": "IBPS SO IT – Practice Set 30 (Extreme Hard)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t061.dfc26b8994.json"
+  },
+  {
+   "test": 62,
+   "title": "IBPS SO IT Mains 2021 – Memory-Based Paper",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 48,
+   "scored": 48,
+   "file": "t062.b6c75085c4.json"
+  },
+  {
+   "test": 63,
+   "title": "IBPS SO IT Mains 2024 – Memory-Based Paper",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 58,
+   "scored": 58,
+   "file": "t063.f75a05ef14.json"
+  },
+  {
+   "test": 64,
+   "title": "IBPS SO 2026 – Memory-Based PK Questions (25 Qs)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 25,
+   "scored": 25,
+   "file": "t064.59a1ac7902.json"
+  },
+  {
+   "test": 65,
+   "title": "IBPS SO IT Officer – PK Mock 1",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 135,
+   "scored": 135,
+   "file": "t065.5df09f84b6.json"
+  },
+  {
+   "test": 66,
+   "title": "IBPS SO IT Officer – PK Mock 2",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 130,
+   "scored": 130,
+   "file": "t066.806dca0c7d.json"
+  },
+  {
+   "test": 67,
+   "title": "IBPS SO IT Officer – PK Mock 3",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 135,
+   "scored": 135,
+   "file": "t067.7d18c9807e.json"
+  },
+  {
+   "test": 68,
+   "title": "IBPS SO IT Officer – PK Mock 4",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 162,
+   "scored": 162,
+   "file": "t068.aaae799e0d.json"
+  },
+  {
+   "test": 69,
+   "title": "IBPS SO IT Officer – PK Mock 5",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 140,
+   "scored": 140,
+   "file": "t069.e62ad77186.json"
+  },
+  {
+   "test": 70,
+   "title": "IBPS SO IT Officer – PK Mock 6",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 139,
+   "scored": 139,
+   "file": "t070.0c64f38720.json"
+  },
+  {
+   "test": 71,
+   "title": "IBPS SO IT Officer – PK Mock 6 (New)",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 140,
+   "scored": 140,
+   "file": "t071.9bd0a2cf11.json"
+  },
+  {
+   "test": 72,
+   "title": "IBPS SO IT Officer – PK Mock 7",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 135,
+   "scored": 135,
+   "file": "t072.505d7514bd.json"
+  },
+  {
+   "test": 73,
+   "title": "IBPS SO IT Officer – PK Mock 8",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 60,
+   "scored": 60,
+   "file": "t073.ccb9c8d235.json"
+  },
+  {
+   "test": 74,
+   "title": "IBPS SO IT Officer – PK Mock 8.1",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 122,
+   "scored": 122,
+   "file": "t074.3f5c58d9ce.json"
+  },
+  {
+   "test": 75,
+   "title": "IBPS SO IT Officer – PK Mock 9",
+   "subject": "it-knowledge",
+   "date": null,
+   "count": 132,
+   "scored": 132,
+   "file": "t075.38f69155b1.json"
+  },
+  {
+   "test": 76,
+   "title": "IBPS RRB SO Computer Awareness Mock – Office, Shortcuts & Emerging Tech",
+   "subject": "computer-awareness",
+   "date": null,
+   "count": 185,
+   "scored": 185,
+   "file": "t076.5068332a46.json"
+  },
+  {
+   "test": 77,
+   "title": "RRB SO IT Computer Knowledge Mock – Number Systems, Logic & Cyber Security",
+   "subject": "computer-awareness",
+   "date": null,
+   "count": 158,
+   "scored": 158,
+   "file": "t077.a5782fd632.json"
+  },
+  {
+   "test": 78,
+   "title": "Computer Awareness Mock – Files, Internet, Abbreviations & Cyber Laws",
+   "subject": "computer-awareness",
+   "date": null,
+   "count": 156,
+   "scored": 156,
+   "file": "t078.dcdae49332.json"
+  },
+  {
+   "test": 79,
+   "title": "Computer Awareness Mock – Basics, Hardware & History",
+   "subject": "computer-awareness",
+   "date": null,
+   "count": 164,
+   "scored": 164,
+   "file": "t079.24fc9808d2.json"
+  },
+  {
+   "test": 80,
+   "title": "Computer Knowledge Mock – Software, Memory & Devices",
+   "subject": "computer-awareness",
+   "date": null,
+   "count": 214,
+   "scored": 214,
+   "file": "t080.650b559437.json"
+  },
+  {
+   "test": 81,
+   "title": "MS Word & Excel Mock",
+   "subject": "computer-awareness",
+   "date": null,
+   "count": 184,
+   "scored": 184,
+   "file": "t081.75c633651e.json"
+  }
+ ]
+}

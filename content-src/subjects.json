@@ -1,0 +1,4 @@
+[
+  { "id": "computer-awareness", "name": "Computer Awareness", "short": "Computer Awareness", "code": "CA", "color": "#0d9488" },
+  { "id": "it-knowledge", "name": "Professional Knowledge (IT)", "short": "IT Knowledge", "code": "PK", "color": "#2563eb" }
+]

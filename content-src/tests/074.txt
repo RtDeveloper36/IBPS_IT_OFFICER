@@ -1,0 +1,1036 @@
+TITLE: IBPS SO IT Officer – PK Mock 8.1
+SUBJECT: it-knowledge
+
+Q: What is the average-case time complexity of inserting an element into a hash table that uses a hash function with perfect uniform hashing and separate chaining?
+A) O(N²)
+B) O(N log N)
+C) O(1) *
+D) O(N)
+E) O(log N)
+EXP: With uniform hashing and separate chaining the expected chain length is the load factor α (a constant when the table grows with n), so an insert is expected O(1). Worst case (all keys collide) is O(N), but the average case is O(1).
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A complete binary tree has a total of 1001 nodes. What is the exact number of leaf nodes?
+A) 502
+B) 500
+C) 501 *
+D) 499
+EXP: In a complete binary tree with n nodes the number of leaves = ⌈n/2⌉ = ⌈1001/2⌉ = 501 (internal nodes = ⌊n/2⌋ = 500).
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: What is the minimum total number of fields (including pointer variables) required in a standard node of a Doubly Linked List?
+A) 4
+B) 1
+C) 2
+D) 5
+E) 3 *
+EXP: A DLL node needs three fields: the data field, a pointer to the previous node, and a pointer to the next node.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which abstract data structure operates strictly on the rule that the element holding the highest priority value is served or removed first?
+A) Monotonic Stack
+B) Double-Ended Priority Queue
+C) Circular Queue
+D) Deque
+E) Priority Queue *
+EXP: A priority queue always serves/removes the highest- (or lowest-) priority element first, independent of insertion order. A double-ended priority queue can remove both max and min, so the plain 'highest priority first' rule maps to a priority queue.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A B+ tree of order m contains N keys. If a search operation is executed to find a specific key, what is the worst-case time complexity?
+A) O(N)
+B) O(N logₘ N)
+C) O(logₘ N) *
+D) O(1)
+EXP: A B+ tree has height O(logₘ N) because each node has up to m children, so a root-to-leaf search touches O(logₘ N) nodes.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: For a directed graph with V vertices and E edges, to find the shortest path from a single source to all vertices where edge weights can be negative but no negative cycles exist, which algorithm must be used?
+A) Kruskal's Algorithm
+B) Bellman-Ford Algorithm *
+C) Prim's Algorithm
+D) Dijkstra's Algorithm
+EXP: Dijkstra fails with negative edges. Bellman-Ford handles negative weights (and detects negative cycles) by relaxing all edges V−1 times, giving O(VE).
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: What is the binary equivalent of the decimal number 726?
+A) 1110010110
+B) 1011010110 *
+C) 1010110110
+D) 1101101010
+E) 1110101010
+EXP: 726 = 512+128+64+16+4+2. Bit weights (512 256 128 64 32 16 8 4 2 1) → 1 0 1 1 0 1 0 1 1 0 = 1011010110.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: The postorder traversal of a Binary Search Tree is 3, 5, 4, 8, 10, 9, 7. What is the correct preorder traversal?
+A) 7, 9, 8, 10, 4, 5, 3
+B) 7, 4, 3, 5, 10, 9, 8
+C) 7, 4, 3, 5, 9, 8, 10 *
+D) 7, 4, 3, 5, 9, 10, 8
+E) 7, 9, 10, 8, 4, 5, 3
+EXP: Root = last in postorder = 7. Left (<7) = {3,5,4} → root 4 (3 left, 5 right); right (>7) = {8,10,9} → root 9 (8 left, 10 right). Preorder (Root, Left, Right) = 7, 4,3,5, 9,8,10.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: In the context of dynamic arrays (vectors), which statement is true regarding the amortized time complexity of appending an element?
+A) Appending has an amortized time complexity of O(1), but individual operations can occasionally take O(n) time. *
+B) Appending always takes O(n) time, where n is the number of elements.
+C) The time complexity of appending depends on the programming language used.
+D) Appending always takes O(1) time.
+EXP: Doubling the capacity when full makes the occasional resize O(n), but averaged over many appends the cost is amortized O(1).
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A queue is implemented using an array such that ENQUEUE and DEQUEUE operations are performed efficiently. Which one is CORRECT (n = number of items in the queue)? \[GATE CS 2016\]
+A) Both operations can be performed in O(1) time *
+B) At most one operation can be O(1) but the worst case for the other is Ω(n)
+C) The worst-case time for both operations will be Ω(n)
+D) The worst-case time for both operations will be Ω(log n)
+EXP: Using a circular array with front and rear indices, both enqueue and dequeue are O(1) — no element shifting is required.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: When a circular queue is implemented in an array, which condition holds when there is exactly one element in the queue? \[KVS PGT 2018\]
+A) Front = Rear + 1
+B) Front = Rear = null
+C) Front = Rear − 1
+D) Front = Rear ≠ null *
+EXP: With a single element Front and Rear point to the same non-null slot. Front = Rear = null means the queue is empty.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: You must find the k-th smallest element in an unsorted array of n distinct elements. What is the best achievable average-case time complexity?
+A) O(n log n)
+B) O(n²)
+C) O(n) *
+D) O(k log n)
+EXP: Quickselect (randomized selection) partitions like quicksort but recurses into only one side, giving expected O(n). Sorting first would be O(n log n).
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: An array \[10, 20, 15, 30, 40\] is converted into a max-heap using the standard bottom-up build-heap procedure. What is the resulting array?
+A) [40, 30, 20, 10, 15]
+B) [40, 30, 15, 10, 20] *
+C) [40, 30, 15, 20, 10]
+D) [40, 20, 15, 30, 10]
+EXP: Heapify from the last internal node: node 20 swaps with 40 → [10,40,15,30,20]; node 10 swaps with 40 then 30 → [40,30,15,10,20], a valid max-heap.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A connected, undirected graph has V vertices and E edges. How many edges does any spanning tree of this graph contain?
+A) E − 1
+B) V − 1 *
+C) V
+D) E − V + 1
+EXP: A spanning tree connects all V vertices with no cycles, which always requires exactly V − 1 edges.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A stack is used to evaluate the postfix expression: 6 2 / 3 - 4 2 \* +. What is the result?
+A) 11
+B) 8 *
+C) 4
+D) 0
+EXP: Evaluate left to right: 6/2=3, 3−3=0, 4×2=8, 0+8=8.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: In Relational Algebra, if we evaluate the expression (R Union S) minus (R Intersect S) over two union-compatible relations, what logical set property is computed?
+A) Symmetric Difference *
+B) Left semi-join output
+C) Natural Theta Join intersection
+D) Cartesian Product difference
+E) None of the above
+EXP: (R ∪ S) − (R ∩ S) yields tuples in exactly one of R or S — the symmetric difference.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A relation R(A,B,C,D,E) has the FDs: A→BC, CD→E, B→D, E→A. What is the highest normal form satisfied by this schema?
+A) BCNF
+B) 2NF
+C) 1NF
+D) 3NF *
+E) None of the above
+EXP: Candidate keys are A, E, BC and CD, so every attribute is prime. B→D has a non-superkey LHS (B⁺={B,D}), which violates BCNF; but since D is a prime attribute, 3NF still holds. Highest NF = 3NF. (Keys that read 'BCNF' mishandle the B→D dependency.)
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which of the following statements about Third Normal Form (3NF) is true?
+A) A table is in 3NF if it has no repeating groups and all attributes are atomic.
+B) A table is in 3NF if it has no transitive dependencies and every non-prime attribute is partially dependent on a candidate key.
+C) A table is in 3NF if it is in 2NF and every non-prime attribute is dependent on every non-key attribute of the table.
+D) A table is in 3NF if it is in 2NF and every non-prime attribute is non-transitively dependent on every key of the table. *
+EXP: 3NF = 2NF + no transitive dependency of non-prime attributes on any candidate key (equivalently, for every FD X→A, X is a superkey or A is prime).
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A relation R(StudentID, CourseID, Instructor) has FDs (StudentID, CourseID)→Instructor and Instructor→CourseID. What is the highest normal form it satisfies?
+A) 2NF
+B) 3NF *
+C) BCNF
+D) 1NF
+EXP: Candidate keys are (StudentID,CourseID) and (StudentID,Instructor), so CourseID and Instructor are prime. Instructor→CourseID has a non-superkey LHS (violates BCNF) but its RHS is prime, so 3NF holds — the classic 3NF-but-not-BCNF case.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which of the following is a NoSQL database?
+A) Informix
+B) DB2
+C) Cassandra *
+D) MariaDB
+E) MySQL
+EXP: Cassandra is a wide-column NoSQL store. MariaDB, MySQL, Informix and DB2 are relational (SQL) databases.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A foreign key in a child table references the primary key of a parent table. If a parent row is deleted and the constraint is defined as ON DELETE CASCADE, what happens?
+A) The delete is rejected.
+B) Only the parent row is deleted, leaving child rows orphaned.
+C) The child rows referencing it are also deleted. *
+D) The foreign key in the child rows is set to NULL.
+EXP: ON DELETE CASCADE propagates the deletion to all referencing child rows. SET NULL would null the FK; RESTRICT/NO ACTION would reject the delete.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: In an ER diagram, an entity that cannot be uniquely identified by its own attributes alone and depends on a related (owner) entity is called:
+A) Strong entity
+B) Associative entity
+C) Recursive entity
+D) Weak entity *
+EXP: A weak entity lacks a sufficient key of its own and is identified via its owner entity plus a partial (discriminator) key; it is drawn with a double rectangle.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A table Orders has a composite candidate key (OrderID, ProductID). The attribute ProductName depends only on ProductID. This design violates which normal form?
+A) 1NF
+B) 3NF
+C) 2NF *
+D) BCNF
+EXP: ProductName is partially dependent on part of the candidate key (ProductID), which violates 2NF (2NF requires every non-prime attribute to depend on the whole candidate key).
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which statement best describes the difference between a candidate key and a super key?
+A) A candidate key is always composite; a super key is always single-attribute.
+B) They are identical concepts.
+C) A super key must be minimal; a candidate key need not be.
+D) Every candidate key is a super key, but a super key need not be minimal. *
+EXP: A super key uniquely identifies rows; a candidate key is a minimal super key (no proper subset is a super key). So candidate keys ⊆ super keys.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which concurrency control protocol guarantees conflict serializability but can potentially result in cascading rollbacks if not implemented strictly?
+A) Strict Two-Phase Locking (Strict 2PL)
+B) Graph-Based Protocol
+C) Timestamp Ordering Protocol
+D) Rigorous Two-Phase Locking (Rigorous 2PL)
+E) Basic Two-Phase Locking (2PL) *
+EXP: Basic 2PL guarantees conflict serializability but may release locks before commit, allowing dirty reads and hence cascading rollbacks. Strict/Rigorous 2PL hold exclusive locks until commit, preventing cascades.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: In database recovery, which specific protocol ensures that a transaction's updates are written to stable storage before data blocks are modified on disk?
+A) Two-Phase Commit
+B) Shadow Paging
+C) Write-Ahead Logging *
+D) Force Policy
+E) No-Steal Policy
+EXP: Write-Ahead Logging (WAL) requires the log record for a change to reach stable storage before the data page is written to disk, so recovery can always redo/undo correctly.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A database crashes during execution. During ARIES recovery, after the Redo phase finishes, which log records are written sequentially during the Undo phase to prevent repeating undone actions during a secondary crash?
+A) Dirty page allocation maps
+B) Fuzzy checkpoint records
+C) Transaction abort records
+D) Compensation Log Records (CLRs) *
+EXP: ARIES writes a Compensation Log Record for each undo action. CLRs are redo-only and carry an UndoNextLSN, so a crash during undo never re-undoes work already compensated.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Transaction T1 reads a row; then T2 updates and commits that same row; when T1 reads the row again it sees a different value. Which concurrency anomaly is this?
+A) Dirty read
+B) Phantom read
+C) Non-repeatable read *
+D) Lost update
+EXP: The same read within one transaction returns different committed values — a non-repeatable read. A phantom read concerns new rows matching a predicate; a dirty read reads uncommitted data.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A system has 3 processes sharing a single resource type with 10 instances, and each process may request at most 4 instances. What is the minimum number of instances that guarantees the system can never deadlock?
+A) 10 *
+B) 9
+C) 7
+D) 12
+EXP: Deadlock is impossible when total instances ≥ Σ(maxᵢ − 1) + 1 = 3×(4−1)+1 = 10. With 9, each process could hold 3 and wait forever; the 10th instance guarantees at least one process can finish.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which pair of ACID properties is most directly protected by the logging-and-recovery subsystem of a DBMS?
+A) Atomicity and Durability *
+B) Atomicity and Isolation
+C) Isolation and Durability
+D) Consistency and Isolation
+EXP: Logging (undo/redo) enforces atomicity (all-or-nothing via undo) and durability (committed changes survive crashes via redo). Isolation is handled by concurrency control.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A schedule is conflict-serializable if and only if its precedence (serialization) graph:
+A) Is acyclic *
+B) Is a complete graph
+C) Has exactly one edge per transaction
+D) Contains at least one cycle
+EXP: A schedule is conflict-serializable exactly when its precedence graph (nodes = transactions, edges = conflicting operation orders) contains no cycle.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Let R(A,B) have 40 rows and S(B,C) have 10 rows. What are the minimum and maximum possible row counts for R Left Outer Join S?
+A) Min 10, Max 40
+B) Min 0, Max 50
+C) Min 40, Max 40
+D) Min 40, Max 400 *
+EXP: A left outer join preserves every row of R, so the minimum is 40 (unmatched rows padded with NULLs). The maximum occurs if every R row matches every S row on B: 40×10 = 400.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: What is used in SQL to fetch specific attributes (columns) from a table?
+A) ATTRIBUTE
+B) FETCH
+C) SELECT *
+D) FILTER
+E) PROJECT
+EXP: In SQL the SELECT clause chooses which columns to return. (The equivalent relational-algebra operator is PROJECT (π); SQL's WHERE corresponds to RA's SELECT (σ) — a common point of confusion.)
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Consider: CREATE TABLE Employee(...); INSERT INTO Employee VALUES(...); GRANT SELECT ON Employee TO User1; SAVEPOINT S1; UPDATE Employee SET Salary=50000; — which sequence correctly classifies these statements?
+A) DML, DDL, DCL, TCL, DDL
+B) DDL, DML, DCL, TCL, DML *
+C) DDL, DML, TCL, DCL, DDL
+D) DDL, DCL, DML, TCL, DML
+E) DCL, DML, DDL, TCL, DML
+EXP: CREATE = DDL, INSERT = DML, GRANT = DCL, SAVEPOINT = TCL, UPDATE = DML.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Given table Employee(id, name, salary) with rows (1,'A',5000), (2,'B',3000), (3,'C',5000), (4,'D',2000), what does SELECT COUNT(DISTINCT salary) FROM Employee; return?
+A) 3 *
+B) 4
+C) 1
+D) 2
+EXP: The distinct salary values are 5000, 3000 and 2000 — three distinct values — so COUNT(DISTINCT salary) = 3.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: In the logical processing order of a SELECT query, which clause is evaluated first?
+A) GROUP BY
+B) FROM *
+C) SELECT
+D) WHERE
+EXP: Logical processing order is FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY. FROM (and joins) is evaluated first; SELECT is near the end.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which SQL join returns all rows from both tables, matching where possible and filling non-matches with NULLs on either side?
+A) INNER JOIN
+B) LEFT OUTER JOIN
+C) RIGHT OUTER JOIN
+D) FULL OUTER JOIN *
+EXP: A FULL OUTER JOIN returns matched rows plus unmatched rows from both tables, padding missing columns with NULLs.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: What does SELECT AVG(col) return for a column whose values are {100, 200, NULL}?
+A) 100
+B) NULL
+C) 200
+D) 150 *
+EXP: SQL aggregate functions ignore NULLs, so AVG = (100+200)/2 = 150 (the count is 2, not 3).
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which state transition is valid when a process finishes its assigned time quantum in a time-sharing operating system environment?
+A) Blocked to Ready
+B) Ready to Running
+C) Running to Terminated
+D) Running to Blocked
+E) Running to Ready *
+EXP: When the time quantum expires the scheduler preempts the running process and moves it back to the Ready queue (Running → Ready). Running → Blocked happens only on an I/O/event wait.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which mechanism allows an operating system to interrupt a currently running process when its assigned time slice expires and allocate the CPU to another process?
+A) Non-preemptive Scheduling
+B) Preemptive Scheduling *
+C) Context Switching
+D) Cooperative Multitasking
+E) Thread Pooling
+EXP: Preemptive scheduling forcibly reclaims the CPU from a running process (e.g., on a timer interrupt). Context switching is the mechanism of saving/restoring state; the policy that triggers it here is preemption.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: If the 'Inverted Page Table' architecture is implemented, the total number of page-table entries across the entire system depends directly on which structural factor?
+A) The number of active processes running concurrently
+B) The total size of the virtual address space
+C) The average segmentation size allocated per system module
+D) The total size of physical memory (RAM) divided by page frame size *
+EXP: An inverted page table has one entry per physical frame, so its size = physical memory / frame size — independent of how large or how many virtual address spaces exist.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A process executes the following code segment: fork(); fork(); fork();. How many total CHILD processes are spawned into the system?
+A) 6
+B) 3
+C) 7 *
+D) 8
+EXP: n successive forks create 2ⁿ total processes; excluding the original parent, the number of children is 2ⁿ − 1 = 2³ − 1 = 7.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A thread shares which of the following operational resources with other peer threads belonging to the identical parent process?
+A) Program counter sequence
+B) Stack pointer and frame registers
+C) Thread-local storage blocks
+D) Code segment, data segment, and open files *
+EXP: Threads of a process share the code, data (heap) and open-file table, but each thread has its own stack, registers and program counter.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: The dirty bit is used to identify which of the following?
+A) Pages that are currently in use in memory
+B) Pages that are read-only in memory
+C) Pages that are not loaded in memory
+D) Pages that are swapped out to disk
+E) Pages that are modified in memory but not written to disk *
+EXP: The dirty (modify) bit is set when a page is written to. On eviction, only dirty pages must be written back to disk; clean pages can be discarded.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A disk request queue is 95, 180, 34, 119, 11, 123, 62, 64, with the head initially positioned at cylinder 50. What is the total head movement using FCFS disk scheduling?
+A) 735
+B) 620
+C) 440
+D) 644 *
+E) 560
+EXP: FCFS services in order: |50−95|+|95−180|+|180−34|+|34−119|+|119−11|+|11−123|+|123−62|+|62−64| = 45+85+146+85+108+112+61+2 = 644.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: What is the primary function of the services.msc command in Windows operating systems?
+A) To monitor system performance and resource usage.
+B) To manage user accounts and passwords.
+C) To configure network settings and connections.
+D) To open the Services management console for managing Windows services. *
+E) To access the Windows Registry for editing.
+EXP: services.msc launches the Services MMC snap-in, used to start, stop and configure Windows services.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A process is waiting for an I/O operation to complete. Which state is it normally placed in?
+A) Waiting/Blocked *
+B) Terminated
+C) Running
+D) Ready
+EXP: A process awaiting I/O cannot use the CPU, so it is moved to the Waiting (Blocked) state until the I/O completes, then returns to Ready.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A system has 100 users connected simultaneously. The CPU rapidly switches among their processes, giving each user the impression that the system is dedicated to them. The primary concept involved is:
+A) Spooling
+B) Static linking
+C) Time sharing *
+D) Multiprocessing only
+E) Batch processing
+EXP: Rapidly switching the CPU among many users so each perceives a dedicated machine is the defining idea of time-sharing (a form of multitasking).
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A university computer system has hundreds of users at terminals; CPU time is divided into small intervals and processes are frequently preempted so users receive quick responses. Which combination best describes the system?
+A) Batch + Hard Real-Time
+B) Time-Sharing + Multitasking *
+C) Batch + Multiprocessing only
+D) Distributed + Hard Real-Time
+E) Single-tasking + Batch
+EXP: Small CPU time slices plus frequent preemption for quick interactive responses = time-sharing, and running many users' processes concurrently = multitasking.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which statement about memory fragmentation is most accurate?
+A) Fixed-size allocation tends to produce internal fragmentation, whereas variable-size contiguous allocation can produce external fragmentation. *
+B) Neither paging nor segmentation is related to fragmentation.
+C) Internal fragmentation means free blocks are scattered between allocated regions.
+D) Internal fragmentation occurs only in paging, while external fragmentation occurs only in segmentation.
+E) External fragmentation means unused space inside an allocated partition.
+EXP: Fixed-size blocks waste space inside a partition (internal fragmentation); variable-size contiguous allocation leaves scattered unusable gaps between allocations (external fragmentation).
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A variable-partition system has free holes in this order: 90 KB, 350 KB, 120 KB, 500 KB, 200 KB. Three processes arrive sequentially: P1=115 KB, P2=190 KB, P3=300 KB. If First Fit is used and allocated blocks are not relocated, which statement is correct after all three allocations?
+A) P1 → 120 KB, P2 → 200 KB, P3 → 350 KB
+B) P1 → 350 KB, P2 → 500 KB, P3 cannot be allocated
+C) P1 → 200 KB, P2 → 350 KB, P3 → 500 KB
+D) P1 → 350 KB, P2 → 235 KB remaining portion, P3 → 500 KB *
+E) P1 → 120 KB, P2 → 350 KB, P3 → 500 KB
+EXP: First Fit takes the first hole large enough. P1(115)→350 (leaves 235). P2(190)→that 235 remnant (leaves 45). P3(300)→500 (first hole ≥300).
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which Linux command is used to display the current version of the kernel?
+A) kernel -v
+B) uname -r *
+C) kerninfo
+D) iskernel
+E) version
+EXP: uname -r prints the running kernel release/version. Plain uname prints the kernel name (Linux).
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which UNIX command is used to display the kernel name?
+A) uname *
+B) sysinfo
+C) kernel
+D) hostname
+E) whoami
+EXP: uname (with no option, or uname -s) prints the kernel/OS name, e.g. 'Linux'. whoami prints the current user; hostname prints the machine name.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which Linux command is used to modify the priority of a currently RUNNING process?
+A) ps
+B) nice
+C) renice *
+D) top
+E) kill
+EXP: renice changes the niceness of an already-running process (by PID/username), e.g. 'renice -n 5 -p 1234'. nice launches a NEW process with a set priority — so for a running process the correct command is renice.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: What is the correct way to add a new directory to the $PATH variable in Linux?
+A) add PATH:/new/directory
+B) modify PATH=/new/directory:$PATH
+C) export PATH=$PATH:/new/directory *
+D) set PATH=/new/directory
+E) echo PATH:/new/directory
+EXP: export PATH=$PATH:/new/directory appends the new directory while preserving the existing PATH and makes it available to child processes.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which of the following RAID levels does NOT use parity for data redundancy?
+A) RAID 0 *
+B) RAID 6
+C) RAID 4
+D) RAID 5
+E) RAID 3
+EXP: RAID 0 is pure striping with no redundancy or parity. RAID 3/4/5 use single (dedicated or distributed) parity; RAID 6 uses double distributed parity.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: In a paging system, the TLB access time is 20 ns and main-memory access time is 100 ns. On a TLB hit one memory access retrieves the data; on a miss one memory access reads the page table then another reads the data. If the TLB hit ratio is 80%, what is the effective memory-access time?
+A) 140 ns *
+B) 120 ns
+C) 100 ns
+D) 160 ns
+EXP: EMAT = 0.8×(20+100) + 0.2×(20+100+100) = 0.8×120 + 0.2×220 = 96 + 44 = 140 ns.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which page-replacement algorithm can suffer from Belady's anomaly, where increasing the number of frames can increase the number of page faults?
+A) LRU
+B) Optimal
+C) FIFO *
+D) Both LRU and Optimal
+EXP: FIFO can exhibit Belady's anomaly. LRU and Optimal are stack algorithms (their frame sets are nested as frames grow), so they never suffer it.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: What is the total number of networks available in IPv4 Class C?
+A) 2¹⁵
+B) 2²⁰
+C) 2¹⁶
+D) 2²⁴
+E) 2²¹ *
+EXP: Class C uses the fixed leading bits 110 and a 24-bit prefix, leaving 24−3 = 21 network bits, so 2²¹ Class C networks exist.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: What type of VLAN is used to carry traffic from multiple VLANs across a single link?
+A) Voice
+B) Access
+C) Trunk *
+D) Management
+E) Native
+EXP: A trunk link (e.g., IEEE 802.1Q tagged) carries frames for many VLANs over one physical link between switches. An access port belongs to a single VLAN.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: What is the purpose of the -n option in the Linux traceroute command?
+A) Displays the output in numeric IP format without resolving hostnames *
+B) Specifies the maximum number of hops
+C) Resolves hostnames to domain names
+D) Traces routes to the local network only
+E) Displays additional debugging information
+EXP: -n skips reverse-DNS lookups, printing raw IP addresses. This speeds up the trace and avoids DNS delays.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which routing algorithm is associated with the count-to-infinity problem?
+A) Flooding
+B) Path Vector
+C) Distance Vector *
+D) Link State
+EXP: Distance-vector routing (e.g., RIP) suffers count-to-infinity because routers slowly increment metrics on failed routes. Fixes include split horizon and poison reverse.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which sequence correctly represents the TCP connection-establishment process?
+A) SYN → SYN-ACK → ACK *
+B) ACK → SYN → SYN-ACK
+C) SYN-ACK → SYN → ACK
+D) SYN → ACK → SYN-ACK
+EXP: The TCP three-way handshake: the client sends SYN, the server replies SYN-ACK, the client sends ACK.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: FTP defines a fixed set of transmission (data-transfer) modes. Which of the following is NOT one of them?
+A) ASCII mode *
+B) Block mode
+C) Stream mode
+D) Compressed mode
+EXP: FTP's three transmission modes are Stream, Block and Compressed. ASCII (and Binary/Image) are data representation TYPES, not transmission modes.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A user can reach a remote server by typing its IP address but not by typing its domain name. Which service is most likely failing?
+A) DHCP
+B) DNS *
+C) NAT
+D) ARP
+EXP: DNS resolves domain names to IP addresses. If IP works but the name does not, name resolution (DNS) is broken while basic IP connectivity is fine.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: How many usable host addresses are available in an IPv4 /29 subnet?
+A) 14
+B) 6 *
+C) 30
+D) 8
+EXP: A /29 has 32−29 = 3 host bits → 2³ = 8 addresses, minus the network and broadcast addresses = 6 usable hosts.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: An organization is assigned 192.168.10.0/24 and must create 8 equal-size subnets. What subnet mask and how many usable hosts per subnet result?
+A) 255.255.255.224, 30 hosts *
+B) 255.255.255.192, 62 hosts
+C) 255.255.255.240, 14 hosts
+D) 255.255.255.248, 6 hosts
+EXP: 8 subnets need 3 borrowed bits → /27 → mask 255.255.255.224. The remaining 5 host bits give 2⁵ − 2 = 30 usable hosts per subnet.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: During an active TCP session, the receiver advertises a window size of 0. What does this indicate to the sender?
+A) The connection has been reset
+B) The receiver's buffer is full and the sender must pause sending *
+C) A fast retransmit has been triggered
+D) Network congestion collapse has occurred
+EXP: A zero-window advertisement means the receiver cannot accept more data; the sender halts and periodically sends window probes until a non-zero window is advertised.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: At which OSI layer does a router primarily operate?
+A) Data Link layer
+B) Transport layer
+C) Network layer *
+D) Session layer
+EXP: Routers forward packets based on IP addresses at Layer 3 (Network). Switches/bridges operate at Layer 2 (Data Link).
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which protocol resolves a known IP address to its corresponding MAC (hardware) address on a local network?
+A) ARP *
+B) RARP
+C) DHCP
+D) DNS
+EXP: ARP (Address Resolution Protocol) maps a known IPv4 address to a MAC address on the same LAN. RARP does the reverse (MAC → IP).
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A host is configured with IP 172.20.5.10. To which IPv4 class does this address belong?
+A) Class A
+B) Class D
+C) Class C
+D) Class B *
+EXP: The first octet 172 is in the range 128–191, which is Class B. (It is also a private address, 172.16.0.0–172.31.255.255.)
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A switch builds its MAC address table by examining which field of incoming frames?
+A) VLAN tag only
+B) Destination IP address
+C) Destination MAC address
+D) Source MAC address *
+EXP: A switch learns by recording the SOURCE MAC address of each incoming frame against the port it arrived on; it forwards using the destination MAC.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which cryptographic attack involves a scenario where the attacker can feed arbitrary plaintexts into the encryption engine and observe the resulting ciphertexts?
+A) Chosen-plaintext attack *
+B) Known-plaintext attack
+C) Ciphertext-only attack
+D) Man-in-the-middle attack
+E) Chosen-ciphertext attack
+EXP: In a chosen-plaintext attack the adversary picks plaintexts and obtains their ciphertexts. In a known-plaintext attack the plaintext-ciphertext pairs are given, not chosen.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: What type of digital cipher structure processes plaintext input data bits simultaneously in fixed-size blocks using substitution boxes (S-boxes) and permutation arrays?
+A) One-Time Pad
+B) Stream Cipher
+C) Block Cipher *
+D) Asymmetric Key Chain
+E) None of the above
+EXP: Block ciphers (e.g., DES, AES) encrypt fixed-size blocks using rounds of substitution (S-boxes) and permutation. Stream ciphers process data bit/byte by bit/byte.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: An RSA cryptosystem utilizes two prime numbers p=11 and q=3. If the public encryption key chosen is e=3, what is the exact value of the corresponding private decryption key d?
+A) 17
+B) 7 *
+C) 11
+D) 13
+EXP: n = 33, φ(n) = (11−1)(3−1) = 20. d = e⁻¹ mod 20 = 3⁻¹ mod 20 = 7 (since 3×7 = 21 ≡ 1 mod 20).
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which network security mechanism dynamically inspects incoming packets and matches them against active outgoing connection tables to block unsolicited inbound payloads?
+A) Circuit-level Proxy Gateway
+B) Application Gateway Firewall
+C) Packet Filtering Firewall
+D) Stateful Inspection Firewall *
+E) None of the above
+EXP: A stateful inspection firewall tracks the state of active connections and only admits inbound packets belonging to an established/expected session. Packet filters are stateless.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which of the following is a form of snooping attack that involves unauthorized monitoring of network communications to capture sensitive information?
+A) Spoofing
+B) Eavesdropping *
+C) Denial of Service (DoS)
+D) SQL Injection
+E) Phishing
+EXP: Eavesdropping (sniffing) is passive interception of network traffic to capture sensitive data. Spoofing forges identity; DoS disrupts availability.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which of the following techniques ensures the most robust protection against Cross-Site Request Forgery (CSRF) attacks?
+A) Embedding CSRF tokens in hidden form fields and validating them on the server
+B) Generating CSRF tokens dynamically for each request and binding them to user sessions *
+C) Implementing CAPTCHA along with CSRF tokens
+D) Restricting CORS policies to specific domains
+E) Using HTTP-only cookies for CSRF tokens
+EXP: Per-request tokens bound to the user's session are the strongest defence: even a leaked token is invalid for other requests, defeating forged cross-site requests.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: WannaCry was \_\_\_\_\_\_ that disrupted computer networks globally.
+A) a programming language
+B) a ransomware *
+C) an antivirus software
+D) a computer hardware
+E) an operating system
+EXP: WannaCry (2017) was ransomware that encrypted files and demanded Bitcoin, spreading via the EternalBlue SMB exploit.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: What is BitLocker?
+A) A network firewall tool
+B) A file compression utility
+C) A disk encryption feature in Windows *
+D) A malware protection software
+E) A backup management tool
+EXP: BitLocker is Microsoft's full-volume disk-encryption feature (often TPM-backed) that protects data at rest on Windows drives.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: An attacker intercepts a valid authentication message and later retransmits exactly the same message to gain access. What type of attack is this?
+A) Dictionary attack
+B) Replay attack *
+C) Man-in-the-Middle
+D) Session fixation
+EXP: Re-sending a captured valid message to impersonate the sender is a replay attack. Defences include nonces, timestamps and one-time tokens.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which property of a cryptographic hash function makes it computationally infeasible to find two different inputs that produce the same hash output?
+A) Pre-image resistance
+B) Second pre-image resistance
+C) Avalanche effect
+D) Collision resistance *
+EXP: Collision resistance means no two distinct inputs can feasibly be found with the same hash. Second pre-image resistance fixes one input and seeks another with the same hash; pre-image resistance is about inverting a given hash.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: In Diffie-Hellman key exchange, the public parameters are prime p=23 and generator g=5. If Alice's private value is a=6, what is her public value A = g^a mod p?
+A) 8 *
+B) 19
+C) 2
+D) 17
+EXP: 5⁶ mod 23: 5² = 25 ≡ 2, 5⁴ ≡ 4, 5⁶ = 5⁴·5² ≡ 4·2 = 8. So A = 8.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which attack injects malicious script into a trusted website so that it executes in other users' browsers?
+A) Directory Traversal
+B) SQL Injection
+C) CSRF
+D) Cross-Site Scripting (XSS) *
+EXP: XSS injects client-side script into pages viewed by other users, running in their browser context to steal cookies/sessions. SQL injection targets the database, not the browser.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: What specific object-oriented design principle states that software entities like classes, modules, and functions should be open for extension but closed for modification?
+A) Single Responsibility Principle
+B) Open-Closed Principle *
+C) Interface Segregation Principle
+D) Liskov Substitution Principle
+E) None of the above
+EXP: This is the Open-Closed Principle (the 'O' in SOLID): add new behaviour by extension (subclassing/composition) without altering existing, tested code.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: In object-oriented programming, what is the method called where one type is defined based on another type?
+A) Class
+B) Encapsulation
+C) Polymorphism
+D) Inheritance *
+E) Object
+EXP: Inheritance defines a new type (subclass) based on an existing type (superclass), reusing and extending its members.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Consider: (i) Namespaces group identifiers and avoid naming conflicts in large projects; (ii) The using directive in C++ eliminates the need to qualify names explicitly within the namespace; (iii) In C++, two namespaces cannot have the same identifier within them. Which option correctly classifies the statements?
+A) (i): True, (ii): False, (iii): False
+B) (i): True, (ii): True, (iii): False *
+C) (i): True, (ii): True, (iii): True
+D) (i): False, (ii): True, (iii): True
+EXP: (i) and (ii) are true. (iii) is false — different namespaces may reuse the same identifier; that separation is exactly why namespaces exist.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: What is the default value of a static variable of type int in Java if not explicitly initialized?
+A) garbage value
+B) -1
+C) undefined
+D) 0 *
+E) null
+EXP: In Java, static (and instance) int fields default to 0. Only reference types default to null; local variables have no default.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which statement is true about early binding and late binding in Object-Oriented Programming?
+A) Early binding refers to runtime method resolution, while late binding refers to compile-time method resolution.
+B) Early binding provides better performance, while late binding offers more flexibility. *
+C) Late binding does not support polymorphism.
+D) Late binding is achieved through the final keyword in Java.
+EXP: Early (static, compile-time) binding is faster; late (dynamic, runtime) binding enables runtime polymorphism, offering more flexibility at a small performance cost.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which of the following storage classes in C ensures that a variable is stored in memory only once and has internal linkage?
+A) extern
+B) register
+C) static *
+D) typedef
+E) auto
+EXP: A static variable has a single storage instance for the program's lifetime; a file-scope static also has internal linkage (not visible outside its translation unit).
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which of the following is used in C++ to flush a stream and add a newline?
+A) endl *
+B) flush
+C) \n
+D) clear
+E) \t
+EXP: std::endl inserts a newline AND flushes the stream buffer. '\n' only adds a newline; std::flush only flushes without a newline.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: How can the diamond problem be resolved in C++?
+A) Using function overloading
+B) With single inheritance
+C) By using virtual inheritance *
+D) By avoiding constructors
+E) Using templates
+EXP: Declaring the shared base as a virtual base class ensures a single shared instance in the derived class, resolving the ambiguity of the diamond (multiple-inheritance) problem.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which of the following inbuilt functions in R is used to calculate the mean of a numeric vector?
+A) mean() *
+B) aggregate()
+C) summarize()
+D) avg()
+E) median()
+EXP: R's mean() returns the arithmetic average of a numeric vector. There is no base avg(); median() gives the median.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which statement about a deep copy is TRUE?
+A) It creates fully independent nested objects. *
+B) It is the same as the assignment operator.
+C) It copies only references.
+D) Nested mutable objects remain shared with the original.
+EXP: A deep copy duplicates the object and all nested objects recursively, so the copy shares nothing with the original. A shallow copy would leave nested objects shared.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A base class Shape declares a virtual method area(); Circle and Square override it. Calling area() through a base-class pointer invokes the correct derived version at runtime. This is an example of:
+A) Function hiding
+B) Compile-time polymorphism
+C) Operator overloading
+D) Runtime polymorphism *
+EXP: Virtual-method dispatch resolved at runtime through a base pointer/reference is runtime (dynamic) polymorphism, implemented via the vtable.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: In Java, which keyword prevents a class from being subclassed (inherited)?
+A) final *
+B) private
+C) sealed
+D) static
+EXP: Declaring a class final prevents any class from extending it (e.g., java.lang.String is final).
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: In Python, what does the expression \[x\*x for x in range(1, 4)\] evaluate to?
+A) [1, 4, 9] *
+B) [0, 1, 4]
+C) [1, 2, 3]
+D) [1, 4, 9, 16]
+EXP: range(1,4) yields 1,2,3; squaring gives [1, 4, 9] (4 is excluded because range's stop value is exclusive).
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which white-box testing technique ensures that every independent decision path and structural outcome has been executed at least once?
+A) Boundary Value Analysis
+B) Branch Coverage Testing *
+C) Statement Coverage Testing
+D) Stress Testing
+E) Equivalence Partitioning
+EXP: Branch (decision) coverage requires each decision's true and false outcomes to be exercised. It is stronger than statement coverage, which only needs each line executed once.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: In Software Engineering, Cyclomatic Complexity is a metric directly derived from which structural representation of the program?
+A) Use Case Diagram
+B) Entity Relationship Diagram
+C) Data Flow Diagram
+D) Class Diagram
+E) Control Flow Graph *
+EXP: Cyclomatic complexity V(G) = E − N + 2P is computed from the program's control flow graph (edges, nodes, connected components).
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: In software-engineering capability models, which CMMI maturity level is characterized by predictable process performance managed completely using statistical and quantitative techniques?
+A) Level 3 (Defined)
+B) Level 4 (Quantitatively Managed) *
+C) Level 5 (Optimizing)
+D) Level 2 (Managed)
+E) None of the above
+EXP: CMMI Level 4 (Quantitatively Managed) uses statistical/quantitative process control for predictable performance. Level 5 (Optimizing) focuses on continuous improvement.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which of the following testing types focuses on verifying individual components or modules of a software application?
+A) Integration Testing
+B) System Testing
+C) Unit Testing *
+D) Regression Testing
+E) Acceptance Testing
+EXP: Unit testing verifies the smallest testable parts (individual functions/modules) in isolation. Integration testing then checks interactions between modules.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which of the following is a primary high-level step used when reviewing a system-development project?
+A) Costs have been identified correctly
+B) Ensure that business objectives are achieved *
+C) Ensure that programming and processing environments are segregated
+D) Ensure that proper approval for this project has been obtained
+E) Ensure that projects are monitored and administered effectively
+EXP: The primary high-level review objective is confirming the system meets its intended business objectives; the others are lower-level or detailed control checks.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: What type of BCP (Business Continuity Plan) test uses actual resources to simulate a system crash and validate the plan's effectiveness?
+A) Preparedness *
+B) Parallel
+C) Walk-through
+D) Paper
+E) None of the above
+EXP: A preparedness test uses real resources to simulate a disaster/crash at a localized scale, validating the recovery plan. A paper test only reviews documents; a walk-through is a discussion.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A tester designs cases using input values exactly at the edges of valid and invalid input partitions. This black-box technique is called:
+A) Boundary Value Analysis *
+B) Decision Table Testing
+C) State Transition Testing
+D) Equivalence Partitioning
+EXP: Boundary Value Analysis targets values at partition boundaries (min, min−1, max, max+1), where defects cluster. Equivalence partitioning picks one representative per partition.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: In the V-model of software development, which testing phase corresponds to (validates) the Detailed/Module Design phase?
+A) System Testing
+B) Integration Testing
+C) Unit Testing *
+D) Acceptance Testing
+EXP: In the V-model each development phase maps to a test phase: module/detailed design ↔ unit testing; architectural design ↔ integration testing; requirements ↔ acceptance testing.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: According to Brooks's Law, what is the effect of adding manpower to a late software project?
+A) It has no effect on the schedule.
+B) It always shortens the schedule proportionally.
+C) It makes the project later. *
+D) It only affects cost, not schedule.
+EXP: Brooks's Law: 'Adding manpower to a late software project makes it later,' due to communication overhead and ramp-up time for new members.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: In the COCOMO model, which project mode is used for a relatively small team working on a well-understood, familiar application?
+A) Embedded
+B) Semi-detached
+C) Incremental
+D) Organic *
+EXP: Organic mode fits small teams and familiar, well-understood problems. Semi-detached is intermediate; embedded involves tight constraints and high complexity.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: What is the number of pins in the Intel 8089 I/O processor?
+A) 24
+B) 40 *
+C) 20
+D) 80
+E) 64
+EXP: The Intel 8089 I/O processor is packaged in a 40-pin DIP.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which of the following is a general-purpose processing register?
+A) PC
+B) DR
+C) IR
+D) AR
+E) None of the above *
+EXP: PC (program counter), IR (instruction register), AR (address register) and DR (data register) are all special-purpose registers. General-purpose registers are ones such as R0–Rn / AX, BX.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: The number -43 in 8-bit two's complement representation is:
+A) 11010101 *
+B) 01010101
+C) 00101011
+D) 10101011
+E) None of the Above
+EXP: +43 = 00101011. Invert → 11010100, add 1 → 11010101. So −43 = 11010101.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: What are the partitioning styles available in Windows operating systems?
+A) Primary and Extended
+B) Logical and Physical
+C) NTFS and FAT32
+D) MBR and GPT *
+E) BIOS and UEFI
+EXP: Windows disks use either the MBR or the GPT partitioning scheme. NTFS/FAT32 are file systems (not partition styles); BIOS/UEFI are firmware.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which of the following provides network redundancy in a local network environment?
+A) Mirroring & Shadowing
+B) Mirroring
+C) Dual backbones *
+D) Duplexing
+E) Shadowing
+EXP: Dual (redundant) backbones provide an alternate network path if one backbone fails, giving network-level redundancy. Mirroring/shadowing/duplexing relate to data/disk redundancy.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: \_\_\_\_\_\_ is a technology where the interaction between technology and its user is designed to occur in the user's periphery rather than constantly at the center of attention.
+A) Arduino
+B) Ambient computing
+C) Calm technology *
+D) IoT (Internet of Things)
+E) Wearable computing
+EXP: Calm technology deliberately keeps interaction in the user's periphery, engaging attention only when needed (coined by Weiser & Brown at Xerox PARC).
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Best-First search is a type of informed search that uses \_\_\_\_\_\_ to choose the best next node for expansion.
+A) An evaluation function returning the lowest evaluation *
+B) A priority function for all nodes
+C) An evaluation function returning the highest evaluation
+D) An evaluation function returning the lowest & highest evaluation
+E) None of the above
+EXP: Best-First search expands the node with the best (lowest-cost) heuristic evaluation function value, using a priority queue ordered by f(n).
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which of the following is mainly used for automated reasoning?
+A) Forward chaining
+B) Logic programming *
+C) Backward chaining
+D) Parallel programming
+E) Neural networks
+EXP: Logic programming (e.g., Prolog) expresses facts and rules and uses inference (resolution) to derive conclusions — the basis of automated reasoning.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: At what stage is data scrubbing typically performed?
+A) Before data backup
+B) During data storage
+C) After query execution
+D) Before data analysis or reporting *
+E) Before data entry
+EXP: Data scrubbing (cleansing) removes errors and inconsistencies before the data is analyzed or reported, ensuring results are based on clean data (e.g., in ETL / data-warehousing).
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A company wants to deploy its own application without managing the underlying operating system, servers, or runtime infrastructure. Which cloud service model best fits?
+A) On-premises
+B) SaaS
+C) IaaS
+D) PaaS *
+EXP: PaaS provides a managed platform (OS, runtime, servers) on which you deploy your own application code — you manage the app, the provider manages the infrastructure.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A direct-mapped cache has 64 lines and a block size of 16 bytes. For a 32-bit byte address, how many bits are used for the line (index) field?
+A) 22
+B) 10
+C) 4
+D) 6 *
+EXP: Block offset = log₂ 16 = 4 bits; line index = log₂ 64 = 6 bits; the remaining 32−4−6 = 22 bits are the tag.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: In 8-bit signed two's-complement representation, what is the range of representable integers?
+A) -128 to 127 *
+B) 0 to 255
+C) -127 to 127
+D) -128 to 128
+EXP: n-bit two's complement represents −2ⁿ⁻¹ to 2ⁿ⁻¹ − 1. For n=8 that is −128 to +127.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: A company wants to run workloads on virtual machines while keeping full control of the OS, middleware and applications, letting the provider manage only the physical hardware and virtualization. Which cloud model is this?
+A) SaaS
+B) FaaS
+C) IaaS *
+D) PaaS
+EXP: IaaS provides virtualized compute/storage/network; the customer manages the OS and everything above it, while the provider manages the physical infrastructure and hypervisor.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: In the fetch-execute cycle, which register holds the address of the next instruction to be fetched?
+A) Accumulator (AC)
+B) Memory Address Register (MAR)
+C) Instruction Register (IR)
+D) Program Counter (PC) *
+EXP: The Program Counter holds the address of the next instruction. The IR holds the current instruction; the MAR holds the address currently being accessed.
+Source: IBPS SO IT Officer PK Mock 8.1
+
+Q: Which cloud deployment model combines an organization's private cloud with a public cloud, allowing data and applications to move between them?
+A) Public cloud
+B) Community cloud
+C) Private cloud
+D) Hybrid cloud *
+EXP: A hybrid cloud integrates private and public clouds so workloads can burst or shift between them based on cost, load or compliance needs.
+Source: IBPS SO IT Officer PK Mock 8.1

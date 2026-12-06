@@ -1,0 +1,590 @@
+TITLE: IBPS SO IT Mains 2026 – Marathon
+SUBJECT: it-knowledge
+
+Q: When generating a digital signature for a document, which cryptographic operation
+does the sender perform using an asymmetric key pair to ensure authenticity and non-
+repudiation?
+A) Encrypt the message digest using the recipient's public key.
+B) Encrypt the message digest using the recipient's private key.
+C) Encrypt the entire message using the sender's public key.
+D) Sign the message digest using the sender's private key. *
+E) Compute an HMAC over the message digest using a shared symmetric key.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Sign the digest with the sender's private key.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A process is executing when its allocated time quantum expires, causing a context
+switch. The CPU scheduler selects another process from the ready queue. Which of
+the following sets of information must be preserved in the Process Control Block
+(PCB) of the interrupted process to ensure its execution can resume correctly later?
+A) Process identification details, source code, executable instructions and memory allocation records
+B) Program counter, CPU register contents, process state, CPU scheduling information and memory management information *
+C) Process priority, execution history, input/output files, program source code and secondary storage details
+D) CPU register contents, process output, file permissions, interrupt vectors and system call history
+E) Program counter, process ID, executable file location, disk allocation details and completed instruction count
+EXP: [Unverified: answer worked out by Claude, not given in the source] The PC, registers, state, scheduling and memory info are preserved.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: What is the primary feature that distinguishes a Next-Generation Firewall (NGFW)
+from a traditional stateful inspection firewall?
+A) Filtering packets strictly based on source IP addresses, destination IP addresses, and TCP/UDP port numbers.
+B) Executing implicit allow rules for unmapped high-numbered dynamic ports.
+C) Performing Deep Packet Inspection (DPI) to inspect application-layer content and contextual metadata. *
+D) Relying exclusively on circuit-level gateways to validate SOCKS session handshakes.
+E) Implementing dynamic Network Address Translation (NAT) rule translation tables.
+EXP: [Unverified: answer worked out by Claude, not given in the source] NGFWs add DPI at the application layer.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Which HTML5 semantic element should generally contain the dominant,
+unique content of a webpage?
+A) <main> *
+B) <header>
+C) <footer>
+D) <nav>
+E) <aside>
+EXP: [Unverified: answer worked out by Claude, not given in the source] <main> holds the page's dominant content.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Which type of malware propagates automatically across networks by exploiting
+software vulnerabilities, without requiring human interaction or attachment to an existing
+host file?
+A) Trojan Horse
+B) Adware
+C) Macro Virus
+D) Worm *
+E) Logic Bomb
+EXP: [Unverified: answer worked out by Claude, not given in the source] Self-propagating via vulnerabilities = worm.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A stealthy form of malware modifies core operating system system calls and kernel-
+level drivers to conceal its presence, running processes, and open network ports from
+security tools. How is this malware classified?
+A) Keylogger
+B) Spyware
+C) Ransomware
+D) Rootkit *
+E) Adware
+EXP: [Unverified: answer worked out by Claude, not given in the source] Hiding at kernel level = rootkit.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: In a SYN Flood Distributed Denial of Service (DDoS) attack, how does the attacker
+exploit the TCP three-way handshake mechanism to exhaust server resources?
+A) By injecting malformed HTTP GET headers to trigger persistent thread starvation on the web server.
+B) By transmitting oversized ICMP Echo Request packets to overwhelm network interface drivers.
+C) By flooding the server with TCP SYN requests, often using spoofed source IP addresses, without completing the handshake, thereby exhausting resources allocated to half-open connections. *
+D) By sending forged TCP ACK packets to terminate established client-server connections prematurely.
+E) By exploiting recursive DNS resolvers to amplify response traffic toward the target network.
+EXP: [Unverified: answer worked out by Claude, not given in the source] SYN flood leaves half-open connections.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Which method is generally recommended for attaching an event handler to a DOM
+element?
+A) element.addEventListener("click", handler) *
+B) element.addEvent("click", handler)
+C) element.attach("click", handler)
+D) element.registerEvent("click", handler)
+E) document.createEventListener("click", handler)
+EXP: [Unverified: answer worked out by Claude, not given in the source] addEventListener("click", handler).
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A bank wants to securely transmit a large transaction-related document to another
+bank. It uses AES for encrypting the document and RSA for securely transmitting the
+AES session key.
+Which of the following correctly explains the cryptographic process?
+A) RSA encrypts the entire document, while AES generates the digital signature.
+B) AES encrypts the document using a session key, and RSA encrypts the session key using the recipient's public key. *
+C) AES encrypts the session key, while RSA encrypts the document using the sender's private key.
+D) RSA generates a hash of the document, while AES verifies its integrity.
+E) AES and RSA must use the same key length to ensure secure communication.
+EXP: [Unverified: answer worked out by Claude, not given in the source] AES encrypts the data; RSA encrypts the AES session key.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Which type of malware propagates automatically across networks by exploiting
+software vulnerabilities, without requiring human interaction or attachment to an existing
+host file?
+A) Trojan Horse
+B) Adware
+C) Macro Virus
+D) Worm *
+E) Logic Bomb
+EXP: [Unverified: answer worked out by Claude, not given in the source] Self-propagating via vulnerabilities = worm.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Consider the following code:
+try:
+x = 10 / 2
+print("A")
+except ZeroDivisionError:
+print("B")
+finally:
+print("C")
+What will be printed?
+A) A B C
+B) A C *
+C) B C
+D) B only
+E) Program terminates without printing anything
+EXP: [Unverified: answer worked out by Claude, not given in the source] No exception: prints A, then finally prints C.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A stealthy form of malware modifies core operating system system calls and kernel-
+level drivers to conceal its presence, running processes, and open network ports from
+security tools.
+How is this malware classified?
+A) Keylogger
+B) Spyware
+C) Ransomware
+D) Rootkit *
+E) Adware
+EXP: [Unverified: answer worked out by Claude, not given in the source] Hiding at kernel level = rootkit.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A file contains BANKING2026. It is opened using r+ mode, and the following statement
+is executed:
+f.write("IT")
+Assuming the file uses a compatible text encoding, what will the file contain?
+A) ITBANKING2026
+B) BANKING2026IT
+C) ITNKING2026 *
+D) BANKING2026
+E) The file becomes empty.
+EXP: [Unverified: answer worked out by Claude, not given in the source] r+ overwrites from the start: ITNKING2026.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: What is the overall time complexity?
+for (int i = 1; i <= n; i \*= 2) {
+for (int j = 1; j <= n; j++) {
+​// Constant time operation
+}
+}
+A) (O(n))
+B) (O(nlog n)) *
+C) (O(n^2))
+D) (O(log n))
+E) (O(n^2log n))
+EXP: [Unverified: answer worked out by Claude, not given in the source] log n outer × n inner = O(n log n).
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: During TCP congestion control, what action does TCP take upon receiving three
+duplicate ACKs for a segment without experiencing a retransmission timeout (RTO)?
+A) Enters Fast Retransmit, sets ssthresh to half of cwnd, and sets cwnd to ssthresh + 3 MSS. *
+B) Resets cwnd to 1 MSS and immediately re-enters the Slow Start phase.
+C) Terminates the TCP session by sending an immediate RST packet to the peer.
+D) Increases cwnd linearly by 1 MSS per Round-Trip Time (RTT).
+E) Doubles the cwnd size exponentially until it reaches ssthresh.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Three duplicate ACKs trigger fast retransmit/fast recovery: ssthresh = cwnd/2, cwnd = ssthresh + 3 MSS.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Which Python file-opening mode provides both reading and writing operations in
+binary format without truncating an existing file?
+A) wb
+B) rb
+C) ab
+D) rb+ *
+E) wb+
+EXP: [Unverified: answer worked out by Claude, not given in the source] rb+ reads and writes in binary without truncating.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A system has three page frames, initially empty. The following page reference string is
+given:
+1, 2, 3, 1, 4, 5
+Using FIFO page replacement, how many page faults will occur?
+A) 3
+B) 4
+C) 5 *
+D) 6
+E) 2
+EXP: [Unverified: answer worked out by Claude, not given in the source] FIFO: faults on 1, 2, 3, 4, 5 = 5.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: During the TCP three-way handshake, Host A sends a SYN packet with a Sequence
+Number of 4000.
+What values will Host B include in its SYN-ACK response?
+A) Acknowledgment Number = 4001, and Sequence Number = 4001
+B) Acknowledgment Number = 4000, and Sequence Number = 4000
+C) Acknowledgment Number = 4001, and a newly generated Initial Sequence Number (ISN) *
+D) Acknowledgment Number = 4000, and a newly generated Initial Sequence Number (ISN)
+E) Acknowledgment Number = 0, and Sequence Number = 4001
+EXP: [Unverified: answer worked out by Claude, not given in the source] ACK = 4001 with B's own ISN.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: An enterprise network is allocated the IPv4 address block 192.168.10.0/24. An
+administrator needs to create subnets, each supporting at least 28 usable host IP
+addresses.
+What is the maximum number of subnets that can be created?
+A) 6 subnets
+B) 32 subnets
+C) 8 subnets *
+D) 4 subnets
+E) 16 subnets
+EXP: [Unverified: answer worked out by Claude, not given in the source] 28 hosts need /27 → 2³ = 8 subnets.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: At which layers of the OSI model do a Switch, a Router, and a Gateway typically
+operate, respectively?
+A) Layer 1, Layer 2, and Layer 3
+B) Layer 2, Layer 3, and Layer 7 *
+C) Layer 3, Layer 3, and Layer 4
+D) Layer 1, Layer 3, and Layer 5
+E) Layer 2, Layer 4, and Layer 7
+EXP: [Unverified: answer worked out by Claude, not given in the source] Switch L2, Router L3, Gateway up to L7.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: ```
+Process  Burst Time
+P1       7
+P2       4
+P3       1
+P4       4
+```
+Consider the following processes. All processes arrive at time 0.
+Using non-preemptive SJF scheduling, what is the average waiting time?
+A) 3.50 units
+B) 3.25 units
+C) 3.75 units *
+D) 4.00 units
+E) 4.25 units
+EXP: [Unverified: answer worked out by Claude, not given in the source] Order P3, P2, P4, P1; waits 0, 1, 5, 9 → 15/4 = 3.75.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Which Application Layer email protocol allows a banking professional to read,
+organize, and delete emails directly on a remote mail server while keeping mail folders
+synchronized across multiple devices?
+A) FTP (File Transfer Protocol)
+B) SMTP (Simple Mail Transfer Protocol)
+C) SNMP (Simple Network Management Protocol)
+D) POP3 (Post Office Protocol version 3)
+E) IMAP (Internet Message Access Protocol) *
+EXP: [Unverified: answer worked out by Claude, not given in the source] IMAP keeps mail on the server, synchronised.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: According to HTTP specifications, which of the following methods is defined
+as non-idempotent?
+A) POST *
+B) HEAD
+C) DELETE
+D) GET
+E) PUT
+EXP: [Unverified: answer worked out by Claude, not given in the source] POST is not idempotent.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: How does DHCP dynamically allocate network configurations through its four-step
+DORA process?
+A) Direct (Unicast) → Offer (Broadcast) → Register (Unicast) → Acknowledge (Broadcast)
+B) Detect (Unicast) → Obtain (Broadcast) → Receive (Unicast) → Accept (Broadcast)
+C) Domain (Broadcast) → Option (Broadcast) → Renew (Unicast) → Assign (Unicast)
+D) Discover (Broadcast) → Offer (Unicast/Broadcast) → Request (Broadcast) → Acknowledge (Unicast/Broadcast) *
+E) Discover (Unicast) → Offer (Unicast) → Request (Unicast) → Acknowledge (Unicast)
+EXP: [Unverified: answer worked out by Claude, not given in the source] Discover (broadcast), Offer, Request (broadcast), Acknowledge.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A CPU completes 120 processes in 60 seconds. Assuming the measurement interval
+is representative, what is the throughput?
+A) 0.5 processes/second
+B) 1 process/second
+C) 2 processes/second *
+D) 60 processes/second
+E) 120 processes/second
+EXP: [Unverified: answer worked out by Claude, not given in the source] 120 / 60 = 2 processes per second.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Which of the following TCP/UDP default port number combinations is correctly
+mapped to its corresponding application layer protocols?
+A) HTTPS: TCP 443 | DNS: UDP 123 | SSH: TCP 3389 | FTP Control: TCP 110
+B) HTTPS: TCP 80 | DNS: UDP 67 | SSH: TCP 23 | FTP Control: TCP 20
+C) HTTPS: TCP 445 | DNS: TCP 389 | SSH: TCP 22 | FTP Control: TCP 69
+D) HTTPS: TCP 8080 | DNS: TCP 161 | SSH: UDP 22 | FTP Control: TCP 25
+E) HTTPS: TCP 443 | DNS: UDP/TCP 53 | SSH: TCP 22 | FTP Control: TCP 21 *
+EXP: [Unverified: answer worked out by Claude, not given in the source] HTTPS 443, DNS 53, SSH 22, FTP control 21.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Consider:
+R(A, B, C, D)
+Candidate key: (A, B)
+Functional dependencies:
+• AB → C
+• A→D
+Which normal form is violated, assuming all attributes contain atomic values?
+A) Only 1NF
+B) 2NF *
+C) 3NF but not 2NF
+D) BCNF only
+E) 4NF only
+EXP: [Unverified: answer worked out by Claude, not given in the source] A → D is a partial dependency, so 2NF is violated.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A bank wants to identify customers who have never opened an account.
+Which query correctly achieves this?
+A) SELECT * FROM CUSTOMER C WHERE EXISTS ( SELECT 1 FROM ACCOUNT A WHERE A.Customer_ID = C.Customer_ID );
+B) SELECT * FROM CUSTOMER C WHERE NOT EXISTS ( SELECT 1 FROM ACCOUNT A WHERE A.Customer_ID = C.Customer_ID ); *
+C) SELECT * FROM CUSTOMER WHERE Customer_ID IN (SELECT Customer_ID FROM ACCOUNT);
+D) SELECT * FROM CUSTOMER WHERE Customer_ID = NULL;
+E) SELECT * FROM ACCOUNT WHERE Customer_ID IS NULL;
+EXP: [Unverified: answer worked out by Claude, not given in the source] NOT EXISTS finds customers with no account.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Consider the following code:
+data = {"A": 10, "B": 20, "A": 30}
+s = {1, 2, 2, 3, 3, 3}
+print(data\["A"\])
+print(len(s))
+What will be the output?
+A) 10 and 6
+B) 30 and 3 *
+C) 10 and 3
+D) 30 and 6
+E) KeyError and 3
+EXP: [Unverified: answer worked out by Claude, not given in the source] A duplicate key keeps the last value (30); the set has 3 elements.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Consider the following sequence:
+```
+UPDATE ACCOUNT SET Balance = Balance - 5000 WHERE Account_No = 101;
+SAVEPOINT S1;
+UPDATE ACCOUNT SET Balance = Balance + 5000 WHERE Account_No = 102;
+ROLLBACK TO S1;
+COMMIT;
+```
+Which statement is correct, assuming the statements execute successfully and the DBMS supports this transaction behaviour?
+A) Both updates are permanently saved.
+B) Both updates are rolled back.
+C) The debit on account 101 is committed, while the credit on account 102 is rolled back. *
+D) The credit on account 102 is committed, while the debit is rolled back.
+E) SAVEPOINT automatically commits the first update.
+EXP: [Unverified: answer worked out by Claude, not given in the source] The rollback to S1 undoes only the credit; COMMIT keeps the debit.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Transaction T1 executes:
+UPDATE ACCOUNT
+SET Balance = 5000
+WHERE Account\_No = 101;
+Transaction T1 has not yet committed.
+Meanwhile, transaction T2 reads the updated balance of 5000.
+Subsequently, T1 performs ROLLBACK.
+Which anomaly has occurred if T2 was allowed to read the uncommitted value?
+A) Non-repeatable read
+B) Phantom read
+C) Dirty read *
+D) Lost update
+E) Deadlock
+EXP: [Unverified: answer worked out by Claude, not given in the source] Reading uncommitted data that is later rolled back = dirty read.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A bank wants to create an ACCOUNT table with the following requirements:
+•   Account\_No must be unique and cannot be NULL.
+•   Balance cannot be negative.
+•   Account\_Type should have a default value of 'SAVINGS'.
+Which SQL statement is correct?
+A) CREATE TABLE ACCOUNT ( Account_No INT PRIMARY KEY, Balance DECIMAL(10,2) CHECK (Balance >= 0), Account_Type VARCHAR(20) DEFAULT 'SAVINGS' ); *
+B) CREATE TABLE ACCOUNT ( Account_No INT UNIQUE, Balance DECIMAL(10,2) DEFAULT 0, Account_Type VARCHAR(20) CHECK ('SAVINGS') );
+C) CREATE TABLE ACCOUNT ( Account_No INT NOT NULL, Balance DECIMAL(10,2) UNIQUE, Account_Type VARCHAR(20) DEFAULT NULL );
+D) CREATE TABLE ACCOUNT ( Account_No INT FOREIGN KEY, Balance DECIMAL(10,2) CHECK (Balance < 0), Account_Type VARCHAR(20) );
+E) CREATE TABLE ACCOUNT ( Account_No INT PRIMARY KEY, Balance DECIMAL(10,2) DEFAULT -1, Account_Type VARCHAR(20) UNIQUE );
+EXP: [Unverified: answer worked out by Claude, not given in the source] PRIMARY KEY, CHECK (Balance >= 0), DEFAULT 'SAVINGS'.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Which statement about a binary heap is correct?
+A) A max-heap always has its elements arranged in completely sorted order.
+B) In a min-heap, every parent is greater than or equal to its children.
+C) Building a binary heap using the bottom-up heapify method takes \(O(n)\) time. *
+D) Searching for an arbitrary element in a binary heap always takes \(O(\log n)\) time.
+E) A binary heap must be implemented using a linked list.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Bottom-up heapify is O(n).
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Which data structure is primarily used by the standard iterative implementations of
+BFS and DFS, respectively?
+A) Stack and Queue
+B) Queue and Stack *
+C) Stack and Priority Queue
+D) Queue and Queue
+E) Priority Queue and Stack
+EXP: [Unverified: answer worked out by Claude, not given in the source] BFS uses a queue; DFS uses a stack.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Which sorting algorithm has the following complexity characteristics in its standard
+implementation?
+•   Best case: (O(n))
+•   Average case: (O(n^2))
+•   Worst case: (O(n^2))
+•   Stable sorting
+A) Merge Sort
+B) Heap Sort
+C) Insertion Sort *
+D) Quick Sort
+E) Selection Sort
+EXP: [Unverified: answer worked out by Claude, not given in the source] Insertion sort: O(n) best, O(n²) average/worst, stable.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: What is the auxiliary space complexity of the standard recursive merge sort algorithm
+for an array of (n) elements?
+A) (O(1))
+B) (O(log n))
+C) (O(n)) *
+D) (O(nlogn))
+E) (O(n^2))
+EXP: [Unverified: answer worked out by Claude, not given in the source] Merge sort needs O(n) auxiliary space.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Which statement about the Banker's algorithm is correct?
+A) It is a deadlock detection algorithm that identifies existing deadlocks only.
+B) It grants every resource request immediately if resources are currently available.
+C) It grants a resource request only if the resulting system state remains safe. *
+D) It works without knowing the maximum resource requirement of each process.
+E) It prevents deadlock by allowing circular wait.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Banker's algorithm grants a request only if the state stays safe.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Consider the following code:
+```
+class Test {
+    static int x = 10;
+    int y = 20;
+
+    public static void main(String[] args) {
+        Test t1 = new Test();
+        Test t2 = new Test();
+
+        t1.x = 50;
+        t1.y = 60;
+
+        System.out.println(t2.x + " " + t2.y);
+    }
+}
+```
+What will be the output?
+A) 10 20
+B) 50 20 *
+C) 50 60
+D) 10 60
+E) Compilation error
+EXP: [Unverified: answer worked out by Claude, not given in the source] Static x is shared (50); t2.y is its own 20.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Which statement about malloc() and calloc() in C is correct?
+A) malloc() initializes allocated memory to zero, while calloc() does not.
+B) calloc() allocates memory for multiple elements and initializes all allocated bytes to zero, whereas malloc() does not initialize the allocated memory. *
+C) malloc() and calloc() both return an integer value.
+D) Memory allocated using malloc() cannot be released using free().
+E) calloc() is used only for allocating character arrays.
+EXP: [Unverified: answer worked out by Claude, not given in the source] calloc zero-initialises; malloc doesn't.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: What is the purpose of the following JavaScript statement?
+document.getElementById("demo").innerHTML = "Hello";
+A) It creates a new HTML document.
+B) It selects an element with ID demo and changes its HTML content to Hello. *
+C) It deletes the element with ID demo.
+D) It changes the CSS class of every element.
+E) It attaches a click event listener automatically.
+EXP: [Unverified: answer worked out by Claude, not given in the source] It sets the HTML of #demo to Hello.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Which of the following correctly matches the cloud service model with its example?
+A) AWS EC2 – SaaS
+B) Google App Engine – PaaS *
+C) Salesforce – IaaS
+D) AWS EC2 – PaaS
+E) Salesforce – IaaS
+EXP: [Unverified: answer worked out by Claude, not given in the source] Google App Engine is PaaS.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A CPU receives an instruction to add two numbers stored in registers and store the
+result in another register. Which CPU component primarily performs the arithmetic
+addition?
+A) Control Unit
+B) Arithmetic Logic Unit *
+C) Program Counter
+D) Instruction Register
+E) Memory Address Register
+EXP: [Unverified: answer worked out by Claude, not given in the source] The ALU performs the addition.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: During instruction execution, the CPU retrieves an instruction from main memory
+and places it into the Instruction Register.
+Which phase of the instruction cycle is being performed?
+A) Decode
+B) Execute
+C) Fetch *
+D) Interrupt
+E) Write Back
+EXP: [Unverified: answer worked out by Claude, not given in the source] Bringing the instruction into the IR is fetch.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A banking website wants to maintain a user's login state across multiple HTTP
+requests. Which statement correctly describes cookies and sessions?
+A) HTTP is stateful by default, so cookies and sessions are unnecessary.
+B) Session data is always stored in the user's browser, while cookies are always stored on the server.
+C) Cookies are generally stored on the client side, whereas session data is commonly maintained on the server side. *
+D) Cookies and sessions are exactly the same mechanism.
+E) Sessions can only be used with HTTPS and cannot be used with HTTP.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Cookies live on the client; session data is on the server.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A banking application needs to retrieve account information without modifying any
+server-side resource.
+Which HTTP method is most appropriate?
+A) POST
+B) PUT
+C) DELETE
+D) GET *
+E) PATCH
+EXP: [Unverified: answer worked out by Claude, not given in the source] GET retrieves without modifying anything.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A user is logged into an internet banking website. While still authenticated, the user
+visits a malicious website that causes the browser to send an unauthorized fund-
+transfer request to the banking website. The browser automatically includes the user's
+authentication cookie.
+Which attack is being demonstrated?
+A) Cross-Site Scripting (XSS)
+B) Cross-Site Request Forgery (CSRF) *
+C) SQL Injection
+D) DNS Spoofing
+E) Buffer Overflow
+EXP: [Unverified: answer worked out by Claude, not given in the source] A forged cross-site request using the user's cookies = CSRF.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A banking expert system uses predefined IF–THEN rules and domain-specific
+knowledge to assess whether a loan applicant meets specified eligibility conditions.
+Which component primarily stores the domain-specific facts and rules?
+A) Inference Engine
+B) Knowledge Base *
+C) User Interface
+D) Compiler
+E) Operating System Kernel
+EXP: [Unverified: answer worked out by Claude, not given in the source] The knowledge base stores the facts and rules.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A bank has customer transaction data but no predefined customer categories.
+It wants to group customers according to their spending patterns.
+Which learning approach is most appropriate?
+A) Supervised Learning
+B) Unsupervised Learning *
+C) Reinforcement Learning
+D) Transfer Learning
+E) Rule-Based Programming
+EXP: [Unverified: answer worked out by Claude, not given in the source] Grouping without labels is unsupervised.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Consider the following JavaScript code:
+document.getElementById("btn").addEventListener("click", function() {
+alert("Transaction Submitted"); });
+When will the alert message appear?
+A) Immediately when the HTML page is downloaded
+B) Whenever the mouse moves over the button
+C) When the user clicks the element whose ID is btn *
+D) Only when the browser is closed
+E) Whenever the page is refreshed
+EXP: [Unverified: answer worked out by Claude, not given in the source] The alert fires on click of #btn.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: How does an Intrusion Prevention System (IPS) deployed in Inline Mode differ
+fundamentally from an Intrusion Detection System (IDS) deployed in
+Promiscuous Mode?
+A) A promiscuous IDS prevents zero-day attacks automatically, whereas an inline IPS only detects known vulnerabilities.
+B) An inline IPS relies exclusively on anomaly-based detection, whereas a TAP-based IDS uses only signature-based detection.
+C) An inline IPS is positioned directly in the network traffic path and can actively block malicious packets in real time, whereas a promiscuous IDS passively monitors copied traffic and generates alerts. *
+D) An inline IPS introduces no processing latency, whereas a promiscuous IDS causes substantial queuing delays in live network traffic.
+E) A promiscuous IDS can directly drop malicious connections by modifying packet headers stored in switch memory.
+EXP: [Unverified: answer worked out by Claude, not given in the source] An inline IPS can block; a promiscuous IDS only watches copies.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon

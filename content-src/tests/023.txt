@@ -1,0 +1,445 @@
+TITLE: IBPS SO IT Mains – Day 2: 50 PK MCQs
+SUBJECT: it-knowledge
+
+Q: Which component of the Oracle shared pool stores the parsed forms of SQL cursors and PL/SQL program
+units?
+A) Library Cache *
+B) Dictionary Cache
+C) Reserved Pool
+D) Redo Log Buffer
+E) Database Buffer Cache
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: What is printed by the following C++ statement?
+int a = 3; cout << (a << 2) << " " << (a | 5);
+A) 12 7 *
+B) 6 5
+C) 12 3
+D) 9 7
+E) Compiler error
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: In TCP flow control, which field in the receiver's advertisement indicates how many additional bytes it can
+accept?
+A) Congestion window
+B) Urgent pointer
+C) Receive window *
+D) Sequence number
+E) Maximum segment size
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: A system uses 16-bit logical addresses and a page size of 1 KB. How many bits of the logical address identify
+the page number?
+A) 4
+B) 6 *
+C) 8
+D) 10
+E) 12
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: For a directed acyclic graph, which algorithm can produce a topological ordering by repeatedly removing
+vertices whose indegree is zero?
+A) Prim's algorithm
+B) Kahn's algorithm *
+C) Floyd–Warshall algorithm
+D) Horspool's algorithm
+E) Rabin–Karp algorithm
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: Which statement best explains dispatcher latency?
+A) Time required to execute all processes in the ready queue.
+B) Time required for a process to complete execution.
+C) Time taken to load the operating system into memory.
+D) Time required for interrupt generation.
+E) Time taken by the dispatcher to stop one process and start another. *
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: Which relational-algebra operator is used to express queries that require matching every tuple in one relation
+against tuples in another relation?
+A) Selection
+B) Projection
+C) Cartesian product
+D) Division *
+E) Union
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: What is the output?
+def count(\*args):
+return len(args)
+print(count(4, 8, 15, 16))
+A) 0
+B) 3
+C) 4 *
+D) 16
+E) TypeError
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: Which encryption mode provides authenticated encryption with associated data (AEAD)?
+A) ECB
+B) CBC
+C) OFB
+D) GCM *
+E) CTR without authentication
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: In Business Continuity Planning, a Disaster Recovery Plan is part of which international standard?
+A) ISO 27001
+B) ISO 31000
+C) ISO 9001
+D) ISO 22301 *
+E) ISO/IEC 20000
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: What is printed?
+\#include <iostream>
+\#include <string>
+using namespace std;
+int main() { string s = "IBPS"; cout << s.substr(1, 2); }
+A) IB
+B) BP *
+C) PS
+D) BPS
+E) Compilation error
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: A stop-and-wait link takes 1 ms to transmit a frame and has a 9 ms round-trip delay. Ignoring ACK
+transmission time and processing time, what is the approximate link utilization?
+A) 5%
+B) 10% *
+C) 20%
+D) 50%
+E) 90%
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: In Disaster Recovery Planning, which term refers to the maximum acceptable data loss measured in time?
+A) RTO
+B) RPO *
+C) MTTF
+D) DRP
+E) BCP
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: Why can multithreading provide better performance than creating multiple processes for related tasks?
+A) Threads require completely separate address spaces.
+B) Threads never require synchronization.
+C) Threads eliminate the need for CPU scheduling.
+D) Thread creation and context switching usually have lower overhead because threads share process resources. *
+E) Threads always execute on different processors.
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: Which union–find optimization flattens the parent-pointer trees during a Find operation?
+A) Edge relaxation
+B) Path compression *
+C) Heapify
+D) Hash chaining
+E) Matrix reduction
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: What is printed by the following Java statement?
+String s = "bank"; System.out.print(s.substring(1, 3));
+A) ba
+B) an *
+C) ank
+D) nk
+E) StringIndexOutOfBoundsException
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: A semaphore initialized to 1 and used to protect a critical section is commonly called a:
+A) Counting semaphore
+B) Binary semaphore *
+C) Deadlock detector
+D) Barrier semaphore
+E) Monitor variable
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: Which statement correctly differentiates User-Level Threads (ULTs) from Kernel-Level Threads (KLTs)?
+A) ULTs are scheduled by the kernel, whereas KLTs are scheduled by the application runtime.
+B) Both always require kernel intervention for every creation and context switch.
+C) KLTs are managed and scheduled by the operating-system kernel, whereas ULTs are managed primarily by a user-space library. *
+D) ULTs always achieve true parallel execution across multiple CPU cores.
+E) KLTs execute only one thread per process at a time.
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: Which browser security policy prevents a script from one origin from freely reading protected resources from
+another origin?
+A) Same-Origin Policy *
+B) Round-robin policy
+C) Least-connection policy
+D) Content-negotiation policy
+E) Write-through policy
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: What is printed?
+int a\[\] = {2, 4, 6};
+int \*p = a;
+printf("%d", \*(p + 1));
+A) 2
+B) 4 *
+C) 6
+D) Address of a[1]
+E) Undefined output
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: In basic software risk analysis, risk exposure is commonly estimated as:
+A) Probability × Impact *
+B) Probability + Impact
+C) Impact ÷ Probability
+D) Lines of code × defects
+E) Schedule ÷ effort
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: Which SQL set operator retains duplicate rows when combining the results of two compatible queries?
+A) UNION
+B) INTERSECT
+C) EXCEPT
+D) UNION ALL *
+E) JOIN
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: The ability of a cloud platform to rapidly provision or release resources so that capacity follows demand is
+called:
+A) Measured service
+B) Elasticity *
+C) Multitenancy
+D) Portability
+E) Encapsulation
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: A disk head starts at cylinder 50. Under FCFS, requests arrive in this order: 82, 170, 43, 140, 24, 16, 67. What
+total head movement occurs?
+A) 419 cylinders
+B) 489 cylinders
+C) 519 cylinders *
+D) 549 cylinders
+E) 619 cylinders
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: Which data structure is especially suitable for range queries and point updates in O(log n) time?
+A) Stack
+B) Queue
+C) Fenwick tree *
+D) Singly linked list
+E) Hash set
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: Which option correctly differentiates hardware interrupts and software interrupts?
+A) Hardware interrupts are generated by external devices, whereas software interrupts are generated by instructions or software-generated events. *
+B) Hardware interrupts originate only from the operating system, whereas software interrupts originate only from the CPU.
+C) Hardware interrupts occur only during booting, whereas software interrupts occur during shutdown.
+D) Hardware interrupts cannot interrupt CPU execution.
+E) There is no functional difference between the two.
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: What is printed?
+int\[\] a = {1, 2, 3};
+System.out.print(a.length + ":" + a\[0\]);
+A) 1:3
+B) 3:1 *
+C) 3:0
+D) 2:1
+E) Compilation error
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: Which NAT variant allows many private hosts to share one public IPv4 address by distinguishing flows with
+transport-layer port numbers?
+A) Static NAT
+B) PAT *
+C) Proxy ARP
+D) BOOTP
+E) RARP
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: Oracle reserves a separate part of the shared pool for large objects. What is this area called?
+A) Fixed Pool
+B) Reserved Pool *
+C) Allocated Pool
+D) Large Table Space
+E) Redo Pool
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: A password-verification system stores a salted, slow password hash and never needs to recover the original
+password. Which security practice is being used?
+A) Password hashing with salting *
+B) Reversible encryption only
+C) Plaintext credential storage
+D) Base64 encoding
+E) Packet fragmentation
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: What is the output of the following JavaScript expression?
+typeof null
+A) null
+B) undefined
+C) object *
+D) number
+E) string
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: What is the primary purpose of a requirements traceability matrix?
+A) Map requirements to design, implementation, and tests *
+B) Replace version control
+C) Measure CPU utilization
+D) Encrypt source code
+E) Generate database indexes
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: What is printed by this C++ template call?
+template <class T> T twice(T x) { return x + x; }
+cout << twice(4);
+A) 2
+B) 4
+C) 8 *
+D) 16
+E) Template compilation error
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: An ideal five-stage pipeline has a 20 ns stage time. How long does it take to complete 10 instructions,
+ignoring stalls?
+A) 200 ns
+B) 220 ns
+C) 240 ns
+D) 280 ns *
+E) 300 ns
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: Which SQL predicate tests whether a subquery returns at least one row?
+A) EXISTS *
+B) UNIQUE
+C) MATCHES
+D) PRESENT
+E) ASSERT
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: Which memory-management technique can produce internal fragmentation because allocation occurs in
+fixed-size units?
+A) Paging *
+B) Pure segmentation
+C) Demand loading only
+D) Compaction
+E) Overlaying
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: Using Shannon's capacity formula, what is the capacity of a 1 MHz channel whose signal-to-noise ratio is 3
+(linear)?
+A) 1 Mbps
+B) 2 Mbps *
+C) 3 Mbps
+D) 4 Mbps
+E) 8 Mbps
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: Which HTTP method is commonly used by a browser to perform a CORS preflight request?
+A) GET
+B) POST
+C) OPTIONS *
+D) TRACE
+E) CONNECT
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: Which structure supports prefix-sum queries and point updates in O(log n) time using an array-like
+representation?
+A) Fenwick tree *
+B) Binary heap
+C) Trie
+D) Deque
+E) Disjoint-set forest without compression
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: What is printed?
+try:
+print(10 // 0)
+except ZeroDivisionError:
+print("Z")
+A) 0
+B) 10
+C) Z *
+D) None
+E) The program terminates without output
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: In role-based access control (RBAC), permissions are primarily assigned to:
+A) Individual packets
+B) Roles, which are then assigned to users *
+C) IP fragments
+D) Hash buckets
+E) Database pages
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: What is printed?
+try { System.out.print("A"); } finally { System.out.print("B"); }
+A) A
+B) B
+C) AB *
+D) BA
+E) Compilation error
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: Which statement about a conventional database view is correct?
+A) It is a virtual table defined by a query *
+B) It always stores a separate physical copy of every row
+C) It can contain no SELECT statement
+D) It is identical to a primary key
+E) It is used only for transaction logging
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: The HTML
+<template>
+element is not intended for which purpose?
+A) Holding reusable HTML blocks
+B) Defining markup to be used later with JavaScript
+C) Rendering its contents immediately when the page loads *
+D) Keeping template content out of the displayed page
+E) Delaying rendering until needed
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: What is printed?
+char s\[\] = "IT";
+printf("%c", \*(s + 1));
+A) I
+B) T *
+C) \0
+D) Address of s[1]
+E) Undefined identifier
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: Which statement correctly distinguishes containers from traditional virtual machines?
+A) Containers always require a separate guest kernel
+B) Containers commonly share the host operating-system kernel *
+C) Virtual machines cannot isolate applications
+D) Containers cannot be versioned
+E) Virtual machines use no virtualization layer
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: Which routing protocol is a link-state protocol that uses Dijkstra's shortest-path-first algorithm?
+A) RIP
+B) BGP
+C) OSPF *
+D) ARP
+E) DHCP
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: For the recurrence T(n) = 2T(n/2) + n with T(1) = Θ(1), which asymptotic bound is correct?
+A) Θ(1)
+B) Θ(log n)
+C) Θ(n)
+D) Θ(n log n) *
+E) Θ(n²)
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: A cache has a 1 ns hit time, a 5% miss rate, and a 40 ns miss penalty. What is the average memory access
+time under the usual approximation?
+A) 1.05 ns
+B) 1.40 ns
+C) 2 ns
+D) 3 ns *
+E) 41 ns
+EXP: Source: DAY 2 50 PK MCQ
+
+Q: Which security model assumes that no user, device, or network location is trusted automatically and verifies
+each access request?
+A) Perimeter-only security
+B) Zero Trust *
+C) Discretionary encryption
+D) Air-gap routing
+E) Open authentication
+EXP: Source: DAY 2 50 PK MCQ

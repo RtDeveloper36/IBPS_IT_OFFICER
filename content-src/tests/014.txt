@@ -1,0 +1,301 @@
+TITLE: IBPS SO IT Prelims – Mock Test 15 (Top 25 MCQs)
+SUBJECT: it-knowledge
+
+Q: A system uses variable-sized contiguous partitioning for process allocation. Initially,
+free memory consists of holes of sizes 120 KB, 80 KB, 250 KB, 60 KB, and 180 KB in this
+order. A process requiring 175 KB arrives.
+Which statement is correct regarding the allocation strategies?
+A) First Fit allocates the process in the 250 KB hole and leaves 75 KB unused. *
+B) Best Fit allocates the process in the 250 KB hole and leaves 75 KB unused.
+C) Worst Fit allocates the process in the 180 KB hole and leaves 5 KB unused.
+D) Best Fit allocates the process in the 120 KB hole because it is the first available hole.
+E) First Fit and Best Fit both allocate the process in the 180 KB hole.
+EXP: [Corrected by Claude: the source key gave B, which is wrong] 
+Source: Mock Test 15
+
+Q: A company wants a report containing every employee, their department name when
+available, and a separate analysis identifying departments where the average salary is
+greater than ₹90,000.
+Some employees have a Dept\_ID that does not match any department.
+Which approach is most suitable?
+A) Use INNER JOIN for the employee report and WHERE AVG(Salary) > 90000 for department analysis.
+B) Use LEFT JOIN for the employee report and GROUP BY Dept_ID HAVING AVG(Salary) > 90000 for department analysis. *
+C) Use RIGHT JOIN for both reports and apply WHERE AVG(Salary) > 90000.
+D) Use LEFT JOIN for the employee report and HAVING Dept_ID > 90000 for department analysis.
+E) Use RIGHT JOIN for both reports and apply GROUP BY Salary WHERE AVG(Salary) > 90000.
+EXP: [Corrected by Claude: the source key gave A, which is wrong] 
+Source: Mock Test 15
+
+Q: An application was originally designed for an old operating system.
+The organization migrates to a new OS, requiring changes to make the application
+function correctly.
+Which maintenance type applies?
+A) Corrective
+B) Adaptive *
+C) Perfective
+D) Preventive
+E) Regression
+EXP: Source: Mock Test 15
+
+Q: Consider the following values inserted into an initially empty BST:
+50, 30, 70, 20, 40, 60, 80
+What is the Preorder traversal?
+A) 50, 30, 20, 40, 70, 60, 80 *
+B) 20, 30, 40, 50, 60, 70, 80
+C) 20, 40, 30, 60, 80, 70, 50
+D) 50, 70, 30, 80, 60, 40, 20
+E) 50, 30, 60, 80, 40, 70, 20
+EXP: [Corrected by Claude: the source key gave D, which is wrong] 
+Source: Mock Test 15
+
+Q: RIP is primarily associated with which routing approach?
+A) Link-state
+B) Distance-vector *
+C) Path-vector
+D) Flooding-only
+E) Source routing
+EXP: [Corrected by Claude: the source key gave D, which is wrong] 
+Source: Mock Test 15
+
+Q: A variable partition system has free holes in the following order:
+90 KB, 350 KB, 120 KB, 500 KB, 200 KB
+Three processes arrive sequentially:
+•P1 = 115 KB
+•P2 = 190 KB
+•P3 = 300 KB
+If First Fit is used and allocated blocks are not relocated, which statement is correct
+after all three allocations?
+A) P1 → 120 KB, P2 → 350 KB, P3 → 500 KB
+B) P1 → 350 KB, P2 → 235 KB remaining portion, P3 → 500 KB *
+C) P1 → 120 KB, P2 → 200 KB, P3 → 350 KB
+D) P1 → 350 KB, P2 → 500 KB, P3 cannot be allocated
+E) P1 → 200 KB, P2 → 350 KB, P3 → 500 KB
+EXP: Source: Mock Test 15
+
+Q: Consider a system using variable-sized contiguous allocation. The total free
+memory is 400 MB, but it is distributed among several non-contiguous holes. A new
+process requires 350 MB of contiguous memory.
+Which statement is correct?
+A) The process can always be loaded because total free memory exceeds 350 MB.
+B) Paging is automatically performed to combine all holes.
+C) Compaction may make allocation possible by relocating allocated processes and combining scattered holes. *
+D) Internal fragmentation must first be eliminated.
+E) Fixed partitioning must be enabled before compaction can occur.
+EXP: [Corrected by Claude: the source key gave B, which is wrong] 
+Source: Mock Test 15
+
+Q: A company maintains the following relations:
+•EMPLOYEE(Employee\_ID, Emp\_Name, Dept\_ID, Salary)
+•DEPARTMENT(Dept\_ID, Dept\_Name)
+The database administrator wants to ensure that employee identifiers cannot be
+duplicated, department references remain valid, departments whose average employee
+salary exceeds ₹80,000 can be identified, and employees belonging to no department
+can still appear in a report. The design should also reduce redundancy and optimize
+frequent searches on employee identifiers.
+Which combination is most appropriate?
+A) Primary Key, Foreign Key, HAVING, CROSS JOIN, Denormalization, View
+B) Unique Key, Candidate Key, WHERE , INNER JOIN, Denormalization, Clustered Index
+C) Primary Key, CHECK, GROUP BY + WHERE, RIGHT JOIN, 1NF, Trigger
+D) Primary Key, Foreign Key, GROUP BY + HAVING, LEFT JOIN, Normalization, Index *
+E) Super Key, DEFAULT, GROUP BY, SELF JOIN, 2NF, Stored Procedure
+EXP: [Corrected by Claude: the source key gave C, which is wrong] 
+Source: Mock Test 15
+
+Q: A system has 100 users connected simultaneously. The CPU rapidly switches
+among their processes, giving each user the impression that the system is dedicated
+to them.
+The primary concept involved is:
+A) Spooling
+B) Multiprocessing only
+C) Batch processing
+D) Static linking
+E) Time sharing *
+EXP: [Corrected by Claude: the source key gave B, which is wrong] 
+Source: Mock Test 15
+
+Q: An industrial control system must respond to sensor events within strict timing
+constraints. A response arriving after the specified deadline may cause system failure.
+Which OS is most appropriate?
+A) Batch OS
+B) Time-sharing OS
+C) Network OS
+D) Distributed OS only
+E) Real-time OS *
+EXP: [Corrected by Claude: the source key gave B, which is wrong] 
+Source: Mock Test 15
+
+Q: Which statement is correct?
+A) In a max-heap, the left subtree contains only smaller elements and the right subtree only larger elements.
+B) A BST guarantees that the root contains the maximum element.
+C) A heap guarantees a global sorted order when traversed inorder.
+D) A max-heap guarantees that the maximum element is at the root, while a BST provides an ordering relationship between left and right subtrees. *
+E) A BST must always be complete.
+EXP: [Corrected by Claude: the source key gave C, which is wrong] 
+Source: Mock Test 15
+
+Q: Consider the following statements:
+1.A stack can be used to implement iterative DFS.
+2.A queue can be used to implement BFS.
+3.A priority queue can support efficient selection of the next minimum-distance vertex in
+Dijkstra's algorithm.
+4.A disjoint-set structure can help Kruskal's algorithm detect whether an edge creates a
+cycle.
+5.A heap and a BST maintain exactly the same ordering property.
+Which option is correct?
+A) 1, 2 and 3 only
+B) 2, 3, 4 and 5 only
+C) 1, 3, 4 and 5 only
+D) 1, 2, 3 and 4 only *
+E) All five
+EXP: [Corrected by Claude: the source key gave A, which is wrong] 
+Source: Mock Test 15
+
+Q: Consider a relation storing:
+Student\_ID, Student\_Name, Course\_ID, Course\_Name, Instructor
+where student and course information is repeatedly stored for every enrollment.
+Which combination of problems can arise due to redundancy?
+A) Only insertion anomaly
+B) Only deletion anomaly
+C) Only update anomaly
+D) Insertion, update, and deletion anomalies *
+E) None, because redundancy never causes anomalies
+EXP: Source: Mock Test 15
+
+Q: A company assigns 192.168.1.25 to an employee's laptop.
+The laptop accesses a public web server through the Internet.
+Which statement is most accurate?
+A) 192.168.1.25 is globally routable on the Internet.
+B) The address is private and normally requires NAT or another translation mechanism to communicate through a public IPv4 network. *
+C) The address belongs to Class D.
+D) The address is an IPv6 address represented in hexadecimal.
+E) The address can never communicate with the Internet.
+EXP: [Corrected by Claude: the source key gave E, which is wrong] 
+Source: Mock Test 15
+
+Q: Two computers have the following configurations:
+•Computer A: 192.168.1.20/24
+•Computer B: 192.168.1.50/24
+They are connected to the same switch.
+Which statement is most appropriate?
+A) They must communicate through NAT because both addresses are private.
+B) They are in the same IPv4 subnet and can normally communicate directly without NAT. *
+C) They must use a default gateway for every packet exchanged between them.
+D) They cannot communicate because 192.168.0.0/16 is not routable.
+E) They require DNS before any IP communication is possible.
+EXP: Source: Mock Test 15
+
+Q: An organization has been assigned:
+192.168.10.0/27
+How many total IPv4 addresses are present in this block?
+A) 16
+B) 30
+C) 32 *
+D) 64
+E) 128
+EXP: [Corrected by Claude: the source key gave B, which is wrong] 
+Source: Mock Test 15
+
+Q: A bank plans to introduce a new mobile loan application. Management can clearly
+define the business objective, but users cannot agree on the exact screens, navigation
+flow, and interaction sequence.
+The development team expects several changes after users see an initial version.
+Which approach is most appropriate?
+A) Waterfall, because requirements can be frozen before implementation
+B) Prototyping, because early models can expose unclear user-interface and workflow requirements *
+C) V-Model, because every requirement must immediately map to a test phase
+D) Big Bang, because requirements are intentionally incomplete
+E) Incremental Model, because every increment eliminates the need for user feedback
+EXP: [Corrected by Claude: the source key gave D, which is wrong] 
+Source: Mock Test 15
+
+Q: A startup is building a food-delivery platform. The basic ordering functionality is
+understood, but the company wants to release a usable system quickly and then add
+payment integration, delivery tracking, loyalty features, and analytics in successive
+releases.
+Which characteristic is most strongly represented?
+A) Incremental development *
+B) Strict sequential development
+C) Risk-driven spiral development
+D) Requirements prototyping only
+E) Verification-driven development
+EXP: [Corrected by Claude: the source key gave D, which is wrong] 
+Source: Mock Test 15
+
+Q: After deployment, users request:
+•Faster report generation
+•Improved user interface
+•Better search functionality
+No existing defect is being fixed.
+Which maintenance type is most appropriate?
+A) Corrective
+B) Adaptive
+C) Perfective *
+D) Preventive
+E) Recovery
+EXP: Source: Mock Test 15
+
+Q: A banking application has passed system testing. The bank's business users now
+evaluate whether it satisfies their business requirements before production
+deployment.
+This is primarily:
+A) Unit testing
+B) Integration testing
+C) Acceptance testing *
+D) White-box testing only
+E) Mutation testing
+EXP: [Corrected by Claude: the source key gave B, which is wrong] 
+Source: Mock Test 15
+
+Q: Which statement is correct?
+A) Every BCNF relation is in 3NF, but every 3NF relation need not be in BCNF. *
+B) Every 3NF relation is automatically in BCNF.
+C) BCNF is weaker than 3NF.
+D) 3NF deals with multivalued dependencies while BCNF deals only with atomicity.
+E) They are identical normal forms.
+EXP: Source: Mock Test 15
+
+Q: A system requires the following operations:
+•Insert elements in arbitrary order.
+•Quickly retrieve the minimum element.
+•Repeatedly remove the minimum.
+•No requirement for maintaining complete sorted order.
+Which structure is most appropriate?
+A) Stack
+B) Queue
+C) Binary Search Tree only
+D) Min-Heap *
+E) Singly Linked List
+EXP: [Corrected by Claude: the source key gave C, which is wrong] 
+Source: Mock Test 15
+
+Q: Which characteristic makes a stack particularly suitable for backtracking problems
+such as maze solving?
+A) FIFO behavior
+B) LIFO behavior, allowing the most recently explored state to be revisited first *
+C) Constant-time sorting
+D) Random access
+E) Priority-based deletion
+EXP: Source: Mock Test 15
+
+Q: Consider the following system:
+A university computer system has hundreds of users. Each user interacts with
+applications through terminals. CPU time is divided into small intervals, and processes
+are frequently preempted so that users receive quick responses.
+Which combination best describes the system?
+A) Batch + Hard Real-Time
+B) Time-Sharing + Multitasking *
+C) Batch + Multiprocessing only
+D) Distributed + Hard Real-Time
+E) Single-tasking + Batch
+EXP: [Corrected by Claude: the source key gave A, which is wrong] 
+Source: Mock Test 15
+
+Q: A computer has four CPU cores and runs four computationally intensive threads
+simultaneously.
+Which concept is primarily responsible for actual parallel execution?
+A) Multiprogramming
+B) Multiprocessing *
+C) Batch processing
+D) Spooling
+E) Time sharing
+EXP: Source: Mock Test 15

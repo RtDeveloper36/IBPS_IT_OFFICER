@@ -1,0 +1,1762 @@
+TITLE: MS Word & Excel Mock
+SUBJECT: computer-awareness
+
+Q: MS Word is primarily a:
+A) Presentation software
+B) Spreadsheet software
+C) Database management software
+D) Word processing software *
+E) None of these
+EXP: MS Word is Microsoft's word processor in the Office suite, used to create, edit, format and print text documents. Excel = spreadsheet, Access = DBMS, PowerPoint = presentation.
+Source: CA Mock – MS Word & Excel
+
+Q: What is the default file extension of a document saved in Word 2007 and later versions?
+A) .dotx
+B) .docx *
+C) .wps
+D) .doc
+E) None of these
+EXP: .docx (XML-based) is the default from Word 2007. .doc = Word 97–2003, .dotx = template.
+Source: CA Mock – MS Word & Excel
+
+Q: Which extension is used for a macro-enabled Word document?
+A) .dotx
+B) .docx
+C) .docm *
+D) .xlsm
+E) None of these
+EXP: .docm = macro-enabled document, .dotm = macro-enabled template. .xlsm is the Excel macro-enabled workbook.
+Source: CA Mock – MS Word & Excel
+
+Q: Every new blank Word document is based on which default template file?
+A) Normal.dotm *
+B) Blank.docx
+C) Default.dot
+D) Book.xltx
+E) None of these
+EXP: Normal.dotm stores the default font, margins, styles etc. for new blank documents.
+Source: CA Mock – MS Word & Excel
+
+Q: Consider the following statements:
+1. In Word 2013 and later, a blue double underline marks a possible grammar issue.
+2. A red wavy underline marks a possible spelling error.
+3. The Spelling & Grammar check is opened with Shift + F7.
+Which of the statements given above is/are correct?
+A) 1 and 3 only
+B) 1, 2 and 3
+C) 2 and 3 only
+D) 1 and 2 only *
+E) None of these
+EXP: Red wavy = spelling; blue double (2013+) / green wavy (2010 and older) = grammar. F7 opens Spelling & Grammar; Shift + F7 opens the Thesaurus, so statement 3 is wrong.
+Source: CA Mock – MS Word & Excel
+
+Q: Margins, orientation and paper size of a Word document are set from which tab?
+A) References
+B) Insert
+C) Review
+D) Layout *
+E) None of these
+EXP: Page Setup (Margins, Orientation, Size, Columns, Breaks) is in the Layout tab (called Page Layout in Word 2007–2013).
+Source: CA Mock – MS Word & Excel
+
+Q: Header and Footer are inserted in a Word document from which tab?
+A) View
+B) Insert *
+C) Mailings
+D) Layout
+E) None of these
+EXP: Insert tab → Header & Footer group (Header, Footer, Page Number). Double-clicking the top/bottom margin also opens it.
+Source: CA Mock – MS Word & Excel
+
+Q: In current versions of Word (2007 onwards), the default page margins of the Normal template are:
+A) 1 inch (2.54 cm) on all four sides *
+B) 2 cm on all four sides
+C) 1.25 inch left and right, 1 inch top and bottom
+D) 0.5 inch on all four sides
+E) None of these
+EXP: Since Word 2007 the Normal template uses 1 inch on every side. 1.25 inch left/right was the old Word 2003 default.
+Source: CA Mock – MS Word & Excel
+
+Q: What is the maximum zoom level available in MS Word?
+A) 500% *
+B) 1000%
+C) 400%
+D) 200%
+E) None of these
+EXP: Word zoom range is 10%–500%. Excel's zoom range is 10%–400% — a common trap.
+Source: CA Mock – MS Word & Excel
+
+Q: Which feature of MS Word provides pre-designed formats for resumes, letters and reports?
+A) Mail Merge
+B) Macros
+C) Templates *
+D) Track Changes
+E) None of these
+EXP: Templates (File → New) are pre-designed formats. Word template files use .dotx/.dotm.
+Source: CA Mock – MS Word & Excel
+
+Q: Consider the following statements:
+1. Calibri 11 was the default Word font from Word 2007 to Word 2021.
+2. In Word 2024 / Microsoft 365, the default body font is Aptos.
+3. In Word 2003, the default font was Times New Roman 12.
+Which of the statements given above is/are correct?
+A) 2 and 3 only
+B) 1 and 2 only
+C) 1, 2 and 3 *
+D) 1 only
+E) None of these
+EXP: All three are correct. Microsoft replaced Calibri with Aptos (Aptos 12 in Word) in 2023–24; Times New Roman 12 was the default up to Word 2003.
+Source: CA Mock – MS Word & Excel
+
+Q: In Mail Merge, the main document is combined with:
+A) A style set from the Design tab
+B) A data source such as an Excel sheet or a contact list *
+C) A template file (.dotx)
+D) A macro written in VBA
+E) None of these
+EXP: Mail Merge (Mailings tab) = main document + data source (Excel sheet, Access table, Outlook contacts) → letters, envelopes, labels.
+Source: CA Mock – MS Word & Excel
+
+Q: Table of Contents, Footnote and Citations & Bibliography are found in which Word tab?
+A) Review
+B) Mailings
+C) Insert
+D) References *
+E) None of these
+EXP: References tab: Table of Contents, Footnotes/Endnotes, Citations & Bibliography, Captions, Index.
+Source: CA Mock – MS Word & Excel
+
+Q: In Word 2013 and later, Watermark, Page Color and Page Borders are found in which tab?
+A) View
+B) Design *
+C) Insert
+D) Home
+E) None of these
+EXP: Design tab (from Word 2013). In Word 2007/2010 they were in the Page Layout tab.
+Source: CA Mock – MS Word & Excel
+
+Q: Which is the default view of a new document in MS Word?
+A) Web Layout
+B) Read Mode
+C) Draft
+D) Print Layout *
+E) None of these
+EXP: Word has 5 views: Read Mode, Print Layout (default), Web Layout, Outline and Draft.
+Source: CA Mock – MS Word & Excel
+
+Q: Consider the following statements:
+1. Thesaurus is in the Review tab.
+2. Drop Cap is in the Insert tab.
+3. Columns is in the Layout tab.
+4. Watermark is in the References tab.
+Which of the statements given above is/are correct?
+A) 1, 2 and 3 only *
+B) 1, 2, 3 and 4
+C) 2 and 3 only
+D) 1 and 4 only
+E) None of these
+EXP: Watermark is in the Design tab, not References. The other three mappings are correct.
+Source: CA Mock – MS Word & Excel
+
+Q: What does Ctrl + H do in MS Word?
+A) Opens Find and Replace (Replace tab) *
+B) Opens Help
+C) Hides the selected text
+D) Inserts a hyperlink
+E) None of these
+EXP: Ctrl + H = Replace. Ctrl + F = Find, Ctrl + K = Hyperlink, F1 = Help.
+Source: CA Mock – MS Word & Excel
+
+Q: Pressing F12 in MS Word opens the:
+A) Open dialog box
+B) Help window
+C) Save As dialog box *
+D) Print Preview
+E) None of these
+EXP: F12 = Save As (same in Excel). Ctrl + S / Shift + F12 = Save, Ctrl + F12 = Open dialog.
+Source: CA Mock – MS Word & Excel
+
+Q: What does Ctrl + W do in MS Word?
+A) Shows the word count
+B) Opens a new window
+C) Closes the current document *
+D) Switches between open documents
+E) None of these
+EXP: Ctrl + W (or Ctrl + F4) closes the active document; Word stays open. Ctrl + F6 switches documents.
+Source: CA Mock – MS Word & Excel
+
+Q: Ctrl + Y in MS Word is used to:
+A) Select all
+B) Redo (or repeat) the last action *
+C) Insert a hyperlink
+D) Undo the last action
+E) None of these
+EXP: Ctrl + Y = Redo; when there is nothing to redo it repeats the last action. Ctrl + Z = Undo.
+Source: CA Mock – MS Word & Excel
+
+Q: In Word 2010 and later, Ctrl + F opens:
+A) The Format Painter
+B) The Navigation Pane to search text *
+C) The Save As dialog
+D) The Font dialog box
+E) None of these
+EXP: Ctrl + F = Find, shown in the Navigation Pane in Word 2010+. Font dialog = Ctrl + D.
+Source: CA Mock – MS Word & Excel
+
+Q: Which shortcut opens Paste Special in MS Word?
+A) Ctrl + V
+B) Alt + V
+C) Ctrl + Shift + V
+D) Ctrl + Alt + V *
+E) None of these
+EXP: Ctrl + Alt + V = Paste Special. Ctrl + Shift + V pastes only formatting (copied with Ctrl + Shift + C).
+Source: CA Mock – MS Word & Excel
+
+Q: Ctrl + P in MS Word is used to:
+A) Insert a page break
+B) Paste text
+C) Format a paragraph
+D) Print the document *
+E) None of these
+EXP: Ctrl + P = Print. Ctrl + V = Paste, Ctrl + Enter = Page break.
+Source: CA Mock – MS Word & Excel
+
+Q: Consider the following statements:
+1. Ctrl + O opens an existing document.
+2. Ctrl + N creates a new blank document.
+3. Ctrl + S always opens the Save As dialog, even for a file saved earlier.
+Which of the statements given above is/are correct?
+A) 3 only
+B) 2 and 3 only
+C) 1 and 2 only *
+D) 1, 2 and 3
+E) None of these
+EXP: Ctrl + S shows a dialog only the first time; after that it saves silently. Save As is F12.
+Source: CA Mock – MS Word & Excel
+
+Q: Which shortcut closes the whole MS Word application rather than only the current document?
+A) Esc
+B) Ctrl + W
+C) Ctrl + F4
+D) Alt + F4 *
+E) None of these
+EXP: Alt + F4 closes the application window. Ctrl + W and Ctrl + F4 close only the document.
+Source: CA Mock – MS Word & Excel
+
+Q: Ctrl + F2 in MS Word shows:
+A) Save As dialog
+B) Print Preview *
+C) Find box
+D) Rename dialog
+E) None of these
+EXP: Ctrl + F2 = Print Preview (the Print screen in Backstage). It works in Excel too.
+Source: CA Mock – MS Word & Excel
+
+Q: Selected text is cut with Ctrl + X and pasted elsewhere with Ctrl + V. The text has been:
+A) Formatted only
+B) Copied
+C) Permanently deleted
+D) Moved *
+E) None of these
+EXP: Cut + Paste = Move. Copy (Ctrl + C) + Paste = Duplicate.
+Source: CA Mock – MS Word & Excel
+
+Q: Ctrl + A in MS Word:
+A) Applies all caps
+B) Selects the entire document *
+C) Aligns text to the left
+D) Opens AutoCorrect
+E) None of these
+EXP: Ctrl + A = Select All. Left align = Ctrl + L, All caps = Ctrl + Shift + A.
+Source: CA Mock – MS Word & Excel
+
+Q: Ctrl + O and Ctrl + F12 both relate to opening a file. What is the difference in Word 2013 and later?
+A) Ctrl + O opens a new document; Ctrl + F12 opens a file
+B) Ctrl + O opens the Backstage Open screen; Ctrl + F12 opens the classic Open dialog box *
+C) Both open the Save As dialog box
+D) Ctrl + O opens a recent file; Ctrl + F12 closes the file
+E) None of these
+EXP: In modern Word, Ctrl + O shows File → Open (Backstage); Ctrl + F12 goes straight to the Open dialog box.
+Source: CA Mock – MS Word & Excel
+
+Q: Which shortcut makes the '2' in H2O a subscript?
+A) Ctrl + = *
+B) Alt + =
+C) Ctrl + −
+D) Ctrl + Shift + +
+E) None of these
+EXP: Ctrl + = = Subscript. Ctrl + Shift + + = Superscript.
+Source: CA Mock – MS Word & Excel
+
+Q: Which shortcut is used for superscript, as in x²?
+A) Ctrl + Shift + S
+B) Ctrl + Shift + + *
+C) Ctrl + =
+D) Alt + Shift + +
+E) None of these
+EXP: Superscript = Ctrl + Shift + + (i.e. Ctrl + Shift + =).
+Source: CA Mock – MS Word & Excel
+
+Q: Shift + F3 in MS Word is used to:
+A) Open the Thesaurus
+B) Find the next match
+C) Change the case of selected text *
+D) Insert a function
+E) None of these
+EXP: Shift + F3 = Change Case. Shift + F7 = Thesaurus. In Excel, Shift + F3 = Insert Function.
+Source: CA Mock – MS Word & Excel
+
+Q: If Shift + F3 is pressed repeatedly on selected text, Word cycles through:
+A) UPPERCASE, Sentence case and tOGGLE cASE
+B) Bold, Italic and Underline
+C) UPPERCASE, lowercase and Capitalize Each Word *
+D) Sentence case only
+E) None of these
+EXP: Shift + F3 cycles 3 states: UPPERCASE → lowercase → Capitalize Each Word. Sentence case and tOGGLE cASE are only in the Change Case button.
+Source: CA Mock – MS Word & Excel
+
+Q: Consider the following statements:
+1. Ctrl + Shift + > increases the font to the next size in the font-size list.
+2. Ctrl + \] increases the font size by exactly 1 point.
+3. Ctrl + Shift + < and Ctrl + \[ decrease the font size.
+Which of the statements given above is/are correct?
+A) 2 and 3 only
+B) 1 and 2 only
+C) 1, 2 and 3 *
+D) 1 only
+E) None of these
+EXP: All are correct. Ctrl + Shift + > jumps 11 → 12 → 14 (list sizes); Ctrl + ] / [ change by 1 pt.
+Source: CA Mock – MS Word & Excel
+
+Q: Ctrl + E in MS Word:
+A) Erases formatting
+B) Center aligns the paragraph *
+C) Opens Edit mode
+D) Sends the document by email
+E) None of these
+EXP: Ctrl + E = Center. Memory: L-E-R-J = Left, cEntre, Right, Justify. In Excel, Ctrl + E = Flash Fill.
+Source: CA Mock – MS Word & Excel
+
+Q: Ctrl + J in MS Word is used to:
+A) Jump to a page
+B) Justify the paragraph *
+C) Insert the date
+D) Join two paragraphs
+E) None of these
+EXP: Ctrl + J = Justify (text touches both left and right margins).
+Source: CA Mock – MS Word & Excel
+
+Q: What does Ctrl + 5 do in MS Word?
+A) Sets 5-point spacing
+B) Applies strikethrough
+C) Sets 1.5 line spacing *
+D) Applies Heading 5
+E) None of these
+EXP: Ctrl + 5 = 1.5 line spacing in Word. In Excel, Ctrl + 5 = Strikethrough.
+Source: CA Mock – MS Word & Excel
+
+Q: Ctrl + 2 in MS Word applies:
+A) Double line spacing *
+B) Two-column layout
+C) A jump to page 2
+D) Heading 2 style
+E) None of these
+EXP: Ctrl + 1 = single, Ctrl + 2 = double, Ctrl + 5 = 1.5 spacing. Heading 2 = Ctrl + Alt + 2.
+Source: CA Mock – MS Word & Excel
+
+Q: Which pair of shortcuts indents and outdents a paragraph in MS Word?
+A) Ctrl + T / Ctrl + Shift + T
+B) Ctrl + M / Ctrl + Shift + M *
+C) Ctrl + I / Ctrl + Shift + I
+D) Alt + M / Alt + Shift + M
+E) None of these
+EXP: Ctrl + M = indent, Ctrl + Shift + M = outdent. Ctrl + T / Ctrl + Shift + T = hanging indent / remove it.
+Source: CA Mock – MS Word & Excel
+
+Q: Ctrl + T in MS Word creates a:
+A) Text box
+B) Thesaurus lookup
+C) Table
+D) Hanging indent *
+E) None of these
+EXP: Ctrl + T = Hanging indent in Word. In Excel, Ctrl + T = Create Table.
+Source: CA Mock – MS Word & Excel
+
+Q: Ctrl + D in MS Word:
+A) Opens the Font dialog box *
+B) Fills the cell above downwards
+C) Duplicates the current line
+D) Deletes the previous word
+E) None of these
+EXP: Ctrl + D = Font dialog in Word. In Excel, Ctrl + D = Fill Down.
+Source: CA Mock – MS Word & Excel
+
+Q: Consider the following statements:
+1. Ctrl + Shift + D applies double underline.
+2. Ctrl + Shift + A applies ALL CAPS.
+3. Ctrl + Shift + K applies SMALL CAPS.
+4. Ctrl + 5 applies strikethrough in Word.
+Which of the statements given above is/are correct?
+A) 2 and 3 only
+B) 1, 2, 3 and 4
+C) 1 and 4 only
+D) 1, 2 and 3 only *
+E) None of these
+EXP: Statement 4 is wrong: Word has no default strikethrough shortcut; Ctrl + 5 = 1.5 spacing (strikethrough is Ctrl + 5 in Excel).
+Source: CA Mock – MS Word & Excel
+
+Q: Ctrl + Space in MS Word:
+A) Removes paragraph formatting
+B) Selects the whole column
+C) Inserts a non-breaking space
+D) Removes manual character formatting *
+E) None of these
+EXP: Ctrl + Space = clear character formatting; Ctrl + Q = clear paragraph formatting. (Excel: Ctrl + Space selects a column.)
+Source: CA Mock – MS Word & Excel
+
+Q: Ctrl + Q in MS Word:
+A) Quits Word
+B) Starts a quick print
+C) Removes paragraph formatting *
+D) Removes character formatting
+E) None of these
+EXP: Ctrl + Q = remove paragraph formatting (alignment, indent, spacing).
+Source: CA Mock – MS Word & Excel
+
+Q: Which shortcut shows or hides formatting marks such as ¶ in Word?
+A) Ctrl + Shift + 8 *
+B) Ctrl + 8
+C) Ctrl + Shift + P
+D) Alt + 8
+E) None of these
+EXP: Ctrl + Shift + 8 (Ctrl + *) toggles Show/Hide ¶.
+Source: CA Mock – MS Word & Excel
+
+Q: What is the default paragraph alignment in MS Word?
+A) Center
+B) Left *
+C) Right
+D) Justify
+E) None of these
+EXP: Left alignment is the default (Ctrl + L).
+Source: CA Mock – MS Word & Excel
+
+Q: Justified text in MS Word means the text is:
+A) Aligned with a hanging indent
+B) Aligned only with the right margin
+C) Aligned evenly with both the left and right margins *
+D) Centred between the margins
+E) None of these
+EXP: Justify (Ctrl + J) adds spacing between words so lines touch both margins.
+Source: CA Mock – MS Word & Excel
+
+Q: Which shortcut opens the Font dialog box in Word, and which one copies only the formatting of the selection?
+A) Ctrl + D and Ctrl + Shift + C *
+B) Ctrl + Shift + F and Ctrl + Alt + C
+C) Ctrl + F and Ctrl + C
+D) Ctrl + D and Ctrl + Alt + C
+E) None of these
+EXP: Ctrl + D = Font dialog. Ctrl + Shift + C / Ctrl + Shift + V = copy / paste formatting (keyboard Format Painter).
+Source: CA Mock – MS Word & Excel
+
+Q: Ctrl + Home in MS Word moves the cursor to the:
+A) Beginning of the document *
+B) Home tab of the ribbon
+C) Beginning of the current line
+D) Top of the current page
+E) None of these
+EXP: Home = start of line; Ctrl + Home = start of document; Ctrl + End = end of document.
+Source: CA Mock – MS Word & Excel
+
+Q: Ctrl + ↓ in MS Word moves the cursor:
+A) To the next page
+B) To the end of the document
+C) To the next paragraph *
+D) To the next line
+E) None of these
+EXP: Ctrl + ↑ / ↓ = one paragraph up/down. Ctrl + ← / → = one word left/right.
+Source: CA Mock – MS Word & Excel
+
+Q: Ctrl + → in MS Word moves the cursor:
+A) To the next page
+B) To the end of the line
+C) One word to the right *
+D) One character to the right
+E) None of these
+EXP: Ctrl + ← / → = one word; End = end of line.
+Source: CA Mock – MS Word & Excel
+
+Q: Which shortcut opens 'Go To' to jump to a specific page in Word?
+A) Shift + G
+B) Ctrl + P
+C) Ctrl + G *
+D) Alt + G
+E) None of these
+EXP: Ctrl + G (or F5) opens Find & Replace → Go To.
+Source: CA Mock – MS Word & Excel
+
+Q: Shift + F5 in MS Word:
+A) Finds the next match
+B) Returns the cursor to the last edit location *
+C) Refreshes the document
+D) Starts the slide show from the current slide
+E) None of these
+EXP: Shift + F5 = go back to the previous editing location. (Starting a slide show from the current slide is the PowerPoint use.)
+Source: CA Mock – MS Word & Excel
+
+Q: Ctrl + Enter in MS Word inserts a:
+A) Column break
+B) Line break
+C) Page break *
+D) Section break
+E) None of these
+EXP: Ctrl + Enter = page break; Shift + Enter = line break; Ctrl + Shift + Enter = column break.
+Source: CA Mock – MS Word & Excel
+
+Q: Shift + Enter in MS Word inserts a:
+A) Column break
+B) Line break within the same paragraph *
+C) Page break
+D) New paragraph
+E) None of these
+EXP: Shift + Enter starts a new line without starting a new paragraph. Enter = new paragraph.
+Source: CA Mock – MS Word & Excel
+
+Q: Shift + F7 in MS Word opens the:
+A) Word Count dialog
+B) Thesaurus *
+C) Change Case option
+D) Spelling & Grammar check
+E) None of these
+EXP: F7 = Spelling & Grammar; Shift + F7 = Thesaurus; Shift + F3 = Change Case.
+Source: CA Mock – MS Word & Excel
+
+Q: Alt + Shift + D in MS Word:
+A) Inserts the current date as a date field *
+B) Applies double underline
+C) Duplicates the paragraph
+D) Deletes the current word
+E) None of these
+EXP: Alt + Shift + D = Date, Alt + Shift + T = Time — both inserted as updatable fields.
+Source: CA Mock – MS Word & Excel
+
+Q: F4 in MS Word is used to:
+A) Find the next match
+B) Toggle absolute references
+C) Repeat the last action *
+D) Close the window
+E) None of these
+EXP: F4 = Repeat last action in Word. In Excel (while editing a formula), F4 toggles $ references.
+Source: CA Mock – MS Word & Excel
+
+Q: Ctrl + F6 in MS Word:
+A) Opens Help
+B) Switches to the next open Word document window *
+C) Refreshes fields
+D) Moves focus to the ribbon
+E) None of these
+EXP: Ctrl + F6 = switch between open documents.
+Source: CA Mock – MS Word & Excel
+
+Q: Ctrl + K in MS Word is used to:
+A) Change character kerning
+B) Insert a hyperlink *
+C) Insert a bookmark
+D) Keep lines together
+E) None of these
+EXP: Ctrl + K = Insert Hyperlink (same in Excel).
+Source: CA Mock – MS Word & Excel
+
+Q: Consider the following statements:
+1. Double-clicking a word selects that word.
+2. Triple-clicking inside a paragraph selects the whole paragraph.
+3. Ctrl + click inside a sentence selects that sentence.
+Which of the statements given above is/are correct?
+A) 1 only
+B) 1 and 2 only
+C) 2 and 3 only
+D) 1, 2 and 3 *
+E) None of these
+EXP: All correct. In the left margin: click = line, double-click = paragraph, triple-click = whole document.
+Source: CA Mock – MS Word & Excel
+
+Q: Which shortcut turns Track Changes on or off in MS Word?
+A) Ctrl + E
+B) Ctrl + Alt + T
+C) Ctrl + Shift + T
+D) Ctrl + Shift + E *
+E) None of these
+EXP: Ctrl + Shift + E = Track Changes (Review tab).
+Source: CA Mock – MS Word & Excel
+
+Q: Which shortcut inserts a new comment in MS Word?
+A) Ctrl + M
+B) Alt + C
+C) Ctrl + Alt + M *
+D) Ctrl + Shift + M
+E) None of these
+EXP: Ctrl + Alt + M = New Comment. Ctrl + M = indent; Ctrl + Shift + M = outdent. (Shift + F2 adds a comment/note in Excel.)
+Source: CA Mock – MS Word & Excel
+
+Q: Which shortcut opens the Word Count dialog in MS Word?
+A) Ctrl + Shift + G *
+B) Ctrl + Shift + W
+C) Alt + W
+D) Ctrl + W
+E) None of these
+EXP: Ctrl + Shift + G = Word Count. Ctrl + Shift + W = underline words only; Ctrl + W = close.
+Source: CA Mock – MS Word & Excel
+
+Q: Ctrl + Alt + F in MS Word inserts a:
+A) Font dialog
+B) Footnote *
+C) Form field
+D) Find box
+E) None of these
+EXP: Ctrl + Alt + F = Footnote, Ctrl + Alt + D = Endnote (References tab).
+Source: CA Mock – MS Word & Excel
+
+Q: Consider the following statements:
+1. F5 and Ctrl + G both open the Go To option in Word.
+2. Shift + Home selects text from the cursor to the beginning of the line.
+3. Ctrl + Shift + End selects text from the cursor to the end of the document.
+Which of the statements given above is/are correct?
+A) 1 and 3 only
+B) 1 and 2 only
+C) 2 and 3 only
+D) 1, 2 and 3 *
+E) None of these
+EXP: All three are correct: Shift extends selection with any navigation key.
+Source: CA Mock – MS Word & Excel
+
+Q: MS Excel is mainly used for:
+A) Writing and printing letters
+B) Creating slide presentations
+C) Designing database relationships
+D) Calculations, data analysis and tabular data management using rows and columns *
+E) None of these
+EXP: Excel = spreadsheet software: cells in rows (numbers) and columns (letters).
+Source: CA Mock – MS Word & Excel
+
+Q: The intersection of a row and a column in Excel is called a:
+A) Field
+B) Range
+C) Cell *
+D) Record
+E) None of these
+EXP: Cell address = column letter + row number, e.g. B5.
+Source: CA Mock – MS Word & Excel
+
+Q: How many rows does a worksheet have in Excel 2007 and later?
+A) 65,536
+B) 16,384
+C) 1,048,576 *
+D) 10,00,000
+E) None of these
+EXP: 1,048,576 rows (2^20) × 16,384 columns (2^14). Excel 2003: 65,536 × 256.
+Source: CA Mock – MS Word & Excel
+
+Q: What is the last column heading in a worksheet of Excel 2007 and later?
+A) ZZZ
+B) IV
+C) XFF
+D) XFD *
+E) None of these
+EXP: 16,384th column = XFD. In Excel 2003 the last column was IV (256).
+Source: CA Mock – MS Word & Excel
+
+Q: Consider the following statements:
+1. An Excel 2007+ worksheet has 2²⁰ rows.
+2. It has 2¹⁴ columns.
+3. In Excel 2003, a worksheet had 65,536 rows and 256 columns.
+Which of the statements given above is/are correct?
+A) 2 and 3 only
+B) 1, 2 and 3 *
+C) 1 only
+D) 1 and 2 only
+E) None of these
+EXP: 2^20 = 1,048,576 rows, 2^14 = 16,384 columns; Excel 2003 = 2^16 rows × 2^8 columns.
+Source: CA Mock – MS Word & Excel
+
+Q: What is the zoom range available in MS Excel?
+A) 10% to 500%
+B) 10% to 400% *
+C) 1% to 1000%
+D) 25% to 400%
+E) None of these
+EXP: Excel: 10%–400% (official Microsoft limit). Word: 10%–500%.
+Source: CA Mock – MS Word & Excel
+
+Q: What is the maximum number of characters a single Excel cell can contain?
+A) 255
+B) 8,192
+C) 65,535
+D) 32,767 *
+E) None of these
+EXP: 32,767 characters per cell. 8,192 = maximum formula length; 255 = column width / function arguments.
+Source: CA Mock – MS Word & Excel
+
+Q: The Name Box in Excel displays:
+A) The file name of the workbook
+B) The name of the active sheet
+C) The address or name of the active cell *
+D) The formula of the active cell
+E) None of these
+EXP: Name Box (left of the Formula Bar) shows the active cell address, e.g. C7. The Formula Bar shows the content/formula.
+Source: CA Mock – MS Word & Excel
+
+Q: Which extension is used for a macro-enabled Excel workbook?
+A) .xlsm *
+B) .xlsx
+C) .xlsb
+D) .xltx
+E) None of these
+EXP: .xlsm = macro-enabled. .xlsx = default, .xltx = template, .xlsb = binary.
+Source: CA Mock – MS Word & Excel
+
+Q: Consider the following statements:
+1. A CSV file stores data as plain text with values separated by commas.
+2. A CSV file can keep only one worksheet.
+3. A CSV file keeps cell formatting and formulas.
+Which of the statements given above is/are correct?
+A) 1 only
+B) 2 and 3 only
+C) 1, 2 and 3
+D) 1 and 2 only *
+E) None of these
+EXP: CSV saves only values of one sheet as plain text — formatting and formulas are lost.
+Source: CA Mock – MS Word & Excel
+
+Q: Conditional Formatting in Excel is found in which tab?
+A) Home *
+B) Formulas
+C) Insert
+D) Data
+E) None of these
+EXP: Home → Styles → Conditional Formatting (e.g. turn cells red if value < 50).
+Source: CA Mock – MS Word & Excel
+
+Q: To allow only whole numbers between 1 and 100 in a cell, which Excel feature is used?
+A) Data Validation *
+B) Flash Fill
+C) Conditional Formatting
+D) Protect Sheet
+E) None of these
+EXP: Data Validation (Data tab) controls what can be entered in a cell; it can also create drop-down lists.
+Source: CA Mock – MS Word & Excel
+
+Q: Which shortcut runs Flash Fill in Excel?
+A) Alt + F
+B) Ctrl + D
+C) Ctrl + E *
+D) Ctrl + F
+E) None of these
+EXP: Flash Fill (Excel 2013+) = Ctrl + E; it detects a pattern and completes the column.
+Source: CA Mock – MS Word & Excel
+
+Q: Consider the following statements:
+1. A PivotTable summarises large datasets.
+2. A PivotTable is inserted from the Insert tab.
+3. A PivotChart is a chart based on a PivotTable.
+Which of the statements given above is/are correct?
+A) 2 only
+B) 1 and 2 only
+C) 1 and 3 only
+D) 1, 2 and 3 *
+E) None of these
+EXP: All correct. Fields are dragged into Rows, Columns, Values and Filters.
+Source: CA Mock – MS Word & Excel
+
+Q: How many worksheets does a new blank workbook contain by default in Excel 2013 and later?
+A) 1 *
+B) 3
+C) 5
+D) 16
+E) None of these
+EXP: Excel 2013+ opens with 1 sheet; Excel 2007/2010 opened with 3. Maximum sheets = limited by available memory.
+Source: CA Mock – MS Word & Excel
+
+Q: Protect Sheet and Protect Workbook options are found in which Excel tab?
+A) View
+B) Data
+C) Review *
+D) Home
+E) None of these
+EXP: Review → Protect Sheet / Protect Workbook. File → Info → Encrypt with Password sets an opening password.
+Source: CA Mock – MS Word & Excel
+
+Q: Freeze Panes, which keeps headings visible while scrolling, is in which Excel tab?
+A) Page Layout
+B) Review
+C) View *
+D) Data
+E) None of these
+EXP: View → Freeze Panes.
+Source: CA Mock – MS Word & Excel
+
+Q: Consider the following statements:
+1. The fill handle is the small square at the bottom-right corner of a selection.
+2. Dragging the fill handle over 1, 2 continues the series 3, 4, 5…
+3. AutoFill works only with numbers, not with month names.
+Which of the statements given above is/are correct?
+A) 1, 2 and 3
+B) 3 only
+C) 2 and 3 only
+D) 1 and 2 only *
+E) None of these
+EXP: AutoFill also continues text series like Jan, Feb… or Mon, Tue…, so statement 3 is wrong.
+Source: CA Mock – MS Word & Excel
+
+Q: Which of the following is an absolute cell reference?
+A) A$1
+B) $A$1 *
+C) #A#1
+D) A1
+E) None of these
+EXP: $A$1 locks both column and row. A1 = relative; A$1 / $A1 = mixed.
+Source: CA Mock – MS Word & Excel
+
+Q: Consider the following statements:
+1. A$1 keeps the row fixed when the formula is copied.
+2. $A1 keeps the column fixed when the formula is copied.
+3. Both A$1 and $A1 are mixed references.
+Which of the statements given above is/are correct?
+A) 1, 2 and 3 *
+B) 3 only
+C) 1 and 3 only
+D) 2 and 3 only
+E) None of these
+EXP: Both forms are mixed references; the $ locks whatever follows it. (The source PDF showed only A$1.)
+Source: CA Mock – MS Word & Excel
+
+Q: While editing a formula containing A1, pressing F4 repeatedly changes the reference in which order?
+A) A$1 → $A1 → $A$1 → A1
+B) $A$1 → A$1 → $A1 → A1 *
+C) $A$1 → $A1 → A$1 → A1
+D) $A1 → A$1 → $A$1 → A1
+E) None of these
+EXP: F4 cycle: A1 → $A$1 → A$1 → $A1 → back to A1.
+Source: CA Mock – MS Word & Excel
+
+Q: Cell C1 contains =A1+B1. It is copied to C3. What will C3 contain?
+A) =A2+B2
+B) =A1+B1
+C) =C1+D1
+D) =A3+B3 *
+E) None of these
+EXP: Relative references move with the copy: two rows down, so A1 → A3 and B1 → B3.
+Source: CA Mock – MS Word & Excel
+
+Q: Cell C1 contains =$A$1\*B1. It is copied to D2. What will D2 contain?
+A) =$A$1*C2 *
+B) =$B$2*C2
+C) =$A$1*B1
+D) =A2*C2
+E) None of these
+EXP: Copy moves 1 column right and 1 row down: $A$1 stays, B1 → C2.
+Source: CA Mock – MS Word & Excel
+
+Q: Cell C3 contains =A$1+$B2. It is copied to E5. What will E5 contain?
+A) =C$3+$B4
+B) =C$1+$B4 *
+C) =C$1+$D4
+D) =A$1+$B4
+E) None of these
+EXP: Move = +2 columns, +2 rows. A$1: column moves (A→C), row locked → C$1. $B2: column locked, row moves (2→4) → $B4.
+Source: CA Mock – MS Word & Excel
+
+Q: What is the result of the Excel formula =-2^2 ?
+A) -2
+B) 0
+C) 4 *
+D) -4
+E) None of these
+EXP: In Excel, negation has higher precedence than ^, so it is (-2)^2 = 4. A classic trap.
+Source: CA Mock – MS Word & Excel
+
+Q: What is the result of =10+20/10\*2 in Excel?
+A) 14 *
+B) 6
+C) 30
+D) 12
+E) None of these
+EXP: 20/10 = 2, 2*2 = 4 (same level, left to right), 10 + 4 = 14.
+Source: CA Mock – MS Word & Excel
+
+Q: What is the result of =2^3^2 in Excel?
+A) 64 *
+B) 512
+C) 12
+D) 36
+E) None of these
+EXP: Excel evaluates ^ left to right: (2^3)^2 = 8^2 = 64. (Mathematics would give 2^9 = 512.)
+Source: CA Mock – MS Word & Excel
+
+Q: Among ^, \*, & and negation (−), which operator does Excel evaluate first?
+A) & (concatenation)
+B) * (multiplication)
+C) ^ (exponent)
+D) Negation (−) *
+E) None of these
+EXP: Order: reference operators → negation → % → ^ → * / → + − → & → comparison.
+Source: CA Mock – MS Word & Excel
+
+Q: What is the result of =50%\*200 in Excel?
+A) 10000
+B) 100 *
+C) 250
+D) 0.25
+E) None of these
+EXP: 50% = 0.5; 0.5 × 200 = 100.
+Source: CA Mock – MS Word & Excel
+
+Q: Which is the 'not equal to' operator in Excel?
+A) =/=
+B) <> *
+C) !=
+D) ><
+E) None of these
+EXP: Excel comparison operators: =, <, >, <=, >=, <>.
+Source: CA Mock – MS Word & Excel
+
+Q: What is the result of ="IBPS"&"RRB" ?
+A) IBPS RRB
+B) IBPSRRB *
+C) #VALUE!
+D) IBPS&RRB
+E) None of these
+EXP: & joins text exactly as given — no space is added.
+Source: CA Mock – MS Word & Excel
+
+Q: How do you refer to cell A1 of Sheet2 from a formula in Sheet1?
+A) =Sheet2:A1
+B) =[Sheet2]A1
+C) =Sheet2.A1
+D) =Sheet2!A1 *
+E) None of these
+EXP: Sheet reference uses '!'. Another workbook: =[Book2.xlsx]Sheet1!A1.
+Source: CA Mock – MS Word & Excel
+
+Q: Consider the following statements:
+1. The colon (:) operator creates a range, e.g. A1:A5.
+2. The comma (,) operator creates a union, e.g. A1,C1.
+3. A space between two ranges gives their intersection.
+Which of the statements given above is/are correct?
+A) 1 and 2 only
+B) 1, 2 and 3 *
+C) 2 and 3 only
+D) 1 only
+E) None of these
+EXP: These are the three reference operators. A space between ranges that do not meet returns #NULL!.
+Source: CA Mock – MS Word & Excel
+
+Q: A formula in Excel must begin with:
+A) An at sign (@)
+B) A dollar sign ($)
+C) An equal sign (=) *
+D) A hash (#)
+E) None of these
+EXP: Formulas start with =. $ is used for absolute references; # appears in error values.
+Source: CA Mock – MS Word & Excel
+
+Q: What is the result of =(10+20)/10 in Excel?
+A) 2
+B) 30
+C) 12
+D) 3 *
+E) None of these
+EXP: Brackets are evaluated first: 30/10 = 3.
+Source: CA Mock – MS Word & Excel
+
+Q: What is the result of =INT(-7.9) in Excel?
+A) -8 *
+B) 7
+C) -7.9
+D) -7
+E) None of these
+EXP: INT rounds DOWN to the nearest integer, so -7.9 → -8. (The PDF's 'removes decimal' is not exact for negative numbers.)
+Source: CA Mock – MS Word & Excel
+
+Q: What is the result of =TRUNC(-7.9) in Excel?
+A) 0
+B) -8
+C) -7 *
+D) 8
+E) None of these
+EXP: TRUNC just cuts off the decimal part: -7. Compare INT(-7.9) = -8.
+Source: CA Mock – MS Word & Excel
+
+Q: What is the result of =ROUND(1234.567,-2)?
+A) 1230
+B) 1234.57
+C) 1234.56
+D) 1200 *
+E) None of these
+EXP: A negative digits argument rounds to the left of the decimal point: hundreds → 1200.
+Source: CA Mock – MS Word & Excel
+
+Q: What is the result of =ROUND(3.14159,2)?
+A) 3.15
+B) 3
+C) 3.14 *
+D) 3.141
+E) None of these
+EXP: 2 decimal places: 3.14 (third digit 1 < 5, so no round-up).
+Source: CA Mock – MS Word & Excel
+
+Q: What is the result of =MOD(17,5)?
+A) 12
+B) 3
+C) 2 *
+D) 3.4
+E) None of these
+EXP: MOD returns the remainder: 17 = 5 × 3 + 2.
+Source: CA Mock – MS Word & Excel
+
+Q: Cells A1:A5 contain 10, IBPS, (blank), 20 and 5. What do =COUNT(A1:A5) and =COUNTA(A1:A5) return?
+A) 3 and 5
+B) 4 and 4
+C) 4 and 5
+D) 3 and 4 *
+E) None of these
+EXP: COUNT counts numbers only (10, 20, 5) = 3. COUNTA counts non-empty cells = 4.
+Source: CA Mock – MS Word & Excel
+
+Q: A1 = 10, A2 = 20, A3 is blank and A4 = 30. What is =AVERAGE(A1:A4)?
+A) 20 *
+B) #DIV/0!
+C) 15
+D) 30
+E) None of these
+EXP: AVERAGE ignores blank cells: (10 + 20 + 30) / 3 = 20.
+Source: CA Mock – MS Word & Excel
+
+Q: A1 = 10, A2 = 20, A3 = 0 and A4 = 30. What is =AVERAGE(A1:A4)?
+A) 20
+B) 60
+C) 30
+D) 15 *
+E) None of these
+EXP: Zero is a number and is counted: 60 / 4 = 15.
+Source: CA Mock – MS Word & Excel
+
+Q: Which shortcut inserts AutoSum in Excel?
+A) Alt + S
+B) Ctrl + =
+C) Alt + = *
+D) Shift + =
+E) None of these
+EXP: Alt + = inserts =SUM() for the adjacent range.
+Source: CA Mock – MS Word & Excel
+
+Q: A1 contains 50. What does =IF(A1>50,"Pass","Fail") return?
+A) TRUE
+B) #VALUE!
+C) Fail *
+D) Pass
+E) None of these
+EXP: 50 > 50 is FALSE, so value_if_false = "Fail".
+Source: CA Mock – MS Word & Excel
+
+Q: What does =AND(5>3, 2>4) return?
+A) 0
+B) #N/A
+C) FALSE *
+D) TRUE
+E) None of these
+EXP: AND is TRUE only if all conditions are TRUE; 2 > 4 is FALSE.
+Source: CA Mock – MS Word & Excel
+
+Q: What does =OR(5>3, 2>4) return?
+A) FALSE
+B) TRUE *
+C) 1
+D) #VALUE!
+E) None of these
+EXP: OR is TRUE if at least one condition is TRUE.
+Source: CA Mock – MS Word & Excel
+
+Q: What does =NOT(10>5) return?
+A) TRUE
+B) FALSE *
+C) 10
+D) 5
+E) None of these
+EXP: 10 > 5 is TRUE; NOT reverses it to FALSE.
+Source: CA Mock – MS Word & Excel
+
+Q: Consider the following statements:
+1. IFERROR returns a value you specify if a formula results in an error.
+2. IFS (Excel 2019+) tests several conditions without nesting IFs.
+3. In Excel 365, IF functions can be nested up to only 7 levels.
+Which of the statements given above is/are correct?
+A) 1 and 2 only *
+B) 1 only
+C) 2 and 3 only
+D) 1, 2 and 3
+E) None of these
+EXP: Nesting limit is 64 levels since Excel 2007; 7 levels was the Excel 2003 limit.
+Source: CA Mock – MS Word & Excel
+
+Q: Which is the correct way to count cells greater than 50 in A1:A10?
+A) =COUNTIF(">50",A1:A10)
+B) =COUNTIF(A1:A10,">50") *
+C) =COUNTIF(A1:A10,>50)
+D) =COUNT(A1:A10,>50)
+E) None of these
+EXP: COUNTIF(range, criteria); a criteria with an operator must be inside quotes.
+Source: CA Mock – MS Word & Excel
+
+Q: What does =SUMIF(A1:A5,">10",B1:B5) calculate?
+A) The count of B1:B5 values greater than 10
+B) The sum of values in B1:B5 whose matching cell in A1:A5 is greater than 10 *
+C) The sum of B1:B5 values greater than 10
+D) The sum of A1:A5 values greater than 10
+E) None of these
+EXP: SUMIF(range, criteria, [sum_range]): the test is on A1:A5, the adding is on B1:B5.
+Source: CA Mock – MS Word & Excel
+
+Q: What does =XOR(TRUE,TRUE) return?
+A) #VALUE!
+B) TRUE
+C) FALSE *
+D) 2
+E) None of these
+EXP: XOR is TRUE only when an odd number of arguments are TRUE; two TRUEs → FALSE.
+Source: CA Mock – MS Word & Excel
+
+Q: What is the result of =PRODUCT(2,3,4)?
+A) 10
+B) 9
+C) 234
+D) 24 *
+E) None of these
+EXP: PRODUCT multiplies all arguments: 2 × 3 × 4 = 24.
+Source: CA Mock – MS Word & Excel
+
+Q: What is the result of =ABS(-15)+SQRT(16)?
+A) 19 *
+B) 11
+C) 31
+D) -11
+E) None of these
+EXP: ABS(-15) = 15, SQRT(16) = 4, total 19.
+Source: CA Mock – MS Word & Excel
+
+Q: Consider the following statements:
+1. =MIN(A1:A5) returns the smallest number in the range.
+2. =MAX(A1:A5) returns the largest number in the range.
+3. =ROUND(A1,2) removes all decimals from A1.
+Which of the statements given above is/are correct?
+A) 1, 2 and 3
+B) 2 and 3 only
+C) 1 only
+D) 1 and 2 only *
+E) None of these
+EXP: ROUND(A1,2) rounds to 2 decimal places; it does not remove decimals.
+Source: CA Mock – MS Word & Excel
+
+Q: What is the result of =LEFT("BANKING",4)?
+A) BANK *
+B) ING
+C) KING
+D) BANKI
+E) None of these
+EXP: LEFT returns the first n characters.
+Source: CA Mock – MS Word & Excel
+
+Q: What is the result of =RIGHT("IBPS RRB",3)?
+A) RRB *
+B) IBP
+C) RR
+D) S R
+E) None of these
+EXP: RIGHT returns the last n characters.
+Source: CA Mock – MS Word & Excel
+
+Q: What is the result of =LEN("IBPS RRB")?
+A) 7
+B) 9
+C) 2
+D) 8 *
+E) None of these
+EXP: LEN counts every character including the space: 4 + 1 + 3 = 8.
+Source: CA Mock – MS Word & Excel
+
+Q: What is the result of =MID("COMPUTER",4,3)?
+A) PUT *
+B) MPU
+C) UTE
+D) PUTER
+E) None of these
+EXP: MID(text, start, count): start at the 4th character (P) and take 3 → PUT.
+Source: CA Mock – MS Word & Excel
+
+Q: What is the result of =PROPER("it officer")?
+A) IT OFFICER
+B) It Officer *
+C) it Officer
+D) It officer
+E) None of these
+EXP: PROPER capitalises the first letter of each word.
+Source: CA Mock – MS Word & Excel
+
+Q: Cell A1 contains "  IT   Officer " with extra spaces. What does =TRIM(A1) return?
+A) IT Officer (only the outer spaces removed)
+B) IT Officer (one space between the words) *
+C) ITOfficer (no space at all)
+D) The same text unchanged
+E) None of these
+EXP: TRIM removes leading and trailing spaces and reduces inner multiple spaces to one.
+Source: CA Mock – MS Word & Excel
+
+Q: Consider the following statements:
+1. FIND is case-sensitive.
+2. SEARCH is not case-sensitive.
+3. SEARCH supports wildcard characters, FIND does not.
+Which of the statements given above is/are correct?
+A) 1, 2 and 3 *
+B) 1 and 2 only
+C) 1 only
+D) 2 and 3 only
+E) None of these
+EXP: Both return the position of text; FIND is case-sensitive without wildcards, SEARCH is the reverse.
+Source: CA Mock – MS Word & Excel
+
+Q: Consider the following statements:
+1. CONCAT can join a whole range such as A1:A5.
+2. CONCATENATE can join only two text strings.
+3. The & operator can also be used to join text.
+Which of the statements given above is/are correct?
+A) 1, 2 and 3
+B) 1 and 3 only *
+C) 1 only
+D) 2 and 3 only
+E) None of these
+EXP: CONCAT and CONCATENATE both join up to 255 items; CONCATENATE just cannot take a range. (The PDF's 'joins two strings' is incomplete.)
+Source: CA Mock – MS Word & Excel
+
+Q: What is the result of =UPPER("rrb")&LOWER("SO")?
+A) RRB so
+B) rrbSO
+C) RRBso *
+D) RRBSO
+E) None of these
+EXP: UPPER("rrb") = RRB, LOWER("SO") = so, joined without a space.
+Source: CA Mock – MS Word & Excel
+
+Q: What is the result of =LEFT("EXCEL")?
+A) EXCEL
+B) EX
+C) E *
+D) #VALUE!
+E) None of these
+EXP: If the number of characters is omitted, LEFT/RIGHT return 1 character.
+Source: CA Mock – MS Word & Excel
+
+Q: What is the difference between TODAY() and NOW()?
+A) Both return only the date
+B) TODAY returns only the date; NOW returns the date and time *
+C) TODAY is static; NOW updates
+D) TODAY returns date and time; NOW returns only time
+E) None of these
+EXP: Both are volatile (update on recalculation) and take no arguments.
+Source: CA Mock – MS Word & Excel
+
+Q: Which shortcut enters the current date in an Excel cell as a fixed (static) value?
+A) Alt + Shift + D
+B) Ctrl + D
+C) Ctrl + Shift + ;
+D) Ctrl + ; *
+E) None of these
+EXP: Ctrl + ; = static date, Ctrl + Shift + ; = static time. Alt + Shift + D is the Word date shortcut.
+Source: CA Mock – MS Word & Excel
+
+Q: Consider the following statements:
+1. Excel stores dates as serial numbers, where 1 = 1 January 1900.
+2. TODAY() needs a cell reference as its argument.
+3. TODAY() updates when the worksheet recalculates.
+Which of the statements given above is/are correct?
+A) 1 and 3 only *
+B) 1, 2 and 3
+C) 2 and 3 only
+D) 1 only
+E) None of these
+EXP: TODAY() takes no arguments. Because dates are serial numbers, subtracting two dates gives the number of days.
+Source: CA Mock – MS Word & Excel
+
+Q: Cell A1 contains the date 15-Aug-2026. What does =MONTH(A1) return?
+A) 8 *
+B) 15
+C) August
+D) Aug
+E) None of these
+EXP: MONTH returns the month number (1–12). DAY(A1) = 15, YEAR(A1) = 2026.
+Source: CA Mock – MS Word & Excel
+
+Q: Which statement about the DATEDIF function is correct?
+A) It returns the day of the week
+B) It is available only in Excel 365
+C) It works but is hidden — it is not listed in the Insert Function dialog *
+D) It needs the dates as text strings only
+E) None of these
+EXP: DATEDIF(start, end, "Y"/"M"/"D") is an undocumented compatibility function: it works but has no Insert Function entry.
+Source: CA Mock – MS Word & Excel
+
+Q: Which Excel function returns the number of working days between two dates, excluding weekends?
+A) DATEDIF
+B) WEEKDAY
+C) WORKDAYS
+D) NETWORKDAYS *
+E) None of these
+EXP: NETWORKDAYS excludes Saturdays, Sundays and optional holidays. WEEKDAY returns the day number (1 = Sunday by default).
+Source: CA Mock – MS Word & Excel
+
+Q: Cell A1 has 10-Nov-2026 and B1 has 20-Nov-2026. What does =B1-A1 return?
+A) 20-Nov-2026
+B) #VALUE!
+C) 10 *
+D) 0
+E) None of these
+EXP: Dates are serial numbers, so subtraction gives the number of days between them.
+Source: CA Mock – MS Word & Excel
+
+Q: VLOOKUP searches for the lookup value in the:
+A) First column of the table *
+B) Last column of the table
+C) Any column chosen by the user
+D) First row of the table
+E) None of these
+EXP: V = Vertical: it searches down the first column and returns a value from the column number given.
+Source: CA Mock – MS Word & Excel
+
+Q: HLOOKUP searches for the lookup value in the:
+A) Active cell only
+B) First column of the table
+C) First row of the table *
+D) Last row of the table
+E) None of these
+EXP: H = Horizontal: searches across the first row and returns a value from the row number given.
+Source: CA Mock – MS Word & Excel
+
+Q: If the fourth argument (range\_lookup) of VLOOKUP is left out, Excel uses:
+A) Approximate match (TRUE) *
+B) Exact match (FALSE)
+C) An error message
+D) The first row of the table
+E) None of these
+EXP: range_lookup is optional and defaults to TRUE (approximate). Use FALSE or 0 for an exact match.
+Source: CA Mock – MS Word & Excel
+
+Q: Consider the following statements:
+1. VLOOKUP with FALSE as the last argument finds an exact match.
+2. Approximate match needs the first column sorted in ascending order.
+3. VLOOKUP can return a value from a column to the left of the lookup column.
+Which of the statements given above is/are correct?
+A) 1 only
+B) 1, 2 and 3
+C) 1 and 2 only *
+D) 2 and 3 only
+E) None of these
+EXP: VLOOKUP cannot look left. INDEX + MATCH or XLOOKUP can.
+Source: CA Mock – MS Word & Excel
+
+Q: Table A2:C10 has columns ID, Name and Salary. What does =VLOOKUP(105,A2:C10,3,FALSE) return?
+A) The value in row 105 of column C
+B) The third ID in the table
+C) The salary of the employee with ID 105 *
+D) The name of the employee with ID 105
+E) None of these
+EXP: Exact match on 105 in column A, return from the 3rd column (Salary).
+Source: CA Mock – MS Word & Excel
+
+Q: What does VLOOKUP return when the lookup value is not found with an exact match?
+A) #REF!
+B) #VALUE!
+C) #N/A *
+D) 0
+E) None of these
+EXP: #N/A = value not available.
+Source: CA Mock – MS Word & Excel
+
+Q: What does VLOOKUP return if col\_index\_num is greater than the number of columns in the table?
+A) #NAME?
+B) #NUM!
+C) #N/A
+D) #REF! *
+E) None of these
+EXP: A column number outside the table is an invalid reference → #REF!. col_index_num less than 1 → #VALUE!.
+Source: CA Mock – MS Word & Excel
+
+Q: Which Excel function can look up in any direction and uses exact match by default?
+A) XLOOKUP *
+B) LOOKUP
+C) HLOOKUP
+D) VLOOKUP
+E) None of these
+EXP: XLOOKUP (Excel 2021/365) looks left or right, defaults to exact match and has a built-in 'if not found' argument.
+Source: CA Mock – MS Word & Excel
+
+Q: The #DIV/0! error appears when a formula:
+A) Uses a misspelt function name
+B) Divides a number by zero or by an empty cell *
+C) Has a column too narrow to show the value
+D) Refers to a deleted cell
+E) None of these
+EXP: Wrap with IFERROR to show a friendly value instead.
+Source: CA Mock – MS Word & Excel
+
+Q: Which error does =SUMM(A1:A5) produce?
+A) #REF!
+B) #VALUE!
+C) #N/A
+D) #NAME? *
+E) None of these
+EXP: #NAME? = Excel does not recognise the function name (or text without quotes).
+Source: CA Mock – MS Word & Excel
+
+Q: A cell shows ##### in Excel. The most likely reason is:
+A) The function name is wrong
+B) The column is too narrow to display the value *
+C) The lookup value was not found
+D) The formula divides by zero
+E) None of these
+EXP: Widen the column. ##### also appears for negative dates/times.
+Source: CA Mock – MS Word & Excel
+
+Q: What does =SQRT(-1) return in Excel?
+A) #N/A
+B) -1
+C) #NUM! *
+D) #VALUE!
+E) None of these
+EXP: #NUM! = invalid numeric value for the function.
+Source: CA Mock – MS Word & Excel
+
+Q: What does ="A"+1 return in Excel?
+A) #VALUE! *
+B) #NAME?
+C) A1
+D) B
+E) None of these
+EXP: #VALUE! = wrong data type (text used in arithmetic).
+Source: CA Mock – MS Word & Excel
+
+Q: A formula refers to a cell, and that cell's row is then deleted. Which error appears?
+A) #DIV/0!
+B) #REF! *
+C) #NULL!
+D) #N/A
+E) None of these
+EXP: #REF! = invalid cell reference.
+Source: CA Mock – MS Word & Excel
+
+Q: Consider the following statements:
+1. #NULL! appears when the space (intersection) operator is used on ranges that do not intersect.
+2. A circular reference shows the #CIRC! error.
+3. #SPILL! appears when a dynamic-array result cannot spill into the cells it needs.
+Which of the statements given above is/are correct?
+A) 1 only
+B) 1 and 3 only *
+C) 2 and 3 only
+D) 1, 2 and 3
+E) None of these
+EXP: There is no #CIRC! error; a circular reference shows a warning message instead.
+Source: CA Mock – MS Word & Excel
+
+Q: Which Excel chart is best for showing a trend over time, such as stock prices?
+A) Pie chart
+B) Line chart *
+C) Doughnut chart
+D) Bar chart
+E) None of these
+EXP: Line = trend over time. Area chart = line chart with the area below filled.
+Source: CA Mock – MS Word & Excel
+
+Q: Which Excel chart shows proportions or percentages of a whole?
+A) Scatter chart
+B) Line chart
+C) Area chart
+D) Pie chart *
+E) None of these
+EXP: Pie chart = parts of a whole; it can show only one data series.
+Source: CA Mock – MS Word & Excel
+
+Q: Which chart is the horizontal version of a column chart?
+A) Histogram
+B) Line chart
+C) Area chart
+D) Bar chart *
+E) None of these
+EXP: Column = vertical bars; Bar = horizontal bars.
+Source: CA Mock – MS Word & Excel
+
+Q: Which chart is like a pie chart but has a hole in the centre?
+A) Doughnut chart *
+B) Sunburst chart
+C) Area chart
+D) Radar chart
+E) None of these
+EXP: Doughnut chart; unlike Pie it can show more than one data series.
+Source: CA Mock – MS Word & Excel
+
+Q: Which chart shows the relationship between two numeric variables, such as income and loan amount?
+A) Scatter (XY) chart *
+B) Pie chart
+C) Doughnut chart
+D) Column chart
+E) None of these
+EXP: Scatter plots X–Y value pairs to show correlation.
+Source: CA Mock – MS Word & Excel
+
+Q: Pressing F11 after selecting data in Excel:
+A) Creates a chart on a separate chart sheet *
+B) Creates an embedded chart on the same sheet
+C) Opens the Save As dialog
+D) Inserts a new worksheet
+E) None of these
+EXP: F11 = chart sheet; Alt + F1 = embedded chart on the same sheet; Shift + F11 = new worksheet.
+Source: CA Mock – MS Word & Excel
+
+Q: Consider the following statements:
+1. A pie chart displays only one data series.
+2. A doughnut chart can display more than one data series.
+3. The default chart type in Excel is Clustered Column.
+Which of the statements given above is/are correct?
+A) 1 and 2 only
+B) 1, 2 and 3 *
+C) 1 only
+D) 2 and 3 only
+E) None of these
+EXP: All three are correct.
+Source: CA Mock – MS Word & Excel
+
+Q: Sparklines in Excel are:
+A) Animated effects on chart titles
+B) Lines that join two charts
+C) Gridlines of the plot area
+D) Tiny charts placed inside a single cell *
+E) None of these
+EXP: Insert → Sparklines: Line, Column and Win/Loss.
+Source: CA Mock – MS Word & Excel
+
+Q: Charts are inserted in Excel from which tab?
+A) View
+B) Data
+C) Formulas
+D) Insert *
+E) None of these
+EXP: Insert → Charts (also Recommended Charts, from Excel 2013).
+Source: CA Mock – MS Word & Excel
+
+Q: Which chart element tells which colour stands for which data series?
+A) Data label
+B) Gridlines
+C) Legend *
+D) Plot area
+E) None of these
+EXP: The legend identifies each series; data labels show values on the points.
+Source: CA Mock – MS Word & Excel
+
+Q: An Area chart is best described as:
+A) A line chart with the area below the line filled *
+B) A pie chart with a hole
+C) A chart inside a single cell
+D) A horizontal column chart
+E) None of these
+EXP: Area chart = filled line chart; it shows the size of change over time.
+Source: CA Mock – MS Word & Excel
+
+Q: Which Excel chart shows the frequency distribution of data, such as number of customers by age group?
+A) Line chart
+B) Histogram *
+C) Pie chart
+D) Doughnut chart
+E) None of these
+EXP: Histogram (Excel 2016+) groups data into bins and shows how many values fall in each.
+Source: CA Mock – MS Word & Excel
+
+Q: What does Ctrl + E do in MS Word and in MS Excel respectively?
+A) Edit mode in both
+B) Flash Fill in Word; Center align in Excel
+C) Email the file in both
+D) Center align in Word; Flash Fill in Excel *
+E) None of these
+EXP: Same key, different job — a favourite trap.
+Source: CA Mock – MS Word & Excel
+
+Q: What does Ctrl + D do in MS Word and in MS Excel respectively?
+A) Deletes a word in both
+B) Opens the Font dialog in Word; Fill Down in Excel *
+C) Duplicates the file in both
+D) Fill Down in Word; Font dialog in Excel
+E) None of these
+EXP: Word: Ctrl + D = Font dialog. Excel: Ctrl + D copies the cell above into the selection.
+Source: CA Mock – MS Word & Excel
+
+Q: What does Ctrl + 5 do in MS Word and in MS Excel respectively?
+A) Heading 5 in both
+B) 1.5 line spacing in Word; Strikethrough in Excel *
+C) Strikethrough in Word; 1.5 line spacing in Excel
+D) Zoom to 50% in both
+E) None of these
+EXP: Word has no default strikethrough shortcut; Excel uses Ctrl + 5.
+Source: CA Mock – MS Word & Excel
+
+Q: What does Shift + F3 do in MS Word and in MS Excel respectively?
+A) Find Next in both
+B) Insert Function in Word; Change Case in Excel
+C) Thesaurus in both
+D) Change Case in Word; Insert Function in Excel *
+E) None of these
+EXP: Shift + F3: Word cycles case; Excel opens the Insert Function dialog.
+Source: CA Mock – MS Word & Excel
+
+Q: In Excel, a range is selected, a value is typed and Ctrl + Enter is pressed. What happens?
+A) The value moves down one cell
+B) Only the first cell gets the value
+C) The same value is entered in all selected cells *
+D) A page break is inserted
+E) None of these
+EXP: Ctrl + Enter fills the selection in Excel; in Word it inserts a page break.
+Source: CA Mock – MS Word & Excel
+
+Q: Consider the following statements:
+1. F7 opens the spelling check in both Word and Excel.
+2. F12 opens Save As in both Word and Excel.
+3. Ctrl + H opens Replace in both Word and Excel.
+4. Ctrl + T creates a table in both Word and Excel.
+Which of the statements given above is/are correct?
+A) 1, 2 and 3 only *
+B) 2 and 4 only
+C) 1 and 3 only
+D) 1, 2, 3 and 4
+E) None of these
+EXP: Ctrl + T is a hanging indent in Word and Create Table only in Excel.
+Source: CA Mock – MS Word & Excel
+
+Q: In Excel, Alt + Enter while typing in a cell:
+A) Starts a new line within the same cell *
+B) Inserts an embedded chart
+C) Opens cell properties
+D) Moves to the next cell
+E) None of these
+EXP: Alt + Enter = line break inside a cell (in Windows, Alt + Enter elsewhere opens Properties).
+Source: CA Mock – MS Word & Excel
+
+Q: In Excel, Ctrl + \` (grave accent) is used to:
+A) Insert a comment
+B) Insert the current time
+C) Hide the formula bar
+D) Show formulas instead of their results *
+E) None of these
+EXP: Ctrl + ` toggles Show Formulas (also in Formulas tab).
+Source: CA Mock – MS Word & Excel
+
+Q: In Excel, Ctrl + 9 and Ctrl + 0 are used to:
+A) Zoom to 90% and 100%
+B) Insert rows and insert columns
+C) Hide columns and hide rows
+D) Hide selected rows and hide selected columns *
+E) None of these
+EXP: Ctrl + 9 = hide rows, Ctrl + 0 = hide columns.
+Source: CA Mock – MS Word & Excel
+
+Q: Consider the following statements:
+1. Ctrl + ; in Excel enters a static date.
+2. Alt + Shift + D in Word inserts a date field that can be updated.
+3. =TODAY() in Excel gives a date that never changes.
+Which of the statements given above is/are correct?
+A) 1 and 2 only *
+B) 3 only
+C) 1, 2 and 3
+D) 2 and 3 only
+E) None of these
+EXP: =TODAY() is volatile; it changes every day on recalculation.
+Source: CA Mock – MS Word & Excel
+
+Q: A bank officer has principal amounts in B2:B100 and one interest rate in E1. Which formula in C2 can be copied down correctly to C100?
+A) =$B2*E2
+B) =$B$2*E1
+C) =B2*E1
+D) =B2*$E$1 *
+E) None of these
+EXP: The rate cell must be absolute ($E$1); the principal must stay relative (B2 → B3 → …).
+Source: CA Mock – MS Word & Excel
+
+Q: Days overdue are in D2. Which formula marks the loan 'NPA' if overdue days are more than 90, otherwise 'Standard'?
+A) =IF(D2>90,"NPA","Standard") *
+B) =AND(D2>90,"NPA","Standard")
+C) =IF(D2<90,"NPA","Standard")
+D) =IF(D2>90,"Standard","NPA")
+E) None of these
+EXP: IF(test, value_if_true, value_if_false). (An NPA is generally a loan overdue for more than 90 days.)
+Source: CA Mock – MS Word & Excel
+
+Q: A branch must send the same letter to 500 customers whose names and addresses are in an Excel sheet. Which feature is best?
+A) Flash Fill in Excel
+B) Data Validation in Excel
+C) Mail Merge in Word (Mailings tab) *
+D) Track Changes in Word
+E) None of these
+EXP: Mail Merge = main document + Excel data source → personalised letters, envelopes or labels.
+Source: CA Mock – MS Word & Excel
+
+Q: To fetch a customer's balance from a master sheet using the account number, the most suitable function is:
+A) VLOOKUP or XLOOKUP with exact match *
+B) NETWORKDAYS
+C) COUNTIF
+D) CONCAT
+E) None of these
+EXP: Exact match matters: an approximate match could return another customer's balance.
+Source: CA Mock – MS Word & Excel
+
+Q: A sheet has 10,000 loan records. The officer wants the heading row to stay visible while scrolling. What should be used?
+A) Split Cells (Home tab)
+B) Print Titles (Page Layout tab)
+C) Protect Sheet (Review tab)
+D) Freeze Panes (View tab) *
+E) None of these
+EXP: Freeze Panes keeps rows/columns visible on screen. Print Titles repeats rows only on printed pages.
+Source: CA Mock – MS Word & Excel
+
+Q: Accounts with balance below ₹1,000 should turn red automatically. Which Excel feature is used?
+A) Conditional Formatting *
+B) Data Validation
+C) Sparklines
+D) Format Painter
+E) None of these
+EXP: Conditional Formatting (Home tab) changes the look of cells that meet a rule.
+Source: CA Mock – MS Word & Excel
+
+Q: Column B (B2:B500) holds branch names. Which formula counts customers of the 'Delhi' branch?
+A) =COUNT(B2:B500,"Delhi")
+B) =SUMIF(B2:B500,"Delhi")
+C) =COUNTA("Delhi",B2:B500)
+D) =COUNTIF(B2:B500,"Delhi") *
+E) None of these
+EXP: COUNTIF(range, criteria) counts cells that match a condition.
+Source: CA Mock – MS Word & Excel
+
+Q: Consider the following statements:
+1. A formula in Excel can be up to 8,192 characters long.
+2. A function can take up to 255 arguments.
+3. Excel stores numbers with 15 digits of precision.
+4. Excel allows unlimited undo levels.
+Which of the statements given above is/are correct?
+A) 1, 2 and 3 only *
+B) 2 and 3 only
+C) 1 and 4 only
+D) 1, 2, 3 and 4
+E) None of these
+EXP: Excel allows 100 undo levels; the other three are official Microsoft limits.
+Source: CA Mock – MS Word & Excel
+
+Q: In Excel, Shift + F11 and F11 respectively:
+A) Save As; Print Preview
+B) Create a chart sheet; insert a new worksheet
+C) Insert a new worksheet; create a chart on a chart sheet *
+D) Insert a function; show formulas
+E) None of these
+EXP: Shift + F11 = new worksheet. F11 = chart sheet. Alt + F1 = embedded chart.
+Source: CA Mock – MS Word & Excel

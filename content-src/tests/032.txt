@@ -1,0 +1,484 @@
+TITLE: IBPS SO IT – Practice Set 1 (Easy)
+SUBJECT: it-knowledge
+
+Q: In a Unix-like filesystem, which structure stores file metadata and pointers to data blocks?
+A) Inode *
+B) DNS record
+C) ARP cache
+D) Page table
+E) PCB only
+EXP: The inode stores file metadata and references to file data.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: A non-key attribute depends transitively on a candidate key through another non-key attribute. Which normal form is violated?
+A) 1NF
+B) 2NF
+C) 3NF *
+D) BCNF
+E) 4NF
+EXP: A transitive dependency of non-prime attributes violates 3NF.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: Which control filters traffic according to security rules?
+A) Firewall *
+B) Compiler
+C) Cache
+D) Scheduler
+E) Loader
+EXP: A firewall enforces network traffic-control policy.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: A child table stores \`customer\_id\` values that must refer to an existing customer row. Which constraint expresses the relationship?
+A) CHECK
+B) FOREIGN KEY *
+C) UNIQUE
+D) PRIMARY KEY
+E) DEFAULT
+EXP: A foreign key enforces referential integrity against a referenced key.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: Which stable sorting algorithm has Θ(n log n) worst-case time?
+A) Merge sort *
+B) Quick sort
+C) Selection sort
+D) Insertion sort only
+E) Heap sort only
+EXP: Merge sort is stable and has Θ(n log n) worst-case time.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: Which traversal is naturally implemented with a queue?
+A) DFS
+B) BFS *
+C) Binary search
+D) Heapify
+E) Quicksort
+EXP: BFS uses a queue to process vertices level by level.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: An entity type depends on an owner entity for identification. What is it called?
+A) Weak entity *
+B) Derived attribute
+C) Strong entity
+D) Multivalued attribute
+E) Relationship attribute
+EXP: A weak entity depends on its owner entity and identifying relationship.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: A malicious script is injected into content executed by a victim’s browser. Which attack is this?
+A) CSRF
+B) XSS *
+C) ARP spoofing
+D) SYN flood
+E) DNS poisoning
+EXP: Cross-site scripting injects script into content executed by a browser.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: Why should passwords be stored using a salted password-hashing scheme rather than plaintext?
+A) To make offline guessing harder and avoid storing the secret directly *
+B) To make passwords reversible
+C) To remove entropy
+D) To disable authentication
+E) To eliminate salts
+EXP: Salted password hashing protects stored credentials and frustrates precomputed attacks.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: Which feature creates separate logical broadcast domains on a managed switch?
+A) NAT
+B) VLAN *
+C) ARP
+D) DNS
+E) PPP
+EXP: VLANs logically segment Layer-2 broadcast domains.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: What is the expected average-case lookup time in a well-sized hash table?
+A) O(n²)
+B) O(log n)
+C) O(1) *
+D) O(n) always
+E) O(2ⁿ)
+EXP: With a good hash function and controlled load factor, expected lookup is O(1).
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: Which transport protocol provides reliable, ordered, connection-oriented delivery?
+A) UDP
+B) IP
+C) TCP *
+D) ICMP
+E) ARP
+EXP: TCP provides reliable, ordered byte-stream delivery.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: Which command displays filesystem free/used space in a human-readable form?
+A) du -sh
+B) df -h *
+C) ps aux
+D) grep -n
+E) chmod
+EXP: df reports filesystem capacity and usage; -h formats sizes readably.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: What is the main purpose of instruction pipelining?
+A) Increase instruction overlap and throughput *
+B) Eliminate all hazards
+C) Increase RAM capacity
+D) Remove registers
+E) Avoid the control unit
+EXP: Pipelining overlaps stages of multiple instructions to improve throughput.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: Which is one of the four Coffman conditions?
+A) Circular wait *
+B) Infinite memory
+C) No mutual exclusion
+D) Guaranteed fairness
+E) Preemption of every resource
+EXP: Circular wait is one of the four necessary Coffman conditions.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: A model is trained using examples with known labels. Which paradigm is this?
+A) Unsupervised
+B) Supervised *
+C) Reinforcement only
+D) Clustering only
+E) Rule-based
+EXP: Supervised learning uses labeled examples.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: Which structure is commonly used for ordered disk-based database indexes?
+A) Stack
+B) B+ tree *
+C) Queue
+D) Linked list
+E) Heap only
+EXP: B+ trees support high fan-out, ordered traversal, and efficient search on disk.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: Which addressing mode places the operand value directly in the instruction?
+A) Immediate *
+B) Indirect
+C) Indexed
+D) Register indirect
+E) Relative
+EXP: Immediate addressing encodes the operand value in the instruction.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: Two nested loops each run n times. What is the time complexity?
+A) O(log n)
+B) O(n)
+C) O(n²) *
+D) O(2ⁿ)
+E) O(1)
+EXP: The inner loop executes n times for each of n outer iterations.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: Threads in the same process normally share what?
+A) Separate address spaces
+B) The process address space *
+C) Separate files only
+D) No memory
+E) Different kernels
+EXP: Threads share the process address space and many process resources.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: What is printed by this JavaScript statement?
+```
+console.log(typeof NaN, 1+"2", "3"-1);
+```
+A) number 12 2 *
+B) string 12 2
+C) number 3 2
+D) number 12 NaN
+E) NaN 12 2
+EXP: NaN has type number; + with a string concatenates, while - converts the string to a number.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: Which lifecycle model is primarily sequential with defined phases?
+A) Waterfall *
+B) Scrum
+C) Kanban
+D) XP
+E) RAD
+EXP: Waterfall is a sequential lifecycle model.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: Which CSS selector targets an element with id \`nav\`?
+A) .nav
+B) #nav *
+C) nav#
+D) *nav
+E) @nav
+EXP: The # prefix selects an element by id.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: Which cache level is normally closest to the CPU core?
+A) L3
+B) Main memory
+C) L1 *
+D) Disk
+E) SSD
+EXP: L1 is typically the smallest and fastest cache closest to the core.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: What is the output of the following C program?
+```
+int a=100, b=9;
+printf("%d %d", a/b, a%b);
+```
+A) 11 2
+B) 11.1 1
+C) 12 1
+D) 12 2
+E) 11 1 *
+EXP: Integer operands use integer division for /, while % returns the remainder.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: What is printed?
+```
+String a="hi"; String b=new String("hi");
+System.out.println((a==b)+" "+a.equals(b));
+```
+A) false true *
+B) true true
+C) false false
+D) true false
+E) Compilation error
+EXP: `==` compares references, while `equals` compares String contents.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: Which IPv6 prefix is used for link-local unicast addresses?
+A) 2000::/3
+B) FE80::/10 *
+C) FC00::/7
+D) FF00::/8
+E) ::1/128
+EXP: FE80::/10 is the link-local unicast range.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: Which lifecycle model is primarily sequential with defined phases?
+A) Waterfall *
+B) Scrum
+C) Kanban
+D) XP
+E) RAD
+EXP: Waterfall is a sequential lifecycle model.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: For \`s = "officer"\`, what is printed by \`s\[0:3\]\`?
+```
+s="officer"
+print(s[0:3])
+```
+A) ffic
+B) ofcr
+C) officer
+D) off *
+E) cer
+EXP: Python slices include the start index and exclude the stop index.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: A host knows a local IPv4 address but needs its MAC address. Which protocol performs the mapping?
+A) DNS
+B) ARP *
+C) DHCP
+D) ICMP
+E) NAT
+EXP: ARP maps an IPv4 address to a MAC address on the local link.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: Which traversal of a valid BST visits keys in nondecreasing order?
+A) Preorder
+B) Postorder
+C) Inorder *
+D) Level order
+E) Reverse preorder
+EXP: Inorder traversal of a BST yields sorted keys.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: Which service is conventionally associated with TCP port 443?
+A) SSH
+B) SMTP
+C) DNS
+D) HTTPS *
+E) FTP
+EXP: TCP 443 is conventionally associated with HTTPS.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: Which data structure models function-call return order?
+A) Queue
+B) Stack *
+C) Graph
+D) Heap
+E) Hash table
+EXP: Function calls return in LIFO order, matching a stack.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: A company consumes a complete CRM application through a browser while the provider manages the application and infrastructure. Which model fits?
+A) IaaS
+B) PaaS
+C) SaaS *
+D) Bare metal
+E) Colocation
+EXP: SaaS delivers a complete software application as a service.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: A non-key attribute depends transitively on a candidate key through another non-key attribute. Which normal form is violated?
+A) 1NF
+B) 2NF
+C) 3NF *
+D) BCNF
+E) 4NF
+EXP: A transitive dependency of non-prime attributes violates 3NF.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: Which data model is most closely associated with Neo4j?
+A) Graph *
+B) Wide-column
+C) Key-value
+D) Document only
+E) Relational only
+EXP: Neo4j is a graph database.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: What is the output of the following C program?
+```
+int a=64, b=9;
+printf("%d %d", a/b, a%b);
+```
+A) 7 2
+B) 8 2
+C) 8 1
+D) 7 1 *
+E) 7.1 1
+EXP: Integer operands use integer division for /, while % returns the remainder.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: Which policy processes ready jobs in arrival order without preemption?
+A) Round Robin
+B) FCFS *
+C) SRTF
+D) MLFQ
+E) Priority only
+EXP: FCFS schedules in arrival order and is non-preemptive.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: A fingerprint is which authentication factor category?
+A) Something you know
+B) Something you have
+C) Something you are *
+D) Somewhere you are
+E) Something you do
+EXP: A biometric fingerprint is something you are.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: For \`s = "network"\`, what is printed by \`s\[2:5\]\`?
+```
+s="network"
+print(s[2:5])
+```
+A) ork
+B) etwo
+C) ntok
+D) net
+E) two *
+EXP: Python slices include the start index and exclude the stop index.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: A sensor publishes readings to a broker and subscribers receive topic messages. Which pattern is this?
+A) Publish/subscribe *
+B) Circuit switching
+C) Batch ETL
+D) Polling only
+E) Token ring
+EXP: Publish/subscribe decouples publishers from subscribers through topics.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: A payment must either commit all related updates or commit none. Which ACID property is this?
+A) Isolation
+B) Consistency
+C) Atomicity *
+D) Durability
+E) Availability
+EXP: Atomicity provides the all-or-nothing transaction guarantee.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: What is printed?
+```
+class A{public:virtual void show(){cout<<"A";}};
+class B:public A{public:void show(){cout<<"B";}};
+A* p=new B(); p->show();
+```
+A) A
+B) B *
+C) AB
+D) Compilation error
+E) Undefined behavior
+EXP: A virtual call through a base pointer dispatches to the overriding method of the runtime object.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: Which control filters traffic according to security rules?
+A) Firewall *
+B) Compiler
+C) Cache
+D) Scheduler
+E) Loader
+EXP: A firewall enforces network traffic-control policy.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: A process accesses a virtual page that is not resident in physical memory. What occurs?
+A) Page fault *
+B) Cache hit
+C) Deadlock
+D) Context switch only
+E) Spooling
+EXP: A page fault transfers control to the OS to bring the missing page into memory.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: What is the output of the following C program?
+```
+int a=23, b=4;
+printf("%d %d", a/b, a%b);
+```
+A) 5.8 3
+B) 6 3
+C) 5 3 *
+D) 5 4
+E) 6 4
+EXP: Integer operands use integer division for /, while % returns the remainder.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: A focused test checks whether a new build is stable enough for deeper testing. What is it called?
+A) Smoke testing *
+B) Mutation testing
+C) Load testing
+D) Fuzzing
+E) Acceptance testing
+EXP: Smoke testing is a broad, shallow build-verification check.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: Which service translates a domain name into an IP address?
+A) ARP
+B) DNS *
+C) SMTP
+D) DHCP
+E) NTP
+EXP: DNS provides name resolution.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: Which relational-algebra operation filters tuples according to a predicate?
+A) Projection
+B) Selection *
+C) Join
+D) Division
+E) Rename
+EXP: Selection filters rows/tuples.
+Source: IBPS SO IT Practice Set 1 (Easy)
+
+Q: Which HTML element semantically represents tabular data?
+A) <div>
+B) <table> *
+C) <span>
+D) <section>
+E) <meta>
+EXP: The table element represents tabular data.
+Source: IBPS SO IT Practice Set 1 (Easy)

@@ -1,0 +1,251 @@
+TITLE: IBPS SO IT Prelims – Mock Test 4 (Top 25 MCQs)
+SUBJECT: it-knowledge
+
+Q: Consider the following relationships:
+1.One Employee manages exactly one department.
+2.One Department is managed by exactly one Employee.
+3.One Student can enroll in multiple courses.
+4.One Course can have multiple students.
+Which of the following cardinalities are represented?
+A) (1:1) and (1:N)
+B) (1:1) and (M:N) *
+C) (1:N) and (M:N)
+D) (N:1) and (1:1)
+E) (1:N) and (N:1)
+EXP: Source: Mock Test 4
+
+Q: A multinational bank has implemented a database system based on the DBMS threeschema architecture. Different users interact with customized views of the database
+according to their roles:
+•Tellers can view customer account balances.
+•Loan officers can access loan-related information.
+•Database administrators manage physical storage structures.
+Which schema is primarily responsible for providing customized user-specific views?
+A) Internal Schema
+B) Conceptual Schema
+C) External Schema *
+D) Physical Schema
+E) Relational Schema
+EXP: Source: Mock Test 4
+
+Q: A web developer wants to change the text of an HTML element after a user clicks
+a button. To do this, JavaScript first needs to locate the element in the HTML
+document.
+Which JavaScript object represents the complete HTML document and provides
+methods to access and manipulate its elements?
+A) Window Object
+B) Navigator Object
+C) Screen Object
+D) Document Object (DOM) *
+E) History Object
+EXP: Source: Mock Test 4
+
+Q: A bank wants to store the following information for each employee:
+•Employee ID
+•Name
+•Salary
+Which C construct is most appropriate?
+A) Array
+B) Pointer
+C) Structure *
+D) Union
+E) Enumeration
+EXP: Source: Mock Test 4
+
+Q: A nationalized bank is designing an Entity-Relationship (ER) model for its core
+banking system.
+The database designer identifies the following objects:
+•Customer
+•Account
+•Branch
+•Loan
+Each of these objects has an independent existence and can be uniquely identified.
+According to the ER model, these objects are classified as:
+A) Attributes
+B) Relationships
+C) Entities *
+D) Keys
+E) Constraints
+EXP: Source: Mock Test 4
+
+Q: Consider the following statements:
+1.A virus requires a host file.
+2.A worm is a standalone program.
+3.A Trojan disguises itself as legitimate software.
+4.Ransomware encrypts files.
+5.Spyware secretly collects user information.
+6.Adware mainly displays unwanted advertisements.
+Which statements are correct?
+A) 1, 2 and 3 only
+B) 2, 3, 4 and 5 only
+C) 1, 3, 5 and 6 only
+D) 1, 2, 3, 4, 5 and 6 *
+E) 1, 2, 4 and 6 only
+EXP: Source: Mock Test 4
+
+Q: Arrange the following booting steps in the correct sequence:
+1.Loading Operating System
+2.BIOS performs POST
+3.User Authentication
+4.Power ON
+5.System Configuration
+6.Loading System Utilities
+A) 4 → 2 → 1 → 5 → 6 → 3 *
+B) 2 → 4 → 1 → 5 → 6 → 3
+C) 4 → 1 → 2 → 5 → 6 → 3
+D) 4 → 2 → 5 → 1 → 6 → 3
+E) 4 → 2 → 6 → 1 → 5 → 3
+EXP: Source: Mock Test 4
+
+Q: A banking database stores the following information for customers:
+•House Number
+•Street
+•City
+•State
+•PIN Code
+These together represent the customer's Address.
+Address is an example of:
+A) Simple Attribute
+B) Composite Attribute *
+C) Derived Attribute
+D) Multivalued Attribute
+E) Key Attribute
+EXP: Source: Mock Test 4
+
+Q: A communication channel has a bandwidth of 20 MHz.
+In data communication, bandwidth refers to:
+A) Number of bits transmitted every second.
+B) Difference between the highest and lowest frequencies supported by the channel. *
+C) Time required to transmit one byte.
+D) Number of symbols transmitted per second.
+E) Signal propagation delay.
+EXP: Source: Mock Test 4
+
+Q: An FM radio station continuously broadcasts signals to millions of receivers,
+but listeners cannot transmit data back to the station.
+This communication mode is:
+A) Full Duplex
+B) Half Duplex
+C) Simplex *
+D) Multiplex
+E) Broadcast Duplex
+EXP: Source: Mock Test 4
+
+Q: Consider the following sequence of operations on an initially empty queue:
+Enqueue(10)
+Enqueue(20)
+Enqueue(30)
+Dequeue()
+Enqueue(40)
+Front()
+What will be returned by Front()?
+A) 10
+B) 20 *
+C) 30
+D) 40
+E) Queue Empty
+EXP: Source: Mock Test 4
+
+Q: A bank is connecting two nearby office buildings located within a
+campus. The network should be inexpensive and provide moderate data
+transfer speeds.
+Which transmission medium is most suitable?
+A) Satellite
+B) Twisted Pair Cable *
+C) Fiber Optic Cable
+D) Microwave
+E) Infrared
+EXP: Source: Mock Test 4
+
+Q: Which guided transmission medium provides the highest bandwidth and is
+completely immune to electromagnetic interference?
+A) Twisted Pair
+B) Coaxial Cable
+C) Fiber Optic Cable *
+D) Telephone Cable
+E) Shielded Twisted Pair
+EXP: Source: Mock Test 4
+
+Q: Which page replacement algorithm always produces the minimum possible
+number of page faults but cannot generally be implemented in practice?
+A) FIFO
+B) LIFO
+C) LFU
+D) Optimal *
+E) Random
+EXP: Source: Mock Test 4
+
+Q: Which I/O technique allows an external device to notify the CPU only when service is
+required, thereby avoiding continuous status checking?
+A) Polling
+B) DMA
+C) Interrupt-driven I/O *
+D) Buffering
+E) Memory Mapping
+EXP: Source: Mock Test 4
+
+Q: A disk controller transfers a large block of data directly between secondary storage
+and main memory without continuous CPU intervention. The CPU is interrupted only after
+the transfer has been completed.
+Which I/O technique is being used?
+A) Polling
+B) Interrupt-driven I/O
+C) Direct Memory Access (DMA) *
+D) Busy Waiting
+E) Memory Paging
+EXP: Source: Mock Test 4
+
+Q: In a standard linear queue implemented using an array, after several dequeue
+operations, free positions may exist at the beginning of the array but cannot be reused
+without shifting elements.
+Which data structure solves this problem by treating the array as circular?
+A) Stack
+B) Circular Queue *
+C) Heap
+D) Deque
+E) Linked List
+EXP: Source: Mock Test 4
+
+Q: A circular queue implemented using an array of size N is considered
+full when:
+A) Rear == N − 1
+B) Front == Rear
+C) (Rear + 1) mod N == Front *
+D) Rear == Front − 1
+E) Front == 0
+EXP: Source: Mock Test 4
+
+Q: Which JavaScript method returns all matching elements for a CSS
+selector?
+A) querySelectorAll() *
+B) getAllElements()
+C) findAll()
+D) getElementByName()
+E) selectAll()
+EXP: Source: Mock Test 4
+
+Q: Which attribute of the <img> tag specifies an alternative text that is
+displayed if the image cannot be loaded?
+A) title
+B) name
+C) alt *
+D) caption
+E) value
+EXP: Source: Mock Test 4
+
+Q: Which page replacement algorithm may exhibit Belady's Anomaly, where
+increasing the number of page frames unexpectedly increases the number of
+page faults?
+A) LRU
+B) Optimal
+C) FIFO *
+D) LFU
+E) Clock
+EXP: Source: Mock Test 4
+
+Q: Which of the following statements regarding NULL pointers is correct?
+A) A NULL pointer always points to the first memory location.
+B) A NULL pointer does not point to any valid object or memory location. *
+C) A NULL pointer stores the value 1.
+D) NULL pointers are used only in C++.
+E) A NULL pointer always points to stack memory.
+EXP: Source: Mock Test 4

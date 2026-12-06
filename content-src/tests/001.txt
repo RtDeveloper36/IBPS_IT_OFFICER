@@ -1,0 +1,288 @@
+TITLE: IBPS SO IT Prelims – Mock Test 1 (Top 25 MCQs)
+SUBJECT: it-knowledge
+
+Q: A software company hosts an application where developers frequently upload new
+source code archives to a Linux server. The organization requires the following:
+•User authentication must be encrypted.
+•File contents must remain confidential during transfer.
+•The protocol should operate through SSH without requiring additional SSL certificates.
+Which protocol best satisfies all these requirements?
+A) FTP
+B) TFTP
+C) FTPS
+D) SFTP *
+E) SNMP
+EXP: Source: Mock Test 1
+
+Q: A network engineer observes that a DNS client first sends a UDP request to resolve a
+hostname. However, immediately after receiving a truncated response, the client
+establishes a TCP connection with the DNS server and repeats the query.
+What is the MOST likely reason for this behavior?
+A) TCP provides faster hostname resolution.
+B) DNS always switches to TCP after authentication.
+C) The UDP response exceeded the allowable size. *
+D) The DNS server rejected UDP requests.
+E) DHCP requested TCP communication.
+EXP: Source: Mock Test 1
+
+Q: A hospital emergency system always serves the patient with the highest medical priority,
+regardless of the order in which patients arrived.
+Which data structure is most appropriate?
+A) Simple FIFO Queue
+B) Stack
+C) Priority Queue *
+D) Circular Array only
+E) Doubly Linked List without priority comparison
+EXP: Source: Mock Test 1
+
+Q: Consider:
+EMPLOYEE(Emp\_ID, Name, Dept\_ID) DEPARTMENT(Dept\_ID, Dept\_Name)
+Which join is most appropriate to retrieve employees along with the department name
+when only employees having a matching department should be returned?
+A) INNER JOIN *
+B) LEFT OUTER JOIN
+C) RIGHT OUTER JOIN only
+D) CROSS JOIN
+E) SELF JOIN only
+EXP: Source: Mock Test 1
+
+Q: Consider the following code:
+class Test {
+public:
+Test() {}
+Test(int x) {}
+Test(int x, int y) {}
+};
+Which OOP concept is demonstrated here?
+A) Method overriding
+B) Constructor overloading *
+C) Constructor overriding
+D) Dynamic binding
+E) Multiple inheritance
+EXP: Source: Mock Test 1
+
+Q: A banking application provides users with a withdraw() operation. The user simply
+specifies the amount to withdraw. Internally, the system performs balance validation,
+transaction logging, fraud checking, database updates, and notification generation.
+The user does not need to know these internal operations.
+Which combination correctly identifies the OOP concept primarily illustrated?
+A) Encapsulation, because the user is forced to know every internal implementation detail
+B) Abstraction, because complex implementation details are hidden and only the essential operation is exposed *
+C) Inheritance, because the user inherits the bank's internal algorithms
+D) Polymorphism, because every transaction must have multiple classes
+E) Constructor overloading, because the withdrawal operation accepts an amount
+EXP: Source: Mock Test 1
+
+Q: Consider a database table containing several million customer records.
+A B+ tree index is created on the Customer\_ID column. The database administrator
+observes that equality searches and range queries are both performing efficiently.
+Which of the following statements best explains why a B+ tree index is particularly
+suitable for this situation?
+A) B+ trees store complete records only in internal nodes, making range searches dependent on repeated random traversal
+B) B+ trees store search keys in internal nodes and maintain data pointers or record pointers at leaf nodes, with leaf nodes commonly linked to facilitate sequential range traversal *
+C) B+ trees do not maintain any ordering among keys, which allows all records to be searched in constant time
+D) B+ trees are primarily designed for hashing and therefore cannot efficiently support range queries
+E) B+ trees store all records in every internal node and use leaf nodes only for storing duplicate keys
+EXP: Source: Mock Test 1
+
+Q: Consider a relation EMPLOYEE with the following attributes:
+Employee\_ID, Employee\_Name, Department\_ID, Salary
+The file is physically sorted according to Employee\_ID, and Employee\_ID is the primary
+key. A primary index is created on this field.
+Which statement most accurately describes the likely organization of this index?
+A) It must be a dense index because every record must have a separate index entry
+B) It can be a sparse index because the data file is ordered on the search key and index entries can point to blocks *
+C) It cannot be created because primary keys cannot be indexed
+D) It is necessarily a secondary index because the field is a primary key
+E) It must use hashing because the primary key is unique
+EXP: Source: Mock Test 1
+
+Q: A relation contains 500 tuples and 8 attributes.
+What are the cardinality and degree of the relation?
+A) Cardinality = 8, Degree = 500
+B) Cardinality = 500, Degree = 8 *
+C) Both are 500
+D) Both are 8
+E) Cardinality = 508, Degree = 492
+EXP: Source: Mock Test 1
+
+Q: Which of the following commands is generally classified as a Data Definition
+Language command?
+A) SELECT
+B) INSERT
+C) UPDATE
+D) CREATE *
+E) DELETE
+EXP: Source: Mock Test 1
+
+Q: Consider a relation R with functional dependencies where a non-trivial
+dependency:
+X → Y
+exists, but X is not a superkey.
+Which normal form is directly violated?
+A) 1NF
+B) 2NF
+C) 3NF only
+D) BCNF *
+E) 4NF only
+EXP: Source: Mock Test 1
+
+Q: Which statement is generally correct?
+A) DELETE cannot use a WHERE clause, but TRUNCATE can
+B) DELETE is generally a row-level DML operation, while TRUNCATE removes all rows as a DDL operation in many SQL systems *
+C) TRUNCATE removes the table definition, while DELETE removes the database
+D) DELETE and TRUNCATE are always identical in every respect
+E) TRUNCATE can remove selected rows using a WHERE clause
+EXP: Source: Mock Test 1
+
+Q: Consider a bank transfer transaction:
+Debit $500 from Account A
+Credit $500 to Account B
+Suppose the system successfully debits Account A
+but crashes before crediting Account B.
+Which ACID property is primarily responsible for ensuring that the transaction does not
+leave the database in this incomplete state?
+A) Consistency
+B) Atomicity *
+C) Isolation
+D) Durability
+E) Availability
+EXP: Source: Mock Test 1
+
+Q: Consider the following schedule:
+T1: Write(X = 500)
+T2: Read(X = 500)
+T1: Rollback
+Which concurrency problem occurs?
+A) Lost update
+B) Dirty read *
+C) Phantom read
+D) Deadlock
+E) Non-repeatable read only
+EXP: Source: Mock Test 1
+
+Q: Consider a transaction that follows the Two-Phase Locking protocol.
+Which sequence correctly represents the two phases?
+A) Growing phase followed by shrinking phase *
+B) Shrinking phase followed by growing phase
+C) Commit phase followed by growing phase only
+D) Read phase followed by write phase only
+E) Lock phase followed by deadlock phase
+EXP: Source: Mock Test 1
+
+Q: Consider the following pseudocode:
+function outer():
+x = 10
+function inner():
+print(x)
+inner()
+outer()
+Assume that inner() does not define its own variable named x. Which of the following
+most accurately explains how x is resolved when inner() executes?
+A) x must always be searched only in the global scope because nested functions cannot access variables of enclosing functions
+B) x is searched in the local scope of inner() first and, if not found, in the enclosing scope where outer() defines it *
+C) x is automatically converted into a global variable when inner() is called
+D) x is inaccessible because a function can access only variables declared within itself
+E) x is resolved only after outer() has completely finished execution
+EXP: Source: Mock Test 1
+
+Q: Consider:
+x = 10
+def change():
+x = x + 5
+print(x)
+change()
+What is the most likely result in Python?
+A) Prints 15 because the global variable is automatically modified
+B) Prints 10 because local assignment is ignored
+C) Raises an error because assignment causes x to be treated as local, but it is referenced before local initialization *
+D) Prints 5 because the local variable is initialized to zero
+E) Creates two global variables named x
+EXP: Source: Mock Test 1
+
+Q: Consider:
+def f(n):
+if n <= 1:
+return 1
+return f(n - 1) + f(n - 1)
+What is the approximate time complexity of this recursive function?
+A) O(1)
+B) O(log n)
+C) O(n)
+D) O(2ⁿ) *
+E) O(n²)
+EXP: Source: Mock Test 1
+
+Q: A software engineer is preparing a Level-0 Data Flow Diagram (DFD) for an Online
+Examination System. During review, one reviewer suggests directly connecting the
+Student entity to the Database because students ultimately retrieve question papers
+stored in the database.
+According to standard DFD rules, what should the designer do?
+A) Connect Student directly to Database.
+B) Connect Student to Process, then Process to Database. *
+C) Remove the Process and directly access the Data Store.
+D) Replace the Database with an External Entity.
+E) Convert the Database into a Data Flow.
+EXP: Source: Mock Test 1
+
+Q: A tester examines source code and designs test cases to ensure that every
+statement and branch of a critical authentication algorithm is executed at least
+once.
+Which testing approach is being used?
+A) Black-box testing
+B) White-box testing *
+C) Grey-box testing
+D) Acceptance testing only
+E) Usability testing
+EXP: Source: Mock Test 1
+
+Q: A user application attempts to directly access a hardware device that requires
+privileged operations. The operating system prevents direct access and requires the
+application to request the service through a system call.
+Which concept is primarily involved?
+A) User mode and kernel mode separation *
+B) Database normalization
+C) Page replacement only
+D) Static linking
+E) Virtual Memory
+EXP: Source: Mock Test 1
+
+Q: A web application authenticates users using a session identifier stored in a cookie.
+An attacker obtains a valid victim's session identifier and sends it with requests to the
+server.
+What is the most likely consequence?
+A) The attacker may impersonate the authenticated session if the server accepts the stolen identifier *
+B) The attacker can only view public information because cookies cannot authenticate users
+C) The server automatically changes the victim's password
+D) The browser invalidates the cookie immediately in all cases
+E) The attacker can use the cookie only to access DNS records
+EXP: Source: Mock Test 1
+
+Q: Which implementation can provide O(1) enqueue and O(1) dequeue
+operations for a queue?
+A) Array implementation where dequeue always shifts all elements left
+B) Linked list with pointers to both front and rear *
+C) Array where each deletion requires rebuilding the entire array
+D) Singly linked list with only a pointer to the front and no tail pointer
+E) Unsorted binary tree
+EXP: Source: Mock Test 1
+
+Q: An entity cannot be uniquely identified by its own attributes and depends on another
+entity for identification.
+Which concept best describes this entity?
+A) Strong entity
+B) Weak entity *
+C) Derived entity
+D) Multivalued attribute
+E) Composite
+EXP: Source: Mock Test 1
+
+Q: Consider:
+SELECT Name FROM Employee WHERE Salary > 50000;
+Which statement is correct?
+A) The query returns all columns of employees whose salary is greater than 50000
+B) The query returns only the Name column for employees whose Salary is greater than 50000 *
+C) The query changes the Salary of employees
+D) The query deletes employees earning less than 50000
+E) The query creates a new table named Salary
+EXP: Source: Mock Test 1

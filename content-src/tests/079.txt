@@ -1,0 +1,1478 @@
+TITLE: Computer Awareness Mock – Basics, Hardware & History
+SUBJECT: computer-awareness
+
+Q: Which sequence correctly describes the basic operating cycle of a computer?
+A) Process → Input → Storage → Output
+B) Input → Process → Output, with Storage and Control *
+C) Storage → Output → Input → Process
+D) Output → Input → Process → Control
+E) None of these
+EXP: IPOS: data is input, processed per program, results output and stored; the Control Unit coordinates all.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Processed, organised and meaningful data is called:
+A) Instruction
+B) Firmware
+C) Information *
+D) Raw data
+E) None of these
+EXP: Data = raw facts; information = processed meaningful data.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: A teller keys in a wrong account number and the system credits the wrong account. The principle best illustrated is:
+A) Versatility of the computer
+B) GIGO – Garbage In, Garbage Out *
+C) Volatility of memory
+D) Diligence of the computer
+E) None of these
+EXP: Computers are accurate; errors come from wrong input — Garbage In, Garbage Out.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The ability of a computer to work for hours without fatigue or loss of concentration is called:
+A) Accuracy
+B) Diligence *
+C) Automation
+D) Versatility
+E) None of these
+EXP: Diligence = no tiredness/boredom; versatility = doing many different kinds of tasks.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Software that is permanently stored in ROM, such as BIOS, is known as:
+A) Firmware *
+B) Freeware
+C) Middleware
+D) Shareware
+E) None of these
+EXP: Firmware = program code embedded in ROM/flash, e.g. BIOS/UEFI.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Consider: I. A computer has its own IQ. II. A computer can store large volumes of data. III. A computer cannot take decisions on its own without instructions. Which are correct?
+A) I, II and III
+B) I and III only
+C) I and II only
+D) II and III only *
+E) None of these
+EXP: Computers have no IQ; they store data and follow programmed instructions only.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Who is known as the 'Father of the Computer'?
+A) Blaise Pascal
+B) John von Neumann
+C) Alan Turing
+D) Charles Babbage *
+E) None of these
+EXP: Babbage designed the Difference and Analytical Engines. Turing is the father of modern computer science.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The 'stored-program concept', in which instructions and data are kept in the same memory, is credited to:
+A) Seymour Cray
+B) John von Neumann *
+C) Charles Babbage
+D) Herman Hollerith
+E) None of these
+EXP: Von Neumann's 1945 EDVAC report described the stored-program architecture.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Alan Turing is best known in computing as:
+A) Designer of the Analytical Engine
+B) Father of modern computer science (Turing Machine) *
+C) Inventor of the first supercomputer
+D) Inventor of the transistor
+E) None of these
+EXP: Turing proposed the Turing Machine (1936), the theoretical model of computation.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Who is regarded as the world's first computer programmer?
+A) Charles Babbage
+B) Herman Hollerith
+C) Ada Lovelace *
+D) Grace Hopper
+E) None of these
+EXP: Ada Lovelace wrote an algorithm (Bernoulli numbers) for Babbage's Analytical Engine in 1843.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which of the following is considered the earliest calculating device?
+A) Napier's Bones
+B) Slide Rule
+C) Pascaline
+D) Abacus *
+E) None of these
+EXP: The Abacus ('calculating board') with beads on rods is the oldest calculating aid.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Napier's Bones, invented in 1617, was mainly used for:
+A) Weaving patterns
+B) Multiplication *
+C) Addition only
+D) Census tabulation
+E) None of these
+EXP: John Napier's numbered rods simplified multiplication.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The slide rule was invented by:
+A) Blaise Pascal, in 1642
+B) William Oughtred, around 1622 *
+C) John Napier, in 1617
+D) Edmund Gunter, in the 16th century
+E) None of these
+EXP: Oughtred built the slide rule c.1622 using Gunter's logarithmic scale (1620). 'Gunter, 16th century' is a common but wrong claim.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Pascaline, developed by Blaise Pascal, could perform:
+A) All four arithmetic operations
+B) Only division and multiplication
+C) Only addition and subtraction *
+D) Only multiplication
+E) None of these
+EXP: Pascal's machine (1642) had geared wheels for + and −. Leibniz's machine added × and ÷.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The mechanical calculator that could multiply and divide, built around 1673, was designed by:
+A) John Napier
+B) Gottfried Leibniz *
+C) Blaise Pascal
+D) Joseph Marie Jacquard
+E) None of these
+EXP: Leibniz's Stepped Reckoner could perform all four basic operations.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Punched cards were first used (1801) to control:
+A) ENIAC – by Eckert
+B) A weaving (power) loom – by Jacquard *
+C) The US census – by Hollerith
+D) The Analytical Engine – by Babbage
+E) None of these
+EXP: Jacquard's loom used punched cards; hole/no-hole later inspired the 1/0 idea.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Herman Hollerith's punched-card tabulating machine was first used for:
+A) Breaking wartime codes
+B) Weaving silk
+C) Calculating logarithm tables
+D) The 1890 US Census *
+E) None of these
+EXP: It sped up the 1890 census; his company later became part of IBM.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Hollerith's Tabulating Machine Company eventually became:
+A) IBM *
+B) Hewlett-Packard
+C) Apple
+D) Intel
+E) None of these
+EXP: Tabulating Machine Co. (1896) → CTR (1911) → IBM (1924).
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: In Babbage's Analytical Engine, the 'Mill' and the 'Store' correspond respectively to the modern:
+A) Input unit and output unit
+B) Memory and ALU
+C) Control unit and bus
+D) ALU and memory *
+E) None of these
+EXP: Mill = arithmetic processing unit; Store = memory — hence it is the blueprint of modern computers.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Statement I: Babbage's Difference Engine was a general-purpose programmable computer. Statement II: The Analytical Engine was designed to use punched cards for input. Choose the correct option.
+A) Both statements are correct
+B) Only Statement II is correct *
+C) Neither statement is correct
+D) Only Statement I is correct
+E) None of these
+EXP: The Difference Engine only computed polynomial tables; the Analytical Engine was the general-purpose, punched-card design.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: ENIAC (1946) was developed by:
+A) Bardeen, Brattain and Shockley
+B) Howard Aiken and IBM
+C) J. Presper Eckert and John Mauchly *
+D) Jack Kilby and Robert Noyce
+E) None of these
+EXP: Eckert and Mauchly built ENIAC at the University of Pennsylvania.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which statement about ENIAC is TRUE?
+A) It used about 18,000 vacuum tubes and was reprogrammed by rewiring *
+B) It used transistors and magnetic core memory
+C) It was the first stored-program computer
+D) It was the first computer sold commercially
+E) None of these
+EXP: ENIAC was not stored-program (EDSAC/EDVAC were); UNIVAC-I was the first commercial computer.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The first commercially available computer, delivered to the US Census Bureau in 1951, was:
+A) UNIVAC-I *
+B) EDSAC
+C) ENIAC
+D) IBM PC
+E) None of these
+EXP: UNIVAC-I (Eckert–Mauchly) was the first commercial computer.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Harvard Mark-I (1944), built by Howard Aiken with IBM, was:
+A) Fully electronic, using transistors
+B) A vector supercomputer
+C) Based on integrated circuits
+D) Electro-mechanical, using relays *
+E) None of these
+EXP: Mark-I used electromechanical relays and switches.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Hollerith's tabulator worked on which principle?
+A) Magnetic ink recognition
+B) Optical mark reading
+C) Electro-mechanical sensing of holes through electrical contacts *
+D) Purely electronic processing with vacuum tubes
+E) None of these
+EXP: Pins passing through holes closed electrical circuits — electro-mechanical, not electronic.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Arrange chronologically: \(P) Pascaline (Q) Jacquard loom \(R) Napier's Bones (S) Hollerith's tabulator
+A) R, P, Q, S *
+B) P, R, Q, S
+C) R, Q, P, S
+D) Q, R, P, S
+E) None of these
+EXP: Napier 1617 → Pascal 1642 → Jacquard 1801 → Hollerith 1890.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: First-generation computers used \_\_\_\_\_\_ for circuitry and \_\_\_\_\_\_ for memory.
+A) Vacuum tubes; magnetic drums *
+B) Vacuum tubes; semiconductor RAM
+C) ICs; semiconductor RAM
+D) Transistors; magnetic core
+E) None of these
+EXP: 1st gen (1946–59): vacuum tubes + magnetic drum memory, machine language.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The programming language used by first-generation computers was:
+A) C
+B) COBOL
+C) Machine language *
+D) Assembly language
+E) None of these
+EXP: Only binary machine language was available in 1st gen.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The transistor was invented in 1947 at Bell Labs by:
+A) Eckert and Mauchly
+B) Bardeen, Brattain and Shockley *
+C) Hoff and Faggin
+D) Kilby and Noyce
+E) None of these
+EXP: Kilby & Noyce → IC; Eckert & Mauchly → ENIAC; Hoff & Faggin → Intel 4004.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Second-generation computers used \_\_\_\_\_\_ as primary memory.
+A) Flash memory
+B) Magnetic drum
+C) Magnetic core *
+D) Semiconductor RAM
+E) None of these
+EXP: Magnetic core memory with magnetic tape/disk as secondary storage.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which language type is characteristic of second-generation computers (as per bank-exam keys)?
+A) Machine language only
+B) Assembly language *
+C) Fourth-generation languages
+D) Natural language
+E) None of these
+EXP: 2nd gen introduced assembly language (with early HLLs FORTRAN/COBOL).
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Integrated Circuits, the basis of third-generation computers, were invented by:
+A) Bardeen and Shockley
+B) Seymour Cray
+C) Jack Kilby and Robert Noyce *
+D) Ted Hoff
+E) None of these
+EXP: Kilby (Texas Instruments, 1958) and Noyce (Fairchild, 1959).
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which feature was introduced in third-generation computers?
+A) Artificial intelligence and natural-language processing
+B) Operating systems with multiprogramming and time-sharing, keyboard and monitor *
+C) Magnetic drum memory
+D) Punched cards as the only input
+E) None of these
+EXP: 3rd gen: ICs, OS, multiprogramming, keyboards/monitors; e.g. IBM 360, PDP-8.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The first microprocessor, the Intel 4004 (1971), was a:
+A) 16-bit processor
+B) 8-bit processor
+C) 4-bit processor *
+D) 32-bit processor
+E) None of these
+EXP: Intel 4004: 4-bit, about 2,300 transistors — beginning of 4th generation.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Fourth-generation computers are identified by the use of:
+A) Vacuum tubes
+B) Discrete transistors
+C) VLSI circuits and microprocessors *
+D) Magnetic drums
+E) None of these
+EXP: 4th gen (1971–85): VLSI, microprocessors, semiconductor memory, PCs.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which language could NOT have been a fourth-generation (1971–85) language?
+A) Python *
+B) SQL
+C) C
+D) C++
+E) None of these
+EXP: Python appeared in 1991. C (1972), C++ (1983), SQL (1970s) fit the 4th generation.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: ULSI technology and AI-based parallel processing characterise which generation?
+A) Second
+B) Fifth *
+C) Fourth
+D) Third
+E) None of these
+EXP: 5th gen (1985–present): ULSI, AI, parallel processing, natural language.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Approximately how many transistors per chip correspond to LSI?
+A) 1,000 to 1 lakh *
+B) Up to 100
+C) 100 to 1,000
+D) Above 10 lakh
+E) None of these
+EXP: SSI ≤100, MSI 100–1,000, LSI 1,000–1 lakh, VLSI 1 lakh–10 lakh+, ULSI above ~10 lakh.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which pair is correctly matched?
+A) IBM 360 – Third generation *
+B) IBM 1401 – First generation
+C) ENIAC – Second generation
+D) Apple Macintosh – Third generation
+E) None of these
+EXP: ENIAC 1st, IBM 1401 2nd, IBM 360 3rd, Macintosh (1984) 4th.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Consider: I. 1st-gen computers generated a lot of heat. II. 2nd-gen used transistors. III. 3rd-gen used VLSI. Which are correct?
+A) I and III only
+B) II and III only
+C) I and II only *
+D) I, II and III
+E) None of these
+EXP: 3rd generation used ICs (SSI/MSI); VLSI belongs to the 4th generation.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The IBM PC (1981) and Apple Macintosh (1984) belong to the:
+A) Third generation
+B) Fifth generation
+C) Second generation
+D) Fourth generation *
+E) None of these
+EXP: Microprocessor-based personal computers are 4th generation.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Batch processing was the typical mode of operation in:
+A) Fourth-generation computers
+B) Fifth-generation computers
+C) Third-generation computers only
+D) First-generation computers *
+E) None of these
+EXP: 1st gen computers ran jobs in batches with punched-card input.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which is the correct order of core technology from 1st to 5th generation?
+A) IC → Transistor → Vacuum tube → VLSI → ULSI
+B) Transistor → Vacuum tube → IC → ULSI → VLSI
+C) Vacuum tube → Transistor → IC → VLSI → ULSI *
+D) Vacuum tube → IC → Transistor → VLSI → ULSI
+E) None of these
+EXP: Standard progression of switching technology.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which of these is a hallmark goal of fifth-generation computers?
+A) Programming only in assembly
+B) Replacing ICs with vacuum tubes
+C) Using magnetic drum storage
+D) Understanding natural (human) language *
+E) None of these
+EXP: 5th gen targets AI: natural language, speech recognition, expert systems (PROLOG, LISP).
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: A computer that processes continuous data such as temperature, pressure and current is a:
+A) Analog computer *
+B) Digital computer
+C) Server
+D) Microcomputer
+E) None of these
+EXP: Analog computers measure continuous physical quantities.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which statement about analog computers is TRUE?
+A) They work only on binary digits 0 and 1
+B) They accept data directly from measuring devices without converting it into numbers or codes *
+C) They are more accurate than digital computers
+D) They store large programs in memory
+E) None of these
+EXP: Analog = direct measurement, fast but approximate, little memory.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which one is an example of an analog device?
+A) Mercury thermometer *
+B) Smartphone
+C) Electronic calculator
+D) Laptop
+E) None of these
+EXP: Mercury thermometer and needle speedometer represent quantities continuously.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: A petrol pump that converts fuel-flow measurement into quantity and price is an example of a:
+A) Analog computer only
+B) Hybrid computer *
+C) Supercomputer
+D) Workstation
+E) None of these
+EXP: It takes an analog flow signal and processes it digitally — hybrid.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: A hybrid computer is said to combine:
+A) Only the input features of analog computers
+B) The accuracy of analog with the speed of digital
+C) The size of mainframes with the cost of micros
+D) The speed of analog computers with the memory and accuracy of digital computers *
+E) None of these
+EXP: Standard definition of hybrid computer.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: An ICU patient-monitoring system that converts heartbeat signals into digital readings is best classified as:
+A) Hybrid computer *
+B) Minicomputer
+C) Analog computer
+D) Server computer
+E) None of these
+EXP: Analog signal → ADC → digital processing/display = hybrid.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Digital computers represent data in the form of:
+A) Discrete binary digits (0 and 1) *
+B) Pressure levels
+C) Mechanical gear positions
+D) Continuous voltage waves
+E) None of these
+EXP: Digital = discrete binary representation.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Assertion (A): Hybrid computers are used in scientific and medical applications. Reason \(R): They can process both continuous and discrete data.
+A) Both A and R are true and R explains A *
+B) A is false, R is true
+C) Both are true but R does not explain A
+D) A is true, R is false
+E) None of these
+EXP: Ability to handle both kinds of data is exactly why they suit these applications.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The component that converts an analog signal into digital form inside a hybrid system is the:
+A) Program Counter
+B) Analog-to-Digital Converter (ADC) *
+C) Modem port
+D) Digital-to-Analog Converter (DAC)
+E) None of these
+EXP: ADC digitises analog input; DAC does the reverse.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Laptops, desktops and smartphones are all examples of:
+A) Mainframe computers
+B) Analog computers
+C) Hybrid computers
+D) Digital computers *
+E) None of these
+EXP: All modern general-purpose computers are digital.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The correct descending order of computers by size and power is:
+A) Supercomputer > Mini > Mainframe > Micro
+B) Supercomputer > Mainframe > Minicomputer > Microcomputer *
+C) Mainframe > Supercomputer > Mini > Micro
+D) Micro > Mini > Mainframe > Super
+E) None of these
+EXP: Standard size/speed ranking.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: A minicomputer can typically support how many users simultaneously?
+A) Only 1
+B) 4 to 200 *
+C) Exactly 2
+D) Thousands
+E) None of these
+EXP: Mini (mid-range) = 4–200 users, multiple processors.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which statement about microcomputers is CORRECT?
+A) It supports thousands of users at once
+B) It is a midsize multiprocessing computer
+C) It is a single-user computer built around one microprocessor *
+D) Its speed is measured in exaflops
+E) None of these
+EXP: 'Midsize multiprocessing' describes a minicomputer — a wrong line found in some notes.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: A bank's Core Banking System handling millions of transactions for thousands of users is most likely to run on a:
+A) Analog computer
+B) Microcomputer
+C) Embedded computer
+D) Mainframe computer *
+E) None of these
+EXP: Mainframes excel at high-volume transaction processing and reliability.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The processing speed of a supercomputer is measured in:
+A) FLOPS *
+B) PPM
+C) MIPS
+D) DPI
+E) None of these
+EXP: Supercomputers: floating-point operations per second. Mainframes are often rated in MIPS.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The first commercially successful supercomputer, Cray-1 (1976), was designed by:
+A) Ted Hoff
+B) Howard Aiken
+C) Vijay Bhatkar
+D) Seymour Cray *
+E) None of these
+EXP: Seymour Cray also designed the CDC 6600 (1964), often called the first supercomputer.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which is generally regarded as the world's first supercomputer?
+A) Cray-1 (1976)
+B) ENIAC (1946)
+C) CDC 6600 (1964) *
+D) PARAM 8000 (1991)
+E) None of these
+EXP: CDC 6600 was the first; Cray-1 was the first commercially successful supercomputer.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: India's first supercomputer, PARAM 8000 (1991), was developed by:
+A) IIT Madras
+B) C-DAC, Pune *
+C) BARC, Mumbai
+D) ISRO, Bengaluru
+E) None of these
+EXP: Centre for Development of Advanced Computing, led by Vijay Bhatkar.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Who is known as the father of the Indian supercomputer?
+A) Narayana Murthy
+B) Seymour Cray
+C) Raj Reddy
+D) Vijay Bhatkar *
+E) None of these
+EXP: Vijay Bhatkar led the PARAM project at C-DAC.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which supercomputer at C-DAC Pune is India's fastest AI supercomputer (ranked 75th in TOP500 at ISC-2023)?
+A) Mihir
+B) AIRAWAT-PSAI *
+C) Pratyush
+D) PARAM 8000
+E) None of these
+EXP: AIRAWAT is India's largest and fastest AI supercomputing system.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: According to the June 2026 TOP500 list, the world's fastest supercomputer is:
+A) Fugaku (Japan)
+B) Frontier (USA)
+C) LineShine (China) *
+D) El Capitan (USA)
+E) None of these
+EXP: LineShine (NSC Shenzhen) debuted at #1 with 2.198 exaflops, ending El Capitan's run.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Frontier (Oak Ridge, USA) is notable as the:
+A) World's first exascale supercomputer (2022) *
+B) First European exascale system
+C) First vector supercomputer
+D) First supercomputer of India
+E) None of these
+EXP: Frontier crossed 1 exaflop in the June 2022 TOP500. JUPITER is the first European exascale system.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: One exaflop equals:
+A) 10^15 operations per second
+B) 10^9 operations per second
+C) 10^12 operations per second
+D) 10^18 floating-point operations per second *
+E) None of these
+EXP: Tera 10^12, Peta 10^15, Exa 10^18.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Pratyush, and its successor HPC system Arka, are installed at IITM Pune mainly for:
+A) Stock exchange trading
+B) Railway reservation
+C) Weather and climate forecasting *
+D) Nuclear weapon design
+E) None of these
+EXP: Pratyush (2018) and Arka/Arunika (2024) serve weather and climate modelling.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The National Supercomputing Mission (NSM), launched in 2015, is jointly steered by:
+A) DST and MeitY *
+B) MHA and MoD
+C) ISRO and DRDO
+D) RBI and SEBI
+E) None of these
+EXP: NSM is run by DST and MeitY, implemented by C-DAC and IISc.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Consider: I. Mainframes focus on high-volume transactions. II. Supercomputers focus on floating-point calculations. III. Microcomputers support hundreds of users. Which are correct?
+A) I, II and III
+B) I and II only *
+C) II and III only
+D) I and III only
+E) None of these
+EXP: Microcomputers are single-user.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The TOP500 ranking of supercomputers is based on which benchmark?
+A) HPL (LINPACK) *
+B) Dhrystone
+C) Geekbench
+D) SPECint
+E) None of these
+EXP: TOP500 uses the High-Performance LINPACK benchmark.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The DEC PDP-8 (1965) is famous as the first commercially successful:
+A) Supercomputer
+B) Mainframe
+C) Minicomputer *
+D) Microprocessor
+E) None of these
+EXP: PDP-8 popularised the minicomputer class.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: A single-user, high-performance computer with a fast processor, large RAM and high-speed graphics used for CAD and animation is a:
+A) Server
+B) Workstation *
+C) Minicomputer terminal
+D) Embedded computer
+E) None of these
+EXP: Workstations serve power users for technical/scientific work.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: In the client–server model, the server:
+A) Must be an analog computer
+B) Cannot run software programs
+C) Only sends requests to clients
+D) Responds to client requests and shares data and resources *
+E) None of these
+EXP: Clients request; servers respond with results/resources.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which is NOT a typical type of server?
+A) Joystick server *
+B) Database server
+C) Application server
+D) File server
+E) None of these
+EXP: File, database, web, mail, application, print, proxy, DNS, cloud servers are standard.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Embedded computers are mainly:
+A) Analog devices without software
+B) Microcontroller-based systems dedicated to a specific task within a larger system *
+C) General-purpose systems for many users
+D) Supercomputers used for research
+E) None of these
+EXP: Embedded = dedicated, microcontroller-based, part of a larger system.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which is an example of an embedded computer?
+A) Microcontroller in a washing machine *
+B) A graphics workstation
+C) A mainframe in a bank
+D) A desktop PC
+E) None of these
+EXP: Washing machines, digital watches, GPS units, fitness trackers use embedded computers.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: A distinguishing hardware feature of an embedded computer compared to a standard PC is that:
+A) It supports thousands of users
+B) It always has a separate graphics card
+C) It needs a keyboard and monitor
+D) All its components are integrated on a single PCB *
+E) None of these
+EXP: Embedded boards integrate everything on one board for a specific task; they are also rugged.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which statement is correct?
+A) PCBs are used only in computers
+B) Every PCB is a motherboard
+C) Every motherboard is a PCB, but not every PCB is a motherboard *
+D) A motherboard has no conductive tracks
+E) None of these
+EXP: A motherboard is a specialised large PCB.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which of these is found on a motherboard but NOT on a simple LED-bulb PCB?
+A) CPU socket and RAM slots *
+B) Resistors
+C) Capacitors
+D) Copper conductive tracks
+E) None of these
+EXP: Motherboards hold CPU socket, DIMM slots, chipset, PCIe slots, SATA ports etc.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The small battery on a motherboard mainly preserves:
+A) CMOS/BIOS settings and the system clock *
+B) The operating system files
+C) Hard-disk data
+D) The contents of RAM
+E) None of these
+EXP: The CMOS battery keeps BIOS configuration and real-time clock when power is off.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: An ATM machine is best described as a:
+A) Minicomputer serving 200 users
+B) Analog computer
+C) Special-purpose (embedded) computer *
+D) General-purpose supercomputer
+E) None of these
+EXP: It is dedicated to specific banking functions.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which unit of the CPU performs comparisons and decision-making operations?
+A) Arithmetic Logic Unit *
+B) Memory Unit
+C) Control Unit
+D) Output Unit
+E) None of these
+EXP: ALU performs arithmetic and logical (comparison) operations.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The Control Unit of a CPU:
+A) Permanently stores data
+B) Performs all arithmetic calculations
+C) Fetches and decodes instructions and issues control signals to other units *
+D) Converts output into human-readable form
+E) None of these
+EXP: The CU directs, coordinates and decodes; it does not process data itself.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which is the fastest memory in a computer system?
+A) CPU registers *
+B) L1 cache
+C) RAM
+D) SSD
+E) None of these
+EXP: Registers inside the CPU are the fastest, followed by L1 cache.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Cache memory is placed between:
+A) RAM and hard disk
+B) Monitor and GPU
+C) CPU and main memory (RAM) *
+D) Keyboard and CPU
+E) None of these
+EXP: Cache bridges the speed gap between CPU and RAM (levels L1, L2, L3).
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Among cache levels, which is the smallest and fastest?
+A) L2
+B) L4 (shared)
+C) L1 *
+D) L3
+E) None of these
+EXP: L1 < L2 < L3 in size; L1 is fastest.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which memory is volatile?
+A) Flash memory
+B) RAM *
+C) EEPROM
+D) ROM
+E) None of these
+EXP: RAM loses its contents when power is off.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Boot-up instructions (BIOS) are normally stored in:
+A) Cache
+B) Registers
+C) RAM
+D) ROM *
+E) None of these
+EXP: Non-volatile ROM/flash holds firmware.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: SRAM differs from DRAM in that SRAM:
+A) Uses capacitors and needs periodic refresh
+B) Uses flip-flops, needs no refresh and is used for cache *
+C) Is non-volatile
+D) Is slower and cheaper
+E) None of these
+EXP: DRAM uses capacitors (refresh needed) for main memory; SRAM is faster and costlier.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: An EPROM chip is erased by:
+A) Exposure to ultraviolet light *
+B) Magnetic field
+C) It can never be erased
+D) Applying an electric pulse byte-by-byte
+E) None of these
+EXP: EPROM – UV erasable; EEPROM – electrically erasable.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Moving down the memory hierarchy (registers → cache → RAM → disk):
+A) Speed and capacity both increase
+B) Cost per bit increases
+C) Speed increases and capacity decreases
+D) Speed decreases, capacity increases and cost per bit decreases *
+E) None of these
+EXP: Faster memory is smaller and costlier.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which storage is NOT directly accessed by the CPU?
+A) Secondary storage such as HDD/SSD *
+B) Registers
+C) Cache
+D) RAM
+E) None of these
+EXP: Data on disk must first be loaded into RAM.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Consider: I. ROM is a type of primary memory. II. Cache memory is non-volatile. III. SSD is a secondary storage device. Which are correct?
+A) I, II and III
+B) II and III only
+C) I and III only *
+D) I and II only
+E) None of these
+EXP: Cache (SRAM) is volatile.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The function of the input unit is to:
+A) Capture data and convert it into binary signals for processing *
+B) Perform logical operations
+C) Display processed results
+D) Store data permanently
+E) None of these
+EXP: Input unit converts user input into machine-readable binary form.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Multiple cores and threads in a modern CPU are mainly meant for:
+A) Parallel processing of tasks *
+B) Increasing storage capacity
+C) Replacing RAM
+D) Reducing screen resolution
+E) None of these
+EXP: Cores/threads let the CPU run several instruction streams concurrently.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: In a functional-unit diagram, dashed lines from the Control Unit to other units represent:
+A) Address bus only
+B) Data path
+C) Control path (control signals) *
+D) Power supply
+E) None of these
+EXP: Solid lines = data path; dashed = control signals.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: How many bits make one nibble?
+A) 8
+B) 2
+C) 4 *
+D) 16
+E) None of these
+EXP: Nibble = 4 bits; byte = 8 bits.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which bus is unidirectional in a typical computer system?
+A) Control bus
+B) Data bus
+C) Address bus *
+D) All buses are bidirectional
+E) None of these
+EXP: CPU places addresses on the address bus; data bus is bidirectional.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: A CPU has a 16-bit address bus. The maximum number of memory locations it can address is:
+A) 4,096
+B) 16
+C) 256
+D) 65,536 *
+E) None of these
+EXP: 2^16 = 65,536 locations.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The width of the data bus mainly determines:
+A) The clock speed of the CPU
+B) The maximum addressable memory
+C) The number of I/O ports
+D) The number of bits transferred at one time (word size) *
+E) None of these
+EXP: Address-bus width decides addressable memory; data-bus width decides bits per transfer.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Read, Write and Interrupt signals travel on the:
+A) Data bus
+B) Expansion bus only
+C) Control bus *
+D) Address bus
+E) None of these
+EXP: Control bus carries timing and command signals.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which of the following is a concern of Computer ARCHITECTURE rather than Organisation?
+A) Control-signal circuitry
+B) Memory technology used
+C) Cache organisation
+D) Instruction set and addressing modes *
+E) None of these
+EXP: Architecture = programmer-visible design (ISA, addressing modes, data types).
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Pipelining in a processor is an example of:
+A) Computer architecture
+B) Addressing mode
+C) Computer organisation *
+D) Instruction set design
+E) None of these
+EXP: Pipeline, cache organisation, control circuitry are organisational choices.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Statement I: Architecture is concerned with WHAT the system does. Statement II: Changes in organisation usually require changes in programs.
+A) Only Statement I is correct *
+B) Neither is correct
+C) Both are correct
+D) Only Statement II is correct
+E) None of these
+EXP: Organisational changes are usually transparent to programs; ISA changes may need software changes.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The RISC vs CISC decision is primarily a matter of:
+A) Computer organisation
+B) Bus width
+C) Computer architecture *
+D) Memory technology
+E) None of these
+EXP: It defines the instruction set — an architectural decision.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Intel and AMD both make x86-64 processors with different internal designs. This shows:
+A) Same organisation, different architecture
+B) Identical hardware
+C) Same architecture, different organisation *
+D) Different architecture and ISA
+E) None of these
+EXP: They implement the same ISA with different micro-architectures.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The correct order of the instruction cycle is:
+A) Fetch → Execute → Decode → Store
+B) Decode → Fetch → Execute → Store
+C) Fetch → Decode → Execute → Store *
+D) Execute → Fetch → Decode → Store
+E) None of these
+EXP: After each cycle the CPU checks for interrupts.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: After completing an instruction, if an interrupt is pending the CPU:
+A) Services the interrupt before fetching the next instruction *
+B) Restarts the computer
+C) Ignores it until the program ends
+D) Deletes the current program
+E) None of these
+EXP: Interrupt check happens at the end of each instruction cycle.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The Von Neumann bottleneck arises because:
+A) Instructions and data use separate memories
+B) There are too many registers
+C) Instructions and data share the same memory and bus *
+D) The ALU cannot perform logic
+E) None of these
+EXP: Harvard architecture uses separate memories/buses to avoid it.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: A program stored on the hard disk must be \_\_\_\_\_\_ before the CPU can execute it.
+A) Copied to cache by the user
+B) Printed out
+C) Converted into analog form
+D) Loaded into RAM by the operating system *
+E) None of these
+EXP: The OS loads programs from secondary storage into main memory.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: In Mano's basic computer, a 16-bit memory-reference instruction is divided as:
+A) 1-bit mode (I) + 3-bit opcode + 12-bit address *
+B) 8-bit opcode + 8-bit address
+C) 1-bit mode + 5-bit opcode + 10-bit address
+D) 4-bit opcode + 12-bit address
+E) None of these
+EXP: MODE | OPCODE | OPERAND = 1 + 3 + 12 = 16 bits.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which register holds the address of the NEXT instruction to be executed?
+A) Instruction Register (IR)
+B) Accumulator (AC)
+C) Program Counter (PC) *
+D) Data Register (DR)
+E) None of these
+EXP: PC holds the next address and increments after each fetch.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The instruction currently being decoded and executed is held in the:
+A) Program Counter
+B) Instruction Register *
+C) Temporary Register
+D) Address Register
+E) None of these
+EXP: IR (16-bit) holds the current instruction.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: In the basic computer, the sizes of PC and AR are:
+A) 12 bits each *
+B) 8 bits each
+C) 16 bits each
+D) PC 16 bits, AR 12 bits
+E) None of these
+EXP: Memory has 4096 = 2^12 words, so address registers need 12 bits.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which registers in the basic computer are 8 bits wide?
+A) PC and AR
+B) IR and TR
+C) AC and DR
+D) INPR and OUTR *
+E) None of these
+EXP: They hold one 8-bit alphanumeric character.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The register used to store intermediate results of arithmetic and logic operations is the:
+A) Program Counter
+B) Accumulator *
+C) Address Register
+D) Input Register
+E) None of these
+EXP: AC (16-bit) is the processor register used with the ALU.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The Data Register (DR) holds:
+A) The current instruction
+B) Data read from memory or data to be written to memory *
+C) The address of the next instruction
+D) The keyboard character
+E) None of these
+EXP: DR works with AR for memory operations.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: PC and AR are 12 bits wide because:
+A) Each word is 12 bits
+B) The ALU is 12-bit
+C) The data bus is 12 bits wide
+D) Memory has 4096 (2^12) words *
+E) None of these
+EXP: 12 address bits select one of 4096 words; word size is 16 bits.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which is the correct pair of register and function?
+A) TR – holds the current instruction
+B) AR – holds the accumulator value
+C) OUTR – holds a character before it goes to the output device *
+D) INPR – holds the next instruction address
+E) None of these
+EXP: INPR holds input character; TR temporary data; AR memory address.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: During the fetch phase (Mano), the first micro-operation T0 is:
+A) AC ← DR
+B) AR ← PC *
+C) PC ← PC + 1 only
+D) IR ← M[AR]
+E) None of these
+EXP: T0: AR ← PC; T1: IR ← M[AR], PC ← PC + 1; T2: decode.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The Memory Address Register (MAR) and Memory Data Register (MDR) correspond in Mano's basic computer to:
+A) AR and DR *
+B) PC and IR
+C) AC and TR
+D) INPR and OUTR
+E) None of these
+EXP: AR ≈ MAR, DR ≈ MDR/MBR.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Consider: I. DR is 16 bits. II. TR is 12 bits. III. AC is 16 bits. Which are correct?
+A) II and III only
+B) I and II only
+C) I, II and III
+D) I and III only *
+E) None of these
+EXP: TR is 16 bits; only PC and AR are 12 bits.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: A 64-bit general-purpose register in modern CPUs primarily implies:
+A) RAM is limited to 64 GB
+B) All registers including SIMD are 64-bit
+C) The CPU has 64 registers
+D) The CPU's native word size is 64 bits *
+E) None of these
+EXP: 128/256/512-bit registers are SIMD vector registers; GPRs define the 64-bit word.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Registers are best described as:
+A) Types of ROM chip
+B) Secondary storage devices
+C) High-speed storage locations inside the processor *
+D) Part of the hard disk
+E) None of these
+EXP: Registers are part of the CPU and are the fastest memory.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: In Mano's common-bus system, how many select lines choose among the 7 sources connected to the bus?
+A) 3 *
+B) 4
+C) 7
+D) 2
+E) None of these
+EXP: S2 S1 S0 — 3 lines give up to 8 combinations.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which input device is widely used by banks to process cheques?
+A) OMR
+B) Light pen
+C) MICR reader *
+D) Plotter
+E) None of these
+EXP: Magnetic Ink Character Recognition reads the magnetic-ink characters on cheques.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: In India, the 9-digit MICR code on a cheque represents:
+A) Bank (3) + City (3) + Account (3)
+B) State (3) + Bank (3) + IFSC (3)
+C) Branch (3) + Cheque no. (3) + City (3)
+D) City (3) + Bank (3) + Branch (3) *
+E) None of these
+EXP: First 3 digits city, next 3 bank, last 3 branch.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The font used for MICR characters on Indian cheques is:
+A) E-13B *
+B) Arial
+C) OCR-A
+D) CMC-7
+E) None of these
+EXP: India and the USA use E-13B; Europe uses CMC-7.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: A device used to evaluate objective answer sheets by detecting pencil/pen marks is:
+A) Bar-code reader
+B) OMR *
+C) MICR
+D) OCR
+E) None of these
+EXP: Optical Mark Reader detects marks in fixed positions.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which device reads printed text character by character and converts it into machine-editable text?
+A) Track ball
+B) Digitizer
+C) OMR
+D) OCR *
+E) None of these
+EXP: Optical Character Reader/Recognition.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: A trackball requires less desk space than a mouse because:
+A) It has no buttons
+B) It uses infrared light
+C) It is wireless
+D) The device stays stationary and only the ball is rotated *
+E) None of these
+EXP: Only the ball moves under the fingers.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: A pointing device containing a photocell and an optical system in a small tube is a:
+A) Joystick
+B) Scanner
+C) Microphone
+D) Light pen *
+E) None of these
+EXP: The light pen's photocell detects screen location.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: A graphics tablet (digitizer) is mainly used to:
+A) Play sound
+B) Convert drawings into digital form for fine drawing and image work *
+C) Print large engineering drawings
+D) Read cheques
+E) None of these
+EXP: Digitizer converts analog graphics into binary input.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which device is BOTH an input and an output device?
+A) Scanner
+B) Printer
+C) Microphone
+D) Touchscreen *
+E) None of these
+EXP: Touchscreen displays output and accepts touch input.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The number of keys on a standard Windows keyboard is typically:
+A) 104 *
+B) 120
+C) 84
+D) 64
+E) None of these
+EXP: Older: 84 and 101/102; Windows keyboards: 104/108.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: In a CRT monitor, images are formed when:
+A) Electron beams strike red, green and blue phosphor dots *
+B) Organic diodes emit their own light
+C) Ionised gas cells emit UV light
+D) Liquid crystals block a backlight
+E) None of these
+EXP: CRT: electron gun, phosphor screen, deflection plates.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which display technology uses ionised gas cells between glass panels?
+A) Plasma *
+B) CRT
+C) LCD
+D) OLED
+E) None of these
+EXP: Gas turns to plasma, emits UV which lights phosphors.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which statement about OLED displays is TRUE?
+A) They use an electron gun
+B) They are a type of CRT
+C) They need a separate LED backlight
+D) Each pixel emits its own light, so no backlight is needed *
+E) None of these
+EXP: LCD needs a backlight; OLED is self-emissive.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: A dot-matrix printer is classified as:
+A) Non-impact printer
+B) Plotter
+C) Impact printer *
+D) 3D printer
+E) None of these
+EXP: It strikes an inked ribbon; can make carbon copies (e.g. passbook printers).
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Printer output quality is commonly measured in:
+A) RPM
+B) DPI *
+C) FLOPS
+D) MIPS
+E) None of these
+EXP: Dots per inch; printing speed in PPM.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The primary output device of a computer, also called VDU, is the:
+A) Monitor *
+B) Printer
+C) Plotter
+D) Speaker
+E) None of these
+EXP: Visual Display Unit = monitor.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: A serial port transmits data:
+A) Only wirelessly
+B) One bit at a time over a single line *
+C) Eight bits at a time in parallel
+D) Only as analog video
+E) None of these
+EXP: Serial = bit-by-bit; parallel = multiple bits at once.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The parallel (LPT) port, mainly used for printers, uses a:
+A) 6-pin mini-DIN
+B) 9-pin DB-9 connector
+C) RJ-45 connector
+D) 25-pin DB-25 connector *
+E) None of these
+EXP: Parallel = DB-25; serial = DB-9 or DB-25.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: PS/2 ports are colour-coded as:
+A) Green for keyboard, purple for mouse
+B) Purple for keyboard, green for mouse *
+C) Black for both
+D) Blue for keyboard, yellow for mouse
+E) None of these
+EXP: PS/2: round 6-pin mini-DIN; purple keyboard, green mouse.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The VGA port carries:
+A) Only audio signals
+B) Analog video through a 15-pin (blue) connector *
+C) Digital video and audio
+D) Network data
+E) None of these
+EXP: VGA = Video Graphics Array, analog, 15-pin DE-15.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which port carries both high-definition digital video and audio in a single cable?
+A) RJ-11
+B) VGA
+C) PS/2
+D) HDMI *
+E) None of these
+EXP: HDMI carries digital audio + video; VGA is analog video only.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: DVI-I supports:
+A) Only audio
+B) Both digital and analog video signals *
+C) Only digital signals
+D) Only analog signals
+E) None of these
+EXP: DVI-D digital, DVI-A analog, DVI-I integrated (both).
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The modem port used for dial-up internet over telephone lines is:
+A) IEEE 1394
+B) DB-25
+C) RJ-11 *
+D) RJ-45
+E) None of these
+EXP: RJ-11 is smaller than the Ethernet RJ-45.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The Ethernet port uses which connector?
+A) Mini-DIN with 6 pins
+B) DB-9 with 9 pins
+C) RJ-11 with 4 pins
+D) RJ-45 with 8 pins *
+E) None of these
+EXP: RJ-45 (8P8C) for wired networking at 10/100/1000 Mbps and beyond.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: FireWire is the popular name for:
+A) RS-232
+B) IEEE 1394 *
+C) IEEE 802.11
+D) IEEE 802.3
+E) None of these
+EXP: 802.3 = Ethernet, 802.11 = Wi-Fi, RS-232 = serial.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Infrared (IrDA) ports require:
+A) No alignment at all, like Bluetooth
+B) A telephone line
+C) A 25-pin cable
+D) Line of sight between the communicating devices *
+E) None of these
+EXP: Infrared needs the devices to face each other; largely replaced by Bluetooth/Wi-Fi.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The game port used for joysticks is a:
+A) RJ-45 connector
+B) 9-pin connector
+C) 15-pin D-sub connector *
+D) USB Type-C connector
+E) None of these
+EXP: Game port (DA-15), typically yellow/gold; replaced by USB.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The maximum speed of USB 2.0 (Hi-Speed) is:
+A) 12 Mbps
+B) 480 Mbps *
+C) 10 Gbps
+D) 5 Gbps
+E) None of these
+EXP: USB 1.1 = 12 Mbps, USB 2.0 = 480 Mbps, USB 3.0 = 5 Gbps.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: USB 3.0, also called USB 3.2 Gen 1 (SuperSpeed), supports up to:
+A) 5 Gbps *
+B) 480 Mbps
+C) 40 Gbps
+D) 1.5 Mbps
+E) None of these
+EXP: USB 3.2 Gen 2 = 10 Gbps; USB4 = 40 Gbps.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: The maximum number of devices that can be connected to one USB host controller is:
+A) 63
+B) 255
+C) 127 *
+D) 16
+E) None of these
+EXP: 7-bit addressing gives 127 devices; FireWire supports 63.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which statement about USB is FALSE?
+A) USB supports plug-and-play
+B) USB ports can supply power to devices
+C) USB Type-C connectors are reversible
+D) USB is a parallel bus *
+E) None of these
+EXP: USB = Universal SERIAL Bus.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which of these is an INTERNAL port/connector on the motherboard?
+A) VGA
+B) RJ-11
+C) PS/2
+D) SATA *
+E) None of these
+EXP: SATA connects internal HDD/SSD; others are external.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: A network 'socket' in software terms is identified by:
+A) A CPU socket number
+B) An IP address combined with a port number *
+C) The MAC address alone
+D) The RJ-45 pin count
+E) None of these
+EXP: Logical socket = IP + port; the CPU socket is a physical mount.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Logical (TCP/UDP) port numbers range from:
+A) 0 to 65,535 *
+B) 1 to 255
+C) 0 to 4,095
+D) 0 to 1,023
+E) None of these
+EXP: 16-bit port numbers; 0–1023 are well-known ports.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: On a PC's audio panel, the pink 3.5 mm jack is used for:
+A) Line-in
+B) Headphones only
+C) Speakers / line-out
+D) Microphone *
+E) None of these
+EXP: Green = line-out/speakers, pink = mic, blue = line-in.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Consider: I. PS/2 ports are hot-swappable. II. USB supports hot-swapping. III. VGA carries audio. Which is/are correct?
+A) I and II only
+B) II and III only
+C) I, II and III
+D) II only *
+E) None of these
+EXP: PS/2 is not hot-swappable; VGA carries only analog video.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: Which ports have been largely replaced by USB?
+A) HDMI and DisplayPort
+B) Serial, parallel, PS/2 and game ports *
+C) Ethernet and Wi-Fi
+D) SATA and PCIe
+E) None of these
+EXP: Legacy peripheral ports gave way to USB.
+Source: CA Mock – Computer Basics, Hardware & History
+
+Q: FireWire, in its early days, was preferred over USB 2.0 for camcorders because:
+A) It used a telephone line
+B) It carried analog video
+C) It offered higher sustained speed (400/800 Mbps) *
+D) It was cheaper and wireless
+E) None of these
+EXP: FireWire 400/800 was faster than USB 2.0's effective rate; later replaced by USB 3.0 and Thunderbolt.
+Source: CA Mock – Computer Basics, Hardware & History

@@ -1,0 +1,271 @@
+TITLE: IBPS SO IT Prelims – Mock Test 2 (Top 25 MCQs)
+SUBJECT: it-knowledge
+
+Q: What value is inserted into a column defined with DEFAULT 'General' if an INSERT
+query explicitly passes NULL for that column?
+A) 'General'
+B) NULL *
+C) An empty string ''
+D) The SQL parser raises a syntax error.
+E) 0
+EXP: [Unverified: answer worked out by Claude, not given in the source] An explicit NULL overrides the DEFAULT; the default applies only when the column is omitted.
+Source: Mock Test 2
+
+Q: A road network is represented as a connected weighted graph where all road lengths
+are non-negative. A navigation system needs to compute the minimum distance from one
+city to every other city as efficiently as possible.
+Which algorithm is the most appropriate?
+A) Bellman–Ford Algorithm, because it always performs faster on sparse graphs
+B) Dijkstra's Algorithm using a priority queue *
+C) Floyd–Warshall Algorithm, because it computes all-pairs shortest paths regardless of the source
+D) Prim's Algorithm, because it minimizes the total weight of roads in the graph
+E) Depth-First Search (DFS), because every vertex is visited exactly once
+EXP: [Unverified: answer worked out by Claude, not given in the source] Dijkstra with a priority queue is best for single-source, non-negative weights.
+Source: Mock Test 2
+
+Q: In an ARP Poisoning (ARP Spoofing) attack, what critical association does the
+attacker alter on the local area network (LAN)?
+A) IP address to Domain Name
+B) Domain Name to Port Number
+C) IP address to MAC address *
+D) Port Number to MAC address
+E) Session ID to User Token
+EXP: [Unverified: answer worked out by Claude, not given in the source] ARP spoofing poisons the IP-to-MAC mapping.
+Source: Mock Test 2
+
+Q: Consider the following statements.
+1.Paging uses fixed-size pages.
+2.Segmentation uses variable-sized segments.
+3.Paging eliminates external fragmentation.
+4.Segmentation may suffer from external fragmentation.
+Which option is correct?
+A) 1 and 2 only
+B) 2 and 3 only
+C) 1, 2, 3 and 4 *
+D) 1, 3 and 4 only
+E) All are incorrect
+EXP: [Unverified: answer worked out by Claude, not given in the source] All four statements are correct.
+Source: Mock Test 2
+
+Q: Which sequence correctly represents the OSI Reference Model from the lowest layer to
+the highest layer?
+A) Physical → Data Link → Network → Transport → Session → Presentation → Application *
+B) Application → Presentation → Session → Transport → Network → Data Link → Physical
+C) Physical → Network → Data Link → Transport → Session → Presentation → Application
+D) Physical → Data Link → Session → Network → Presentation → Transport → Application
+E) Data Link → Physical → Network → Transport → Session → Presentation → Application
+EXP: [Unverified: answer worked out by Claude, not given in the source] Physical, Data Link, Network, Transport, Session, Presentation, Application.
+Source: Mock Test 2
+
+Q: Software tools that support the Analysis and Design phases of SDLC are
+collectively known as:
+A) Lower CASE Tools
+B) Reverse Engineering Tools
+C) Upper CASE Tools *
+D) Integrated CASE Tools
+E) Testing Tools
+EXP: [Unverified: answer worked out by Claude, not given in the source] Upper CASE tools support the analysis and design phases.
+Source: Mock Test 2
+
+Q: A scheduling algorithm always executes the process having the highest
+priority.
+Which disadvantage is commonly associated with this algorithm?
+A) Deadlock
+B) Starvation *
+C) Paging
+D) Fragmentation
+E) Thrashing
+EXP: [Unverified: answer worked out by Claude, not given in the source] Priority scheduling can starve low-priority processes.
+Source: Mock Test 2
+
+Q: Which parameter passing mechanism ensures that modifications made inside the
+called function do not affect the original variable?
+A) Call by Reference
+B) Call by Address
+C) Call by Value *
+D) Call by Name
+E) Call by Sharing
+EXP: [Unverified: answer worked out by Claude, not given in the source] Call by value passes a copy.
+Source: Mock Test 2
+
+Q: A network engineer captures binary electrical signals transmitted through
+a copper cable connecting two switches.
+Which OSI layer is primarily responsible for transmitting raw bits over the
+physical medium?
+A) Network
+B) Data Link
+C) Transport
+D) Physical *
+E) Session
+EXP: [Unverified: answer worked out by Claude, not given in the source] The Physical layer transmits raw bits.
+Source: Mock Test 2
+
+Q: Which class of IPv4 addresses has the first octet ranging from 192 to 223?
+A) Class A
+B) Class B
+C) Class C *
+D) Class D
+E) Class E
+EXP: [Unverified: answer worked out by Claude, not given in the source] Class C: first octet 192–223.
+Source: Mock Test 2
+
+Q: Which of the following IPv4 addresses belongs to a private address range?
+A) 8.8.8.8
+B) 172.20.5.10 *
+C) 150.20.10.5
+D) 203.45.12.1
+E) 100.100.100.100
+EXP: [Unverified: answer worked out by Claude, not given in the source] 172.16.0.0–172.31.255.255 is a private range.
+Source: Mock Test 2
+
+Q: Consider the relation:
+EMPLOYEE(Emp\_ID, Aadhaar\_No, Email, Name, Department)
+Assume that:
+•Every employee has a unique Emp\_ID.
+•Every employee has a unique Aadhaar\_No.
+•Every employee has a unique official Email.
+Which of the following correctly identifies the candidate keys?
+A) Emp_ID only
+B) Emp_ID and Aadhaar_No only
+C) Emp_ID, Aadhaar_No, and Email *
+D) Name and Department
+E) Emp_ID and Name
+EXP: [Unverified: answer worked out by Claude, not given in the source] Each of Emp_ID, Aadhaar_No and Email is unique and minimal, so all are candidate keys.
+Source: Mock Test 2
+
+Q: Consider:
+BANK\_CUSTOMER Customer\_ID PAN\_Number Aadhaar\_No Email
+Assume all four attributes are unique.
+If Customer\_ID is selected as the Primary Key, then PAN\_Number, Aadhaar\_No, and Email
+become:
+A) Surrogate Keys because they uniquely identify each tuple
+B) Composite Candidate Key
+C) Foreign Keys referencing the CUSTOMER_MASTER table
+D) Super Keys only, but not Candidate Keys
+E) Candidate Keys that function as Alternate Keys *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Candidate keys not chosen as the primary key are alternate keys.
+Source: Mock Test 2
+
+Q: In the context of Inheritance, what is the Diamond Problem primarily associated with?
+A) Memory leakage resulting from repeated constructor invocation in a deep inheritance hierarchy.
+B) The inability of a derived class to override methods declared in its immediate superclass.
+C) A runtime exception that occurs when an abstract class is instantiated through a subclass.
+D) Ambiguity caused when a class inherits the same member through multiple inheritance paths. *
+E) A circular dependency created when two unrelated classes implement the same interface.
+EXP: [Unverified: answer worked out by Claude, not given in the source] The diamond problem is ambiguity from inheriting the same member via two paths.
+Source: Mock Test 2
+
+Q: Which access modifier allows a class member to be accessible within its
+own package and also by subclasses in different packages?
+A) private
+B) default (package-private)
+C) protected *
+D) public
+E) final
+EXP: [Unverified: answer worked out by Claude, not given in the source] protected = package access plus subclasses in other packages.
+Source: Mock Test 2
+
+Q: When a member is declared as static within a class, how is its memory allocated?
+A) A separate copy is created for every object when the constructor is invoked.
+B) Memory is allocated only when the member is accessed for the first time by an object.
+C) A single shared copy is allocated at class loading time and is shared by all instances of the class. *
+D) Memory is allocated on the stack each time a method of the class is executed.
+E) A new copy is allocated for every subclass that inherits the static member.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Static members have one shared copy, allocated when the class loads.
+Source: Mock Test 2
+
+Q: Which of the following pairings between Data Structures and their System Applications
+is INCORRECT?
+A) Stack — Function call stack / Recursion management
+B) Queue — CPU Process Scheduling (FCFS)
+C) Stack — Undo / Redo operations in text editors
+D) Queue — Breadth-First Search (BFS) graph traversal
+E) Stack — Print Spooler management in operating systems *
+EXP: [Unverified: answer worked out by Claude, not given in the source] A print spooler uses a queue, not a stack.
+Source: Mock Test 2
+
+Q: Which SQL statement will successfully execute if a CHECK constraint is defined on a
+column as CHECK (Salary > 5000) (assuming Salary is nullable)?
+A) Inserting a row where Salary is 4000
+B) Inserting a row where Salary is 5000
+C) Inserting a row where Salary is NULL *
+D) Inserting a row where Salary is -1000
+E) Updating an existing salary from 6000 to 3000
+EXP: [Unverified: answer worked out by Claude, not given in the source] A CHECK condition that evaluates to UNKNOWN (NULL) does not reject the row.
+Source: Mock Test 2
+
+Q: In a Data Flow Diagram (DFD), which symbol is used to represent a data store (a file or
+database where information is kept)?
+A) A diamond representing a decision point in the data flow.
+B) A circle (bubble) representing a processing activity.
+C) A directed arrow indicating the movement of data between components.
+D) A rectangle representing an external entity interacting with the system.
+E) An open-ended rectangle representing stored data. *
+EXP: [Unverified: answer worked out by Claude, not given in the source] A data store is drawn as an open-ended rectangle.
+Source: Mock Test 2
+
+Q: Which of the following information is typically stored in the Process Control
+Block (PCB)?
+1.Process ID
+2.Program Counter
+3.CPU Registers
+4.Scheduling Information
+5.Memory Management Information
+A) 1 and 2 only
+B) 1, 2 and 3 only
+C) 2, 3 and 5 only
+D) 1, 2, 3, 4 and 5 *
+E) 1, 3 and 4 only
+EXP: [Unverified: answer worked out by Claude, not given in the source] The PCB holds the PID, PC, registers, scheduling and memory-management information.
+Source: Mock Test 2
+
+Q: A firewall that validates the TCP three-way handshake at Layer 5 before establishing a
+connection, without inspecting packet payload, is a:
+A) Packet Filter
+B) Circuit-Level Gateway *
+C) Application Proxy
+D) Stateful Inspector
+E) Next-Gen Firewall
+EXP: [Unverified: answer worked out by Claude, not given in the source] A circuit-level gateway validates the TCP handshake at the session layer.
+Source: Mock Test 2
+
+Q: Which of the following encryption algorithms is an asymmetric (public-key)
+cryptosystem widely used for secure key exchange and digital signatures?
+A) AES (Advanced Encryption Standard)
+B) DES (Data Encryption Standard)
+C) RSA (Rivest–Shamir–Adleman) *
+D) Blowfish
+E) Triple DES (3DES)
+EXP: [Unverified: answer worked out by Claude, not given in the source] RSA is asymmetric; the others are symmetric ciphers.
+Source: Mock Test 2
+
+Q: When multiple threads simultaneously access a shared bank account balance without
+proper synchronization, which problem is most likely to occur?
+A) Deadlock only
+B) Race Condition *
+C) Paging
+D) Fragmentation
+E) Thrashing
+EXP: [Unverified: answer worked out by Claude, not given in the source] Unsynchronised concurrent access to shared data causes a race condition.
+Source: Mock Test 2
+
+Q: A web developer wants to protect session IDs stored in cookies from being stolen by
+malicious scripts during a Cross-Site Scripting (XSS) attack. Which cookie attribute
+MUST be set?
+A) SameSite=Lax
+B) Secure
+C) Domain
+D) HttpOnly *
+E) Path=/
+EXP: [Unverified: answer worked out by Claude, not given in the source] HttpOnly blocks JavaScript from reading the cookie.
+Source: Mock Test 2
+
+Q: Which cryptographic hashing function produces a fixed 128-bit digest, but is
+now considered security-compromised due to collision vulnerabilities?
+A) SHA-256
+B) SHA-512
+C) MD5 *
+D) SHA-1
+E) HMAC-SHA1
+EXP: [Unverified: answer worked out by Claude, not given in the source] MD5 gives a 128-bit digest and is broken by collisions.
+Source: Mock Test 2

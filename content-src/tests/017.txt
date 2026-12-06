@@ -1,0 +1,279 @@
+TITLE: IBPS SO IT Prelims – Mock Test 18 (Top 25 MCQs)
+SUBJECT: it-knowledge
+
+Q: In Classful IPv4 addressing, a network administrator is identifying the address class
+of a given IPv4 network. For a Class B address, which combination correctly specifies
+the first-octet range, default subnet mask, and maximum number of usable host
+addresses per network?
+A) First octet: 192–223, Default Mask: 255.255.255.0, Hosts per network: 254
+B) First octet: 224–239, Default Mask: 255.255.255.255, Hosts per network: 0
+C) First octet: 128–191, Default Mask: 255.255.0.0, Hosts per network: 65,534 *
+D) First octet: 240–255, Default Mask: 0.0.0.0, Hosts per network: Unallocated
+E) First octet: 1–126, Default Mask: 255.0.0.0, Hosts per network: 16,777,214
+EXP: Source: Mock Test 18
+
+Q: In Python, how is strict encapsulation (private attributes) implemented at the language
+syntax level, and what mechanism allows access to such attributes from outside the
+class?
+A) By defining the attribute inside the __slots__ tuple; access from outside the class causes an AttributeError.
+B) By prefixing the variable name with a single underscore _; access is granted via getter methods only.
+C) By prefixing the variable name with double underscores __; access is granted through name mangling using _ClassName__variableName. *
+D) By declaring the attribute using the private keyword; access is restricted exclusively to member methods of the class.
+E) By wrapping the attribute inside a @property decorator; access is enabled using built-in reflection.
+EXP: Source: Mock Test 18
+
+Q: A client requests /profile/101, but the server determines that the user is authenticated
+and still does not have permission to access that resource.
+Which status code is most appropriate?
+A) 400 Bad Request
+B) 401 Unauthorized
+C) 403 Forbidden *
+D) 404 Not Found
+E) 409 Conflict
+EXP: [Corrected by Claude: the source key gave D, which is wrong] 
+Source: Mock Test 18
+
+Q: Given the C code snippet:
+int arr\[\] = {10, 20, 30, 40};
+int \*p = arr;
+What is the value of \*p++ and the value of \*p immediately following the execution of this
+expression?
+A) *p++ evaluates to 20, and the subsequent value of *p is 20.
+B) *p++ evaluates to 11, and the subsequent value of *p is 11.
+C) *p++ evaluates to 10, and the subsequent value of *p is 10.
+D) *p++ evaluates to 10, and the subsequent value of *p is 20. *
+E) *p++ results in a compilation error due to illegal pointer arithmetic.
+EXP: [Corrected by Claude: the source key gave E, which is wrong] 
+Source: Mock Test 18
+
+Q: In Python file handling, what is the key functional difference between opening a file in
+'w' mode versus 'a' mode?
+A) 'w' writes data in binary format, whereas 'a' writes data in UTF-8 text string format.
+B) 'w' creates a new file if it does not exist, whereas 'a' throws a FileNotFoundError if the target file is missing.
+C) 'w' locks the file for concurrent process access, whereas 'a' operates in shared lock mode.
+D) 'w' allows both reading and writing, whereas 'a' restricts operations strictly to append-only reading.
+E) 'w' overwrites existing content by truncating the file to zero length, whereas 'a' appends new data at the end of the file. *
+EXP: [Corrected by Claude: the source key gave D, which is wrong] 
+Source: Mock Test 18
+
+Q: A network administrator is analyzing the encapsulation of data as an online banking
+transaction travels from a client application through the TCP/IP stack and across an
+Ethernet network. During transmission, the original application data is successively
+encapsulated with protocol-specific headers at different layers. The administrator wants to
+identify the correct OSI layer and Protocol Data Unit (PDU) combination.
+Which of the following combinations is correctly matched?
+A) Physical Layer — Packet, because IP addressing is converted into electrical, optical, or radio signals at this layer.
+B) Data Link Layer — Segment, because TCP and UDP divide application data into smaller units before transmission across the local network.
+C) Network Layer — Frame, because routers use MAC addresses contained in frames to determine the best path between different networks.
+D) Transport Layer — Segment, because protocols such as TCP divide data into segments and provide functions such as sequencing, acknowledgment, flow control, and reliable delivery. *
+E) Application Layer — Bit, because application protocols such as HTTP, FTP, SMTP, and DNS transmit individual binary signals directly over the physical medium.
+EXP: [Corrected by Claude: the source key gave B, which is wrong] 
+Source: Mock Test 18
+
+Q: In Python, what is the behavior of static (class) variables versus instance variables
+when modified via an instance object?
+A) Modifying a class variable via instance.var = value mutates the variable globally for all existing instances of the class.
+B) Modifying a class variable via instance.var = value creates a new instance attribute shadowing the class variable for that instance. *
+C) Modifying a class variable via instance.var = value automatically updates instance variables of child subclasses.
+D) Class variables and instance variables share identical memory pointers that prevent individual overriding.
+E) Python raises an AttributeError when attempting to write to class variables through an instance.
+EXP: [Corrected by Claude: the source key gave D, which is wrong] 
+Source: Mock Test 18
+
+Q: A web browser implements the Back operation using a stack.
+A user visits the pages:
+P1 → P2 → P3 → P4
+The user presses Back twice and then visits a completely new page P5.
+What is the typical effect on the forward history?
+A) The forward history remains unchanged and contains P4
+B) The forward history is cleared because a new navigation path is created *
+C) All previous pages are deleted permanently
+D) P5 is inserted at the bottom of the back stack
+E) The browser converts both stacks into queues
+EXP: [Corrected by Claude: the source key gave A, which is wrong] 
+Source: Mock Test 18
+
+Q: An IPv6 address structure consists of 128 bits. Which IPv6 address type prefix
+explicitly targets a single interface, but packet delivery is made to the nearest interface
+among a set of interfaces identified by that address?
+A) Unique Local Address
+B) Multicast Address
+C) Link-Local Address
+D) Anycast Address *
+E) Global Unicast Address
+EXP: Source: Mock Test 18
+
+Q: A router's routing table contains the following entries for the destination IP
+address 10.1.32.45:
+1. 10.1.0.0/16 → Next-Hop A
+2. 10.1.32.0/20 → Next-Hop B
+3. 10.1.32.32/27 → Next-Hop C
+4. 10.0.0.0/8 → Next-Hop D
+Which next-hop path will the router choose for forwarding this packet?
+A) Next-Hop C *
+B) Default Gateway
+C) Next-Hop A
+D) Next-Hop D
+E) Next-Hop B
+EXP: [Corrected by Claude: the source key gave B, which is wrong] 
+Source: Mock Test 18
+
+Q: Given a Binary Search Tree (BST), which traversal sequence produces keys in strictly
+monotonically increasing sorted order, and what is its worst-case time complexity for a
+degenerate tree of N nodes?
+A) Preorder traversal with O(log N) time complexity.
+B) Inorder traversal with O(N log N) time complexity.
+C) Postorder traversal with O(N) time complexity.
+D) Inorder traversal with O(N) time complexity. *
+E) Inorder traversal with O(N²) time complexity.
+EXP: [Corrected by Claude: the source key gave B, which is wrong] 
+Source: Mock Test 18
+
+Q: Which specific data structure supports O(1) time complexity for insertions and
+deletions at both ends, but generally requires O(N) time complexity to insert or delete
+elements at an arbitrary position in the middle?
+A) Priority Queue
+B) Double-Ended Queue (Deque) *
+C) Singly Linked List with tail pointer
+D) Binary Search Tree
+E) Circular Queue
+EXP: [Corrected by Claude: the source key gave A, which is wrong] 
+Source: Mock Test 18
+
+Q: A singly linked list is reversed iteratively. During each iteration, the algorithm
+maintains pointers commonly referred to as previous, current, and next.
+What is the primary purpose of storing the next pointer before changing current.next?
+A) To allocate a new node before deleting the current node
+B) To preserve access to the remaining portion of the original list *
+C) To locate the tail node using binary search
+D) To detect whether the linked list contains a cycle
+E) To convert the singly linked list into a doubly linked list
+EXP: [Corrected by Claude: the source key gave D, which is wrong] 
+Source: Mock Test 18
+
+Q: An enterprise network engineer configures TCP flow control and congestion control
+mechanisms for a core database transfer link.
+Which combination correctly distinguishes between TCP Flow Control and TCP
+Congestion Control?
+A) Flow control manages ICMP route redirection; congestion control manages UDP datagram drop rates.
+B) Flow control adjusts packet MTU size; congestion control adjusts Ethernet frame preamble bytes.
+C) Flow control uses SYN-ACK handshakes; congestion control uses Keep-Alive timers.
+D) Flow control operates exclusively at Layer 3; congestion control operates strictly at Layer 2.
+E) Flow control prevents receiver buffer overflow using the Sliding Window mechanism; congestion control prevents network overload using mechanisms such as Slow Start and Congestion Avoidance. *
+EXP: [Corrected by Claude: the source key gave A, which is wrong] 
+Source: Mock Test 18
+
+Q: A doubly linked list maintains both head and tail pointers. A node referenced directly by
+pointer P must be deleted, and P is neither the head nor the tail.
+What is the most appropriate time complexity?
+A) O(1), because the previous and next nodes can be directly updated *
+B) O(log N), because binary search is used
+C) O(N), because traversal from the head is mandatory
+D) O(N log N), because links must be reordered
+E) O(N²), because all nodes must be checked
+EXP: Source: Mock Test 18
+
+Q: In C++, what is the mechanism behind function overloading, and at what stage of
+program execution is function resolution determined?
+A) Link-time reflection lookup based on argument return types.
+B) Dynamic type checking performed by the runtime operating system thread.
+C) Virtual method table (vtable) lookups; function resolution is determined at runtime (dynamic binding).
+D) Name mangling generated by the compiler; function resolution is determined at compile-time (static binding). *
+E) Preprocessor macro substitution prior to lexical analysis.
+EXP: [Corrected by Claude: the source key gave B, which is wrong] 
+Source: Mock Test 18
+
+Q: Which phase of the instruction cycle involves incrementing the Program Counter (PC)?
+A) Fetch Phase *
+B) Execute Phase
+C) Write-Back Phase
+D) Decode Phase
+E) Interrupt Phase
+EXP: [Corrected by Claude: the source key gave C, which is wrong] 
+Source: Mock Test 18
+
+Q: In the standard instruction cycle sequence, what happens immediately after the
+instruction is fetched from memory into the Instruction Register (IR)?
+A) The Control Unit decodes the opcode in the IR to determine the operation and operands. *
+B) The memory bus is locked for secondary storage access.
+C) The ALU executes the mathematical calculation directly.
+D) An interrupt service routine is triggered automatically.
+E) The result is written back to the register file.
+EXP: [Corrected by Claude: the source key gave D, which is wrong] 
+Source: Mock Test 18
+
+Q: During the execution phase of the instruction cycle, which CPU component performs
+bitwise shift operations, comparison checks, and binary arithmetic?
+A) System Bus Controller
+B) Arithmetic Logic Unit (ALU) *
+C) Memory Management Unit (MMU)
+D) Instruction Decoder
+E) Direct Memory Access (DMA) Controller
+EXP: [Corrected by Claude: the source key gave A, which is wrong] 
+Source: Mock Test 18
+
+Q: A banking web application stores a randomly generated session identifier in the browser
+as a cookie, while the user's authenticated state and associated information are maintained
+on the server. Which statement best describes this architecture?
+A) The cookie itself contains the complete server-side session state and therefore eliminates the need for server-side storage.
+B) The session is stored entirely in the browser, while the server only validates the HTTP method.
+C) The cookie identifies the client session, while the server uses the session identifier to retrieve the corresponding session state. *
+D) Cookies and sessions are interchangeable mechanisms because both always store data exclusively on the client.
+E) Sessions make HTTP stateful at the protocol level by permanently maintaining connection state.
+EXP: [Corrected by Claude: the source key gave A, which is wrong] 
+Source: Mock Test 18
+
+Q: A company wants to deploy a component that can directly serve static HTML, CSS,
+JavaScript, and image files while also acting as a reverse proxy in front of application
+servers. Which statement is most accurate?
+A) Only Apache can perform both functions.
+B) Only Nginx can serve static web resources.
+C) Both Apache and Nginx can serve web content, and Nginx is commonly used as a reverse proxy. *
+D) Neither Apache nor Nginx can communicate using HTTP.
+E) Apache and Nginx are database management systems rather than web servers.
+EXP: [Corrected by Claude: the source key gave B, which is wrong] 
+Source: Mock Test 18
+
+Q: Why is Static RAM (SRAM) used for CPU Cache memory instead of Dynamic RAM
+(DRAM)?
+A) SRAM is non-volatile and retains data when power is turned off.
+B) SRAM can only be accessed sequentially, preventing access collisions.
+C) SRAM is cheaper to manufacture per megabyte compared to DRAM.
+D) SRAM uses flip-flop latches that do not require periodic refresh cycles, offering much lower access latencies. *
+E) SRAM uses capacitors that require less physical silicon space than DRAM.
+EXP: [Corrected by Claude: the source key gave C, which is wrong] 
+Source: Mock Test 18
+
+Q: A software framework defines an abstract class PaymentMethod containing an abstract
+operation processPayment(). Classes such as CardPayment and UPIPayment must provide
+their own implementation.
+What is the primary purpose of the abstract method?
+A) To allocate memory for all derived objects
+B) To enforce a common behavioral contract while allowing different implementations *
+C) To prevent inheritance
+D) To implement method overloading
+E) To make every member private
+EXP: [Corrected by Claude: the source key gave D, which is wrong] 
+Source: Mock Test 18
+
+Q: A class declares a variable as static int totalAccounts. Ten objects of the class are create
+How many separate copies of totalAccounts are generally associated with the class?
+A) Zero, because static variables cannot store values
+B) One copy per object
+C) One shared copy associated with the class *
+D) Ten copies shared only by pairs of objects
+E) A new copy for every method invocation
+EXP: [Corrected by Claude: the source key gave B, which is wrong] 
+Source: Mock Test 18
+
+Q: A max-heap contains the following elements in level-order representation:
+\[90, 70, 80, 40, 60, 50, 30\]
+If the maximum element is removed, which element is initially moved to the root position
+before heapification?
+A) 70
+B) 80
+C) 40
+D) 50
+E) 30 *
+EXP: [Corrected by Claude: the source key gave C, which is wrong] 
+Source: Mock Test 18

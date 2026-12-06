@@ -1,0 +1,1953 @@
+TITLE: Computer Knowledge Mock – Software, Memory & Devices
+SUBJECT: computer-awareness
+
+Q: Software is best defined as:
+A) The electrical circuitry that connects the CPU to memory
+B) Only the operating system installed on a machine
+C) The physical and tangible components of a computer system
+D) A set of instructions (programs) that tell a computer what to do and how to do it *
+E) None of these
+EXP: Software is the set of instructions/programs directing the machine. It is the NON-PHYSICAL part of a computer system, enabling users to interact with hardware and perform tasks.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which of the following correctly describes the nature of software?
+A) It is a category of hardware peripherals
+B) It is the tangible part that can be physically touched
+C) It is the non-physical (intangible) part of a computer system *
+D) It is a purely mechanical assembly of switches
+E) None of these
+EXP: Hardware is what you can touch; software is intangible. Hardware is useless without software and software cannot run without hardware.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The three standard categories of software are:
+A) Primary software, Secondary software and Cache software
+B) System software, Application software and Utility software *
+C) Compiler software, Interpreter software and Assembler software
+D) Input software, Output software and Storage software
+E) None of these
+EXP: Standard exam classification: System software runs the hardware, Application software helps the user do specific tasks, Utility software maintains and optimises the system.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which set contains ONLY application software?
+A) Antivirus, Disk Cleanup, WinRAR
+B) BIOS, device driver, kernel
+C) MS Word, WhatsApp, Google Chrome *
+D) Windows OS, Linux, macOS
+E) None of these
+EXP: MS Word, WhatsApp and Chrome are end-user application programs. The second set is system software (OS), the third utility software and the fourth system/firmware.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Antivirus, Disk Cleanup and WinRAR are examples of:
+A) Firmware
+B) Application software
+C) Middleware
+D) Utility software *
+E) None of these
+EXP: Utility software maintains, analyses and optimises the system itself — antivirus, disk cleanup and archivers such as WinRAR are the standard examples.
+Source: CA Mock – Software, Memory & Devices
+
+Q: A candidate is given only two options — 'System software' and 'Application software' — and asked to classify an antivirus program. The correct classification is:
+A) Application software, because it has a graphical user interface
+B) Neither, since antivirus is firmware
+C) Application software, because the user launches it manually
+D) System software, because utility programs are a sub-class of system software *
+E) None of these
+EXP: In a three-way split antivirus is 'Utility'. But strictly, utility software IS a sub-class of system software — the same source lists 'Utilities' as an example of system software. So in a two-way split, answer System software.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which statement about the relationship between hardware and software is correct?
+A) Only application software requires hardware; system software does not
+B) Hardware cannot function without software and software cannot run without hardware *
+C) Software is a sub-type of hardware
+D) Hardware can perform tasks independently without any software
+E) None of these
+EXP: They are mutually dependent. Hardware supplies the physical capability, software supplies the instructions.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Consider the statements:
+I. Software is also known as a program.
+II. The BIOS that initialises a computer's hardware is an example of software.
+III. Application software manages the computer's internal operations.
+Which are correct?
+A) I and III only
+B) I, II and III
+C) II and III only
+D) I and II only *
+E) None of these
+EXP: I and II are correct. III is wrong — SYSTEM software manages internal operations; APPLICATION software interacts with the user to achieve specific goals.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Software that is free to try for a limited period and must be paid for afterwards is called:
+A) Freeware
+B) Open-source software
+C) Firmware
+D) Shareware *
+E) None of these
+EXP: Shareware = free trial then pay. Freeware = free of cost but closed source. Open source = source code freely available to modify/redistribute.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which of the following is the defining characteristic of OPEN-SOURCE software?
+A) It is always free of cost and can never be sold
+B) Its source code is freely available to view, modify and redistribute *
+C) It is distributed without any licence whatsoever
+D) It can only be run on the Linux operating system
+E) None of these
+EXP: Open source is about access to the SOURCE CODE (Linux, Firefox, Apache, MySQL). Free of cost with closed code is freeware — a different thing.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The people who operate a computer system are collectively referred to as:
+A) Middleware
+B) Liveware *
+C) Freeware
+D) Shareware
+E) None of these
+EXP: Liveware (also called humanware) = the human operators/users, as distinct from hardware, software and firmware.
+Source: CA Mock – Software, Memory & Devices
+
+Q: A bank's Core Banking Solution such as Finacle or TCS BaNCS is an example of:
+A) Custom (tailor-made) application software *
+B) Utility software
+C) Firmware embedded in the ATM
+D) General-purpose packaged software
+E) None of these
+EXP: CBS is built for a specific organisation's requirements — custom/bespoke application software. Off-the-shelf products like MS Office are general-purpose/packaged.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Software that is owned by a vendor, licensed rather than sold, and whose code is hidden from the user is termed:
+A) Proprietary software *
+B) Open-source software
+C) Shareware
+D) Public-domain software
+E) None of these
+EXP: Proprietary/closed-source software (Windows, MS Office) is licensed, not sold, and its source code is not disclosed.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Several applications bundled together with a common interface (e.g. MS Office) are known as:
+A) An integrated software suite *
+B) A device driver bundle
+C) A firmware package
+D) A middleware stack
+E) None of these
+EXP: An integrated suite bundles word processor, spreadsheet, presentation etc. under one consistent interface.
+Source: CA Mock – Software, Memory & Devices
+
+Q: System software primarily acts as:
+A) A replacement for the computer's hardware
+B) An end-user productivity tool
+C) A backup copy of the application layer
+D) An intermediary between the hardware and the application software *
+E) None of these
+EXP: System software manages and controls hardware and software resources, acting as the intermediary that provides the platform on which other programs run.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which is NOT a key feature of system software?
+A) It runs in the background
+B) It starts with the system
+C) It is essential for system operation
+D) It is designed primarily for direct end-user task completion *
+E) None of these
+EXP: Direct end-user task completion describes APPLICATION software. System software runs in the background, starts at boot and is essential for operation.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Programs that allow the operating system to communicate with specific hardware such as printers, graphics cards and network cards are called:
+A) Device drivers *
+B) Middleware
+C) Language translators
+D) Shells
+E) None of these
+EXP: Device drivers are the translation layer between the OS and a particular piece of hardware.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Software that connects different software components or applications so that they can communicate and share data is:
+A) Firmware
+B) A device driver
+C) Shareware
+D) Middleware *
+E) None of these
+EXP: Middleware sits between applications/components and enables communication and data sharing between them.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Shells and windowing systems are classified as system software because they:
+A) Compress files for storage and transmission
+B) Store boot instructions permanently
+C) Provide the user interface for interacting with the operating system *
+D) Compile high-level code into machine code
+E) None of these
+EXP: The shell (CLI) and windowing system (GUI) are the interface layer through which a user talks to the OS.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which translator converts the WHOLE program at once and reports all errors together?
+A) Loader
+B) Assembler
+C) Interpreter
+D) Compiler *
+E) None of these
+EXP: A compiler translates the entire source program in one pass and lists all errors together; execution is then fast. An interpreter works line by line and stops at the first error.
+Source: CA Mock – Software, Memory & Devices
+
+Q: An assembler converts:
+A) High-level language into assembly language
+B) Assembly language into machine code *
+C) Machine code into high-level language
+D) Object code into an executable file
+E) None of these
+EXP: An assembler translates assembly (mnemonic) language into machine code, roughly one assembly statement per machine instruction. Joining object modules into an executable is the LINKER's job.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which program loads an executable file into main memory and starts it?
+A) Interpreter
+B) Linker
+C) Loader *
+D) Compiler
+E) None of these
+EXP: The loader brings the executable into RAM and transfers control to it. The linker combines object modules and library code into that executable beforehand.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Consider:
+I. An interpreter generally produces faster-executing programs than a compiler.
+II. An interpreter stops execution at the first error it encounters.
+III. Python is typically an interpreted language.
+Which are correct?
+A) II and III only *
+B) I and III only
+C) I and II only
+D) I, II and III
+E) None of these
+EXP: II and III are right. I is reversed — COMPILED programs execute faster because translation happens once, in advance; interpretation adds run-time overhead.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Firmware is best defined as software that is:
+A) Stored only on the hard disk and loaded after the OS
+B) Downloaded afresh every time the device is powered on
+C) Permanently or semi-permanently stored in hardware, providing low-level control of devices *
+D) Written by end-users to customise application behaviour
+E) None of these
+EXP: Firmware is closely tied to hardware, stored in ROM/Flash, starts running as soon as the device powers ON and is rarely updated.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Firmware is typically stored in:
+A) Cache memory
+B) Virtual memory on the hard disk
+C) ROM / Flash memory *
+D) SRAM registers
+E) None of these
+EXP: Firmware needs to survive power-off and must be available at power-on, so it resides in non-volatile ROM or Flash.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which of the following is NOT given as an example of firmware?
+A) Firmware in routers, printers and washing machines
+B) Microcontroller programs in IoT devices
+C) BIOS/UEFI in computers
+D) Microsoft Excel *
+E) None of these
+EXP: Excel is application software. BIOS/UEFI, appliance firmware and IoT microcontroller programs are all firmware.
+Source: CA Mock – Software, Memory & Devices
+
+Q: In comparison with ordinary software, firmware updates are:
+A) Less frequent and carry a high risk of 'bricking' the device *
+B) Never possible under any circumstances
+C) Delivered only through online app stores
+D) More frequent and completely risk-free
+E) None of these
+EXP: Firmware is deployed via device-specific flashing tools or manufacturer updates; a failed flash can render the device unusable ('bricked').
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which typical job role is MOST associated with firmware development?
+A) Business Intelligence Analyst
+B) Network Security Auditor
+C) Database Administrator
+D) Embedded Systems Engineer *
+E) None of these
+EXP: The roles listed for firmware work are Embedded Systems Engineer, Firmware Engineer and IoT Developer.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which statement about UEFI compared with legacy BIOS is INCORRECT?
+A) UEFI generally offers faster boot times than legacy BIOS
+B) UEFI supports the GPT partition scheme
+C) UEFI uses the MBR partition scheme and is limited to 2 TB disks *
+D) UEFI provides a Secure Boot facility
+E) None of these
+EXP: It is legacy BIOS that uses MBR with its ~2 TB and 4-primary-partition limits. UEFI uses GPT, supports Secure Boot and boots faster.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The self-diagnostic routine run by BIOS/UEFI immediately when a computer is switched on is called:
+A) TRIM
+B) Defragmentation
+C) Spooling
+D) POST (Power-On Self-Test) *
+E) None of these
+EXP: POST checks the essential hardware at power-on before the bootstrap loader brings the OS into RAM.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The process of loading the operating system into main memory when a computer starts is known as:
+A) Thrashing
+B) Spooling
+C) Paging
+D) Bootstrapping *
+E) None of these
+EXP: Bootstrapping (booting) loads the OS into RAM. The instructions that begin this are held in ROM and are called the bootstrap.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The small battery on the motherboard that preserves BIOS settings and the system clock is the:
+A) UPS cell
+B) Cache battery
+C) Flash accumulator
+D) CMOS battery *
+E) None of these
+EXP: The CMOS battery keeps the BIOS/UEFI configuration and real-time clock powered when the machine is off.
+Source: CA Mock – Software, Memory & Devices
+
+Q: An operating system is best described as:
+A) The interface between the computer hardware and the end-user *
+B) A device that stores data permanently
+C) An application used for word processing
+D) A utility that only compresses files
+E) None of these
+EXP: The OS sits between hardware and user. Processing of data, running applications, file management and memory handling are all managed by the OS.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which is the correct layering order in a computer system?
+A) User → Hardware → Operating system → Application software
+B) User → Application software → Operating system → Hardware *
+C) Operating system → Hardware → User → Application software
+D) Hardware → User → Application software → Operating system
+E) None of these
+EXP: The user works through applications, which call the OS, which drives the hardware.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which OS functionality deals with the SCHEDULING and TERMINATION of processes?
+A) Security management
+B) Process management *
+C) Memory management
+D) Storage management
+E) None of these
+EXP: Process management covers scheduling and termination, carried out using CPU scheduling algorithms such as FCFS, SJF, Round Robin and Priority.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Keeping track of how much memory is used and by whom, deciding which process gets memory and how much, and allocating/deallocating memory space is:
+A) Resource management
+B) Process management
+C) Memory management *
+D) Storage management
+E) None of these
+EXP: Memory management refers specifically to the management of PRIMARY memory.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Windows uses which authentication protocol to prevent unauthorised access to data?
+A) Kerchief
+B) Kelvin
+C) Kryptos
+D) Kerberos *
+E) None of these
+EXP: Under Security/Privacy Management the OS uses passwords so unauthorised applications cannot access programs or data; Windows uses Kerberos authentication.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Under storage management, which of the following is NOT a genuine file system?
+A) NIFS *
+B) NFS
+C) CIFS
+D) NTFS
+E) None of these
+EXP: There is no file system called NIFS — it is a misprint for NTFS (New Technology File System). NFS = Network File System, CIFS = Common Internet File System.
+Source: CA Mock – Software, Memory & Devices
+
+Q: NTFS stands for:
+A) Nested Table File System
+B) Native Terminal File Storage
+C) New Technology File System *
+D) Network Transfer File System
+E) None of these
+EXP: NTFS is Microsoft's New Technology File System, offering journaling, permissions, encryption and compression.
+Source: CA Mock – Software, Memory & Devices
+
+Q: A FAT32-formatted pen drive refuses to accept a 6 GB movie file. The most likely reason is:
+A) FAT32 supports a maximum volume size of 4 GB
+B) The pen drive's firmware blocks large files
+C) FAT32 has a maximum single-file size limit of 4 GB *
+D) FAT32 cannot store video files at all
+E) None of these
+EXP: FAT32's per-file ceiling is 4 GB (the volume limit is 2 TB). exFAT or NTFS removes this restriction.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Windows OS was first released in which year?
+A) 1991
+B) 1985 *
+C) 2001
+D) 1981
+E) None of these
+EXP: Windows 1.0 was released in 1985 by Microsoft.
+Source: CA Mock – Software, Memory & Devices
+
+Q: macOS, in its Mac OS X 10.0 form, was first released in:
+A) 1991
+B) 2001 *
+C) 1984
+D) 2008
+E) None of these
+EXP: Apple released Mac OS X 10.0 in 2001. (The earlier classic Mac OS dates to 1984, but the macOS lineage asked about here begins in 2001.)
+Source: CA Mock – Software, Memory & Devices
+
+Q: The Linux kernel was initially released in which year, and by whom?
+A) 1985, by Richard Stallman
+B) 1991, by Linus Torvalds *
+C) 1969, by Ken Thompson
+D) 2008, by Google
+E) None of these
+EXP: Linus Torvalds released the first Linux kernel in 1991; it is now community-driven and supported by many organisations.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Unix was originally developed in 1969 at:
+A) IBM Research
+B) AT&T Bell Labs *
+C) Xerox PARC
+D) Microsoft Research
+E) None of these
+EXP: Unix was developed at AT&T Bell Labs by Ken Thompson, Dennis Ritchie and others in 1969.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Android OS was initially developed by Android Inc. and later acquired and maintained by:
+A) Google *
+B) Microsoft
+C) Samsung
+D) Apple
+E) None of these
+EXP: Android Inc. created the OS; Google acquired it and maintains it. Its first release year is 2008.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Android is built on which kernel?
+A) The Windows NT kernel
+B) The Linux kernel *
+C) A proprietary Rambus kernel
+D) The Unix BSD kernel used by macOS
+E) None of these
+EXP: Android is open-source and based on the Linux kernel, optimised for touchscreen mobile devices.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Arrange these operating systems in chronological order of first release (earliest first):
+Unix, Android, Windows, Linux kernel
+A) Windows → Unix → Android → Linux
+B) Unix → Linux → Windows → Android
+C) Linux → Unix → Windows → Android
+D) Unix → Windows → Linux → Android *
+E) None of these
+EXP: Unix 1969 → Windows 1985 → Linux kernel 1991 → Android 2008.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which OS is described as lightweight enough to run on older hardware, with distributions such as Ubuntu, Fedora and Debian?
+A) Android
+B) macOS
+C) Windows
+D) Linux *
+E) None of these
+EXP: Linux is open-source, highly customisable, robust, lightweight and available in many distributions; it is the standard choice for servers and data centres.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which pair of key features belongs to UNIX?
+A) Deep integration with Apple hardware and superior multimedia
+B) Optimised for touchscreen devices with a Play Store ecosystem
+C) Strong gaming support with broad third-party application support
+D) Multiuser and multitasking capabilities with a powerful command-line interface *
+E) None of these
+EXP: Unix is noted for multiuser/multitasking capability, strong security and stability, a powerful CLI and portability across hardware platforms.
+Source: CA Mock – Software, Memory & Devices
+
+Q: In which type of operating system is CPU time divided into small slices (quantum) so each user feels they have the machine to themselves?
+A) Batch OS
+B) Real-time OS
+C) Time-sharing (multitasking) OS *
+D) Distributed OS
+E) None of these
+EXP: Time-sharing/multitasking allocates a quantum of CPU time to each user or task in rotation.
+Source: CA Mock – Software, Memory & Devices
+
+Q: A pacemaker controller that must respond within a guaranteed deadline uses which type of OS?
+A) Batch OS
+B) Soft real-time OS
+C) Network OS
+D) Hard real-time OS *
+E) None of these
+EXP: Hard RTOS guarantees a strict deadline (missile guidance, pacemakers). Soft RTOS tolerates occasional misses (video streaming).
+Source: CA Mock – Software, Memory & Devices
+
+Q: A system containing two or more CPUs that share the workload is running:
+A) A batch operating system
+B) A multiprocessing operating system *
+C) A multiprogramming operating system
+D) A time-sharing operating system
+E) None of these
+EXP: Multiprocessing = more than one physical CPU. Multiprogramming = several programs in memory on ONE CPU, switching when a program waits for I/O.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The core of an operating system, always resident in memory, is called the:
+A) Loader
+B) Shell
+C) Spooler
+D) Kernel *
+E) None of these
+EXP: The kernel is the central, always-resident core; the shell is the outer layer through which users interact with it.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Consider:
+I. The OS acts as a Resource Manager when multiple users access the system in parallel.
+II. Storage management handles the file-system mechanism.
+III. Memory management refers to the management of secondary memory.
+Which are correct?
+A) II and III only
+B) I and II only *
+C) I, II and III
+D) I and III only
+E) None of these
+EXP: I and II are correct. III is wrong — memory management refers to PRIMARY memory; the file system on disk is handled under storage management.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Computer memory is compared to the human brain because it:
+A) Stores data/information and the instructions required for processing *
+B) Physically reproduces neural tissue
+C) Performs arithmetic operations on its own
+D) Converts analog signals into digital form
+E) None of these
+EXP: Memory is a data-storage unit/device where data to be processed and the instructions for processing are kept; both input and output can be stored there.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The correct memory hierarchy from FASTEST to SLOWEST is:
+A) Registers → Cache → Primary memory → Secondary memory *
+B) Cache → Registers → Secondary memory → Primary memory
+C) Primary memory → Registers → Cache → Secondary memory
+D) Secondary memory → Primary memory → Cache → Registers
+E) None of these
+EXP: Registers (inside the CPU) → Cache → Primary memory (RAM & ROM) → Secondary memory (HDD, SSD, etc.).
+Source: CA Mock – Software, Memory & Devices
+
+Q: As you move DOWN the memory hierarchy (from registers towards magnetic tape):
+A) Both speed and capacity increase
+B) Access time decreases and cost per bit increases
+C) Capacity decreases and cost per bit increases
+D) Capacity and access time increase while cost per bit decreases *
+E) None of these
+EXP: Downward: bigger, slower (higher access time), cheaper per bit. Upward: smaller, faster, costlier per bit.
+Source: CA Mock – Software, Memory & Devices
+
+Q: When you open a program, what happens?
+A) It is copied from cache into ROM
+B) It is loaded from secondary memory into primary memory *
+C) It is loaded from primary memory into secondary memory
+D) It executes directly from the hard disk without using RAM
+E) None of these
+EXP: Opening a program moves it from secondary storage (e.g. an SSD) into RAM, because primary storage is accessed far more quickly by the processor.
+Source: CA Mock – Software, Memory & Devices
+
+Q: When you SAVE a file, the data is:
+A) Written into the CPU registers
+B) Sent to secondary memory for storage *
+C) Moved into L1 cache
+D) Retained permanently in RAM
+E) None of these
+EXP: Volatile memory loses data at power-off, so saving writes the data out to non-volatile secondary memory.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Primary memory is commonly called semiconductor memory because it:
+A) Conducts electricity only at high temperature
+B) Half-conducts data between the CPU and the disk
+C) Is manufactured only in semiconductor factories in Asia
+D) Uses semiconductor technology *
+E) None of these
+EXP: Primary memory stores data and instructions during operations and is built on semiconductor technology, hence the name.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The purpose of having a memory hierarchy is to:
+A) Allow the CPU to bypass main memory completely
+B) Optimise the trade-off between speed, capacity and cost *
+C) Ensure every memory level has identical access time
+D) Eliminate the need for secondary storage
+E) None of these
+EXP: Different levels have different size, cost and access speed; the hierarchy balances fast-but-costly against large-but-cheap.
+Source: CA Mock – Software, Memory & Devices
+
+Q: In the standard Memory Hierarchy Design pyramid, Level 3 (Magnetic Disk) lies immediately below:
+A) CPU registers
+B) Optical disk
+C) Main memory (DRAM) *
+D) Cache memory (SRAM)
+E) None of these
+EXP: Order: Level 0 CPU Registers → L1 Cache (SRAM) → L2 Main Memory (DRAM) → L3 Magnetic Disk → L4 Optical Disk → L5 Magnetic Tape.
+Source: CA Mock – Software, Memory & Devices
+
+Q: In the memory hierarchy pyramid, the level occupied by magnetic tape is:
+A) The lowest — slowest access but the largest capacity per rupee *
+B) Above magnetic disk but below optical disk
+C) The same level as cache memory
+D) The highest — fastest access
+E) None of these
+EXP: Magnetic tape sits at the bottom (Level 5): sequential access, slowest, but the cheapest per GB, which keeps it in use for archival backup.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which statement about volatility is correct?
+A) Registers, cache and RAM are volatile; ROM and all secondary storage are non-volatile *
+B) Cache is non-volatile but RAM is volatile
+C) All computer memory is volatile
+D) All computer memory is non-volatile
+E) None of these
+EXP: The blanket claim 'memory is volatile' applies only to primary/RAM-type memory. ROM, flash and secondary storage retain data without power.
+Source: CA Mock – Software, Memory & Devices
+
+Q: 1 Nibble equals:
+A) 16 bits
+B) 2 bits
+C) 4 bits *
+D) 8 bits
+E) None of these
+EXP: Bit = 1 binary digit; Nibble = 4 bits (half a byte); Byte = 8 bits.
+Source: CA Mock – Software, Memory & Devices
+
+Q: 1 Megabyte in binary terms equals:
+A) 2^10 bytes = 1,024 bytes
+B) 2^30 bytes
+C) 2^20 bytes = 1,048,576 bytes *
+D) 1,000,000 bytes exactly
+E) None of these
+EXP: KB = 2^10, MB = 2^20 = 1,024 KB = 1,048,576 bytes, GB = 2^30, TB = 2^40, PB = 2^50.
+Source: CA Mock – Software, Memory & Devices
+
+Q: A Petabyte equals:
+A) 1,000 Terabytes exactly
+B) 2^40 bytes
+C) 1,024 Gigabytes
+D) 1,024 Terabytes (2^50 bytes) *
+E) None of these
+EXP: PB = 1,024 TB = 2^50 bytes. Above it: Exabyte 2^60, Zettabyte 2^70, Yottabyte 2^80.
+Source: CA Mock – Software, Memory & Devices
+
+Q: A hard disk marketed as '500 GB' shows only about 465 GB in Windows because:
+A) The file system permanently corrupts part of the disk
+B) Windows hides one partition for virtual memory of exactly that size
+C) Manufacturers count 1 GB as 1,000,000,000 bytes while the OS counts 2^30 bytes *
+D) Roughly 35 GB is always reserved for the BIOS
+E) None of these
+EXP: Storage makers use decimal SI units; operating systems report binary units (GiB). The discrepancy grows with capacity.
+Source: CA Mock – Software, Memory & Devices
+
+Q: RAM is volatile, which means:
+A) Data can only be read and never written
+B) Data is retained permanently even without power
+C) Data is retained only while power is supplied and is lost when power fails *
+D) Data is automatically backed up to the hard disk
+E) None of these
+EXP: Volatile memory stores information based on the power supply; if the supply fails, is interrupted or stopped, all data on it is lost.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which is NOT a stated key function of RAM?
+A) Permanently storing the operating system files after shutdown *
+B) Allowing quick switching between programs
+C) Enabling multitasking
+D) Keeping track of your position within each task/program
+E) None of these
+EXP: RAM is volatile — it cannot store anything after shutdown. Its functions are multitasking, quick switching, position tracking, and staying active while the computer is on.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The common RAM capacity range quoted for modern personal computers is:
+A) 1 MB to 64 MB
+B) 150 GB to several TB
+C) 4 KB to 8 KB
+D) 1 GB to 32 GB/64 GB *
+E) None of these
+EXP: Typical RAM is 1 GB–32/64 GB; more RAM allows faster and more efficient performance. 150 GB–several TB is the SSD range.
+Source: CA Mock – Software, Memory & Devices
+
+Q: 'Random access' in Random Access Memory means:
+A) Data is stored in a random, unpredictable order
+B) Access speed varies randomly with each read
+C) Any memory location can be reached directly in essentially the same time *
+D) Data must be read sequentially from the start
+E) None of these
+EXP: Random/direct access contrasts with the sequential access of magnetic tape, where you must run through preceding data to reach a location.
+Source: CA Mock – Software, Memory & Devices
+
+Q: SRAM stores one bit using:
+A) A flip-flop made of transistors *
+B) A capacitor holding a charge
+C) A magnetic domain on a platter
+D) A floating-gate transistor
+E) None of these
+EXP: SRAM uses transistors and retains state as long as power is applied — each flip-flop stores 1 bit (typically 6 transistors per cell).
+Source: CA Mock – Software, Memory & Devices
+
+Q: DRAM stores data as:
+A) A charge on capacitors, using capacitors and transistors *
+B) The state of a flip-flop circuit
+C) A magnetic polarity on a coated disk
+D) Pits and lands read by a laser
+E) None of these
+EXP: DRAM uses capacitors + transistors and stores data as charge on the capacitors. That charge leaks, hence the need for refreshing.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which memory requires periodic refreshing of its stored charge?
+A) DRAM *
+B) EEPROM
+C) SRAM
+D) Flash memory
+E) None of these
+EXP: DRAM's capacitors leak charge and must be refreshed; SRAM's flip-flops hold state as long as power is applied and need no refresh.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which comparison of SRAM and DRAM is INCORRECT?
+A) SRAM is used in cache memory
+B) SRAM is faster than DRAM
+C) SRAM is cheaper per bit and offers higher storage density than DRAM *
+D) DRAM has higher density than SRAM
+E) None of these
+EXP: It is reversed: DRAM is cheaper with higher density; SRAM is faster but costlier and lower density, which is why cache (small) uses SRAM and main memory (large) uses DRAM.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Cache memory is physically built from which type of RAM?
+A) SRAM *
+B) RDRAM
+C) SDRAM
+D) DRAM
+E) None of these
+EXP: The memory hierarchy explicitly labels Level 1 Cache Memory as SRAM and Level 2 Main Memory as DRAM.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Asynchronous DRAM (ADRAM) is characterised by the fact that:
+A) It is the fastest DRAM available today
+B) Its operations are NOT synchronised with the system clock *
+C) It requires a special Rambus memory controller
+D) It transfers data on both edges of the clock
+E) None of these
+EXP: ADRAM is the basic type, not synchronised with the system clock, slower than synchronous versions and mostly outdated.
+Source: CA Mock – Software, Memory & Devices
+
+Q: SDRAM is faster than ADRAM because it:
+A) Operates in sync with the system clock, coordinating with CPU operations *
+B) Uses flip-flops instead of capacitors
+C) Is manufactured by Rambus Inc.
+D) Does not require any refresh cycles
+E) None of these
+EXP: SDRAM's synchronisation with the system clock lets it coordinate with CPU operations. It was widely used in the late 1990s and early 2000s.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The key innovation of DDR SDRAM over ordinary SDRAM is that it:
+A) Removes the need for a system clock entirely
+B) Transfers data on both the rising and falling edges of the clock signal *
+C) Eliminates the refresh requirement of DRAM
+D) Stores two bits in a single capacitor
+E) None of these
+EXP: Transferring on both clock edges doubles the data rate — hence 'Double Data Rate'.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which DRAM generation is described as the latest in the source material?
+A) DDR5 *
+B) RDRAM
+C) DDR3
+D) DDR2
+E) None of these
+EXP: The DDR generations listed are DDR1, DDR2, DDR3, DDR4 and DDR5 (latest as of now).
+Source: CA Mock – Software, Memory & Devices
+
+Q: RDRAM was developed by Rambus Inc. and is characterised by:
+A) High-speed transfer but high cost, needing a special motherboard and memory controller *
+B) Still being the dominant memory in modern PCs
+C) Being the cheapest DRAM ever produced
+D) Requiring no memory controller at all
+E) None of these
+EXP: RDRAM offered high-speed data transfer but was expensive and needed special hardware; it was briefly used in the early 2000s and was largely replaced by DDR.
+Source: CA Mock – Software, Memory & Devices
+
+Q: In a DDR memory system, the standard refresh period within which every DRAM row must be refreshed is approximately:
+A) 64 nanoseconds
+B) 64 seconds
+C) 64 microseconds
+D) 64 milliseconds *
+E) None of these
+EXP: The JEDEC refresh period is 64 ms per row, with refresh commands issued roughly every 7.8 microseconds. The loose phrase 'every few milliseconds' points to the same idea.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Consider:
+I. SRAM needs refreshing; DRAM does not.
+II. DDR SDRAM is an enhanced version of SDRAM.
+III. RDRAM has largely been replaced by DDR.
+Which are correct?
+A) II and III only *
+B) I, II and III
+C) I and II only
+D) I and III only
+E) None of these
+EXP: II and III are correct. I is exactly reversed — DRAM needs refreshing, SRAM does not.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The memory module format used in laptops is:
+A) DIMM
+B) SIMM-72
+C) SO-DIMM *
+D) RIMM-64
+E) None of these
+EXP: Desktops use full-size DIMMs; laptops use the smaller SO-DIMM (Small Outline DIMM).
+Source: CA Mock – Software, Memory & Devices
+
+Q: ROM is a non-volatile memory, which means it:
+A) Loses all information the moment power is removed
+B) Must be refreshed every 64 milliseconds
+C) Stores information even when the power supply has failed or stopped *
+D) Can only be accessed sequentially
+E) None of these
+EXP: Non-volatile memory retains its contents without power. ROM is also known as permanent memory.
+Source: CA Mock – Software, Memory & Devices
+
+Q: ROM primarily stores:
+A) The boot instructions used to start a computer, known as the bootstrap *
+B) The user's documents and photographs
+C) Programs currently being executed by the processor
+D) Temporary swap data for virtual memory
+E) None of these
+EXP: ROM holds the information used to operate the system — most importantly the bootstrap/boot instructions. It is also used in devices such as washing machines and microwaves.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Information is stored in ROM in which format?
+A) Compressed ZIP format
+B) Binary format *
+C) Hexadecimal text format
+D) ASCII plain text
+E) None of these
+EXP: ROM contains electronic fuses programmed for specific information, and that information is stored in binary format.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which was the FIRST type of ROM — hard-wired at manufacture with a pre-programmed collection of data?
+A) MROM (Masked ROM) *
+B) Flash ROM
+C) EPROM
+D) PROM
+E) None of these
+EXP: Masked ROMs were the first ROMs: hard-wired devices with pre-programmed data, and a low-cost type of ROM.
+Source: CA Mock – Software, Memory & Devices
+
+Q: A user buys a blank chip and burns the required contents into it once, after which the content cannot be erased. This is:
+A) EPROM
+B) MROM
+C) EEPROM
+D) PROM *
+E) None of these
+EXP: PROM (Programmable ROM) is modifiable ONCE by the user with a PROM programmer; its content can't be erased once written.
+Source: CA Mock – Software, Memory & Devices
+
+Q: EPROM content is erased by exposing the chip to:
+A) Ultraviolet rays *
+B) An electric field
+C) A strong magnetic field
+D) Infrared laser light
+E) None of these
+EXP: EPROM is an extension of PROM in which the content is erased by exposure to UV rays for roughly 40 minutes; the chip carries a quartz window for this.
+Source: CA Mock – Software, Memory & Devices
+
+Q: EEPROM differs from EPROM chiefly because EEPROM:
+A) Is erased with ultraviolet light in about 40 minutes
+B) Is erased electrically and any area can be wiped and programmed selectively *
+C) Is volatile and loses data on power-off
+D) Can never be reprogrammed after the first write
+E) None of these
+EXP: EEPROM's written contents are erased electrically, selectively by area, and it can be deleted and reprogrammed up to 10,000 times.
+Source: CA Mock – Software, Memory & Devices
+
+Q: EEPROM can typically be deleted and reprogrammed up to about:
+A) 10 times
+B) 100 times
+C) 10,000 times *
+D) 1 million times
+E) None of these
+EXP: The figure given is up to 10,000 reprogram cycles, with erase-and-program taking only about 4–10 milliseconds.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Erasing and programming an EEPROM takes approximately:
+A) 4 to 10 milliseconds *
+B) 4 to 10 minutes
+C) 40 minutes
+D) 4 to 10 seconds
+E) None of these
+EXP: EEPROM erase+program is 4–10 ms — very fast compared with the ~40 minutes of UV erasure needed for EPROM.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Flash ROM is best described as:
+A) A volatile form of cache memory
+B) A faster version of EEPROM, used in USB drives, SSDs and BIOS updates *
+C) A slower version of PROM used only in calculators
+D) A magnetic storage technology
+E) None of these
+EXP: Flash ROM is a faster EEPROM variant. Unlike byte-selective EEPROM, flash is erased in blocks.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The five types of ROM, in order of evolution, are:
+A) Flash ROM → EEPROM → EPROM → PROM → MROM
+B) PROM → MROM → Flash ROM → EPROM → EEPROM
+C) EPROM → EEPROM → MROM → PROM → Flash ROM
+D) MROM → PROM → EPROM → EEPROM → Flash ROM *
+E) None of these
+EXP: Masked (unchangeable) → Programmable once → UV-erasable → Electrically erasable → Flash (block-erased, fastest).
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which statement is the MOST accurate description of modern ROM?
+A) It is physically impossible to alter the contents of any ROM
+B) All ROM types can be rewritten as freely as RAM
+C) It is non-volatile and is not written to during normal operation, though EEPROM and Flash can be rewritten *
+D) ROM is volatile but very slow
+E) None of these
+EXP: 'Read only' is strictly true only of MROM and PROM. From EPROM onwards the chip is rewritable — that is exactly how a BIOS flash update works.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which of the following correctly pairs the memory with its volatility?
+A) Both ROM and RAM are non-volatile
+B) Both ROM and RAM are volatile
+C) ROM — volatile; RAM — non-volatile
+D) ROM — non-volatile; RAM — volatile *
+E) None of these
+EXP: RAM loses contents at power-off; ROM retains them. This is the single most repeated one-line MCQ in computer awareness.
+Source: CA Mock – Software, Memory & Devices
+
+Q: In the standard memory-capacity table, the typical capacity of ROM is given as:
+A) GBs
+B) GB–TB
+C) KB–MB *
+D) Bytes only
+E) None of these
+EXP: The capacity table lists Register = Bytes, Cache = KB–MB, RAM = GBs, ROM = KB–MB, HDD/SSD = GB–TB.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Registers are:
+A) A form of secondary storage on the hard disk
+B) The slowest memory, located on the motherboard
+C) The fastest memory in a computer, located inside the CPU *
+D) Non-volatile memory used for permanent storage
+E) None of these
+EXP: Registers store the data and instructions currently being processed; capacity is very small (bytes) and they are volatile.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The typical capacity of CPU registers is measured in:
+A) Bytes *
+B) Kilobytes
+C) Gigabytes
+D) Megabytes
+E) None of these
+EXP: Registers hold only a few values at a time — their capacity is measured in bytes, the smallest in the hierarchy.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which register holds the ADDRESS of the next instruction to be executed?
+A) Accumulator (AC)
+B) Instruction Register (IR)
+C) Program Counter (PC) *
+D) Memory Data Register (MDR)
+E) None of these
+EXP: PC holds the address of the NEXT instruction; IR holds the instruction CURRENTLY being executed.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The register that holds the address of the memory location to be read from or written to is the:
+A) Program Counter (PC)
+B) Instruction Register (IR)
+C) Memory Address Register (MAR) *
+D) Memory Data Register (MDR)
+E) None of these
+EXP: MAR = address; MDR (or MBR) = the data read from or to be written to that address.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The register that holds intermediate results of ALU operations is the:
+A) Instruction Register (IR)
+B) Accumulator (AC) *
+C) Program Counter (PC)
+D) Memory Address Register (MAR)
+E) None of these
+EXP: While adding 25 + 15, for example, the CPU temporarily stores the values in registers, with the accumulator holding intermediate ALU results.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Cache memory is placed:
+A) Between the hard disk and the optical drive
+B) Between the CPU and RAM, often inside the CPU itself *
+C) Inside the power supply unit
+D) On the motherboard's expansion slots only
+E) None of these
+EXP: Cache is a small, high-speed memory located very close to (often inside) the CPU, holding frequently used data and instructions.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Cache memory is:
+A) As fast as RAM and non-volatile
+B) Faster than RAM but slower than registers, and volatile *
+C) Faster than registers and non-volatile
+D) Slower than RAM but faster than a hard disk, and non-volatile
+E) None of these
+EXP: Speed order: Registers > Cache > RAM. Cache is volatile, like registers and RAM.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which cache level is SMALLEST and FASTEST, located inside each CPU core?
+A) L4 cache
+B) L1 cache *
+C) L2 cache
+D) L3 cache
+E) None of these
+EXP: L1 is inside each core (16–128 KB, very fast); L2 is larger and slightly slower; L3 is shared among cores, larger but slower than L2.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which cache level is SHARED among all the CPU cores?
+A) L2 cache
+B) L3 cache *
+C) L1 cache
+D) Register file
+E) None of these
+EXP: L3 (typically 2–30 MB) is shared by all cores and improves communication between them; it is slower than L2 but still faster than RAM.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The typical size range of L2 cache is:
+A) 4 GB – 8 GB
+B) 256 KB – 1 MB *
+C) 2 MB – 30 MB
+D) 16 KB – 128 KB
+E) None of these
+EXP: L1 = 16–128 KB, L2 = 256 KB–1 MB, L3 = 2–30 MB.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Why is cache memory needed at all?
+A) RAM is volatile and cache is non-volatile
+B) The CPU is very fast and accessing RAM is comparatively slow, so cache reduces latency *
+C) Cache increases the total storage capacity of the computer
+D) Cache stores the operating system permanently
+E) None of these
+EXP: Accessing RAM is slower than accessing cache; cache lets the very fast CPU fetch frequently used data quickly, improving overall processing speed.
+Source: CA Mock – Software, Memory & Devices
+
+Q: When the data requested by the CPU IS found in cache, the event is called a:
+A) Cache miss
+B) Cache hit *
+C) Thrash
+D) Page fault
+E) None of these
+EXP: Hit = found in cache; miss = must be fetched from RAM. Hit ratio = hits ÷ total accesses.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Cache memory works effectively mainly because of:
+A) The principle of locality — temporal and spatial reference patterns *
+B) The refreshing of DRAM capacitors
+C) The sequential nature of magnetic tape
+D) The random distribution of memory accesses
+E) None of these
+EXP: Temporal locality: recently used data is likely to be used again. Spatial locality: data near recently used data is likely to be used next.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Secondary memory is also known as:
+A) Register memory
+B) Semiconductor memory
+C) Cache memory
+D) Auxiliary memory and backup memory *
+E) None of these
+EXP: Secondary memory = auxiliary/backup memory: non-volatile, large capacity, slower than primary memory.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which statement about CPU access to secondary memory is correct?
+A) The CPU accesses it directly, bypassing main memory
+B) The CPU cannot access it directly; data must first be transferred to main memory *
+C) The CPU accesses it faster than it accesses cache
+D) The CPU accesses it only through the GPU
+E) None of these
+EXP: Data/information from auxiliary memory is first transferred to the main memory, and only then can the CPU access it.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which is NOT a listed characteristic of secondary memory?
+A) Its storage capacity is large
+B) It is a slow memory but reusable
+C) It is faster than primary memory *
+D) It is cheaper than primary memory
+E) None of these
+EXP: Secondary memory is SLOWER than primary memory. It is reliable, non-volatile, reusable, cheaper and large in capacity.
+Source: CA Mock – Software, Memory & Devices
+
+Q: On magnetic tape, bits are recorded as magnetic patches called:
+A) SECTORS, arranged in concentric rings
+B) PITS and LANDS along a spiral
+C) RECORDS, running along many tracks *
+D) FRAMES, stored in a page table
+E) None of these
+EXP: On tape, bits are recorded as magnetic patches called RECORDS running along many tracks; typically 7 or 9 bits are recorded concurrently and each track has one read/write head.
+Source: CA Mock – Software, Memory & Devices
+
+Q: How many bits are typically recorded concurrently on magnetic tape?
+A) 64 or 128
+B) 7 or 9 *
+C) 2 or 4
+D) 16 or 32
+E) None of these
+EXP: Classic tape formats record 7 or 9 bits concurrently across parallel tracks (9-track tape = 8 data bits + 1 parity bit).
+Source: CA Mock – Software, Memory & Devices
+
+Q: On a magnetic disk, bits are stored in locations called:
+A) Tracks, which run in concentric rings and are divided into sectors *
+B) Frames mapped by the MMU
+C) Records, which run the length of the medium
+D) Pits and lands read by a blue laser
+E) None of these
+EXP: A magnetic disk is a circular metal/plastic plate coated with magnetic material, used on both sides; bits sit in concentric tracks broken into sectors.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The smallest addressable physical unit on a magnetic disk is the:
+A) Platter
+B) Sector *
+C) Track
+D) Cylinder
+E) None of these
+EXP: A sector is a pie-slice division of a track — traditionally 512 bytes, 4 KB in modern Advanced Format drives. A cluster is the smallest unit the OS allocates.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The set of identically numbered tracks on all platters of a hard disk, taken together, is called a:
+A) Sector
+B) Cluster
+C) Cylinder *
+D) Spindle
+E) None of these
+EXP: A cylinder is the vertical stack of same-numbered tracks across all platter surfaces.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Total disk access time is the sum of:
+A) Seek time + rotational latency + transfer time *
+B) Boot time + spool time + fusing time
+C) Page-fault time + swap time + quantum
+D) Refresh time + hit ratio + latency
+E) None of these
+EXP: Seek time moves the head to the right track, rotational latency waits for the sector to arrive under the head, transfer time moves the data.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Flash memory stores data in memory cells made from:
+A) Magnetic domains on a coated platter
+B) Capacitors that must be refreshed
+C) Floating-gate transistors *
+D) Flip-flops built from six transistors
+E) None of these
+EXP: Flash is a physical, non-volatile memory with no moving parts; its cells are built from floating-gate transistors.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which type of flash memory is used in SSDs and USB drives?
+A) NAND-SRAM hybrid
+B) NOR Flash
+C) XOR Flash
+D) NAND Flash *
+E) None of these
+EXP: NAND Flash is used in SSDs and USB drives; NOR Flash is used in embedded systems where byte-level random read access is needed.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Virtual memory is best described as:
+A) A memory-management technique in which part of the disk is used to compensate for a RAM shortage *
+B) A cloud storage service provided by the OS vendor
+C) A cache level located between L3 and the CPU
+D) Extra RAM chips automatically activated when needed
+E) None of these
+EXP: Virtual memory temporarily transfers data from RAM to disk storage (HDD/SSD), letting more programs run than the physical RAM can support.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The portion of the hard disk used as additional RAM is called:
+A) The boot sector
+B) The page file or swap space *
+C) The cache partition
+D) The master file table
+E) None of these
+EXP: Windows calls it pagefile.sys; Linux uses a swap partition or swapfile.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Virtual memory is managed by:
+A) The BIOS firmware
+B) The CPU's arithmetic logic unit
+C) The operating system *
+D) The hard disk controller alone
+E) None of these
+EXP: Virtual memory is explicitly an OS memory-management technique; it is slower than real RAM because disk access is slower.
+Source: CA Mock – Software, Memory & Devices
+
+Q: A computer has 4 GB of RAM but the running programs require 6 GB. How much virtual memory will the OS need to supply from disk?
+A) 6 GB
+B) 10 GB
+C) 2 GB *
+D) 4 GB
+E) None of these
+EXP: 6 GB required − 4 GB physical RAM = 2 GB supplied as virtual memory from the disk.
+Source: CA Mock – Software, Memory & Devices
+
+Q: When a required page is not present in RAM and must be fetched from disk, the event is called a:
+A) Refresh cycle
+B) Segmentation
+C) Page fault *
+D) Cache hit
+E) None of these
+EXP: Under demand paging a page is loaded only when needed; its absence triggers a page fault handled by the OS.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Excessive page-swapping that leaves the CPU spending more time moving pages than executing instructions is called:
+A) Thrashing *
+B) Spooling
+C) Caching
+D) Fragmenting
+E) None of these
+EXP: Thrashing is cured by adding RAM or reducing the degree of multiprogramming.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Consider:
+I. Virtual memory is faster than physical RAM.
+II. Virtual memory allows more programs to run than the actual RAM can support.
+III. Virtual memory acts as an extension of RAM.
+Which are correct?
+A) II and III only *
+B) I and III only
+C) I and II only
+D) I, II and III
+E) None of these
+EXP: II and III are correct. I is wrong — virtual memory is SLOWER than real RAM because disk access is slower than memory access.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The five commonly used categories of computer storage devices are:
+A) Primary, Magnetic, Flash memory, Optical, and Cloud & Virtual storage *
+B) Volatile, Non-volatile, Removable, Fixed and Hybrid
+C) Input, Output, Processing, Control and Arithmetic
+D) Register, Cache, RAM, ROM and Disk
+E) None of these
+EXP: The storage-device classification given is: 1 Primary Storage, 2 Magnetic Storage, 3 Flash Memory, 4 Optical Storage, 5 Cloud & Virtual Storage.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Magnetic storage devices store data by:
+A) Using magnetic fields on rotating or moving parts such as disks or tapes *
+B) Trapping charge in floating-gate transistors
+C) Refreshing capacitor charge every 64 milliseconds
+D) Focusing laser light on a reflective polycarbonate layer
+E) None of these
+EXP: Magnetic storage devices are non-volatile secondary storage using magnetic fields, keeping data permanently until deleted or overwritten.
+Source: CA Mock – Software, Memory & Devices
+
+Q: A floppy disk is also called a:
+A) SuperDisk
+B) Floppy diskette *
+C) Swipe card
+D) Music cassette
+E) None of these
+EXP: The floppy diskette was used for external data storage in early personal computers — a plastic disk inside a protective casing. It is now obsolete, replaced by USB drives and CDs.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The storage capacity of a standard 3.5-inch high-density floppy disk is:
+A) 240 MB
+B) 720 KB
+C) 1.44 MB *
+D) 1.2 MB
+E) None of these
+EXP: The 3.5" HD floppy holds 1.44 MB. The 5.25" HD floppy held 1.2 MB, and the SuperDisk LS-240 held 240 MB.
+Source: CA Mock – Software, Memory & Devices
+
+Q: In a hard disk drive, data is stored in tracks and accessed using a:
+A) Plasma cell
+B) Read/write head *
+C) Laser diode
+D) Floating-gate transistor
+E) None of these
+EXP: An HDD is a stack of disks with data stored in tracks, accessed by a read/write head; data is stored electromagnetically and can be modified or deleted multiple times.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The typical storage range of a hard disk drive is given as:
+A) Fixed at exactly 240 MB
+B) From KBs to MBs
+C) From GBs to TBs *
+D) From bytes to KBs
+E) None of these
+EXP: HDD storage runs from GBs to TBs, with decent read/write speed — slower than SSDs.
+Source: CA Mock – Software, Memory & Devices
+
+Q: A magnetic card, also called a swipe card, works by:
+A) Printing a barcode that is optically scanned
+B) Reflecting a laser beam off embedded pits
+C) Rearranging magnetic particles on a strip *
+D) Storing charge in a capacitor array
+E) None of these
+EXP: Magnetic (swipe) cards store data by rearranging magnetic particles on a strip and are used for credit/debit cards, hotel access and ID/security cards.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The SuperDisk, developed by Imation Corporation, is also known as:
+A) LTO-1
+B) SD-HC
+C) MMC-256
+D) LS-120 or LS-240 *
+E) None of these
+EXP: The SuperDisk (LS-120 / LS-240) offered up to 240 MB, was used in some OEM computers and is now outdated.
+Source: CA Mock – Software, Memory & Devices
+
+Q: A tape cassette used for storing music and voice recordings holds:
+A) Concentric magnetic tracks on a rigid platter
+B) NAND flash cells on a plastic board
+C) Analog magnetic tape in a rectangular plastic container *
+D) Digital optical film in a circular casing
+E) None of these
+EXP: The tape cassette (music cassette) uses analog magnetic tape housed in a rectangular plastic container.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which is NOT a stated advantage of flash memory?
+A) It is faster than traditional hard drives
+B) It has no moving parts
+C) It is cheaper per gigabyte than a hard disk drive *
+D) It is reliable and portable
+E) None of these
+EXP: Flash is faster, has no moving parts and is more reliable and portable — but it is MORE expensive per GB than an HDD, not cheaper.
+Source: CA Mock – Software, Memory & Devices
+
+Q: A pen drive connects to a computer through which port?
+A) HDMI port
+B) USB port *
+C) SATA port
+D) VGA port
+E) None of these
+EXP: A pen drive (USB flash drive) is a plug-and-play portable flash memory device connected via the USB port for quick read/write and data transfer.
+Source: CA Mock – Software, Memory & Devices
+
+Q: An SSD is built from which three main components?
+A) NAND flash memory, a controller and firmware *
+B) Platters, a spindle and a read/write head
+C) A laser diode, a lens assembly and a reflective layer
+D) Capacitors, transistors and refresh circuitry
+E) None of these
+EXP: NAND flash stores the data, the controller manages reading/writing/error correction/data placement, and firmware controls how the SSD operates.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Compared with an HDD, an SSD is described as having read/write speeds that are about:
+A) 2 times slower
+B) Exactly the same
+C) 10 times faster *
+D) 100 times slower
+E) None of these
+EXP: An SSD is roughly 10× faster than an HDD, consumes less power, is lightweight, durable and quiet — but is more expensive.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which statement about SSDs is INCORRECT?
+A) An SSD is a non-volatile secondary storage device
+B) An SSD uses spinning magnetic disks and a mechanical read/write head *
+C) An SSD has no moving parts, making it durable and quiet
+D) An SSD consumes less power and is lighter than an HDD
+E) None of these
+EXP: An SSD explicitly does NOT use spinning magnetic disks or a mechanical read/write head — that is precisely what distinguishes it from an HDD.
+Source: CA Mock – Software, Memory & Devices
+
+Q: An NVMe SSD uses which interface?
+A) IDE/PATA
+B) USB 2.0
+C) PCIe *
+D) SATA
+E) None of these
+EXP: NVMe SSDs run on the PCIe interface and are designed specifically for high-speed storage, generally much faster than SATA SSDs.
+Source: CA Mock – Software, Memory & Devices
+
+Q: An SD card is typically used in all of the following EXCEPT:
+A) Digital cameras
+B) As the main system cache inside a desktop CPU *
+C) Mobile phones
+D) Tablets
+E) None of these
+EXP: SD (Secure Digital) cards are small portable memory cards for phones, cameras and tablets. CPU cache is SRAM inside the processor.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The Multimedia Card (MMC) has now mostly been replaced by:
+A) Blu-ray discs, due to greater density
+B) Magnetic stripe cards, due to lower cost
+C) Floppy diskettes, due to higher capacity
+D) SD cards, due to better compatibility and performance *
+E) None of these
+EXP: MMC is similar to an SD card and was used in car radios and digital cameras; SD cards have superseded it.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which of these should NEVER be defragmented?
+A) A 3.5-inch floppy disk
+B) A solid state drive (SSD) *
+C) A mechanical hard disk drive
+D) A magnetic tape cartridge
+E) None of these
+EXP: Defragmentation only helps devices with a moving read/write head. On an SSD it gives no benefit and merely consumes limited write cycles; the OS runs TRIM instead.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Optical storage devices read and write data using:
+A) Magnetic fields
+B) Laser light *
+C) Radio waves from satellites
+D) Electric refresh cycles
+E) None of these
+EXP: Optical discs are secondary, removable storage that use laser light to read/write data, commonly for music, movies, software and backups.
+Source: CA Mock – Software, Memory & Devices
+
+Q: A CD is made of which material and holds how much data?
+A) Polyester film, up to 240 MB
+B) Silicon wafer, up to 25 GB
+C) Polycarbonate plastic, up to 700 MB *
+D) Aluminium alloy, up to 4.7 GB
+E) None of these
+EXP: A CD is circular, made of polycarbonate plastic, stores data in tracks and sectors, with a capacity of up to 700 MB.
+Source: CA Mock – Software, Memory & Devices
+
+Q: In the term CD-R, the letter R stands for:
+A) Rewritable — data can be erased and rewritten many times
+B) Recordable — data can be written once and is then permanent *
+C) Read-only — data can never be written by the user
+D) Removable — the disc can be ejected from the drive
+E) None of these
+EXP: R = Recordable (a write-once, WORM medium). Read-only is CD-ROM, factory-pressed. Rewritable is CD-RW, which can be written and erased multiple times.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which optical disc format allows data to be written and erased multiple times?
+A) CD-R
+B) CD-ROM
+C) DVD-ROM
+D) CD-RW *
+E) None of these
+EXP: CD-RW (Read-Write / ReWritable) can be written and erased multiple times; CD-R is write-once and CD-ROM is factory pressed and unwritable.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The storage capacity of a single-layer DVD is:
+A) 4.7 GB *
+B) 25 GB
+C) 8.5 GB
+D) 700 MB
+E) None of these
+EXP: DVD single-layer = 4.7 GB; double-layer = 8.5 GB. A CD holds 700 MB and a single-layer Blu-ray 25 GB.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The storage capacity of a double-layer DVD is:
+A) 4.7 GB
+B) 17.08 GB
+C) 8.5 GB *
+D) 9.4 GB
+E) None of these
+EXP: Double-layer (single-sided) DVD = 8.5 GB. Double-sided single-layer = 9.4 GB and double-sided double-layer = 17.08 GB.
+Source: CA Mock – Software, Memory & Devices
+
+Q: DVD stands for:
+A) Digital Versatile Disc *
+B) Digital Video Drive
+C) Dynamic Volume Drive
+D) Direct Visual Disc
+E) None of these
+EXP: DVD = Digital Versatile Disc — similar in shape to a CD but with a much higher storage capacity.
+Source: CA Mock – Software, Memory & Devices
+
+Q: A Blu-ray disc reads and writes using:
+A) A magnetic read/write head
+B) A blue-violet laser, giving greater data density *
+C) A red laser of 650 nm
+D) An infrared laser of 780 nm
+E) None of these
+EXP: The blue-violet laser (405 nm) has a shorter wavelength than the DVD's red 650 nm or the CD's infrared 780 nm, so it can focus more tightly and pack more data on the same 120 mm disc.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The single-layer capacity of a Blu-ray disc is:
+A) 4.7 GB
+B) 8.5 GB
+C) 700 MB
+D) 25 GB *
+E) None of these
+EXP: Blu-ray single-layer = 25 GB and dual-layer = 50 GB; it requires a Blu-ray reader and is used for HD video and large software files.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which laser wavelength is used by a Blu-ray disc?
+A) 405 nm *
+B) 780 nm
+C) 1550 nm
+D) 650 nm
+E) None of these
+EXP: Blu-ray 405 nm (blue-violet) < DVD 650 nm (red) < CD 780 nm (infrared). Shorter wavelength allows finer focus and greater capacity.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Data on an optical disc is physically recorded as:
+A) Pits and lands along a single continuous spiral track *
+B) Charge trapped in floating-gate cells
+C) Records running along nine parallel tracks
+D) Magnetic domains in concentric rings
+E) None of these
+EXP: Unlike a hard disk's concentric tracks, an optical disc has one spiral track; reflected laser light distinguishes pits from lands.
+Source: CA Mock – Software, Memory & Devices
+
+Q: In cloud storage, the user's data is:
+A) Held in the CPU's L3 cache
+B) Stored permanently on the user's local hard disk
+C) Written to a magnetic tape kept in the user's home
+D) Stored on remote servers managed by cloud providers and accessed through the internet *
+E) None of these
+EXP: Cloud storage is the modern form of secondary storage; data lives in the provider's data centres and is kept as long as you pay for the service.
+Source: CA Mock – Software, Memory & Devices
+
+Q: AWS S3 stands for:
+A) Amazon Secure Server System
+B) Amazon Synchronised Storage Suite
+C) Amazon Simple Storage Service *
+D) Advanced Web Storage Service
+E) None of these
+EXP: AWS S3 (Amazon Simple Storage Service) stores data virtually and is reliable, scalable and accessible via the internet.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which company is matched INCORRECTLY with its cloud storage product?
+A) Apple — AWS S3 *
+B) Google — Google Drive
+C) Microsoft — OneDrive
+D) Amazon — AWS S3
+E) None of these
+EXP: AWS S3 is Amazon's. The three providers named are Google (Drive), Amazon (S3) and Microsoft (OneDrive).
+Source: CA Mock – Software, Memory & Devices
+
+Q: The 'pay-as-you-go model' of cloud storage means:
+A) The service is free for individuals and paid for companies
+B) Storage is rented as needed rather than purchased outright *
+C) Payment is made only when data is deleted
+D) Users pay only once, at the time of first sign-up
+E) None of these
+EXP: Pay-as-you-go lets you rent storage as needed, with no physical devices to handle and automatic backups, synchronisation and access from anywhere.
+Source: CA Mock – Software, Memory & Devices
+
+Q: A cloud service that provides ready-to-use software accessed through a browser (such as Gmail or Salesforce) is classified as:
+A) PaaS — Platform as a Service
+B) IaaS — Infrastructure as a Service
+C) SaaS — Software as a Service *
+D) DaaS — Disk as a Service
+E) None of these
+EXP: IaaS gives raw VMs/storage (AWS EC2, S3), PaaS gives a runtime to deploy applications, SaaS gives finished software over the network.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Output devices are hardware that:
+A) Regulate the electrical supply to the motherboard
+B) Store processed data permanently for future use
+C) Accept raw data from the user and send it to the CPU
+D) Display or produce the results of a computer's processing, converting digital data into forms we can see, hear or touch *
+E) None of these
+EXP: Output devices convert digital data into human-perceivable formats — visual, audio or physical.
+Source: CA Mock – Software, Memory & Devices
+
+Q: In the four-step working of an output device, Step 2 is:
+A) Conversion to human-readable form
+B) Data processing by the CPU
+C) Signal transmission — processed data is sent from the CPU to the device via internal circuits or external ports *
+D) User perception of the output
+E) None of these
+EXP: The sequence is: 1 Data processing by CPU → 2 Signal transmission → 3 Conversion to human-readable form → 4 User perception.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The monitor is also known as the:
+A) Video Data Utility
+B) Visual Display Unit (VDU) *
+C) Virtual Drive Unit
+D) Vertical Display Unit
+E) None of these
+EXP: The monitor (VDU) is the primary output device, displaying text, images, videos and audio-visuals.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Images on a monitor are formed by tiny dots called:
+A) Pixels *
+B) Sectors
+C) Nibbles
+D) Lumens
+E) None of these
+EXP: A pixel (picture element) is the smallest addressable dot; more pixels give a sharper image.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Output displayed on a monitor is called \_\_\_\_\_, while output on paper is called \_\_\_\_\_.
+A) digital copy; analog copy
+B) raw copy; final copy
+C) hard copy; soft copy
+D) soft copy; hard copy *
+E) None of these
+EXP: Screen output is a soft copy (temporary, not physical); printed output is a hard copy.
+Source: CA Mock – Software, Memory & Devices
+
+Q: A CRT monitor forms images when electron beams strike:
+A) Plasma gas cells between two glass panels
+B) Phosphor dots in red, green and blue on the screen *
+C) Organic light-emitting diodes on a flexible film
+D) Liquid crystal cells between polarising filters
+E) None of these
+EXP: A CRT uses electron guns to emit beams that strike RGB phosphor dots. Its main parts are the electron gun, the fluorescent screen and the deflection plates.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which is NOT a main part of a CRT monitor?
+A) Backlight assembly *
+B) Fluorescent screen
+C) Deflection plates
+D) Electron gun
+E) None of these
+EXP: A backlight belongs to an LCD panel. A CRT's phosphor screen emits its own light when struck by the electron beam.
+Source: CA Mock – Software, Memory & Devices
+
+Q: A plasma monitor produces an image because:
+A) Electron guns scan phosphor dots line by line
+B) Liquid crystals twist to block or pass a backlight
+C) Gas between two glass panels turns to plasma when powered, producing UV light that forms the image *
+D) Each pixel is an organic LED emitting its own light
+E) None of these
+EXP: Plasma is a type of flat-panel display using plasma gas cells between glass panels; the energised gas emits UV light that excites phosphors.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Flat panel displays are preferred over CRT monitors mainly because they are:
+A) Immune to all forms of screen burn-in
+B) Cheaper to manufacture than any other display
+C) Slim, lightweight and consume less power *
+D) Capable of far higher electron-beam accuracy
+E) None of these
+EXP: Flat panels are slim, lightweight and low-power, used in calculators, laptops, video games and wall-mounted monitors — a better alternative to bulky, heavy, power-hungry CRTs.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which statement about LED monitors is technically correct?
+A) An LED monitor is a panel in which every pixel is an organic LED
+B) An LED monitor is an LCD panel that uses LED backlighting *
+C) An LED monitor needs plasma gas cells to operate
+D) An LED monitor uses electron guns like a CRT
+E) None of these
+EXP: LED is a backlight technology for LCD, not a separate panel type. The panel in which each pixel emits its own light is OLED.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Monitor refresh rate is measured in:
+A) Lumens
+B) Dots per inch (DPI)
+C) Pages per minute (PPM)
+D) Hertz (Hz) *
+E) None of these
+EXP: Refresh rate = screen redraws per second, in Hz (60/120/144). DPI measures print quality, lumens measure projector brightness and PPM printer speed.
+Source: CA Mock – Software, Memory & Devices
+
+Q: A Full HD display has a resolution of:
+A) 1920 × 1080 *
+B) 2560 × 1440
+C) 1280 × 720
+D) 3840 × 2160
+E) None of these
+EXP: HD = 1280×720, Full HD = 1920×1080, QHD = 2560×1440, 4K UHD = 3840×2160.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The distance between two dots of the same colour on a screen is known as:
+A) Aspect ratio — a wider value means a sharper image
+B) Dot pitch — a smaller value means a sharper image *
+C) Refresh rate — a higher value means a sharper image
+D) Resolution — a lower value means a sharper image
+E) None of these
+EXP: Dot pitch is measured in millimetres; the smaller the dot pitch, the sharper the displayed image.
+Source: CA Mock – Software, Memory & Devices
+
+Q: A printer produces a:
+A) Soft copy that exists only on screen
+B) Magnetic copy stored on a platter
+C) Volatile copy that vanishes when power is lost
+D) Hard copy of the processed data or information *
+E) None of these
+EXP: Printers are information output devices that print data on paper, creating a hard copy.
+Source: CA Mock – Software, Memory & Devices
+
+Q: In an impact printer, characters are printed because:
+A) A print head or hammer strikes an ink ribbon against the paper *
+B) Droplets of liquid ink are sprayed onto the page
+C) Heat is applied to specially treated thermal paper
+D) Powdered toner is fused to the paper by heat
+E) None of these
+EXP: Impact printers use a print head/hammer to smash the inked ribbon against the paper. Types: dot matrix, daisy wheel, line printer, chain printer.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which of the following is NOT an impact printer?
+A) Chain printer
+B) Laser printer *
+C) Daisy wheel printer
+D) Dot matrix printer
+E) None of these
+EXP: Laser is NON-impact. The impact family is dot matrix, daisy wheel, line and chain printers.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Non-impact printers are often called page printers because they:
+A) Use a page-sized ribbon
+B) Print a full page at a time *
+C) Require the page to be inserted manually
+D) Can only print one page in their lifetime
+E) None of these
+EXP: Non-impact printers print without a ribbon and produce a full page at a time; the two types named are laser and inkjet.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which printer is still preferred by banks for printing passbooks and multi-part vouchers?
+A) Inkjet printer, because it produces the best colour
+B) Laser printer, because it is the fastest
+C) Thermal printer, because it uses no ink
+D) Dot matrix printer, because impact printing can produce carbon copies *
+E) None of these
+EXP: Only an impact printer physically strikes the paper, so it can print through carbon/multi-part stationery — which is why dot matrix printers persist in banking.
+Source: CA Mock – Software, Memory & Devices
+
+Q: A laser printer works by:
+A) Applying heat directly to heat-sensitive paper
+B) Spraying droplets of liquid ink through nozzles
+C) Drawing the image with a laser on a charged drum, attracting toner and fusing it to the paper with heat *
+D) Striking an inked ribbon with 24 pins
+E) None of these
+EXP: This electro-photographic (xerographic) process gives the laser printer its speed and sharpness for text; it is a non-impact page printer.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Printer output quality is measured in:
+A) DPI — dots per inch *
+B) Lumens
+C) Hz — hertz
+D) RPM — revolutions per minute
+E) None of these
+EXP: Higher DPI = better print quality. Speed is measured in CPS (dot matrix), LPM (line printers) or PPM (laser/inkjet).
+Source: CA Mock – Software, Memory & Devices
+
+Q: The speed of a dot matrix printer is measured in:
+A) DPI — dots per inch
+B) LPM — lines per minute
+C) PPM — pages per minute
+D) CPS — characters per second *
+E) None of these
+EXP: Dot matrix is a CHARACTER printer, so CPS. A line printer is measured in LPM and a laser/inkjet page printer in PPM.
+Source: CA Mock – Software, Memory & Devices
+
+Q: ATM transaction slips and POS bills are produced by which kind of printer?
+A) Thermal printer *
+B) Chain printer
+C) Plotter
+D) Daisy wheel printer
+E) None of these
+EXP: A thermal printer applies heat to heat-sensitive paper and uses no ink or ribbon at all — ideal for ATM slips and POS receipts.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The technique of queuing print jobs so the CPU is not held up waiting for the printer is called:
+A) Defragmentation
+B) Trilateration
+C) Thrashing
+D) Spooling *
+E) None of these
+EXP: Spooling = Simultaneous Peripheral Operation On-Line; jobs are buffered so the CPU can continue working.
+Source: CA Mock – Software, Memory & Devices
+
+Q: A plotter is principally used to print:
+A) Photographs the size of a postage stamp
+B) Passbook entries with carbon copies
+C) ATM receipts and small bills
+D) Large maps, architectural drawings and large-format graphics *
+E) None of these
+EXP: A plotter prints high-quality graphics in a variety of colour formats, used for large maps, architectural drawings, advertising signs and charts.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The stated characteristics of a plotter are that it:
+A) Requires no power supply of its own
+B) Produces only monochrome text at high speed
+C) Produces large-size prints but is slow and expensive *
+D) Produces small prints very quickly and cheaply
+E) None of these
+EXP: Plotters can take large-size prints; the trade-off is that they are slow and expensive.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The essential difference between a plotter and a printer is that a plotter:
+A) Can print only on thermal paper
+B) Is an input device while a printer is an output device
+C) Draws continuous lines/vectors, while a printer builds images from dots *
+D) Uses toner while a printer uses ribbon only
+E) None of these
+EXP: A plotter draws vectors with a pen or equivalent; printers compose images from discrete dots. Plotter types include drum and flatbed.
+Source: CA Mock – Software, Memory & Devices
+
+Q: A projector magnifies texts, photos and movies using:
+A) Sound waves and resonance
+B) Toner powder and a fusing roller
+C) Light and lenses *
+D) Magnetic fields and coils
+E) None of these
+EXP: A projector projects output onto a large area such as a screen or wall, making it excellent for presentations or teaching large groups.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The brightness of a projector is measured in:
+A) Hertz
+B) Dots per inch
+C) Decibels
+D) Lumens *
+E) None of these
+EXP: Projector brightness is quoted in lumens (often ANSI lumens). Common projector technologies are LCD, DLP and LCoS.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which statement about projectors is INCORRECT?
+A) A projector is barely visible when it is not in use
+B) A ceiling-mounted projector takes up a large amount of floor area *
+C) Projectors can be the most cost-effective option for large-screen video at home
+D) Projectors are lightweight and easy for one person to set up
+E) None of these
+EXP: The stated characteristic is the opposite — a small projector mounted on a shelf or ceiling takes up NO floor area.
+Source: CA Mock – Software, Memory & Devices
+
+Q: For speakers to work on a computer, what is required?
+A) A sound card *
+B) A network interface card
+C) A graphics card
+D) A plotter driver
+E) None of these
+EXP: Speakers take audio input from the computer's sound card and output sound waves; without a sound card there is no audio signal to output.
+Source: CA Mock – Software, Memory & Devices
+
+Q: A sound card is required to:
+A) Project images onto a wall
+B) Produce sound on any computer, whether it is built-in (internal) or external *
+C) Store audio files permanently
+D) Convert printed text into machine-readable code
+E) None of these
+EXP: A sound card, internal or external, is required to produce sound. An external card gives better overall sound generation and clean, noise-free recording.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The frequency parameter of most sound cards is:
+A) 9.6 or 19.2 MHz
+B) 96 or 192 kHz *
+C) 96 or 192 Hz
+D) 44 or 48 Hz
+E) None of these
+EXP: The sound card's frequency is expressed in hertz, with most cards operating at 96 or 192 kHz. Technically this figure is the SAMPLING RATE; the card's real job is digital-to-analog and analog-to-digital conversion.
+Source: CA Mock – Software, Memory & Devices
+
+Q: A headset is best defined as:
+A) A combination of headphones and a microphone used for two-way communication *
+B) A wireless keyboard with built-in audio
+C) A stereo speaker system with a subwoofer
+D) A pair of in-ear earbuds with no microphone
+E) None of these
+EXP: Headphones alone are also called stereo phones; the in-ear versions are earphones or earbuds. Adding a microphone makes it a headset.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Wireless headphones are typically connected to devices via:
+A) HDMI
+B) MICR
+C) SATA
+D) Bluetooth *
+E) None of these
+EXP: Headphones can be wired or wireless and are connected to computers, laptops and mobile phones via Bluetooth.
+Source: CA Mock – Software, Memory & Devices
+
+Q: GPS determines a position using the mathematical idea of:
+A) Triangulation of magnetic fields
+B) Trigonometric interpolation of tide tables
+C) Tessellation of map grids
+D) Trilateration *
+E) None of these
+EXP: GPS is a radio-based satellite navigation system built on trilateration — distance measurements from multiple satellites.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which of the following impairs GPS equipment?
+A) High ambient humidity only
+B) The use of a wired rather than wireless receiver
+C) The absence of a mobile SIM card
+D) Solar storms and heavy cloud cover *
+E) None of these
+EXP: GPS satellites constantly communicate their position and time; solar storms, high storm cover and similar factors impair GPS equipment.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which statement about GPS is correct?
+A) It only works when a mobile data connection is active
+B) The user's device must continuously transmit data to the satellites
+C) It requires a wired connection to a ground station
+D) It works independently of telephone or internet reception and does not require the user to send data *
+E) None of these
+EXP: GPS works without telephonic or internet reception, though both technologies can be used together to improve accuracy.
+Source: CA Mock – Software, Memory & Devices
+
+Q: India's own regional satellite navigation system is called:
+A) BeiDou
+B) Galileo
+C) GLONASS
+D) NavIC (IRNSS) *
+E) None of these
+EXP: NavIC — Navigation with Indian Constellation — is ISRO's regional system covering India and about 1,500 km around it. GLONASS is Russia's, Galileo the EU's and BeiDou China's.
+Source: CA Mock – Software, Memory & Devices
+
+Q: What is the minimum number of satellites a GPS receiver needs to fix a position accurately?
+A) 1
+B) 2
+C) 8
+D) 4 *
+E) None of these
+EXP: Three satellites give the position by trilateration and a fourth corrects the receiver's clock error.
+Source: CA Mock – Software, Memory & Devices
+
+Q: MICR stands for:
+A) Magnetic Impression Card Reader
+B) Machine Integrated Code Reader
+C) Multiple Input Character Register
+D) Magnetic Ink Character Recognition *
+E) None of these
+EXP: MICR devices are generally used in banks, where large numbers of cheques must be processed daily.
+Source: CA Mock – Software, Memory & Devices
+
+Q: On a cheque, the bank's code number and the cheque number are printed with a special ink containing:
+A) Particles of magnetic material that are machine readable *
+B) Thermochromic pigment that changes with heat
+C) Conductive silver traces read by contact
+D) Fluorescent dye visible only under UV light
+E) None of these
+EXP: The magnetic particles allow the MICR reader to recognise the characters reliably even if the line is over-stamped or written across.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The main advantages of MICR are that it is:
+A) Cheap and entirely manual
+B) Wireless and battery powered
+C) Slow but extremely secure
+D) Fast and less error prone *
+E) None of these
+EXP: Speed and low error rate are exactly why banks adopted MICR for high-volume cheque processing.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The MICR code printed on an Indian cheque consists of how many digits, and what do they represent?
+A) 9 digits — City code (3) + Bank code (3) + Branch code (3) *
+B) 6 digits — the branch's postal PIN code
+C) 11 alphanumeric characters — bank code, a zero and the branch code
+D) 16 digits — the account number in magnetic ink
+E) None of these
+EXP: MICR = 9 digits, used for cheque clearing. The 11-character alphanumeric code (4 bank + 0 + 6 branch) is the IFSC, used for NEFT/RTGS/IMPS.
+Source: CA Mock – Software, Memory & Devices
+
+Q: OCR is an input device used to:
+A) Read printed text optically, character by character, and convert it into machine-readable code *
+B) Read marks made by a pen or pencil in predefined boxes
+C) Read characters printed in magnetic ink
+D) Read data encoded as light and dark lines
+E) None of these
+EXP: OCR (Optical Character Reader) scans printed text optically, character by character, converts it to machine-readable code and stores it in system memory.
+Source: CA Mock – Software, Memory & Devices
+
+Q: A device that recognises the type of mark made by a pen or pencil, used where one of a few alternatives must be selected, is:
+A) Bar code reader
+B) OCR — Optical Character Reader
+C) OMR — Optical Mark Reader *
+D) MICR — Magnetic Ink Character Recognition
+E) None of these
+EXP: OMR is a special optical scanner for marked alternatives — exactly the technology behind objective answer sheets, ballot papers and survey forms.
+Source: CA Mock – Software, Memory & Devices
+
+Q: A bar code reader reads data in the form of:
+A) Pencil marks in predefined ovals
+B) Radio signals broadcast by satellites
+C) Light and dark lines, converting the image into an alphanumeric value *
+D) Magnetic particles rearranged on a strip
+E) None of these
+EXP: Bar-coded data is used for labelling goods and numbering books. The reader may be handheld or embedded in a stationary scanner.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which of the following is an INPUT device?
+A) Sound card
+B) Plotter
+C) Projector
+D) Microphone *
+E) None of these
+EXP: A microphone inputs sound, which is then stored in digital form, and is used for adding sound to multimedia presentations or mixing music.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Which of the following is BOTH an input and an output device?
+A) Bar code reader
+B) Plotter
+C) Optical Mark Reader
+D) Touch screen *
+E) None of these
+EXP: A touch screen accepts touch input and displays output. Modems, NICs, storage drives, headsets and ATMs are also I/O. OMR, plotter and barcode reader are single-direction devices.
+Source: CA Mock – Software, Memory & Devices
+
+Q: Consider:
+I. MICR reads characters printed in magnetic ink.
+II. OMR reads printed characters one by one and converts them into machine code.
+III. A bar code reader converts a scanned image into an alphanumeric value.
+Which are correct?
+A) I and III only *
+B) I, II and III
+C) I and II only
+D) II and III only
+E) None of these
+EXP: I and III are correct. II describes OCR, not OMR — OMR reads pen/pencil MARKS, not characters.
+Source: CA Mock – Software, Memory & Devices
+
+Q: The Cheque Truncation System (CTS) used by Indian banks means that:
+A) All cheques must be presented at the drawee branch in person
+B) Cheques are torn in half before clearing
+C) The physical cheque stops moving and an electronic image is cleared instead *
+D) Only cheques below Rs 5,000 are cleared
+E) None of these
+EXP: Under CTS the cheque image and MICR data are transmitted for clearing instead of the paper instrument. Indian cheques follow the CTS-2010 standard.
+Source: CA Mock – Software, Memory & Devices

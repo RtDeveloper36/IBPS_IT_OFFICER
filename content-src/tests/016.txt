@@ -1,0 +1,284 @@
+TITLE: IBPS SO IT Prelims – Mock Test 17 (Top 25 MCQs)
+SUBJECT: it-knowledge
+
+Q: During a security audit of a bank's network perimeter, a security analyst verifies the
+default port assignments of commonly used application-layer protocols.
+Which of the following mappings is completely correct?
+A) SSH → TCP 23; Telnet → TCP 22
+B) DNS → UDP/TCP 53; HTTPS → TCP 443; SMTPS → TCP 465 *
+C) DHCP Server → UDP 68; DHCP Client → UDP 67
+D) DNS → UDP/TCP 53; HTTPS → TCP 443; SMTPS → TCP 462
+E) DNS → UDP/TCP 52; HTTPS → TCP 443; SMTPS → TCP 465
+EXP: Source: Mock Test 17
+
+Q: During the creation of a Level-1 Data Flow Diagram (DFD) for a banking portal, a student
+draws a direct data flow arrow connecting a Data Store named \[Customer\_Database\]
+directly to another Data Store named \[Audit\_Log\_Store\] without passing through any
+process node.
+Which rule of DFD modeling is violated in this scenario?
+A) A data store cannot accept incoming data flows from an external entity.
+B) Data cannot flow directly between two data stores without being processed by a process node. *
+C) Data stores must always have at least one bidirectional data flow connected to an external entity.
+D) Processes cannot read from a data store unless triggered by a sink.
+E) Data flow names must strictly match the primary key of the connected data store.
+EXP: Source: Mock Test 17
+
+Q: A bank branch network is assigned the IP block 192.168.10.0/24. The network
+administrator needs to divide this block into subnets to accommodate at least 28 usable
+host IP addresses per department.
+What is the custom subnet mask and maximum number of usable subnets formed?
+A) 255.255.255.224 (/27) and 8 usable subnets *
+B) 255.255.255.240 (/28) and 16 usable subnets
+C) 255.255.255.192 (/26) and 4 usable subnets
+D) 255.255.255.248 (/29) and 32 usable subnets
+E) 255.255.255.240 (/28) and 8 usable subnets
+EXP: Source: Mock Test 17
+
+Q: A Layer 2 managed switch receives an Ethernet frame on Port 1 with the following
+addresses:
+•Source MAC: 00:1A:2B:3C:4D:5E
+•Destination MAC: FF:FF:FF:FF:FF:FF
+The switch's MAC address table has entries for Port 2 and Port 3, but no entry for the
+source MAC address.
+What sequence of actions will the switch perform?
+A) The switch drops the frame and sends an ICMP Destination Unreachable message to the originating host.
+B) The switch adds the broadcast MAC address to its MAC table on Port 1 and sends an ARP request back to the sender.
+C) The switch forwards the frame only to the default gateway connected to Port 2.
+D) The switch learns the source MAC address on Port 1 and floods the broadcast frame out of all other active ports except Port 1. *
+E) The switch drops the frame immediately because broadcast addresses are not permitted on Layer 2 switches.
+EXP: Source: Mock Test 17
+
+Q: In the Basic Timestamp Ordering (TO) protocol, transaction T attempts to execute
+WRITE(X). Let TS(T) be the timestamp of T, R\_TS(X) be the largest read timestamp on X,
+and W\_TS(X) be the largest write timestamp on X.
+Under which condition is WRITE(X) rejected and transaction T rolled back?
+A) If TS(T) > R_TS(X) and TS(T) > W_TS(X)
+B) If TS(T) exceeds the system's maximum transaction limit
+C) Only if TS(T) = R_TS(X)
+D) If TS(T) < R_TS(X) or TS(T) < W_TS(X) *
+E) If X is locked by another transaction in shared mode
+EXP: [Corrected by Claude: the source key gave A, which is wrong] 
+Source: Mock Test 17
+
+Q: During TCP connection establishment between Host A (client) and Host B
+(server), Host A sends a SYN segment with an Initial Sequence Number (ISN) of 2000.
+Host B receives it and responds with a SYN-ACK segment. If Host B chooses its own
+ISN as 5000, what will be the Sequence Number and Acknowledgment Number in the
+SYN-ACK segment?
+A) Sequence Number = 5000, Acknowledgment Number = 2001 *
+B) Sequence Number = 2000, Acknowledgment Number = 5001
+C) Sequence Number = 5000, Acknowledgment Number = 2000
+D) Sequence Number = 2001, Acknowledgment Number = 5001
+E) Sequence Number = 5001, Acknowledgment Number = 2000
+EXP: Source: Mock Test 17
+
+Q: A network administrator is analyzing packet captures using Wireshark for an HTTPS
+web request. At which layers of the traditional 7-layer OSI model does the SSL/TLS
+protocol primarily operate, and how does this map into the 4-layer TCP/IP model
+architecture?
+A) SSL/TLS operates at the Presentation and Session layers of the OSI model, which map entirely into the Application layer of the 4-layer TCP/IP model. *
+B) SSL/TLS operates at the Network layer of the OSI model, which maps to the Network Access layer of the 4-layer TCP/IP model.
+C) SSL/TLS operates at the Transport layer of the OSI model, which maps into the Host-to-Host Transport layer of the 4-layer TCP/IP model.
+D) SSL/TLS operates at the Data Link layer of the OSI model, which maps to the Network Access layer of the 4-layer TCP/IP model.
+E) SSL/TLS operates at the Application layer of the OSI model, which maps to the Internet layer of the 4-layer TCP/IP model.
+EXP: [Corrected by Claude: the source key gave B, which is wrong] 
+Source: Mock Test 17
+
+Q: In what order does an SQL RDBMS logically process the clauses of a SELECT
+statement?
+A) SELECT → FROM → WHERE → GROUP BY → HAVING → ORDER BY
+B) FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY *
+C) FROM → GROUP BY → HAVING → WHERE → SELECT → ORDER BY
+D) WHERE → FROM → GROUP BY → HAVING → SELECT → ORDER BY
+E) SELECT → ORDER BY → FROM → WHERE → GROUP BY → HAVING
+EXP: [Corrected by Claude: the source key gave E, which is wrong] 
+Source: Mock Test 17
+
+Q: Which of the following protocol configurations correctly matches the application
+protocol, its primary OSI layer, and its default network port number?
+A) HTTP operates at the Session Layer using TCP port 80; FTP Control operates at the Presentation Layer using TCP port 20.
+B) DHCP operates at the Network Layer using UDP port 67; POP3 operates at the Session Layer using TCP port 110.
+C) SSH operates at the Data Link Layer using TCP port 22; Telnet operates at the Network Layer using TCP port 23.
+D) HTTPS operates at the Transport Layer using TCP port 443; SNMP operates at the Presentation Layer using UDP port 161.
+E) DNS operates at the Application Layer using UDP/TCP port 53; SMTP operates at the Application Layer using TCP port 25. *
+EXP: [Corrected by Claude: the source key gave B, which is wrong] 
+Source: Mock Test 17
+
+Q: In a multithreaded process environment, which of the following resource sets is strictly
+unique to each individual thread and is not shared with other threads belonging to the
+same process?
+A) Global variables, file descriptor table, heap memory, and signal actions
+B) Program Counter (PC), CPU register state, user/kernel stack, and Thread-Local Storage (TLS) *
+C) Page table, code section, uninitialized data section (BSS), and environment variables
+D) Virtual address space, Process ID (PID), heap memory, and open socket handlers
+E) Root directory pointers, user permissions, IPC shared memory segments, and CPU time allocation limits
+EXP: [Corrected by Claude: the source key gave A, which is wrong] 
+Source: Mock Test 17
+
+Q: Deadlock prevention techniques work by invalidating at least one of the four
+necessary Coffman conditions. Which strategy successfully eliminates the Hold and
+Wait condition, and what is its primary practical drawback?
+A) Require each process to request all the resources it needs simultaneously before beginning execution. This eliminates Hold and Wait, but can lead to low resource utilization and possible starvation for processes requiring many resources. *
+B) Allow processes to preempt resources from lower-priority processes. This eliminates Hold and Wait but may cause priority inversion and mandatory cascading rollbacks.
+C) Impose a total linear ordering on all resource types. This eliminates Hold and Wait but introduces high overhead due to continuous Banker's Algorithm safety checks.
+D) Convert all exclusive resources into shareable read-only resources. This eliminates Hold and Wait but may cause physical memory overflow due to spooling directories.
+E) Use aging timers to terminate processes that hold resources for more than 10 seconds. This eliminates Hold and Wait but violates CPU scheduling fairness guarantees.
+EXP: [Corrected by Claude: the source key gave C, which is wrong] 
+Source: Mock Test 17
+
+Q: Consider an operating system utilizing a Many-to-One multithreading model, where
+multiple user-level threads are mapped to a single kernel thread. If user-level Thread T₁ of
+Process P issues a blocking synchronous read system call to the disk, what is the
+immediate effect on Process P and its remaining user-level threads?
+A) Only Thread T₁ blocks; the kernel automatically preempts T₁ and schedules Thread T₂ on another CPU core.
+B) The entire Process P and all of its constituent user-level threads are placed into the Blocked/Waiting state because the kernel only recognizes the single underlying kernel thread. *
+C) The user-level thread library converts the read system call into a non-blocking hardware interrupt, enabling parallel execution of T₂ without kernel intervention.
+D) Process P terminates immediately with a Segmentation Fault because thread scheduling across user space violates process boundary limits.
+E) The kernel creates an ephemeral kernel thread on demand, maps Thread T₁ to it, and keeps the remaining user-level threads in the Running state.
+EXP: Source: Mock Test 17
+
+Q: A process executing in User Mode experiences a hardware timer interrupt. What is the
+most appropriate sequence of operations performed by the operating system kernel to
+handle the interrupt and potentially perform a context switch to a new process?
+A) The CPU directly modifies the PCB state to Blocked, executes the thread scheduler, and clears the instruction register without switching to Kernel Mode.
+B) The CPU switches to Kernel Mode, saves the current process's CPU context (including the Program Counter and registers), updates its PCB state from Running to Ready, places it in the Ready Queue, invokes the scheduler, and restores the CPU context of the newly selected process. *
+C) The OS changes the process state from Running to Terminated, clears its PCB from memory, reallocates its virtual memory space to the incoming process, and returns to User Mode.
+D) The CPU saves the entire user-space stack to disk, changes the PCB state from Ready to Waiting, and waits for explicit user-level approval before initiating a context switch.
+E) The process context is saved directly into a Data Link Layer memory buffer, the PCB state moves to Suspended-Ready, and the CPU halts until the next clock pulse.
+EXP: Source: Mock Test 17
+
+Q: Consider the following table Test containing a single column val with values {10, 20,
+NULL, 30}.
+What will be the output of the following SQL query?
+SELECT COUNT(\*), COUNT(val), AVG(val) FROM Test;
+A) 4, 4, 15
+B) 4, 3, 20 *
+C) 3, 3, 20
+D) 4, 3, 15
+E) NULL, 3, 20
+EXP: Source: Mock Test 17
+
+Q: Examine the following sequence of SQL commands executed within an open
+transaction:
+INSERT INTO Accounts VALUES (101, 'Alice', 5000);
+SAVEPOINT sp1;
+UPDATE Accounts SET Balance = Balance + 1000 WHERE AccountNo = 101;
+SAVEPOINT sp2;
+DELETE FROM Accounts WHERE AccountNo = 101;
+ROLLBACK TO sp1;
+COMMIT;
+What is the final state of AccountNo = 101 after the transaction is committed?
+A) The row does not exist because it was deleted before the final commit.
+B) The row exists with a balance of 5000. *
+C) The row exists with a balance of 6000.
+D) The transaction throws an error because rolling back to sp1 invalidates the initial INSERT.
+E) The row exists, but its state is undetermined until an explicit UNLOCK command is executed.
+EXP: [Corrected by Claude: the source key gave C, which is wrong] 
+Source: Mock Test 17
+
+Q: A consortium of 15 regional public sector banks in India decides to build a shared
+cloud infrastructure. The cloud must meet specific regulatory requirements set by the
+Reserve Bank of India (RBI), support shared compliance protocols, and allow secure
+data exchanges exclusively between member banks over a private network tunnel.
+Which cloud deployment model is best suited for this requirement?
+A) Public Cloud
+B) Private Cloud
+C) Community Cloud *
+D) Hybrid Cloud
+E) Distributed Public Cloud
+EXP: [Corrected by Claude: the source key gave B, which is wrong] 
+Source: Mock Test 17
+
+Q: Which HTTP status code range indicates that a client's request was successfully
+received, understood, and accepted by the server?
+A) 1xx
+B) 2xx *
+C) 3xx
+D) 4xx
+E) 5xx
+EXP: Source: Mock Test 17
+
+Q: In a Core Banking System, a requirement states: "The application must process funds
+transfers via NEFT/RTGS within 200 milliseconds under a concurrent user load of 10,000
+requests."
+How should this requirement be classified, and what is its primary focus?
+A) Functional Requirement — Specifies what input-output data transformation the system performs
+B) Non-Functional Requirement (Performance Constraint) — Specifies quality attributes and operational constraints *
+C) Business Domain Requirement — Specifies the legal regulatory limits imposed by the RBI
+D) Structural Design Constraint — Specifies the internal architectural classes needed to process data
+E) User Requirement Specification — Describes high-level end-user interactions without quantitative metrics
+EXP: [Corrected by Claude: the source key gave E, which is wrong] 
+Source: Mock Test 17
+
+Q: Which of the following statements regarding IPv6 address structure and mechanics
+is INCORRECT?
+A) IPv6 addresses are 128 bits long, written as eight groups of four hexadecimal digits separated by colons.
+B) IPv6 completely eliminates broadcast messaging and replaces it with multicast and anycast mechanisms.
+C) The loopback address in IPv6 is represented as ::1/128.
+D) Link-local IPv6 addresses begin with the prefix FE80::/10.
+E) IPv6 relies on ARP (Address Resolution Protocol) over broadcast frames to map IP addresses to MAC addresses. *
+EXP: [Corrected by Claude: the source key gave B, which is wrong] 
+Source: Mock Test 17
+
+Q: A bank customer digitally signs a high-value wire transfer request. Which
+mathematical process occurs on the sender's side to construct the valid digital
+signature, and which key does the receiving server use to verify it?
+A) Sender encrypts the entire message payload with Receiver's Public Key; Receiver decrypts with Receiver's Private Key.
+B) Sender hashes the message payload and encrypts the hash with Sender's Private Key; Receiver decrypts the hash using Sender's Public Key. *
+C) Sender hashes the message payload and encrypts the hash with Receiver's Public Key; Receiver decrypts the hash using Sender's Private Key.
+D) Sender encrypts the payload using a symmetric AES session key, then encrypts the key with Receiver's Private Key.
+E) Sender signs the message with a Certificate Authority (CA) root key; Receiver verifies it with the CA's Private Key.
+EXP: Source: Mock Test 17
+
+Q: Why is a Star Topology (using switches at the center) preferred over a Bus
+Topology for branch banking workstations connected to a local teller server?
+A) Bus topology requires expensive active terminators at every workstation
+B) In a Star topology, a failure in a single workstation cable only isolates that workstation without affecting the rest of the branch network *
+C) Star topology uses a single shared coaxial cable, minimizing installation costs
+D) Bus topology suffers from token loss during heavy concurrent database queries
+E) Star topology eliminates the need for network interface cards (NICs) on teller PCs
+EXP: [Corrected by Claude: the source key gave D, which is wrong] 
+Source: Mock Test 17
+
+Q: A user opens the following conceptual endpoint:
+/api/customers/12345
+The application only needs to retrieve information about customer ID 12345 without
+modifying the underlying customer record.
+Which HTTP method is most appropriate?
+A) POST
+B) PUT
+C) DELETE
+D) GET *
+E) CONNECT
+EXP: [Corrected by Claude: the source key gave A, which is wrong] 
+Source: Mock Test 17
+
+Q: A bank requires a highly standardized enterprise web service environment and uses
+formal contracts describing service operations and message structures.
+Which technology is traditionally associated with such standardized service contracts?
+A) SOAP with WSDL *
+B) CSS with HTML
+C) HTTP with cookies only
+D) DNS with DHCP
+E) JavaScript with JPEG
+EXP: [Corrected by Claude: the source key gave B, which is wrong] 
+Source: Mock Test 17
+
+Q: Which of the following statements regarding Bridges, Switches, and Routers is
+CORRECT?
+A) Bridges are software-based Layer 3 devices; Switches are hardware-based Layer 1 repeaters
+B) Switches use ASIC (Application-Specific Integrated Circuit) chips to forward frames at wire speed at Layer 2, whereas Routers use routing tables to forward packets across different networks at Layer 3
+C) Routers break up Collision Domains but maintain a single global Broadcast Domain across all interfaces *
+D) Multi-port Bridges have more physical ports and faster throughput than modern Layer 2 Switches
+E) Switches strip IP headers to make forwarding decisions, whereas Routers only inspect MAC addresses
+EXP: Source: Mock Test 17
+
+Q: A company wants software that can receive HTTP requests from users and deliver
+static website files such as HTML, CSS, JavaScript, and images.
+Which of the following can perform this role?
+A) Apache HTTP Server
+B) Nginx
+C) Both A and B *
+D) MySQL only
+E) CSS only
+EXP: Source: Mock Test 17

@@ -1,0 +1,1469 @@
+TITLE: RRB SO IT Computer Knowledge Mock – Number Systems, Logic & Cyber Security
+SUBJECT: computer-awareness
+
+Q: What is the decimal equivalent of (1A3)₁₆?
+A) 419 *
+B) 413
+C) 431
+D) 403
+E) None of these
+EXP: 1×256 + A(10)×16 + 3 = 256 + 160 + 3 = 419.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: (237)₈ expressed in binary is:
+A) 10011111 *
+B) 10111011
+C) 10011101
+D) 11011111
+E) None of these
+EXP: Each octal digit → 3 bits: 2 = 010, 3 = 011, 7 = 111 → 010 011 111 = 10011111.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: The decimal value of (101101.11)₂ is:
+A) 44.75
+B) 45.75 *
+C) 45.375
+D) 45.5
+E) None of these
+EXP: Integer: 32+8+4+1 = 45. Fraction: .11 = 1/2 + 1/4 = 0.75 → 45.75.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Convert (0.375)₁₀ to binary.
+A) 0.101
+B) 0.0011
+C) 0.011 *
+D) 0.111
+E) None of these
+EXP: Repeated ×2: 0.375→0.75 (0), 0.75→1.5 (1), 0.5→1.0 (1). Carries read top to bottom: 0.011.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: (2F)₁₆ in octal is:
+A) 75
+B) 137
+C) 57 *
+D) 47
+E) None of these
+EXP: 2F = 0010 1111 → regroup in 3s from the right: 000 101 111 = 57₈ (both equal 47₁₀).
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: (156)₁₀ in hexadecimal is:
+A) A6
+B) 9C *
+C) 9B
+D) C9
+E) None of these
+EXP: 156 ÷ 16 = 9 remainder 12 (C). Read bottom to top: 9C.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which of the following is NOT a valid number in its stated base?
+A) (1012)₃
+B) (777)₈
+C) (1289)₉ *
+D) (ABC)₁₆
+E) None of these
+EXP: Base 9 uses digits 0–8 only, so the digit 9 makes (1289)₉ invalid. All other numbers use legal digits.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: What is the smallest possible base in which (3A7)x can be a valid number?
+A) 11 *
+B) 10
+C) 8
+D) 16
+E) None of these
+EXP: The largest digit is A = 10, so the base must be at least 10 + 1 = 11.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: If (41)x = (33)₁₀, the value of x is:
+A) 8 *
+B) 9
+C) 7
+D) 6
+E) None of these
+EXP: 4x + 1 = 33 → 4x = 32 → x = 8.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Consider the following statements:
+I. One octal digit corresponds to exactly 3 binary bits.
+II. Hexadecimal can be converted to octal by writing its binary form and regrouping the bits in 3s from the radix point.
+III. In decimal-to-binary conversion by repeated division, the first remainder obtained is the MSB.
+Which of the above is/are correct?
+A) Only II and III
+B) Only I and II *
+C) Only I and III
+D) All I, II and III
+E) None of these
+EXP: I and II are correct (8 = 2³; hex → binary → regroup). III is wrong: the first remainder is the LSB, which is why remainders are read bottom to top.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: The PDF example (11111011101110010)₂ in hexadecimal is:
+A) 1E772
+B) 1F772 *
+C) 1F7B2
+D) F772
+E) None of these
+EXP: Group 4 bits from the right: 1 | 1111 | 0111 | 0111 | 0010 → 1 F 7 7 2.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: The largest 4-digit hexadecimal number equals which decimal value?
+A) 4095
+B) 65536
+C) 16383
+D) 65535 *
+E) None of these
+EXP: Largest n-digit base-b number = bⁿ − 1 = 16⁴ − 1 = 65,535 (FFFF).
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: What is the minimum number of bits required to represent the unsigned decimal number 500?
+A) 11
+B) 10
+C) 8
+D) 9 *
+E) None of these
+EXP: 2⁸ = 256 < 500 ≤ 511 = 2⁹ − 1, so 9 bits are needed (⌊log₂500⌋ + 1 = 9).
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: (725)₈ in hexadecimal is:
+A) 1E5
+B) 1D5 *
+C) 1D4
+D) 3A5
+E) None of these
+EXP: 725₈ = 111 010 101 → regroup in 4s: 1 1101 0101 = 1D5₁₆ (both = 469₁₀).
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: The value of (1011)₂ + (11)₈ + (A)₁₆ in decimal is:
+A) 30 *
+B) 32
+C) 28
+D) 31
+E) None of these
+EXP: 1011₂ = 11, 11₈ = 9, A₁₆ = 10 → 11 + 9 + 10 = 30.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: A bank's interest module shows 0.1 + 0.2 = 0.30000000000000004. Which explanation is most accurate?
+A) 0.1 overflows the 8-bit exponent field
+B) The CPU internally stores fractions in octal, which loses precision
+C) 0.1 has a non-terminating binary expansion, so binary floating point stores only an approximation *
+D) Hexadecimal rounding occurs when values are printed
+E) None of these
+EXP: 0.1₁₀ = 0.000110011…₂ never terminates, so IEEE-754 floats hold a nearby value. Banking software uses decimal/fixed-point types (e.g. DECIMAL, BigDecimal) for money.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: (100)₁₀ in octal is:
+A) 104
+B) 144 *
+C) 124
+D) 154
+E) None of these
+EXP: 100 ÷ 8 = 12 r4; 12 ÷ 8 = 1 r4; 1 ÷ 8 = 0 r1 → 144₈ (also 1100100₂ = 64₁₆).
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which of the following is the LARGEST?
+A) (15)₁₀
+B) (E)₁₆
+C) (17)₈
+D) (10000)₂ *
+E) None of these
+EXP: 10000₂ = 16; 17₈ = 15; E₁₆ = 14; 15₁₀ = 15. So (10000)₂ is largest.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: For a number written as (N)b = dn−1…d₁d₀.d−1…d−m, which digit carries the LOWEST positional weight?
+A) dn−1
+B) d−m *
+C) d−1
+D) d₀
+E) None of these
+EXP: Weight of d₋ₘ is b⁻ᵐ, the smallest. d₀ is the lowest weight only when there is no fractional part.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Shifting the binary number 00110101 left by two positions (no overflow) gives the decimal value:
+A) 106
+B) 424
+C) 212 *
+D) 13
+E) None of these
+EXP: 00110101 = 53. Each left shift multiplies by 2 → 53 × 4 = 212.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: The 8-bit 2's complement representation of −20 is:
+A) 11101011
+B) 11101101
+C) 10010100
+D) 11101100 *
+E) None of these
+EXP: +20 = 00010100 → 1's complement 11101011 → +1 = 11101100. (11101011 is only the 1's complement; 10010100 is sign-magnitude.)
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Interpreted as an 8-bit SIGNED number in 2's complement form, 11111111 equals:
+A) 255
+B) −128
+C) −1 *
+D) −127
+E) None of these
+EXP: All 1s in 2's complement = −1. 255 would be the unsigned reading; −127 is the sign-magnitude reading.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: The range of numbers representable with 6 bits in 2's complement is:
+A) −32 to +31 *
+B) 0 to 63
+C) −31 to +32
+D) −31 to +31
+E) None of these
+EXP: Range = −2ⁿ⁻¹ to 2ⁿ⁻¹ − 1 = −32 to +31. −31..+31 is the range for sign-magnitude/1's complement.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Consider the following statements:
+I. Sign-magnitude representation has two representations of zero.
+II. 1's complement representation has two representations of zero.
+III. 2's complement has a single zero, so its range is asymmetric.
+Which is/are correct?
+A) Only I and III
+B) Only I and II
+C) I, II and III *
+D) Only III
+E) None of these
+EXP: All three are true: +0/−0 exist in sign-magnitude and 1's complement; 2's complement has one zero, giving one extra negative value (e.g. −128..127).
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: The BCD (8421) code for decimal 95 is:
+A) 1001 0110
+B) 1011111
+C) 1001 0101 *
+D) 0101 1001
+E) None of these
+EXP: Each decimal digit is coded separately: 9 = 1001, 5 = 0101. 1011111 is the pure binary of 95 — a classic trap.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which of the following is an INVALID BCD code?
+A) 1001 0011
+B) 0000 1001
+C) 0111 1000
+D) 1010 0011 *
+E) None of these
+EXP: BCD digit groups can only be 0000–1001. 1010 (=10) is one of the six unused/invalid codes.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: The Gray code equivalent of binary 1101 is:
+A) 1110
+B) 0110
+C) 1011 *
+D) 1001
+E) None of these
+EXP: g₃ = b₃ = 1; g₂ = 1⊕1 = 0; g₁ = 1⊕0 = 1; g₀ = 0⊕1 = 1 → 1011.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: The Excess-3 code of decimal digit 4 is:
+A) 0100
+B) 0111 *
+C) 1000
+D) 0011
+E) None of these
+EXP: Excess-3 = BCD + 0011 → 0100 + 0011 = 0111.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: If the ASCII code of 'A' is 65, the ASCII code of 'd' is:
+A) 68
+B) 132
+C) 97
+D) 100 *
+E) None of these
+EXP: Lower-case = upper-case + 32. 'D' = 68 → 'd' = 100 ('a' = 97).
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Subtracting 0101 from 1001 using 4-bit 2's complement arithmetic, which statement is correct?
+A) The result must be complemented again to get 0100
+B) The end carry is added back to the LSB (end-around carry)
+C) An end carry is produced, it is discarded, and the result 0100 is positive *
+D) No carry is produced, so the result is negative
+E) None of these
+EXP: 1001 + 1011 (2's comp of 0101) = 1 0100. Discard the carry → 0100 = 4. End-around carry is the 1's-complement method, not 2's.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which gate gives an output of 1 ONLY when all its inputs are 0?
+A) XNOR
+B) NAND
+C) AND
+D) NOR *
+E) None of these
+EXP: NOR = complement of OR; OR is 0 only when all inputs are 0, so NOR is 1 only then.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which logic gate is also known as the 'equivalence gate'?
+A) XNOR *
+B) AND
+C) NAND
+D) XOR
+E) None of these
+EXP: XNOR outputs 1 when both inputs are the same (equal), hence equivalence gate.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which pair consists of universal gates only?
+A) XOR and XNOR
+B) NAND and XOR
+C) AND and OR
+D) NAND and NOR *
+E) None of these
+EXP: Any Boolean function can be built using only NAND or only NOR. XOR/XNOR are not universal.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: A 3-input XOR gate receives A = 1, B = 1, C = 1. Its output is:
+A) 1 *
+B) 0
+C) High impedance
+D) Undefined — XOR can have only two inputs
+E) None of these
+EXP: Multi-input XOR is an odd-parity function: three 1s is odd → output 1. The source PDF's claim that a 3-input XOR does not exist is incorrect.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Consider the following statements about XOR:
+I. Its output is 1 when the inputs are different.
+II. A ⊕ A = 0.
+III. A three-input XOR function cannot be realised.
+Which is/are correct?
+A) Only II and III
+B) Only I
+C) All I, II and III
+D) Only I and II *
+E) None of these
+EXP: I and II are true. III is false — cascading two 2-input XORs realises A⊕B⊕C (odd parity).
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: A doorbell must ring if EITHER the front-door switch OR the back-door switch is pressed. The logic required is:
+A) XOR
+B) OR *
+C) NAND
+D) AND
+E) None of these
+EXP: Output 1 when any input is 1 → OR (this is the PDF's own example). XOR would wrongly stay silent when both are pressed.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Inputs A = 1, B = 0 go to a NAND gate whose output feeds a NOT gate. The final output is:
+A) Same as B complemented
+B) 0 *
+C) Same as A
+D) 1
+E) None of these
+EXP: NAND followed by NOT = AND. 1 AND 0 = 0.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: How many rows are there in the truth table of a 4-input logic gate?
+A) 16 *
+B) 32
+C) 8
+D) 4
+E) None of these
+EXP: Rows = 2ⁿ = 2⁴ = 16.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: The minimum number of 2-input NAND gates required to implement an OR gate is:
+A) 3 *
+B) 1
+C) 2
+D) 4
+E) None of these
+EXP: OR = (A′·B′)′: one NAND each to invert A and B, plus one NAND → 3.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: The minimum number of 2-input NOR gates required to implement a 2-input XOR gate is:
+A) 4
+B) 3
+C) 6
+D) 5 *
+E) None of these
+EXP: XOR needs 5 NOR gates (but only 4 NAND gates). Conversely XNOR needs 4 NOR / 5 NAND.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: The 7400 series IC that contains quad 2-input NAND gates is:
+A) 7486
+B) 7408
+C) 7432
+D) 7400 *
+E) None of these
+EXP: 7400 = NAND, 7402 = NOR, 7404 = NOT, 7408 = AND, 7432 = OR, 7486 = XOR.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: A gate whose output is 0 only when ALL its inputs are 1 is:
+A) AND
+B) XNOR
+C) NAND *
+D) NOR
+E) None of these
+EXP: NAND = inverted AND: AND is 1 only when all inputs are 1, so NAND is 0 only then.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: In logic gate symbols, a small circle (bubble) drawn at a gate's output indicates:
+A) A tri-state output
+B) An open-collector connection
+C) Inversion (complement) of the output *
+D) A buffer that amplifies the signal
+E) None of these
+EXP: The bubble means NOT: e.g. AND + bubble = NAND, OR + bubble = NOR.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Consider the following statements about the NOT gate:
+I. It has a single input and a single output.
+II. It is also called an inverter.
+III. It can be made from a 2-input NAND gate by tying both inputs together.
+Which is/are correct?
+A) Only I
+B) I, II and III *
+C) Only I and II
+D) Only II and III
+E) None of these
+EXP: All true. (A·A)′ = A′, so a NAND with tied inputs is an inverter. (The PDF wrongly wrote 'NOT gate takes only one output'.)
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: A gate that performs AND in positive logic performs which operation in negative logic?
+A) NAND
+B) AND
+C) NOR
+D) OR *
+E) None of these
+EXP: Swapping the meaning of High/Low turns AND into OR (and vice versa) — a consequence of De Morgan's theorem.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which gate is the basic element of parity generators and error-detection circuits?
+A) XOR *
+B) AND
+C) NOR
+D) NOT
+E) None of these
+EXP: XOR outputs 1 for an odd number of 1s, so chained XORs compute parity.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which of the following is a SEQUENTIAL circuit?
+A) Flip-flop *
+B) Half adder
+C) Decoder
+D) Multiplexer
+E) None of these
+EXP: Sequential circuits have memory (feedback). Flip-flops store a bit; adders, MUXes and decoders are combinational.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: A bank strong-room door unlocks only when the manager's key AND the cashier's key are both turned (dual control). Which gate models this?
+A) AND *
+B) XOR
+C) NOR
+D) OR
+E) None of these
+EXP: Output 1 only when all inputs are 1 → AND. Dual control is a classic 'maker-checker' security principle.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: A + AB simplifies to:
+A) AB
+B) A *
+C) A + B
+D) B
+E) None of these
+EXP: Absorption law: A + AB = A(1 + B) = A.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: A + A′B simplifies to:
+A) A + B *
+B) AB
+C) A
+D) A′ + B
+E) None of these
+EXP: Redundancy law: A + A′B = (A + A′)(A + B) = A + B.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: By De Morgan's theorem, (A·B)′ equals:
+A) A′ + B′ *
+B) A + B
+C) (A + B)′
+D) A′·B′
+E) None of these
+EXP: (AB)′ = A′ + B′ and (A + B)′ = A′B′.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: A full adder receives A = 1, B = 1, Cin = 1. Its outputs are:
+A) Sum = 1, Carry = 0
+B) Sum = 1, Carry = 1 *
+C) Sum = 0, Carry = 0
+D) Sum = 0, Carry = 1
+E) None of these
+EXP: 1 + 1 + 1 = 3 = 11₂ → Sum 1, Carry 1 (Sum = A⊕B⊕Cin = 1).
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: The carry output of a half adder is given by:
+A) A + B
+B) A ⊕ B
+C) A·B *
+D) A′·B
+E) None of these
+EXP: Half adder: Sum = A⊕B, Carry = AB. A′B is the borrow of a half subtractor.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: How many distinct Boolean functions are possible with 2 input variables?
+A) 8
+B) 4
+C) 16 *
+D) 256
+E) None of these
+EXP: 2^(2ⁿ) = 2⁴ = 16. (256 is for 3 variables.)
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: A full adder can be built using:
+A) Three half adders
+B) Two half adders and one OR gate *
+C) Two half adders and one AND gate
+D) One half adder and one XOR gate
+E) None of these
+EXP: Two half adders produce Sum and two partial carries; an OR gate combines the carries.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: (A + B)(A + C) is equal to:
+A) A + B + C
+B) AB + AC
+C) ABC
+D) A + BC *
+E) None of these
+EXP: Distributive law (OR over AND): A + BC = (A + B)(A + C).
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Consider the following:
+I. A · A′ = 0
+II. A + 1 = A
+III. A ⊕ 1 = A′
+Which is/are correct?
+A) I, II and III
+B) Only I and II
+C) Only I and III *
+D) Only II and III
+E) None of these
+EXP: I (complement law) and III (XOR with 1 inverts) are true. II is false: A + 1 = 1 (null law).
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: The dual of the Boolean identity A + 0 = A is:
+A) A′ + 0 = A′
+B) A · 1 = A *
+C) A · 0 = 0
+D) A + 1 = 1
+E) None of these
+EXP: Duality: swap + ↔ · and 0 ↔ 1, keep variables unchanged.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which is the only language a CPU executes directly without translation?
+A) Bytecode
+B) Assembly language
+C) Machine language *
+D) C language
+E) None of these
+EXP: Machine language (1GL) is binary code the CPU decodes directly. Assembly needs an assembler; bytecode needs a VM.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: An assembler converts:
+A) Machine code into high-level language
+B) Object files into an executable
+C) High-level language into assembly language
+D) Assembly language into machine code *
+E) None of these
+EXP: Assembler: mnemonics (MOV, ADD) → machine code. Combining object files is the linker's job.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: SQL is classified as a:
+A) Second Generation Language (2GL)
+B) Third Generation Language (3GL)
+C) Fifth Generation Language (5GL)
+D) Fourth Generation Language (4GL) *
+E) None of these
+EXP: 4GLs are non-procedural — you state WHAT you want (query), not HOW.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Prolog, in which the programmer supplies facts, rules and constraints and the system finds the solution, belongs to:
+A) 2GL
+B) 5GL *
+C) 3GL
+D) 4GL
+E) None of these
+EXP: 5GLs (Prolog, Mercury) are logic/constraint languages associated with AI and expert systems.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Consider the following statements:
+I. A compiler translates the whole program before execution and produces object code.
+II. An interpreter stops at the first error it encounters.
+III. Interpreted programs generally run faster than compiled programs.
+Which is/are correct?
+A) Only I and III
+B) Only II and III
+C) Only I and II *
+D) I, II and III
+E) None of these
+EXP: III is false — compiled code usually runs faster because translation is done once in advance.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: How is a Java program normally executed?
+A) Compiled to platform-independent bytecode, which the JVM executes using an interpreter and a JIT compiler *
+B) Compiled directly into native machine code by javac
+C) Assembled into machine code by an assembler
+D) Interpreted line by line from the .java source file
+E) None of these
+EXP: javac → .class bytecode → JVM (interprets + JIT-compiles hot code). That is why Java is called a hybrid (WORA).
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: The primary function of a linker is to:
+A) Load the executable into main memory
+B) Detect logical errors at runtime
+C) Combine object files and libraries into one executable and resolve external references *
+D) Translate source code into object code
+E) None of these
+EXP: Linker: main.o + calc.o + libraries → executable. Loading into RAM is the loader's job.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which of the following is NOT a function of a loader?
+A) Allocation
+B) Relocation
+C) Lexical analysis *
+D) Loading
+E) None of these
+EXP: Loader functions: Allocation, Linking, Relocation, Loading (then transfer of control). Lexical analysis is a compiler phase.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which was the first widely used high-level programming language, developed by John Backus's team at IBM?
+A) FORTRAN *
+B) COBOL
+C) Pascal
+D) BASIC
+E) None of these
+EXP: FORTRAN (1957) was built for scientific computing. COBOL (1959) is business-oriented.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: The C programming language was developed by:
+A) Niklaus Wirth at ETH Zurich
+B) James Gosling at Sun Microsystems
+C) Dennis Ritchie at Bell Labs *
+D) Bjarne Stroustrup at Bell Labs
+E) None of these
+EXP: C (1972) was created by Dennis Ritchie for UNIX. Stroustrup → C++, Gosling → Java, Wirth → Pascal.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Instructions such as MOV, ADD, SUB and JMP are examples of:
+A) Keywords of a 4GL
+B) Binary opcodes of machine language
+C) Machine-independent high-level statements
+D) Mnemonics used in assembly language *
+E) None of these
+EXP: Assembly (2GL) uses symbolic mnemonics in place of binary opcodes.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which sequence correctly shows the journey of a C program?
+A) Source code → Compiler → Object code → Linker → Executable → Loader → Main memory *
+B) Source code → Linker → Compiler → Loader → Executable → Main memory
+C) Source code → Assembler → Loader → Linker → Executable
+D) Source code → Loader → Compiler → Linker → Executable
+E) None of these
+EXP: Compile first, link object files into an executable, then the loader places it in RAM for the CPU.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which statement about assembly language (2GL) is correct?
+A) It is a non-procedural language like SQL
+B) It is directly executed by the CPU without translation
+C) It is machine-independent and needs a compiler
+D) It is machine-dependent and needs an assembler *
+E) None of these
+EXP: Assembly is tied to a CPU's instruction set (machine-dependent) and must be assembled into machine code.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which compiler phase breaks source code into tokens such as keywords, identifiers and operators?
+A) Semantic analysis
+B) Code optimisation
+C) Syntax analysis
+D) Lexical analysis *
+E) None of these
+EXP: Lexical analysis (scanner) produces tokens; syntax analysis (parser) builds the parse tree from them.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which of the following is NOT an IDE?
+A) PyCharm
+B) Eclipse
+C) Wireshark *
+D) IntelliJ IDEA
+E) None of these
+EXP: Wireshark is a network packet analyser. The others combine editor, compiler/interpreter and debugger.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which statement about dynamic linking is correct?
+A) It eliminates the need for a loader
+B) It is performed by the assembler
+C) Library code is copied into the executable, making it larger and self-contained
+D) Shared libraries (.dll/.so) are linked at load/run time, so executables are smaller *
+E) None of these
+EXP: Static linking copies library code into the executable; dynamic linking defers it to run time and lets programs share one copy.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: In a flowchart, which symbol represents a decision?
+A) Rectangle
+B) Diamond *
+C) Parallelogram
+D) Oval
+E) None of these
+EXP: Diamond = decision (Yes/No exits); parallelogram = I/O; rectangle = process; oval = start/stop.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: The parallelogram symbol in a flowchart represents:
+A) Input / Output *
+B) Terminator
+C) Process
+D) Predefined process
+E) None of these
+EXP: E.g. 'Input A, B' and 'Display SUM' in the PDF's add-two-numbers flowchart.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which property of an algorithm requires that it must terminate after a finite number of steps?
+A) Definiteness
+B) Effectiveness
+C) Generality
+D) Finiteness *
+E) None of these
+EXP: Finiteness = terminates; definiteness = each step unambiguous; effectiveness = each step basic enough to be done.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: According to Knuth's characteristics, an algorithm must have:
+A) At least one input and at least one output
+B) Exactly one input and one output
+C) Zero or more inputs and zero or more outputs
+D) Zero or more inputs and at least one output *
+E) None of these
+EXP: Inputs may be zero (e.g. print first 10 primes), but an algorithm must produce at least one output.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which statement about pseudocode is correct?
+A) It must follow the strict syntax of C
+B) It is the graphical form of an algorithm
+C) It is compiled into machine code
+D) It is a language-independent, non-executable description of logic *
+E) None of these
+EXP: Pseudocode uses English-like statements and focuses on logic, not syntax. The graphical form is the flowchart.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: A program crashes when a user enters 0 as the number of instalments, causing division by zero. This is a:
+A) Linker error
+B) Syntax error
+C) Runtime error *
+D) Logical error
+E) None of these
+EXP: The program compiles fine but fails during execution → runtime error.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: An interest-calculation program runs without any error message but uses '+' instead of '×' and prints wrong amounts. This is a:
+A) Runtime error
+B) Logical error *
+C) Syntax error
+D) Semantic error
+E) None of these
+EXP: No crash, wrong output → logical error, the hardest type to detect.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: A missing semicolon at the end of a C statement causes a:
+A) Linker error
+B) Syntax error *
+C) Logical error
+D) Runtime error
+E) None of these
+EXP: Grammar rule violation detected at compile time.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Structured programming uses which three basic control structures?
+A) Input, Process and Output
+B) Selection, Recursion and Inheritance
+C) Sequence, Goto and Iteration
+D) Sequence, Selection and Iteration *
+E) None of these
+EXP: Böhm–Jacopini: any algorithm can be built from sequence, selection (if-else) and iteration (loops); goto is avoided.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: A paradigm that relies on pure functions, immutability and function composition, as in Haskell and Erlang, is:
+A) Event-driven programming
+B) Functional programming *
+C) Procedural programming
+D) Object-oriented programming
+E) None of these
+EXP: Functional programming avoids shared state and side effects; it is declarative.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which OOP feature binds data and methods together and restricts direct access to the data?
+A) Encapsulation *
+B) Polymorphism
+C) Abstraction
+D) Inheritance
+E) None of these
+EXP: Encapsulation (data hiding via access modifiers) gives the data security the PDF mentions.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: In a mobile-banking app, the 'Transfer' code runs only when the user taps the button. This follows which paradigm?
+A) Functional programming
+B) Event-driven programming *
+C) Logic programming
+D) Batch processing
+E) None of these
+EXP: Program flow is controlled by events (click, key press, touch, message, sensor input) handled by event handlers.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Consider the following statements:
+I. Procedural programming treats data and functions separately.
+II. OOP generally follows a bottom-up design approach.
+III. C is a pure object-oriented language.
+Which is/are correct?
+A) Only I and III
+B) Only II and III
+C) Only I and II *
+D) I, II and III
+E) None of these
+EXP: C is procedural (C++ added classes). I and II are standard textbook statements.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which pair consists of declarative languages?
+A) SQL and Prolog *
+B) C and Pascal
+C) Java and C++
+D) FORTRAN and COBOL
+E) None of these
+EXP: Declarative languages state WHAT is required (SQL queries, Prolog facts/rules), not step-by-step HOW.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: The GRANT and REVOKE commands belong to:
+A) DDL
+B) DCL *
+C) TCL
+D) DML
+E) None of these
+EXP: DCL (Data Control Language) controls access privileges.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which statement correctly removes the INSERT privilege on table employees from user1?
+A) REVOKE INSERT ON employees TO user1;
+B) REVOKE INSERT ON employees FROM user1; *
+C) DELETE PRIVILEGE INSERT ON employees FOR user1;
+D) GRANT REMOVE INSERT ON employees FROM user1;
+E) None of these
+EXP: GRANT … TO user; REVOKE … FROM user.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: BEGIN; UPDATE accounts SET balance = balance − 500 WHERE account\_id = 101; SAVEPOINT after\_debit; UPDATE accounts SET balance = balance + 500 WHERE account\_id = 999; ROLLBACK TO after\_debit; COMMIT;
+What is the final effect?
+A) Account 101 is debited and account 999 is credited
+B) Both updates are undone, so no balance changes
+C) The COMMIT fails because a ROLLBACK was issued
+D) Account 101 stays debited by 500 and no account is credited *
+E) None of these
+EXP: ROLLBACK TO undoes only work after the savepoint (the credit). The debit before it is committed — money 'vanishes'. A transfer should use a full ROLLBACK.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: ROLLBACK, which undoes all uncommitted changes of a failed transaction, directly supports which ACID property?
+A) Isolation
+B) Consistency only
+C) Atomicity *
+D) Durability
+E) None of these
+EXP: Atomicity = all or nothing. COMMIT making changes permanent relates to Durability.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: After COMMIT, the changes survive even a power failure. This is the ACID property of:
+A) Concurrency
+B) Isolation
+C) Atomicity
+D) Durability *
+E) None of these
+EXP: Durability = committed changes are permanent.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Consider the following statements:
+I. DELETE can remove selected rows using a WHERE clause.
+II. TRUNCATE is a DDL command.
+III. DELETE is a DCL command.
+Which is/are correct?
+A) Only I and II *
+B) Only II and III
+C) Only I
+D) I, II and III
+E) None of these
+EXP: DELETE is DML, not DCL. TRUNCATE is DDL (removes all rows, auto-commits).
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: In an ER diagram, a relationship is represented by a:
+A) Double rectangle
+B) Diamond *
+C) Ellipse
+D) Rectangle
+E) None of these
+EXP: Rectangle = entity, ellipse = attribute, diamond = relationship (verb phrase).
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: A customer can have several phone numbers. In an ER diagram this attribute is shown as a:
+A) Dashed ellipse
+B) Double rectangle
+C) Underlined ellipse
+D) Double ellipse *
+E) None of these
+EXP: Double ellipse = multivalued attribute. Dashed = derived; underlined = key.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Age calculated from Date\_of\_Birth is shown in an ER diagram as a:
+A) Double rectangle (weak entity)
+B) Dashed ellipse (derived attribute) *
+C) Underlined ellipse (key attribute)
+D) Double ellipse (multivalued attribute)
+E) None of these
+EXP: A derived attribute's value is computed from another attribute.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: An entity that cannot be uniquely identified by its own attributes and depends on an owner entity is a weak entity, drawn as a:
+A) Single rectangle
+B) Dashed rectangle
+C) Double rectangle *
+D) Double diamond
+E) None of these
+EXP: Weak entity = double rectangle; its identifying relationship = double diamond.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: In the PDF example 'Blue car belongs to student Jack', the word 'Blue' is:
+A) An entity set
+B) A value of the Colour attribute of the Car entity *
+C) A relationship
+D) An entity
+E) None of these
+EXP: Car and Student are entities; 'belongs to' is the relationship; Colour is an attribute whose value is Blue; Jack is an entity instance.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: The ER model is best described as a:
+A) Query language
+B) Low-level file organisation scheme
+C) Physical storage model
+D) High-level conceptual data model *
+E) None of these
+EXP: ER (Peter Chen, 1976) represents data and relationships visually before the logical/physical design.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: GRANT SELECT ON accounts TO auditor WITH GRANT OPTION; — what does WITH GRANT OPTION allow?
+A) The auditor can pass the SELECT privilege on to other users *
+B) The auditor can also update the accounts table
+C) The privilege expires after the session ends
+D) The auditor becomes the owner of the table
+E) None of these
+EXP: WITH GRANT OPTION lets the grantee grant the same privilege to others — risky for least-privilege policies.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: A phishing email crafted for a bank's treasury team, using names of real colleagues, is an example of:
+A) Pharming
+B) Credential stuffing
+C) Vishing
+D) Spear phishing *
+E) None of these
+EXP: Spear phishing is phishing targeted at a specific person or organisation.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Whaling attacks are mainly directed at:
+A) DNS servers
+B) Wi-Fi access points
+C) Random public email users
+D) Senior executives such as the CEO or CFO *
+E) None of these
+EXP: Whaling = spear phishing aimed at 'big fish' (top management).
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Attackers use username–password pairs leaked from a shopping site to log in to customers' net-banking accounts. This is:
+A) Credential stuffing *
+B) Dictionary attack
+C) Brute-force attack
+D) Password spraying
+E) None of these
+EXP: Credential stuffing exploits password reuse with stolen pairs; MFA is the strongest defence.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: An attacker tries the single password 'Welcome@123' against thousands of different user accounts to avoid lockouts. This is:
+A) Credential stuffing
+B) Brute-force attack
+C) Password spraying *
+D) Rainbow-table attack
+E) None of these
+EXP: Spraying = one common password across many accounts; brute force = many passwords against one account.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: An attack that exploits a software vulnerability unknown to the vendor, before any patch exists, is a:
+A) Logic bomb
+B) Drive-by download
+C) Replay attack
+D) Zero-day attack *
+E) None of these
+EXP: 'Zero days' for the vendor to fix it. Signature-based AV cannot detect it.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Consider the following statements:
+I. SQL injection targets the back-end database through input fields.
+II. In XSS, the injected script executes in the victim's browser.
+III. Parameterised queries are the primary defence against XSS.
+Which is/are correct?
+A) Only II and III
+B) Only I and III
+C) I, II and III
+D) Only I and II *
+E) None of these
+EXP: Parameterised queries defend against SQL injection. XSS is defended by output encoding, CSP and input sanitisation.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which mechanism directly protects against DNS spoofing / DNS cache poisoning?
+A) DNSSEC *
+B) WPA3
+C) SPF
+D) Packet-filtering firewall
+E) None of these
+EXP: DNSSEC digitally signs DNS records so resolvers can verify authenticity. SPF fights email spoofing.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: In a botnet, the infected machines (bots) receive instructions from:
+A) The antivirus vendor's cloud
+B) A command-and-control (C&C) server operated by the bot-herder *
+C) Each other only, with no controller
+D) The victim organisation's DNS server
+E) None of these
+EXP: Bots are controlled through C&C software; entry is often through Trojans.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: The key difference between DoS and DDoS is that DDoS:
+A) Comes from many distributed sources, often a botnet *
+B) Steals data instead of disrupting service
+C) Targets only the database
+D) Uses a single powerful machine
+E) None of these
+EXP: Both aim at availability; DDoS uses many sources, so blocking one IP does not stop it.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: A SYN flood attack exploits:
+A) Half-open connections in the TCP three-way handshake *
+B) DNS caching
+C) Weak Wi-Fi encryption
+D) UDP checksum errors
+E) None of these
+EXP: The attacker sends many SYNs and never completes the handshake, exhausting the server's connection table.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which of the following is a PASSIVE attack?
+A) Man-in-the-Middle data alteration
+B) SQL injection
+C) Eavesdropping on network traffic *
+D) DDoS
+E) None of these
+EXP: Passive attacks only observe (confidentiality); MitM can actively modify data.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: After a customer logs in, the bank issues a new session ID and marks cookies HttpOnly and Secure. Which attack is mainly being mitigated?
+A) Cryptojacking
+B) DNS spoofing
+C) Logic bomb
+D) Session hijacking *
+E) None of these
+EXP: Session hijacking takes over a valid session using a stolen/fixed session token.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Malware that downloads automatically when a user merely visits a compromised website is called a:
+A) Trojan horse
+B) Worm
+C) Logic bomb
+D) Drive-by download *
+E) None of these
+EXP: No file needs to be opened deliberately; browser/plugin vulnerabilities are exploited.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: A disgruntled programmer hides code that deletes ledger tables if his employee ID is removed from payroll. This is a:
+A) Logic bomb *
+B) Worm
+C) Spyware
+D) Adware
+E) None of these
+EXP: A logic bomb fires when a specific condition is met (a time bomb fires on a date).
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Several branch PCs become slow, with CPU usage near 100% even when idle; a hidden script is mining Monero. This is:
+A) Eavesdropping
+B) Adware
+C) Cryptojacking *
+D) Ransomware
+E) None of these
+EXP: Cryptojacking secretly uses victims' computing power to mine cryptocurrency.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which statement best distinguishes spoofing from phishing?
+A) Spoofing is impersonation (a disguise technique); phishing aims to steal information and often uses spoofing *
+B) Spoofing always uses SMS while phishing always uses email
+C) Phishing is a hardware attack; spoofing is a software attack
+D) They are identical terms
+E) None of these
+EXP: E.g. a spoofed sender address is the disguise; the credential-harvesting email is the phishing.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Users typing the correct bank URL are still sent to a fake site because the DNS records were poisoned. This is:
+A) Pharming *
+B) Whaling
+C) Smishing
+D) Spear phishing
+E) None of these
+EXP: Pharming redirects traffic without any malicious link being clicked.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: An SMS saying 'Your KYC expires today — update at bit.ly/xyz' is an example of:
+A) Vishing
+B) Smishing *
+C) Pharming
+D) Whaling
+E) None of these
+EXP: Smishing = SMS phishing; vishing = voice phishing.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which technique makes precomputed rainbow-table attacks on stored password hashes ineffective?
+A) Storing passwords in plain text
+B) Salting each password before hashing *
+C) Using MD5 instead of SHA-256
+D) Increasing screen-lock time
+E) None of these
+EXP: A unique random salt means one precomputed table cannot match many hashes.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: An outsider follows an authorised employee through a secured branch door without swiping a card. This social-engineering technique is:
+A) Tailgating *
+B) Baiting
+C) Pretexting
+D) Shoulder surfing
+E) None of these
+EXP: Tailgating (piggybacking) is physical entry by following someone authorised.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which is the most effective technical defence against a Man-in-the-Middle attack on internet banking?
+A) TLS/HTTPS with proper certificate validation (with HSTS) *
+B) Using a static IP address
+C) Disabling the screen saver
+D) Signature-based antivirus
+E) None of these
+EXP: Encryption plus authenticated certificates prevents interception and tampering.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which attack primarily targets the AVAILABILITY component of the CIA triad?
+A) Spyware
+B) DDoS *
+C) Eavesdropping
+D) Keylogging
+E) None of these
+EXP: DDoS makes services unavailable. Eavesdropping, keylogging and spyware hit confidentiality.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which malware self-replicates and spreads across a network without needing a host file or user action?
+A) Trojan
+B) Adware
+C) Worm *
+D) Virus
+E) None of these
+EXP: A virus attaches to files and needs the file to be opened; a worm spreads on its own by exploiting vulnerabilities.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which statement about a Trojan horse is correct?
+A) It only displays unwanted advertisements
+B) It replicates by attaching itself to every executable
+C) It is a hardware device that logs keystrokes
+D) It disguises itself as legitimate software and does not self-replicate *
+E) None of these
+EXP: Trojans trick users into installing them and often open a backdoor.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Malware that encrypts a bank's files and demands payment in cryptocurrency for the decryption key is:
+A) Adware
+B) Ransomware *
+C) Spyware
+D) Rootkit
+E) None of these
+EXP: Ransomware blocks access through encryption until a ransom is paid; some also threaten to publish data.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which malware hides deep in the operating system with administrator-level privileges, often to conceal other malware?
+A) Logic bomb
+B) Rootkit *
+C) Adware
+D) Worm
+E) None of these
+EXP: Rootkits subvert the OS to stay invisible to normal tools.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: A firewall that allows or blocks each packet by source/destination IP, protocol and port, without tracking sessions, is a:
+A) Stateful inspection firewall
+B) Packet-filtering (static) firewall *
+C) Application-level gateway
+D) Next-generation firewall
+E) None of these
+EXP: Packet filters work at the network layer (plus ports) and judge every packet independently.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Stateful inspection firewalls are also known as:
+A) Application proxies
+B) Static firewalls
+C) Dynamic packet-filtering firewalls *
+D) Circuit-level gateways
+E) None of these
+EXP: They keep a state table and allow packets only if they belong to an established session.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: A circuit-level gateway operates at which OSI layer?
+A) Network layer
+B) Session layer *
+C) Application layer
+D) Data link layer
+E) None of these
+EXP: It validates TCP/UDP sessions (handshakes) between the transport and application layers, i.e. session layer.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which firewall can examine the content of an HTTP request and block suspicious applications?
+A) Proxy firewall (application-level gateway) *
+B) Packet-filtering firewall
+C) Stateless router ACL
+D) Circuit-level gateway
+E) None of these
+EXP: Application-level gateways inspect layer-7 data and hide internal IPs.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which combination best describes a Next-Generation Firewall (NGFW)?
+A) Only static packet filtering at very high speed
+B) Only antivirus scanning of email attachments
+C) Application awareness and control, integrated intrusion prevention and cloud-delivered threat intelligence *
+D) Only session-layer handshake validation
+E) None of these
+EXP: NGFWs do everything earlier firewalls do plus these intelligent features.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Consider the following statements:
+I. A hardware firewall is a physical appliance at the network boundary protecting the whole network.
+II. A software firewall runs on and protects an individual computer.
+III. A cloud-based firewall (FWaaS) filters traffic at the cloud level.
+Which is/are correct?
+A) Only I and II
+B) Only II and III
+C) I, II and III *
+D) Only I
+E) None of these
+EXP: All three match the PDF and standard definitions.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which type of antivirus is best suited to detect new, previously unknown (zero-day) malware?
+A) Heuristic-based *
+B) On-demand
+C) Manual scanner
+D) Signature-based
+E) None of these
+EXP: Heuristic AV analyses behaviour and code patterns rather than matching known signatures.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: The main limitation of signature-based antivirus is that it:
+A) Needs regular updates and cannot detect malware whose signature is not yet in its database *
+B) Requires a constant internet connection
+C) Works only on demand
+D) Cannot remove viruses, only report them
+E) None of these
+EXP: Signature databases must be updated; unknown variants slip through.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: An antivirus that scans the system only when the user starts the scan is called:
+A) On-demand scanner *
+B) Real-time (on-access) scanner
+C) Cloud-based antivirus
+D) Heuristic scanner
+E) None of these
+EXP: Good for periodic checks; real-time scanners monitor continuously.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which statement correctly distinguishes IDS from IPS?
+A) Both work only on encrypted traffic
+B) An IPS is a type of antivirus installed on endpoints
+C) An IDS blocks traffic while an IPS only logs it
+D) An IPS sits inline and can block malicious traffic; an IDS monitors and raises alerts *
+E) None of these
+EXP: IDS = detection (passive/out-of-band); IPS = prevention (active/inline).
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: A bank tool that blocks employees from emailing files containing customer card numbers outside the organisation is:
+A) Data Loss Prevention (DLP) *
+B) IDS
+C) VPN
+D) Antivirus
+E) None of these
+EXP: DLP prevents sensitive data from leaking or being shared outside.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which Wi-Fi security protocol replaced the pre-shared-key handshake with SAE (Simultaneous Authentication of Equals)?
+A) WEP
+B) WPA2
+C) WPA
+D) WPA3 *
+E) None of these
+EXP: WPA3 (2018) uses SAE. WPA2 uses AES-CCMP with a PSK handshake; WEP (RC4) is broken.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: A VPN primarily provides:
+A) Physical access control
+B) Malware removal
+C) An encrypted tunnel for secure remote access over a public network *
+D) Website blocking
+E) None of these
+EXP: VPNs (IPsec, SSL/TLS) encrypt connections so remote staff can reach the bank network securely.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: A firewall on its own is LEAST effective against which threat?
+A) Traffic to blocked ports
+B) An employee tricked over the phone into revealing a password *
+C) Packets from blacklisted IP ranges
+D) Unsolicited inbound connection attempts
+E) None of these
+EXP: Firewalls filter network traffic; they cannot stop social engineering or insider misuse.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: The Information Technology Act, 2000 came into force on:
+A) 17 October 2000 *
+B) 27 October 2009
+C) 9 June 2000
+D) 1 July 2024
+E) None of these
+EXP: Assent 9 June 2000; in force 17 Oct 2000. The 2008 amendment took effect 27 Oct 2009; BNS/BSA from 1 July 2024.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: The IT Act, 2000 is based on:
+A) EU GDPR, 2016
+B) OECD Privacy Guidelines
+C) Budapest Convention on Cybercrime, 2001
+D) UNCITRAL Model Law on Electronic Commerce, 1996 *
+E) None of these
+EXP: India enacted the IT Act following the UN Commission on International Trade Law model law.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Fraudulently using another person's electronic signature, password or unique identification feature is punishable under IT Act section:
+A) 66D
+B) 66E
+C) 66C *
+D) 67
+E) None of these
+EXP: 66C = identity theft; 66D = cheating by personation; 66E = privacy violation; 67 = obscene material.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: A caller pretends to be a bank officer and obtains a customer's OTP using a computer/phone resource. The most relevant IT Act section is:
+A) 66F
+B) 66D *
+C) 70
+D) 66C
+E) None of these
+EXP: 66D punishes cheating by personation using a computer resource (up to 3 years + fine up to ₹1 lakh).
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Cyber terrorism under Section 66F of the IT Act is punishable with up to:
+A) Life imprisonment *
+B) 3 years' imprisonment
+C) 7 years' imprisonment
+D) 10 years' imprisonment
+E) None of these
+EXP: 66F carries the highest punishment in the Act — imprisonment for life.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Section 66A of the IT Act was struck down by the Supreme Court in:
+A) K.S. Puttaswamy v. Union of India (2017)
+B) Shreya Singhal v. Union of India (2015) *
+C) Navtej Singh Johar v. Union of India (2018)
+D) Anvar P.V. v. P.K. Basheer (2014)
+E) None of these
+EXP: 66A (offensive messages) was held unconstitutional on 24 March 2015; Section 69A (blocking) was upheld.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Which IT Act section empowers the government to intercept, monitor or decrypt information in the interest of national security?
+A) Section 72
+B) Section 69 *
+C) Section 66
+D) Section 43
+E) None of these
+EXP: Section 69: interception/monitoring/decryption; refusal to assist is punishable up to 7 years.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Banking networks notified as 'protected systems' (Critical Information Infrastructure) are covered under IT Act section:
+A) 43
+B) 70 *
+C) 79
+D) 66
+E) None of these
+EXP: Section 70: protected systems; unauthorised access punishable up to 10 years. 70A = NCIIPC, 70B = CERT-In.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: CERT-In derives its statutory role as the national agency for incident response from IT Act section:
+A) 43A
+B) 69A
+C) 70B *
+D) 70A
+E) None of these
+EXP: 70B = CERT-In (MeitY). 70A = NCIIPC; 69A = blocking; 43A = compensation for failing to protect data.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Consider the following statements:
+I. The IPC was replaced by the Bharatiya Nyaya Sanhita, 2023, effective 1 July 2024.
+II. Criminal defamation is now covered under Section 356 of the BNS.
+III. The certificate for admissibility of electronic records is now under Section 63 of the Bharatiya Sakshya Adhiniyam.
+Which is/are correct?
+A) Only I
+B) Only II and III
+C) I, II and III *
+D) Only I and II
+E) None of these
+EXP: All three are correct. The source PDF still cites IPC Sec 499 and the Indian Evidence Act — both outdated.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Under the Digital Personal Data Protection Act, 2023, the individual to whom the personal data relates is called the:
+A) Data Processor
+B) Consent Manager
+C) Data Fiduciary
+D) Data Principal *
+E) None of these
+EXP: A bank deciding the purpose and means of processing is the Data Fiduciary; the customer is the Data Principal.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: The maximum penalty under the DPDP Act, 2023 (for failing to take reasonable security safeguards) is:
+A) ₹50 crore
+B) ₹5 crore
+C) ₹500 crore
+D) ₹250 crore *
+E) None of these
+EXP: The schedule caps penalties at ₹250 crore per instance; the Data Protection Board of India imposes them.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Under CERT-In's April 2022 directions, specified cyber incidents must be reported within:
+A) 72 hours
+B) 6 hours *
+C) 24 hours
+D) 7 days
+E) None of these
+EXP: Entities must also keep ICT logs for 180 days in India and sync clocks with NIC/NPL NTP servers.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Under RBI's customer-liability framework, a customer who reports an unauthorised electronic transaction (third-party breach) within 3 working days bears:
+A) Liability up to ₹25,000
+B) Liability up to ₹5,000
+C) Full liability
+D) Zero liability *
+E) None of these
+EXP: Reported within 3 working days → zero; 4–7 working days → limited (₹5,000–25,000); bank credits within 10 working days.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: A cloud service provider discloses a bank's customer data in breach of its lawful contract. The relevant IT Act section is:
+A) 66E
+B) 72
+C) 72A *
+D) 43
+E) None of these
+EXP: 72A covers disclosure in breach of lawful contract (up to 3 years or ₹5 lakh). Sec 72 covers persons who gained access under powers of the Act.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: The national helpline number for reporting cyber financial fraud in India is:
+A) 1098
+B) 155260
+C) 1930 *
+D) 112
+E) None of these
+EXP: 1930 is run with I4C (MHA); complaints can also be filed at cybercrime.gov.in. (155260 was the older number.)
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)
+
+Q: Section 43 of the IT Act primarily provides for:
+A) Blocking of websites
+B) Interception by government agencies
+C) Compensation (civil liability) for unauthorised access or damage to a computer system *
+D) Life imprisonment for cyber terrorism
+E) None of these
+EXP: Sec 43 is civil; the same acts done dishonestly/fraudulently become the criminal offence under Sec 66.
+Source: CA Mock – Number Systems, Logic & Cyber Security (RRB SO IT)

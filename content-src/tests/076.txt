@@ -1,0 +1,1727 @@
+TITLE: IBPS RRB SO Computer Awareness Mock – Office, Shortcuts & Emerging Tech
+SUBJECT: computer-awareness
+
+Q: Which shortcut opens Windows Task Manager directly, without first showing the security screen?
+A) Ctrl + Shift + Esc *
+B) Ctrl + Alt + Del
+C) Win + X
+D) Alt + F4
+E) None of these
+EXP: Ctrl+Shift+Esc opens Task Manager straight away. Ctrl+Alt+Del shows the security screen (Lock, Switch user, Sign out, Task Manager).
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: A clerk selects an old file and presses Shift + Delete. What happens?
+A) The file's Properties dialog opens
+B) The file is renamed
+C) The file is moved to the Recycle Bin
+D) The file is deleted permanently, bypassing the Recycle Bin *
+E) None of these
+EXP: Shift+Del deletes permanently without sending to Recycle Bin. Plain Delete moves it to the Recycle Bin.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Consider the statements:
+I. Alt + F4 closes the active program.
+II. Ctrl + F4 closes only the current document/tab inside a program.
+III. Alt + F4 pressed on the empty desktop opens the Shut Down Windows dialog.
+Which are correct?
+A) Only I and II
+B) Only II and III
+C) I, II and III *
+D) Only I and III
+E) None of these
+EXP: All three are correct: Alt+F4 closes the program (on desktop → shut-down dialog); Ctrl+F4 closes only the document/tab.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which key combination locks a Windows computer when an officer leaves the desk?
+A) Win + D
+B) Win + L *
+C) Ctrl + L
+D) Win + M
+E) None of these
+EXP: Win+L locks the PC. Win+D shows desktop, Win+M minimises all, Ctrl+L is left align / address bar.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Win + D and Win + M both clear the screen. What is the correct difference?
+A) Both are identical in every way
+B) Win + M toggles; Win + D only minimises
+C) Win + D toggles (pressing again restores windows); Win + M only minimises and needs Win + Shift + M to restore *
+D) Win + D locks the PC while Win + M minimises
+E) None of these
+EXP: Win+D is a show/hide desktop toggle. Win+M minimises all; Win+Shift+M restores.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which shortcut opens the Run dialog box?
+A) Win + R *
+B) Win + E
+C) Win + I
+D) Win + U
+E) None of these
+EXP: Win+R = Run; Win+E = File Explorer; Win+I = Settings; Win+U = Ease of Access.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Win + X opens which menu?
+A) Emoji panel
+B) Task View
+C) Quick Link (Power User) menu *
+D) Action Center
+E) None of these
+EXP: Win+X opens the Quick Link / Power User menu (Device Manager, Disk Management, Terminal etc.).
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: With no mouse available, which keys open the right-click (context) menu of a selected file?
+A) Shift + F10 *
+B) Alt + Enter
+C) Shift + F2
+D) Ctrl + F10
+E) None of these
+EXP: Shift+F10 (or the Menu key) opens the context menu. Alt+Enter opens Properties.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Alt + Enter on a selected file in File Explorer opens:
+A) A new Explorer window
+B) The Properties dialog *
+C) The Rename box
+D) The file in full screen
+E) None of these
+EXP: Alt+Enter = Properties (size, location, permissions).
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: In Chrome, a user accidentally closed a tab. Which shortcut reopens it?
+A) Ctrl + Shift + T *
+B) Ctrl + W
+C) Ctrl + Shift + N
+D) Ctrl + T
+E) None of these
+EXP: Ctrl+Shift+T reopens the last closed tab. Ctrl+T = new tab, Ctrl+Shift+N = Incognito, Ctrl+W = close tab.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which shortcut moves the focus to the browser's address bar?
+A) Ctrl + D
+B) Ctrl + J
+C) Ctrl + H
+D) Ctrl + L *
+E) None of these
+EXP: Ctrl+L (also Alt+D or F6) focuses the address bar. Ctrl+D bookmarks, Ctrl+H history, Ctrl+J downloads.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: In Microsoft Edge, which shortcut opens an InPrivate window?
+A) Ctrl + Shift + B
+B) Ctrl + Shift + N
+C) Ctrl + Shift + P *
+D) Ctrl + Shift + T
+E) None of these
+EXP: Edge and Firefox use Ctrl+Shift+P for private browsing; Chrome uses Ctrl+Shift+N for Incognito.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which function key is used to rename a selected file or folder in Windows?
+A) F3
+B) F2 *
+C) F6
+D) F4
+E) None of these
+EXP: F2 renames. F3 = search in Explorer, F4 = address-bar list, F6 = cycle elements.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: F12 performs which pair of actions?
+A) Help in MS Word; Bookmark in a browser
+B) Spell check in MS Word; Refresh in a browser
+C) Save As in MS Word; Developer Tools in a web browser *
+D) Print in MS Word; Full screen in a browser
+E) None of these
+EXP: F12 = Save As in Office apps and Developer Tools in browsers.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: F11 is commonly used in browsers and File Explorer to:
+A) Toggle full-screen mode *
+B) Open Developer Tools
+C) Refresh the page
+D) Activate the menu bar
+E) None of these
+EXP: F11 toggles full screen. F12 = DevTools, F5 = refresh, F10 = menu bar.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: In a browser, F7 turns on:
+A) Spell check
+B) Reader mode
+C) Incognito mode
+D) Caret browsing *
+E) None of these
+EXP: F7 toggles caret browsing (move a text cursor in the page). In Office apps F7 is Spelling & Grammar.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which statement about F8 is correct for modern PCs?
+A) F8 opens Safe Mode on every version of Windows by default
+B) F8 at boot opened Safe Mode/Advanced Boot Options on older Windows; on Windows 10/11 it is normally reached with Shift + Restart *
+C) F8 is the Save As shortcut in Windows
+D) F8 renames files in File Explorer
+E) None of these
+EXP: F8 boot menu is disabled by default from Windows 8 onwards; Shift + Restart opens the recovery/Startup Settings menu.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which key, used alone, takes the cursor to the beginning of the current line?
+A) Page Up
+B) Home *
+C) Ctrl + Home
+D) Shift + Home
+E) None of these
+EXP: Home = start of line. Ctrl+Home = start of document. Shift+Home selects to the start of the line.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Shift + Home in a document will:
+A) Select the whole document
+B) Move the cursor to the top of the document
+C) Delete the current line
+D) Select the text from the cursor to the beginning of the line *
+E) None of these
+EXP: Shift + a movement key selects while moving.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which shortcut opens Windows Settings?
+A) Win + A
+B) Win + U
+C) Win + S
+D) Win + I *
+E) None of these
+EXP: Win+I = Settings. Win+A = Action Center / Quick Settings, Win+U = Accessibility.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: To take a screenshot of only a selected region using the Snipping Tool, press:
+A) Win + V
+B) Win + Shift + S *
+C) Alt + PrtSc
+D) Ctrl + PrtSc
+E) None of these
+EXP: Win+Shift+S opens snip. Alt+PrtSc copies the active window; Win+V is clipboard history.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Alt + PrtSc copies to the clipboard:
+A) Only the active window *
+B) The whole screen
+C) A selected region
+D) All open windows as separate images
+E) None of these
+EXP: PrtSc = whole screen; Alt+PrtSc = active window only.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Win + Tab opens:
+A) Action Center
+B) The Start menu
+C) Task View (all open windows and virtual desktops) *
+D) The Run dialog
+E) None of these
+EXP: Win+Tab = Task View. Alt+Tab is the quick app switcher.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: In File Explorer (Details view), pressing Ctrl + numeric-keypad Plus (+):
+A) Selects all files
+B) Zooms the window
+C) Creates a new folder
+D) Auto-fits all columns to their widest content *
+E) None of these
+EXP: Ctrl + keypad + resizes all columns to fit their content.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which shortcut makes the selected text a subscript (as in H₂O)?
+A) Ctrl + Shift + =
+B) Ctrl + = *
+C) Ctrl + Shift + >
+D) Ctrl + ]
+E) None of these
+EXP: Ctrl+= is subscript; Ctrl+Shift+= (shown as Ctrl+Shift++) is superscript.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: To type x² in Word using the keyboard, after typing 2 you should select it and press:
+A) Shift + F3
+B) Ctrl + Shift + = *
+C) Ctrl + =
+D) Ctrl + Shift + <
+E) None of these
+EXP: Superscript = Ctrl+Shift+= (same key as +).
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Shift + F3 in MS Word is used to:
+A) Open the Thesaurus
+B) Change the case of the selected text *
+C) Open the Font dialog
+D) Repeat the last action
+E) None of these
+EXP: Shift+F3 cycles lowercase → UPPERCASE → Capitalize Each Word. Shift+F7 is Thesaurus.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which pair is correct?
+A) Ctrl + E → Center align; Ctrl + J → Justify *
+B) Ctrl + E → Justify; Ctrl + J → Center align
+C) Ctrl + E → Export; Ctrl + J → Jump
+D) Ctrl + C → Center align; Ctrl + J → Justify
+E) None of these
+EXP: Ctrl+L left, Ctrl+E centre, Ctrl+R right, Ctrl+J justify.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Ctrl + 5 in MS Word sets:
+A) 1.5 line spacing *
+B) Heading 5
+C) Strikethrough
+D) 5 pt font
+E) None of these
+EXP: Word: Ctrl+1 single, Ctrl+2 double, Ctrl+5 = 1.5 spacing. (In Excel Ctrl+5 is strikethrough.)
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Ctrl + M and Ctrl + Shift + M in MS Word respectively:
+A) Insert a new slide and delete a slide
+B) Minimise and maximise the window
+C) Merge and unmerge cells
+D) Indent and outdent the paragraph *
+E) None of these
+EXP: Ctrl+M increases the left indent; Ctrl+Shift+M decreases it. (Ctrl+M = new slide in PowerPoint.)
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which shortcut inserts a manual page break in Word?
+A) Ctrl + Shift + Enter
+B) Shift + Enter
+C) Ctrl + Enter *
+D) Alt + Enter
+E) None of these
+EXP: Ctrl+Enter = page break; Shift+Enter = line break; Ctrl+Shift+Enter = column break.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Shift + F7 in Word opens:
+A) Spelling & Grammar
+B) Find & Replace
+C) Word Count
+D) Thesaurus *
+E) None of these
+EXP: F7 = Spelling & Grammar; Shift+F7 = Thesaurus (synonyms).
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which key repeats the last action in MS Word?
+A) F10
+B) F2
+C) F4 *
+D) F9
+E) None of these
+EXP: F4 (also Ctrl+Y when there is nothing to redo) repeats the last action.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Ctrl + H in MS Word opens:
+A) History
+B) Header
+C) Find and Replace (Replace tab) *
+D) Hyperlink dialog
+E) None of these
+EXP: Ctrl+F = Find (Navigation pane), Ctrl+H = Replace, Ctrl+K = hyperlink.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Alt + Shift + D and Alt + Shift + T in Word insert:
+A) A drop cap and a text box
+B) A date field and a table
+C) A dash and a tab
+D) The current date and the current time respectively *
+E) None of these
+EXP: Alt+Shift+D = date; Alt+Shift+T = time (as fields).
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Ctrl + G in MS Word is used to:
+A) Group objects
+B) Go to a specific page *
+C) Grow the font
+D) Open grammar check
+E) None of these
+EXP: Ctrl+G (= F5) opens Go To. In PowerPoint Ctrl+G groups objects.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Ctrl + F6 in MS Word:
+A) Opens the Font dialog
+B) Refreshes fields
+C) Switches between open Word documents *
+D) Closes the document
+E) None of these
+EXP: Ctrl+F6 moves to the next document window.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: A bank wants to send the same letter, personalised with each customer's name and address, to 5,000 customers. Which Word feature is best?
+A) Mail Merge *
+B) Track Changes
+C) Macro recorder
+D) Thesaurus
+E) None of these
+EXP: Mail Merge (Mailings tab) combines a main document with a data source to produce many personalised letters, labels or envelopes.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Consider the statements about MS Word:
+I. .docx became the default format from Word 2007.
+II. .dotx is a Word template file.
+III. .docm files can contain macros.
+Which are correct?
+A) Only I
+B) Only II and III
+C) I, II and III *
+D) Only I and II
+E) None of these
+EXP: All correct: .docx default since 2007, .dotx template, .docm macro-enabled document.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: In Word, a footnote differs from an endnote because a footnote appears:
+A) In the header; an endnote in the footer
+B) At the bottom of the same page; an endnote appears at the end of the document or section *
+C) Only in Print Layout; an endnote only in Draft view
+D) At the end of the document; an endnote at the bottom of the page
+E) None of these
+EXP: Footnote = bottom of the page; Endnote = end of the document/section (References tab).
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: The extra margin added to a document for binding is called the:
+A) Gutter *
+B) Orientation
+C) Indent
+D) Header
+E) None of these
+EXP: Gutter margin (Layout → Margins) leaves space for binding.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: In MS Word, a red wavy underline and a blue double underline (Word 2016 onward) indicate respectively:
+A) A hyperlink and a comment
+B) A grammar error and a spelling error
+C) A tracked insertion and a tracked deletion
+D) A spelling error and a grammar error *
+E) None of these
+EXP: Red wavy = spelling; blue double = grammar (older versions used green wavy for grammar).
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which is the default view of a new MS Word document?
+A) Print Layout *
+B) Web Layout
+C) Draft
+D) Outline
+E) None of these
+EXP: Print Layout is the default view.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Ctrl + Shift + > increases font size. How does it differ from Ctrl + \] ?
+A) Both increase by 2 points
+B) Ctrl+Shift+> jumps to the next size in the font-size list; Ctrl+] increases by exactly 1 point *
+C) Ctrl+] makes text superscript
+D) Ctrl+] jumps to the next size; Ctrl+Shift+> increases by 1 point
+E) None of these
+EXP: Ctrl+Shift+> follows the list (11→12→14…); Ctrl+] steps 1 pt.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which statement about the Format Painter in Word is correct?
+A) It is found on the Review tab
+B) It copies text along with formatting
+C) It works only on tables
+D) Double-clicking it lets you apply the copied formatting to many places until you press Esc *
+E) None of these
+EXP: Format Painter (Home tab) copies only formatting; double-click keeps it active.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which ribbon tab in MS Word contains Mail Merge?
+A) Review
+B) References
+C) Mailings *
+D) Insert
+E) None of these
+EXP: Mailings tab: Start Mail Merge, Select Recipients, Insert Merge Field, Finish & Merge.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Track Changes can be switched on/off with:
+A) Ctrl + Shift + E *
+B) Ctrl + Shift + T
+C) Ctrl + Alt + M
+D) Ctrl + Shift + C
+E) None of these
+EXP: Ctrl+Shift+E toggles Track Changes; Ctrl+Alt+M inserts a comment.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Microsoft 365's new default font that replaced Calibri (rolled out from 2023) is:
+A) Arial
+B) Cambria
+C) Segoe UI
+D) Aptos *
+E) None of these
+EXP: Aptos (earlier called Bierstadt) replaced Calibri, which had been the default since 2007.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: How many rows and columns does a worksheet have in Excel 2007 and later?
+A) 1,048,576 rows and 16,384 columns *
+B) 65,536 rows and 256 columns
+C) 1,048,576 rows and 256 columns
+D) 16,384 rows and 1,048,576 columns
+E) None of these
+EXP: 2^20 = 1,048,576 rows; 2^14 = 16,384 columns (last column XFD). Excel 2003: 65,536 × 256.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: The last column of an Excel 2007+ worksheet is labelled:
+A) IV
+B) XFZ
+C) ZZZ
+D) XFD *
+E) None of these
+EXP: XFD is column 16,384. IV was the last column in Excel 2003.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Cell C1 contains =A1\*$B$1. It is copied to D2. What formula will D2 contain?
+A) =A1*$B$1
+B) =B1*$B$1
+C) =B2*$C$2
+D) =B2*$B$1 *
+E) None of these
+EXP: Relative A1 shifts one column and one row → B2; absolute $B$1 does not change.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: The formula =$A1+B$1 is copied two rows down and one column to the right. The new formula is:
+A) =$A1+C$1
+B) =$A3+C$3
+C) =$B3+C$1
+D) =$A3+C$1 *
+E) None of these
+EXP: $A1: column fixed, row changes 1→3. B$1: row fixed, column changes B→C.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Pressing F4 repeatedly on the reference A1 while editing a formula cycles through:
+A) $A$1 → $A1 → A$1 → A1
+B) $A$1 → A$1 → $A1 → A1 *
+C) $A1 → A$1 → $A$1 → A1
+D) A$1 → $A1 → $A$1 → A1
+E) None of these
+EXP: F4 order: A1 → $A$1 → A$1 → $A1 → back to A1.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: What does =INT(-8.9) return?
+A) 8
+B) -8.9
+C) -8
+D) -9 *
+E) None of these
+EXP: INT rounds DOWN to the nearest integer, so −8.9 → −9. TRUNC(−8.9) would give −8.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Consider the statements:
+I. INT removes the decimal part of any number without rounding.
+II. TRUNC(-4.7) returns -4.
+III. ROUND(-2.5,0) returns -3.
+Which are correct?
+A) Only II and III *
+B) Only I and II
+C) I, II and III
+D) Only I and III
+E) None of these
+EXP: I is wrong (INT rounds down: INT(−4.7) = −5). TRUNC chops → −4. Excel's ROUND rounds half away from zero → −3.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: What is the result of =2+3\*4^2 in Excel?
+A) 20
+B) 200
+C) 50 *
+D) 146
+E) None of these
+EXP: ^ first: 4^2 = 16; then 3×16 = 48; then 2+48 = 50.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: In Excel, =-2^2 returns:
+A) 0
+B) 4 *
+C) -4
+D) #VALUE!
+E) None of these
+EXP: In Excel negation has higher precedence than ^, so (−2)^2 = 4.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: What does =MOD(-10,3) return in Excel?
+A) 2 *
+B) -1
+C) 1
+D) -2
+E) None of these
+EXP: Excel's MOD result takes the sign of the divisor: −10 = 3×(−4) + 2 → 2.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: A1:A10 contain 6 numbers, 2 text entries and 2 blank cells. What do =COUNT(A1:A10) and =COUNTA(A1:A10) return?
+A) 6 and 10
+B) 10 and 8
+C) 6 and 8 *
+D) 8 and 6
+E) None of these
+EXP: COUNT counts only numbers (6); COUNTA counts all non-blank cells (6+2 = 8).
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: VLOOKUP is entered without its fourth argument. It performs:
+A) A case-sensitive match
+B) An exact match
+C) A wildcard search in the last column
+D) An approximate match, which needs the first column sorted in ascending order *
+E) None of these
+EXP: range_lookup omitted = TRUE = approximate match (default). Use FALSE/0 for an exact match.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Consider the statements about VLOOKUP:
+I. It searches the left-most column of the table array.
+II. It can return a value from a column to the LEFT of the lookup column.
+III. If an exact match is not found with FALSE, it returns #N/A.
+Which are correct?
+A) Only II and III
+B) Only I and III *
+C) I, II and III
+D) Only I and II
+E) None of these
+EXP: VLOOKUP cannot look left (use XLOOKUP or INDEX-MATCH). I and III are correct.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which lookup function, available in Excel 2021/Microsoft 365, defaults to an EXACT match and can look to the left?
+A) XLOOKUP *
+B) VLOOKUP
+C) HLOOKUP
+D) LOOKUP
+E) None of these
+EXP: XLOOKUP(lookup_value, lookup_array, return_array, [if_not_found]) defaults to exact match and works in any direction.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: HLOOKUP searches for a value in the:
+A) Entire sheet
+B) First column and returns a value from a specified column
+C) Last row only
+D) Top row of a table and returns a value from a specified row *
+E) None of these
+EXP: H = horizontal: search the first (top) row; row_index_num gives the row to return.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: =MID("COMPUTER",4,3) returns:
+A) PUT *
+B) UTE
+C) COM
+D) MPU
+E) None of these
+EXP: Start at character 4 (P) and take 3 characters → PUT.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Cell A1 contains "  RRB   SO  " (extra spaces). =TRIM(A1) returns:
+A) " RRB SO "
+B) "RRBSO" – all spaces removed
+C) The number of spaces
+D) "RRB SO" – leading/trailing spaces removed and a single space kept between words *
+E) None of these
+EXP: TRIM removes leading/trailing spaces and reduces internal runs of spaces to one.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which statement about FIND and SEARCH is correct?
+A) Both are case-insensitive
+B) FIND returns text; SEARCH returns a number
+C) FIND is case-sensitive and does not allow wildcards; SEARCH is case-insensitive and allows wildcards *
+D) SEARCH is case-sensitive; FIND is not
+E) None of these
+EXP: Both return a position number; FIND is case-sensitive, SEARCH is not and supports wildcards.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which statement about CONCAT / CONCATENATE is correct?
+A) They can join only two cells
+B) They can join many text items (CONCATENATE up to 255 items), not only two *
+C) They work only on numbers
+D) They add numeric values
+E) None of these
+EXP: CONCATENATE accepts up to 255 items; CONCAT (2016+) up to 253 arguments and accepts ranges. TEXTJOIN adds a delimiter.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which Excel date function is 'hidden' – it works but is not listed in the Insert Function dialog?
+A) NETWORKDAYS
+B) WEEKDAY
+C) DATEDIF *
+D) EOMONTH
+E) None of these
+EXP: DATEDIF(start, end, "Y"/"M"/"D") is undocumented in the function list but still works.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: What is the difference between =TODAY() and =NOW()?
+A) NOW is static; TODAY updates
+B) TODAY returns only the current date; NOW returns the current date and time *
+C) Both return only the date
+D) TODAY returns date and time; NOW returns only time
+E) None of these
+EXP: Both are volatile; TODAY = date, NOW = date + time.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: A customer takes a ₹1,00,000 loan at 12% p.a. for 12 months. Which formula gives the monthly EMI?
+A) =FV(12%/12,12,-100000)
+B) =PMT(12%/12,12,-100000) *
+C) =PMT(12%,12,-100000)
+D) =PMT(12%/12,1,-100000)
+E) None of these
+EXP: Use the monthly rate (12%/12) and number of months (12). Result ≈ ₹8,884.88.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which error appears when a formula refers to a cell that has been deleted?
+A) #NULL!
+B) #REF! *
+C) #N/A
+D) #NAME?
+E) None of these
+EXP: #REF! = invalid reference. #N/A = value not available, #NAME? = unrecognised name, #NULL! = no intersection.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: The formula =SUMM(A1:A5) (misspelt) shows which error?
+A) #VALUE!
+B) #NAME? *
+C) #DIV/0!
+D) #REF!
+E) None of these
+EXP: An unrecognised function name gives #NAME?.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: \##### shown in a cell usually means:
+A) The formula has a circular reference
+B) The cell is protected
+C) The column is too narrow to display the value (or a negative date/time) *
+D) Division by zero
+E) None of these
+EXP: Widen the column to see the value.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which chart is best to show the relationship/correlation between two numeric variables, such as income and loan amount?
+A) Pie chart
+B) Scatter (XY) chart *
+C) Area chart
+D) Doughnut chart
+E) None of these
+EXP: Scatter plots X–Y pairs. Pie shows parts of a whole.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Consider the statements:
+I. A pie chart can show only one data series.
+II. A bar chart uses horizontal bars while a column chart uses vertical bars.
+III. Sparklines are tiny charts placed inside a single cell.
+Which are correct?
+A) I, II and III *
+B) Only I and III
+C) Only II and III
+D) Only I and II
+E) None of these
+EXP: All three are correct. Sparklines (Excel 2010) come in Line, Column and Win/Loss types.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Pressing F11 with data selected in Excel:
+A) Creates an embedded chart on the same sheet
+B) Opens the Format Cells dialog
+C) Creates a chart on a new chart sheet *
+D) Inserts a new worksheet
+E) None of these
+EXP: F11 = chart sheet; Alt+F1 = embedded chart on the current sheet; Shift+F11 = new worksheet.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which feature restricts what a user can type into a cell, e.g. only whole numbers between 1 and 100?
+A) Freeze Panes
+B) Conditional Formatting
+C) Flash Fill
+D) Data Validation *
+E) None of these
+EXP: Data Validation (Data tab) controls entry; Conditional Formatting only changes appearance.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: A user types full names in column A and, in B2, types the first name only. Excel fills the remaining first names automatically by detecting the pattern. Which feature is this?
+A) Flash Fill (Ctrl + E) *
+B) AutoSum
+C) Goal Seek
+D) Text to Columns
+E) None of these
+EXP: Flash Fill (Excel 2013) learns the pattern; shortcut Ctrl+E.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Statement-based: An officer locks some cells (Format Cells → Protection → Locked) but users can still edit them. What is the reason?
+A) Locking works only in .xls files
+B) Cells must be hidden as well as locked
+C) Locking takes effect only after the sheet is protected (Review → Protect Sheet) *
+D) Locked cells can never be edited
+E) None of these
+EXP: All cells are Locked by default; protection is enforced only when Protect Sheet is turned on.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which shortcut inserts AutoSum in Excel?
+A) Alt + S
+B) Ctrl + Shift + S
+C) Alt + = *
+D) Ctrl + =
+E) None of these
+EXP: Alt+= inserts =SUM() for the adjacent range.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which is TRUE about a .csv file saved from Excel?
+A) It keeps macros
+B) It is the default Excel format
+C) It stores only one sheet as plain text values, without formatting or formulas *
+D) It stores all sheets with formatting
+E) None of these
+EXP: CSV = comma-separated plain text of the active sheet only.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Ctrl + \` (grave accent) in Excel:
+A) Shows formulas instead of their results *
+B) Inserts the current date
+C) Creates a table
+D) Hides the column
+E) None of these
+EXP: Ctrl+` toggles formula view. Ctrl+; inserts the date.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: =COUNTIF(B2:B50,">=50000") will:
+A) Count blank cells
+B) Sum all values of 50,000 or more
+C) Return TRUE if any value is ≥ 50,000
+D) Count cells in B2:B50 whose value is 50,000 or more *
+E) None of these
+EXP: COUNTIF counts cells meeting one criterion; SUMIF would add them.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: In SUMIFS, which argument comes first?
+A) sum_range *
+B) lookup_value
+C) criteria1
+D) criteria_range1
+E) None of these
+EXP: SUMIFS(sum_range, criteria_range1, criteria1, …) – unlike SUMIF, where sum_range is last and optional.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which key starts a PowerPoint slide show from the current slide?
+A) Alt + F5
+B) F5
+C) Shift + F5 *
+D) Ctrl + F5
+E) None of these
+EXP: F5 = from beginning; Shift+F5 = from current slide; Alt+F5 = Presenter View.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Alt + F5 in PowerPoint opens:
+A) Slide Master
+B) Reading view
+C) Presenter View *
+D) Slide Sorter view
+E) None of these
+EXP: Alt+F5 starts the show in Presenter View (notes, next slide, timer visible only to the presenter).
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: During a slide show, pressing B:
+A) Shows a black screen; pressing it again returns to the slide *
+B) Shows a white screen
+C) Bolds the text
+D) Goes to the beginning
+E) None of these
+EXP: B or . = black screen; W or , = white screen.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which shortcut inserts a new slide in PowerPoint?
+A) Ctrl + M *
+B) Ctrl + D
+C) Ctrl + N
+D) Ctrl + Shift + M
+E) None of these
+EXP: Ctrl+M = new slide; Ctrl+N = new presentation; Ctrl+D = duplicate.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Consider the statements:
+I. An animation applies to an object on a slide.
+II. A transition is the effect when moving from one slide to the next.
+III. Fade, Wipe and Push are examples of transitions.
+Which are correct?
+A) Only I and II
+B) I, II and III *
+C) Only II and III
+D) Only I
+E) None of these
+EXP: All correct. Animations: Animations tab; transitions: Transitions tab.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: In PowerPoint, the four categories of animation are:
+A) On Click, With Previous, After Previous and Trigger
+B) Fade, Wipe, Push and Cut
+C) Start, Middle, End and Loop
+D) Entrance, Emphasis, Exit and Motion Paths *
+E) None of these
+EXP: Fade/Wipe/Push are transitions; On Click etc. are start options.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: The colour of the star icon for an Exit animation in PowerPoint is:
+A) Red *
+B) Green
+C) Blue
+D) Yellow
+E) None of these
+EXP: Entrance = green, Emphasis = yellow/gold, Exit = red.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which PowerPoint feature lets you change the font and layout of ALL slides at once?
+A) Rehearse Timings
+B) Slide Master *
+C) Animation Pane
+D) Slide Sorter
+E) None of these
+EXP: Changes to the Slide Master flow to every slide based on its layouts.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which view is most convenient for rearranging slides by dragging thumbnails?
+A) Slide Sorter view *
+B) Outline view
+C) Notes Page view
+D) Reading view
+E) None of these
+EXP: Slide Sorter shows all slides as thumbnails.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Ctrl + G and Ctrl + Shift + G in PowerPoint are used to:
+A) Show and hide gridlines
+B) Grow and shrink the font
+C) Go to a slide and go back
+D) Group and ungroup selected objects *
+E) None of these
+EXP: Ctrl+G groups; Ctrl+Shift+G ungroups; Ctrl+Shift+J regroups.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Ctrl + Shift + \] applied to a selected shape will:
+A) Send it to the back
+B) Duplicate it
+C) Bring it to the front *
+D) Increase its size
+E) None of these
+EXP: Ctrl+Shift+] = Bring to Front; Ctrl+Shift+[ = Send to Back.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: A presenter wants the slides to advance automatically using recorded timings. Which feature should be used first?
+A) Rehearse Timings *
+B) Accessibility Checker
+C) SmartArt
+D) Slide Master
+E) None of these
+EXP: Rehearse Timings (Slide Show tab) records how long each slide stays on screen.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which statement about PowerPoint file types is correct?
+A) A .ppsx file opens directly in Slide Show mode *
+B) .pptx is the macro-enabled format
+C) .ppt is the default format since 2007
+D) A .potx file opens directly in Slide Show mode
+E) None of these
+EXP: .ppsx = show; .potx = template; .pptm = macro-enabled; .pptx = default since 2007.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: During a slide show, which shortcut hides the mouse pointer?
+A) Ctrl + E
+B) Ctrl + P
+C) Ctrl + A
+D) Ctrl + H *
+E) None of these
+EXP: Ctrl+H hides the pointer; Ctrl+A shows the arrow; Ctrl+P = pen; Ctrl+E = eraser.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: During a slide show, how do you jump directly to slide 7?
+A) Press Ctrl + 7
+B) Type 7 and press Enter *
+C) Press Alt + 7
+D) Press F7
+E) None of these
+EXP: Typing the slide number followed by Enter jumps to that slide.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Consider these media shortcuts during a slide show:
+I. Alt + P plays/pauses media.
+II. Alt + U mutes/unmutes.
+III. Alt + R rewinds media.
+Which are correct as per Microsoft's official list?
+A) I, II and III
+B) Only II and III
+C) Only I
+D) Only I and II *
+E) None of these
+EXP: Alt+R is not a media shortcut (it is the Review tab KeyTip). Seek back 3 s = Alt+Shift+Page Up.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: The default slide size of a new presentation in PowerPoint 2013 and later is:
+A) 4:3 Standard
+B) 16:10
+C) 16:9 Widescreen *
+D) A4 Paper
+E) None of these
+EXP: 16:9 became default from PowerPoint 2013; earlier versions used 4:3.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which pair matches the KeyTip sequence with the view?
+A) Alt, W, D → Slide Sorter view
+B) Alt, W, I → Reading view
+C) Alt, W, I → Slide Sorter view *
+D) Alt, W, P → Normal view
+E) None of these
+EXP: Alt+W+L Normal, Alt+W+I Slide Sorter, Alt+W+D Reading view, Alt+W+P Notes Page.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which statement about opening Slide Master view is correct?
+A) Ctrl + M opens Slide Master
+B) It has no single default shortcut, but Shift + clicking the Normal view button opens it *
+C) It can only be opened from the File tab
+D) F5 opens Slide Master
+E) None of these
+EXP: View → Slide Master or Shift + click on the Normal view button.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Who created PowerPoint (originally 'Presenter') before Microsoft acquired it in 1987?
+A) Dan Bricklin and Bob Frankston
+B) Charles Simonyi and Richard Brodie
+C) Bill Gates and Paul Allen
+D) Robert Gaskins and Dennis Austin of Forethought Inc. *
+E) None of these
+EXP: Simonyi & Brodie built Word; Bricklin & Frankston built VisiCalc.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Ctrl + D on a selected slide in the thumbnail pane:
+A) Deletes the slide
+B) Duplicates the slide *
+C) Opens the Design tab
+D) Bookmarks the slide
+E) None of these
+EXP: Ctrl+D duplicates the selected slide or object.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Who coined the term 'Artificial Intelligence', and with which event is it associated?
+A) Arthur Samuel – 1959 checkers program
+B) John McCarthy – 1956 Dartmouth Conference *
+C) Alan Turing – 1950 Turing Test paper
+D) Marvin Minsky – 1969 Perceptrons
+E) None of these
+EXP: McCarthy wrote the term in the 1955 proposal for the 1956 Dartmouth workshop, regarded as the birth of AI.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: The term 'Machine Learning' was coined in 1959 by:
+A) Arthur Samuel *
+B) John McCarthy
+C) Geoffrey Hinton
+D) Alan Turing
+E) None of these
+EXP: Arthur Samuel (IBM) coined it while building a checkers-playing program.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Every AI system in commercial use today, including voice assistants and chatbots, is classified by capability as:
+A) Super-intelligent AI
+B) Narrow (Weak) AI *
+C) Self-aware AI
+D) General (Strong) AI
+E) None of these
+EXP: AGI is theoretical and ASI hypothetical; all current systems are Narrow AI.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Consider the statements:
+I. Reactive machines have no memory and do not learn from past data.
+II. Self-driving cars are an example of Limited Memory AI.
+III. Theory-of-Mind AI is already widely deployed in banks.
+Which are correct?
+A) Only I and III
+B) Only II and III
+C) Only I and II *
+D) I, II and III
+E) None of these
+EXP: Theory-of-Mind AI is still theoretical. IBM Deep Blue is the classic reactive machine.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: IBM's Deep Blue, which beat Garry Kasparov in 1997, is an example of which type of AI by functionality?
+A) Theory of mind
+B) Self-aware
+C) Limited memory
+D) Reactive machine *
+E) None of these
+EXP: Deep Blue evaluated the current board without learning from experience.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: An intelligent agent perceives its environment through \_\_\_\_\_\_ and acts on it through \_\_\_\_\_\_.
+A) algorithms; databases
+B) inputs; compilers
+C) actuators; sensors
+D) sensors; actuators *
+E) None of these
+EXP: Sensors give percepts; actuators (effectors) carry out actions.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: A room thermostat switches heating on whenever the temperature falls below 20 °C, ignoring all history. It is a:
+A) Utility-based agent
+B) Goal-based agent
+C) Simple reflex agent *
+D) Model-based agent
+E) None of these
+EXP: A simple reflex agent acts on the current percept with condition–action rules.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: A recommendation engine that picks products to maximise customer satisfaction, not just any acceptable product, is best described as a:
+A) Simple reflex agent
+B) Model-based agent
+C) Utility-based agent *
+D) Reactive machine
+E) None of these
+EXP: Utility-based agents choose the action with the best expected outcome (utility).
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: PEAS, used to describe an agent's task environment, stands for:
+A) Perception, Evaluation, Action, Strategy
+B) Planning, Execution, Analysis, Search
+C) Performance measure, Environment, Actuators, Sensors *
+D) Program, Environment, Agent, System
+E) None of these
+EXP: PEAS defines what the agent is measured on, where it works, how it acts and how it senses.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which relationship is correct?
+A) Machine Learning ⊂ Deep Learning ⊂ AI
+B) Deep Learning and Machine Learning are unrelated
+C) Deep Learning ⊂ Machine Learning ⊂ Artificial Intelligence *
+D) AI ⊂ Machine Learning ⊂ Deep Learning
+E) None of these
+EXP: DL is a subset of ML (multi-layer neural networks), and ML is a subset of AI.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: A bank groups its customers into segments using transaction data that has NO labels. Which learning type is this?
+A) Supervised learning
+B) Rule-based expert system
+C) Reinforcement learning
+D) Unsupervised learning (clustering) *
+E) None of these
+EXP: Unlabelled data → unsupervised learning, e.g. K-means clustering.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: A model is trained on past loans labelled 'defaulted' or 'repaid' to predict whether a new applicant will default. This is:
+A) Supervised learning – classification *
+B) Supervised learning – regression
+C) Reinforcement learning
+D) Unsupervised learning – clustering
+E) None of these
+EXP: Labelled data with a categorical output = classification.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which learning approach uses rewards and penalties from the environment, as used by AlphaGo?
+A) Unsupervised learning
+B) Reinforcement learning *
+C) Supervised learning
+D) Association rule mining
+E) None of these
+EXP: The agent learns by trial and error to maximise cumulative reward.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which component of AI enables chatbots, language translation and sentiment analysis?
+A) Robotics
+B) Expert Systems
+C) Natural Language Processing *
+D) Computer Vision
+E) None of these
+EXP: NLP understands and generates human language.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: An expert system typically consists of:
+A) A training set, a test set and labels
+B) A knowledge base, an inference engine and a user interface *
+C) A sensor, an actuator and a reward function
+D) A blockchain, a wallet and a node
+E) None of these
+EXP: The inference engine applies rules from the knowledge base. MYCIN (medical diagnosis) is a classic example.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Arrange the Knowledge Management System (KMS) cycle in the correct order:
+A) Acquisition → Storage → Dissemination → Application *
+B) Storage → Acquisition → Application → Dissemination
+C) Dissemination → Acquisition → Storage → Application
+D) Application → Storage → Acquisition → Dissemination
+E) None of these
+EXP: Gather → store in a structured form → share → use in decisions.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: The 'T' in ChatGPT stands for:
+A) Transformer *
+B) Token
+C) Turing
+D) Training
+E) None of these
+EXP: GPT = Generative Pre-trained Transformer; the Transformer architecture was introduced by Google in 2017.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: When a generative AI model produces a confident but factually wrong answer, it is called:
+A) Hallucination *
+B) Bias
+C) Tokenisation
+D) Overfitting
+E) None of these
+EXP: Hallucination is invented content presented as fact.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Consider the statements about RBI's FREE-AI report:
+I. FREE-AI stands for Framework for Responsible and Ethical Enablement of Artificial Intelligence.
+II. The committee was chaired by Prof. Pushpak Bhattacharyya of IIT Bombay.
+III. The report laid down 7 Sutras and 26 recommendations.
+Which are correct?
+A) Only II and III
+B) Only I and III
+C) Only I and II
+D) I, II and III *
+E) None of these
+EXP: Report released 13-Aug-2025: 7 Sutras, 6 pillars, 26 recommendations.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: The IndiaAI Mission approved by the Union Cabinet in March 2024 has an outlay of about:
+A) ₹1,037 crore over three years
+B) ₹76,000 crore over six years
+C) ₹20,000 crore over ten years
+D) ₹10,371.92 crore over five years *
+E) None of these
+EXP: ₹10,371.92 crore for 5 years; 38,000+ GPUs onboarded by Dec 2025 against an initial 10,000 target.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: The Turing Test, proposed in 1950, checks whether a machine:
+A) Can play chess better than humans
+B) Can exhibit behaviour indistinguishable from a human in conversation *
+C) Can compute faster than a human
+D) Can learn without data
+E) None of these
+EXP: Proposed in Alan Turing's paper 'Computing Machinery and Intelligence' (the imitation game).
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: ELIZA (1966), developed at MIT by Joseph Weizenbaum, is known as the first:
+A) Neural network
+B) Chatbot *
+C) Expert system
+D) Self-driving car
+E) None of these
+EXP: ELIZA simulated a psychotherapist using pattern matching.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Who first described the blockchain concept (cryptographically secured chain of time-stamped documents) in 1991?
+A) Satoshi Nakamoto
+B) Stuart Haber and W. Scott Stornetta *
+C) Vitalik Buterin
+D) Nick Szabo
+E) None of these
+EXP: Nakamoto created Bitcoin (2008–09); Buterin co-founded Ethereum (2015); Szabo coined 'smart contract'.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Consider the statements:
+I. Bitcoin was the first blockchain application (2009).
+II. Ethereum, founded by Vitalik Buterin, introduced a smart-contract platform in 2015.
+III. Hyperledger, Quorum and Corda are public cryptocurrencies.
+Which are correct?
+A) Only I and III
+B) Only II and III
+C) Only I and II *
+D) I, II and III
+E) None of these
+EXP: Hyperledger, Quorum and Corda are enterprise (permissioned) platforms, not public cryptocurrencies.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Ethereum moved from Proof of Work to Proof of Stake through:
+A) A hard fork in 2009
+B) The Bitcoin halving of 2024
+C) The 2015 genesis block
+D) 'The Merge' on 15 September 2022 *
+E) None of these
+EXP: The Merge (15-Sep-2022) completed the PoW → PoS shift once called 'Ethereum 2.0', cutting energy use by ~99.95%.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Each block in a blockchain stores the hash of the previous block. The main effect of this is that:
+A) Changing any old block changes its hash and breaks every later link, so tampering is detected *
+B) Blocks can be edited freely
+C) Only one node stores the ledger
+D) Transactions become faster
+E) None of these
+EXP: Hash-linking gives immutability (tamper evidence).
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: The first block of a blockchain is called the:
+A) Genesis block *
+B) Root block
+C) Orphan block
+D) Merkle block
+E) None of these
+EXP: Bitcoin's genesis block was mined on 3 January 2009.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which hashing algorithm does Bitcoin use?
+A) SHA-256 *
+B) Keccak-256
+C) MD5
+D) AES-256
+E) None of these
+EXP: Bitcoin uses SHA-256 (double SHA-256). Ethereum uses Keccak-256. AES is encryption, not hashing.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which algorithm is used for digital signatures in Bitcoin and Ethereum?
+A) SHA-256
+B) AES
+C) PBFT
+D) ECDSA *
+E) None of these
+EXP: ECDSA on the secp256k1 curve proves ownership of funds.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: In Proof of Stake, the right to validate blocks depends mainly on:
+A) Being elected by the central bank
+B) The age of the node's hardware
+C) The computing power used to solve hash puzzles
+D) The amount of cryptocurrency the validator locks (stakes) *
+E) None of these
+EXP: PoW = computing work; PoS = stake; DPoS = elected delegates; PoA = approved identities.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which consensus mechanism can tolerate up to f faulty (Byzantine) nodes when the network has 3f + 1 nodes?
+A) Proof of Work
+B) PBFT *
+C) Proof of Authority
+D) Delegated Proof of Stake
+E) None of these
+EXP: Practical Byzantine Fault Tolerance tolerates fewer than one-third faulty nodes.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: A '51% attack' is a risk mainly in which consensus mechanism?
+A) Proof of Work *
+B) Centralised databases
+C) PBFT
+D) Proof of Authority
+E) None of these
+EXP: If one party controls more than half of the mining (hash) power it could rewrite recent blocks.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: A blockchain controlled by a GROUP of banks, where only approved members can validate transactions, is a:
+A) Hybrid blockchain
+B) Private blockchain run by one firm
+C) Consortium blockchain *
+D) Public blockchain
+E) None of these
+EXP: Consortium = several organisations. Private = one organisation. Public = open to all.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which is an example of a public (permissionless) blockchain?
+A) Hyperledger Fabric
+B) R3 Corda
+C) IBM Food Trust
+D) Ethereum *
+E) None of these
+EXP: Bitcoin and Ethereum are public; the others are enterprise/permissioned.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Consider the statements about Blockchain vs Traditional Database:
+I. Blockchain is decentralised; a traditional database is centralised.
+II. Blockchain allows records to be edited and deleted (CRUD).
+III. Blockchain usually has a higher initial cost.
+Which are correct?
+A) Only II and III
+B) I, II and III
+C) Only I and II
+D) Only I and III *
+E) None of these
+EXP: Blockchain is append-only (immutable); CRUD is a feature of traditional databases.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: A self-executing agreement whose terms are written in code and stored on a blockchain is called a:
+A) Oracle
+B) Nonce
+C) Smart contract *
+D) Ledger
+E) None of these
+EXP: Term coined by Nick Szabo (1994); Ethereum made them practical.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: The number that miners repeatedly change to find a block hash meeting the difficulty target is the:
+A) Hash
+B) Nonce *
+C) Merkle root
+D) Gas
+E) None of these
+EXP: Nonce = 'number used once'.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which statement about encryption in public blockchains like Bitcoin is correct?
+A) Transaction data is public (pseudonymous), not encrypted; cryptography is used for hashing and digital signatures *
+B) Only miners can read transactions
+C) Bitcoin uses RSA to hide transaction amounts
+D) All transaction data is AES-encrypted
+E) None of these
+EXP: Anyone can read Bitcoin's ledger; privacy comes from pseudonymous addresses.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: The maximum number of bitcoins that can ever exist is:
+A) 1 billion
+B) 21 million *
+C) Unlimited
+D) 100 million
+E) None of these
+EXP: Supply is capped at 21 million; the smallest unit is 1 satoshi = 10⁻⁸ BTC.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: In a blockchain, a 'node' is:
+A) A unit of data
+B) A computer that participates in the network and keeps a copy of the ledger *
+C) A type of hash
+D) A smart contract
+E) None of these
+EXP: Block = unit of data; hash = fingerprint; node = participating computer.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: RBI launched the retail pilot of the Digital Rupee (e₹-R) on:
+A) 1 April 2023
+B) 1 November 2022
+C) 1 December 2022 *
+D) 15 August 2022
+E) None of these
+EXP: Wholesale pilot (e₹-W) began 1-Nov-2022; retail pilot 1-Dec-2022.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: In a blockchain, an 'oracle' is a service that:
+A) Mines new blocks
+B) Splits the chain into two
+C) Feeds real-world (off-chain) data to smart contracts *
+D) Stores private keys
+E) None of these
+EXP: Smart contracts cannot fetch outside data themselves; oracles supply it.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Cloud computing is also called:
+A) Desktop computing
+B) Internet-based computing *
+C) Embedded computing
+D) Batch computing
+E) None of these
+EXP: Resources are delivered as services over the internet.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Consider the NIST definition of cloud computing:
+I. It lists five essential characteristics.
+II. It lists three service models: IaaS, PaaS and SaaS.
+III. It lists four deployment models: public, private, hybrid and community.
+Which are correct?
+A) Only II
+B) Only I and II
+C) Only II and III
+D) I, II and III *
+E) None of these
+EXP: NIST SP 800-145 (2011): 5 characteristics, 3 service models, 4 deployment models.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: AWS Elastic Beanstalk, which deploys an app while AWS handles servers, load balancing and scaling, is an example of:
+A) SaaS
+B) IaaS
+C) PaaS *
+D) FaaS
+E) None of these
+EXP: PaaS gives a ready platform to develop, test and run applications.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: A developer writes code that resizes an image whenever a photo is uploaded, and pays only for the milliseconds the code runs. The service used is:
+A) IaaS (e.g. AWS EC2)
+B) SaaS (e.g. Google Docs)
+C) Private cloud
+D) FaaS (e.g. AWS Lambda) *
+E) None of these
+EXP: FaaS / serverless is event-driven and billed only for execution time.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Google Docs and Gmail are examples of:
+A) PaaS
+B) FaaS
+C) SaaS *
+D) IaaS
+E) None of these
+EXP: SaaS = ready software used through a browser.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: In IaaS, which layer is the CUSTOMER responsible for managing?
+A) Operating system, middleware, runtime, data and applications *
+B) Only the application's data
+C) Physical servers and networking
+D) Nothing – the provider manages everything
+E) None of these
+EXP: IaaS: provider manages the hardware and virtualisation; the customer manages from the OS upward.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Arrange the service models in decreasing order of control given to the customer:
+A) PaaS > IaaS > SaaS
+B) IaaS > PaaS > SaaS *
+C) SaaS > PaaS > IaaS
+D) SaaS > IaaS > PaaS
+E) None of these
+EXP: The more the provider manages, the less control the customer has.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Consider the statements:
+I. A private cloud is used by a single organisation.
+II. A public cloud works on pay-as-you-go and is shared by many users.
+III. A hybrid cloud keeps sensitive data in a private cloud and scalable apps in a public cloud.
+Which are correct?
+A) I, II and III *
+B) Only I and III
+C) Only II and III
+D) Only I and II
+E) None of these
+EXP: All three match the deployment-model definitions.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: In cloud architecture, a thin client is a device that:
+A) Depends on the server for most processing *
+B) Is a back-end storage server
+C) Does all processing locally
+D) Connects clouds of different providers
+E) None of these
+EXP: Fat/thick client = local processing; thin client relies on the server.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: 'Intercloud' in cloud architecture refers to:
+A) A type of hypervisor
+B) A cloud used only by a community
+C) The internal network of one data centre
+D) An interconnected 'cloud of clouds' across providers *
+E) None of these
+EXP: Intercloud links multiple clouds; intranet is a private network.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which is a Type-1 (bare-metal) hypervisor?
+A) VMware Workstation
+B) Docker Desktop
+C) VMware ESXi *
+D) Oracle VirtualBox
+E) None of these
+EXP: Type 1 runs directly on hardware (ESXi, Hyper-V, Xen, KVM); Type 2 runs on a host OS (VirtualBox, Workstation).
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Automatically adding and removing resources as demand rises and falls is called:
+A) Vendor lock-in
+B) Vertical scaling only
+C) Multi-tenancy
+D) Elasticity *
+E) None of these
+EXP: Rapid elasticity is one of NIST's five essential characteristics.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Adding more servers to share the load (rather than upgrading one server) is:
+A) Vertical scaling (scale-up)
+B) Cloud bursting
+C) Horizontal scaling (scale-out) *
+D) Virtualisation
+E) None of these
+EXP: Scale-up = bigger machine; scale-out = more machines.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: As per Synergy Research data for Q3 2025, which provider held the largest share of the global cloud infrastructure market?
+A) Google Cloud (about 29%)
+B) Amazon Web Services (about 29%) *
+C) Alibaba Cloud (about 29%)
+D) Microsoft Azure (about 29%)
+E) None of these
+EXP: AWS ~29%, Azure ~20%, Google Cloud ~13%; the big three held ~63%.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which company launched the cloud service called Azure?
+A) Google
+B) Amazon
+C) Oracle
+D) Microsoft *
+E) None of these
+EXP: AWS = Amazon, GCP = Google, Azure = Microsoft.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Kubernetes, the container-orchestration system listed among GCP's offerings, was originally developed by:
+A) IBM
+B) Salesforce
+C) Google *
+D) Amazon
+E) None of these
+EXP: Google open-sourced Kubernetes in 2014.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Containers differ from virtual machines because containers:
+A) Each include a full guest operating system
+B) Share the host operating system's kernel and are therefore lighter *
+C) Cannot run on cloud platforms
+D) Need a Type-2 hypervisor
+E) None of these
+EXP: VMs virtualise hardware with a full guest OS; containers virtualise at OS level.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which is NOT one of NIST's five essential characteristics of cloud computing?
+A) Mandatory on-premises installation *
+B) Resource pooling
+C) Measured service
+D) On-demand self-service
+E) None of these
+EXP: The five: on-demand self-service, broad network access, resource pooling, rapid elasticity, measured service.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: The Government of India's cloud initiative of MeitY is called:
+A) BHASHINI
+B) MeghRaj (GI Cloud) *
+C) UMANG
+D) DigiLocker
+E) None of these
+EXP: MeghRaj = GI Cloud. DigiLocker stores documents; BHASHINI is language AI; UMANG is a services app.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Who coined the term 'Internet of Things', and when?
+A) John Romkey, 1990
+B) Tim Berners-Lee, 1991
+C) Kevin Ashton, 1999 *
+D) Mark Weiser, 1988
+E) None of these
+EXP: Kevin Ashton coined it in 1999 while working on RFID (P&G / MIT Auto-ID Center).
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: The first IoT concept (1982) was:
+A) A Coke vending machine at Carnegie Mellon University that reported its stock over ARPANET *
+B) LG's smart fridge
+C) An internet toaster
+D) Amazon Echo
+E) None of these
+EXP: Toaster = 1990; LG fridge = 2000; Echo = 2014.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Consider the IoT timeline:
+I. 1990 – Internet toaster.
+II. 2000 – LG internet refrigerator.
+III. 2013 – Google Lens.
+Which are correctly matched?
+A) Only I and III
+B) Only II and III
+C) Only I and II *
+D) I, II and III
+E) None of these
+EXP: Google Lens launched in 2017; 2013 is associated with Google Glass.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: In IoT, a component that converts an electrical signal into a physical action such as turning a motor or opening a valve is a(n):
+A) Sensor
+B) Broker
+C) Actuator *
+D) Gateway
+E) None of these
+EXP: Sensor = input (senses the world); actuator = output (acts on the world).
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which is the LOWEST layer of the IoT architecture, where data is collected by physical sensors?
+A) Perception (Sensing) layer *
+B) Network layer
+C) Business layer
+D) Application layer
+E) None of these
+EXP: Perception → Network → Processing → Application → Business (5-layer model).
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: In the 5-layer IoT architecture, which layer manages business models and decision-making?
+A) Application layer
+B) Network layer
+C) Business layer *
+D) Middleware layer
+E) None of these
+EXP: Application layer delivers services to users; Business layer handles business models and decisions.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which statement about MQTT is correct?
+A) It is a lightweight publish/subscribe protocol that uses a broker and runs over TCP *
+B) It is a short-range wireless standard IEEE 802.15.4
+C) It is used only for file transfer
+D) It is a request/response protocol that runs over UDP
+E) None of these
+EXP: MQTT: publish/subscribe via broker, TCP port 1883 (8883 with TLS).
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: CoAP (Constrained Application Protocol) is designed for constrained devices and runs over:
+A) SMTP
+B) UDP *
+C) TCP
+D) FTP
+E) None of these
+EXP: CoAP is REST-like (GET/POST/PUT/DELETE) over UDP, port 5683.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: ZigBee is based on which IEEE standard?
+A) IEEE 802.11
+B) IEEE 802.15.4 *
+C) IEEE 802.3
+D) IEEE 802.16
+E) None of these
+EXP: 802.11 = Wi-Fi, 802.3 = Ethernet, 802.16 = WiMAX.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which wireless technology is designed for LONG-range, low-power IoT communication over several kilometres?
+A) NFC
+B) LoRaWAN *
+C) ZigBee
+D) Bluetooth Low Energy
+E) None of these
+EXP: LoRaWAN is an LPWAN; NFC works at ~4 cm.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: FASTag, used for electronic toll collection in India, works on:
+A) RFID *
+B) NFC
+C) QR code
+D) Infrared
+E) None of these
+EXP: FASTag uses passive RFID under NPCI's National Electronic Toll Collection (NETC) programme.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Processing IoT data close to where it is generated to reduce latency and bandwidth is called:
+A) Edge computing *
+B) Grid computing
+C) Batch processing
+D) Mainframe computing
+E) None of these
+EXP: Fog computing (term coined by Cisco) is an intermediate layer between edge and cloud.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Consider the statements:
+I. Cloud computing supports IoT through storage and analytics.
+II. Big Data analytics derives insights from large IoT data sets.
+III. AI/ML makes IoT systems intelligent.
+Which are correct?
+A) Only I
+B) I, II and III *
+C) Only I and II
+D) Only II and III
+E) None of these
+EXP: All are technologies supporting IoT.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Why is IPv6 well suited to IoT?
+A) It is faster than all wireless protocols
+B) It encrypts all sensor data by default
+C) It removes the need for routers
+D) Its 128-bit address space (~3.4 × 10³⁸ addresses) can give every device a unique address *
+E) None of these
+EXP: IPv4's 32-bit space (~4.3 billion) is too small for billions of devices.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Soil-moisture sensors that switch irrigation on automatically are an IoT application in:
+A) Smart cities
+B) Smart home
+C) Agriculture *
+D) Healthcare
+E) None of these
+EXP: Smart irrigation = agriculture IoT.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Predictive maintenance of factory machines using sensor data is an example of:
+A) Smart home IoT
+B) Consumer IoT
+C) Wearable IoT
+D) Industrial IoT (IIoT) *
+E) None of these
+EXP: IIoT is a core part of Industry 4.0.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: The Mirai botnet (2016) is significant in IoT security because it:
+A) Was the first IoT protocol
+B) Introduced IPv6
+C) Created the first smart fridge
+D) Hijacked IoT devices that used default passwords to launch massive DDoS attacks *
+E) None of these
+EXP: It shows why default credentials on IoT devices are dangerous.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Amazon Echo, launched in 2014, popularised:
+A) Internet-connected vending machines
+B) Smartphone-based image recognition
+C) Semi-autonomous driving
+D) Voice-controlled smart-home IoT through Alexa *
+E) None of these
+EXP: Tesla Autopilot (2015) = semi-autonomous driving.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
+
+Q: Which statement about IoT communication protocols is NOT correct?
+A) Bluetooth and ZigBee are short-range technologies
+B) FTP is a lightweight protocol designed specifically for constrained IoT devices *
+C) CoAP is meant for constrained devices
+D) MQTT is lightweight IoT messaging
+E) None of these
+EXP: FTP is a general file-transfer protocol, not an IoT-specific lightweight protocol.
+Source: CA Mock – Office, Shortcuts & Emerging Tech (IBPS RRB SO)
