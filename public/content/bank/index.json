@@ -1,7 +1,7 @@
 {
- "version": "ea3c3f300c",
- "generated": "2026-12-06",
- "total": 6985,
+ "version": "7991ea2413",
+ "generated": "2026-12-07",
+ "total": 9599,
  "subjects": [
   {
    "subject": "computer-awareness",
@@ -67,6 +67,53 @@
     "cloud-emerging": "Cloud & Emerging Technologies",
     "data-warehousing": "Data Warehousing, Data Mining & ML",
     "computer-organization": "Computer Organization & Architecture"
+   }
+  },
+  {
+   "subject": "hindi",
+   "count": 2614,
+   "file": "hindi.1b4b103dfd.json",
+   "topics": {
+    "paryayvachi": 339,
+    "anekarthi": 13,
+    "vilom": 157,
+    "shrutisam": 32,
+    "ek-shabd": 229,
+    "muhavare": 176,
+    "lokokti": 98,
+    "vartani": 281,
+    "tatsam-tadbhav": 218,
+    "sandhi": 183,
+    "samas": 74,
+    "upsarg-pratyay": 73,
+    "vakya": 139,
+    "apathit": 138,
+    "cloze": 144,
+    "rikt-sthan": 67,
+    "punarvyavastha": 62,
+    "varn-kram": 130,
+    "shabdavali": 61
+   },
+   "titles": {
+    "paryayvachi": "पर्यायवाची शब्द",
+    "anekarthi": "अनेकार्थी शब्द",
+    "vilom": "विलोम शब्द",
+    "shrutisam": "श्रुतिसम-भिन्नार्थक शब्द",
+    "ek-shabd": "वाक्यांश के लिए एक शब्द",
+    "muhavare": "मुहावरे",
+    "lokokti": "लोकोक्तियाँ",
+    "vartani": "वर्तनी शुद्धि",
+    "tatsam-tadbhav": "तत्सम-तद्भव व शब्द-भेद",
+    "sandhi": "संधि",
+    "samas": "समास",
+    "upsarg-pratyay": "उपसर्ग व प्रत्यय",
+    "vakya": "वाक्य भेद व वाक्य शुद्धि",
+    "apathit": "अपठित गद्यांश",
+    "cloze": "गद्यांश में रिक्त स्थान (क्लोज़ टेस्ट)",
+    "rikt-sthan": "वाक्य में रिक्त स्थान की पूर्ति",
+    "punarvyavastha": "वाक्यांश व वाक्यों का क्रम",
+    "varn-kram": "वर्णमाला व शब्दकोश क्रम",
+    "shabdavali": "बैंकिंग व प्रशासनिक शब्दावली"
    }
   }
  ]
