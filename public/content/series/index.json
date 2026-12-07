@@ -1,7 +1,7 @@
 {
- "version": "c6847fe60b",
- "generated": "2026-12-06",
- "total": 5093,
+ "version": "9f6f4820c5",
+ "generated": "2026-12-07",
+ "total": 7156,
  "tests": [
   {
    "test": 1,
@@ -731,6 +731,447 @@
    "count": 184,
    "scored": 184,
    "file": "t081.75c633651e.json"
+  },
+  {
+   "test": 82,
+   "title": "सामान्य हिंदी – पर्यायवाची शब्द – टेस्ट 1",
+   "subject": "hindi",
+   "date": null,
+   "count": 47,
+   "scored": 47,
+   "file": "t082.da52e6dd2c.json"
+  },
+  {
+   "test": 83,
+   "title": "सामान्य हिंदी – पर्यायवाची शब्द – टेस्ट 2",
+   "subject": "hindi",
+   "date": null,
+   "count": 47,
+   "scored": 47,
+   "file": "t083.3b51eba5bc.json"
+  },
+  {
+   "test": 84,
+   "title": "सामान्य हिंदी – पर्यायवाची शब्द – टेस्ट 3",
+   "subject": "hindi",
+   "date": null,
+   "count": 47,
+   "scored": 47,
+   "file": "t084.6bc4a0e464.json"
+  },
+  {
+   "test": 85,
+   "title": "सामान्य हिंदी – पर्यायवाची शब्द – टेस्ट 4",
+   "subject": "hindi",
+   "date": null,
+   "count": 47,
+   "scored": 47,
+   "file": "t085.d1521eb863.json"
+  },
+  {
+   "test": 86,
+   "title": "सामान्य हिंदी – पर्यायवाची शब्द – टेस्ट 5",
+   "subject": "hindi",
+   "date": null,
+   "count": 47,
+   "scored": 47,
+   "file": "t086.4fb19f8784.json"
+  },
+  {
+   "test": 87,
+   "title": "सामान्य हिंदी – पर्यायवाची शब्द – टेस्ट 6",
+   "subject": "hindi",
+   "date": null,
+   "count": 47,
+   "scored": 47,
+   "file": "t087.8eb7f07b29.json"
+  },
+  {
+   "test": 88,
+   "title": "सामान्य हिंदी – पर्यायवाची शब्द – टेस्ट 7",
+   "subject": "hindi",
+   "date": null,
+   "count": 46,
+   "scored": 46,
+   "file": "t088.c2aa40f600.json"
+  },
+  {
+   "test": 89,
+   "title": "सामान्य हिंदी – अनेकार्थी शब्द",
+   "subject": "hindi",
+   "date": null,
+   "count": 13,
+   "scored": 13,
+   "file": "t089.1e96d09447.json"
+  },
+  {
+   "test": 90,
+   "title": "सामान्य हिंदी – विलोम शब्द – टेस्ट 1",
+   "subject": "hindi",
+   "date": null,
+   "count": 49,
+   "scored": 49,
+   "file": "t090.ca550a1e79.json"
+  },
+  {
+   "test": 91,
+   "title": "सामान्य हिंदी – विलोम शब्द – टेस्ट 2",
+   "subject": "hindi",
+   "date": null,
+   "count": 49,
+   "scored": 49,
+   "file": "t091.1abdd5e51d.json"
+  },
+  {
+   "test": 92,
+   "title": "सामान्य हिंदी – विलोम शब्द – टेस्ट 3",
+   "subject": "hindi",
+   "date": null,
+   "count": 48,
+   "scored": 48,
+   "file": "t092.b7fbe30772.json"
+  },
+  {
+   "test": 93,
+   "title": "सामान्य हिंदी – श्रुतिसम-भिन्नार्थक शब्द",
+   "subject": "hindi",
+   "date": null,
+   "count": 32,
+   "scored": 32,
+   "file": "t093.5879b96c0e.json"
+  },
+  {
+   "test": 94,
+   "title": "सामान्य हिंदी – वाक्यांश के लिए एक शब्द – टेस्ट 1",
+   "subject": "hindi",
+   "date": null,
+   "count": 42,
+   "scored": 42,
+   "file": "t094.37675bbbc3.json"
+  },
+  {
+   "test": 95,
+   "title": "सामान्य हिंदी – वाक्यांश के लिए एक शब्द – टेस्ट 2",
+   "subject": "hindi",
+   "date": null,
+   "count": 42,
+   "scored": 42,
+   "file": "t095.601378da89.json"
+  },
+  {
+   "test": 96,
+   "title": "सामान्य हिंदी – वाक्यांश के लिए एक शब्द – टेस्ट 3",
+   "subject": "hindi",
+   "date": null,
+   "count": 42,
+   "scored": 42,
+   "file": "t096.13d805a5f7.json"
+  },
+  {
+   "test": 97,
+   "title": "सामान्य हिंदी – वाक्यांश के लिए एक शब्द – टेस्ट 4",
+   "subject": "hindi",
+   "date": null,
+   "count": 42,
+   "scored": 42,
+   "file": "t097.077efd1481.json"
+  },
+  {
+   "test": 98,
+   "title": "सामान्य हिंदी – वाक्यांश के लिए एक शब्द – टेस्ट 5",
+   "subject": "hindi",
+   "date": null,
+   "count": 41,
+   "scored": 41,
+   "file": "t098.fc7060d6c0.json"
+  },
+  {
+   "test": 99,
+   "title": "सामान्य हिंदी – मुहावरे – टेस्ट 1",
+   "subject": "hindi",
+   "date": null,
+   "count": 41,
+   "scored": 41,
+   "file": "t099.6e1ab35019.json"
+  },
+  {
+   "test": 100,
+   "title": "सामान्य हिंदी – मुहावरे – टेस्ट 2",
+   "subject": "hindi",
+   "date": null,
+   "count": 41,
+   "scored": 41,
+   "file": "t100.0ccbc8a12a.json"
+  },
+  {
+   "test": 101,
+   "title": "सामान्य हिंदी – मुहावरे – टेस्ट 3",
+   "subject": "hindi",
+   "date": null,
+   "count": 41,
+   "scored": 41,
+   "file": "t101.f8ac05f0f3.json"
+  },
+  {
+   "test": 102,
+   "title": "सामान्य हिंदी – मुहावरे – टेस्ट 4",
+   "subject": "hindi",
+   "date": null,
+   "count": 40,
+   "scored": 40,
+   "file": "t102.e2327bff93.json"
+  },
+  {
+   "test": 103,
+   "title": "सामान्य हिंदी – लोकोक्तियाँ – टेस्ट 1",
+   "subject": "hindi",
+   "date": null,
+   "count": 47,
+   "scored": 47,
+   "file": "t103.fcebd555f8.json"
+  },
+  {
+   "test": 104,
+   "title": "सामान्य हिंदी – लोकोक्तियाँ – टेस्ट 2",
+   "subject": "hindi",
+   "date": null,
+   "count": 47,
+   "scored": 47,
+   "file": "t104.3b0516f93d.json"
+  },
+  {
+   "test": 105,
+   "title": "सामान्य हिंदी – वर्तनी शुद्धि – टेस्ट 1",
+   "subject": "hindi",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t105.2a7fa90cc1.json"
+  },
+  {
+   "test": 106,
+   "title": "सामान्य हिंदी – वर्तनी शुद्धि – टेस्ट 2",
+   "subject": "hindi",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t106.0e1308af31.json"
+  },
+  {
+   "test": 107,
+   "title": "सामान्य हिंदी – वर्तनी शुद्धि – टेस्ट 3",
+   "subject": "hindi",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t107.03ae1aff68.json"
+  },
+  {
+   "test": 108,
+   "title": "सामान्य हिंदी – वर्तनी शुद्धि – टेस्ट 4",
+   "subject": "hindi",
+   "date": null,
+   "count": 50,
+   "scored": 50,
+   "file": "t108.b393bcbf3f.json"
+  },
+  {
+   "test": 109,
+   "title": "सामान्य हिंदी – वर्तनी शुद्धि – टेस्ट 5",
+   "subject": "hindi",
+   "date": null,
+   "count": 49,
+   "scored": 49,
+   "file": "t109.7df7c3f731.json"
+  },
+  {
+   "test": 110,
+   "title": "सामान्य हिंदी – तत्सम-तद्भव व शब्द-भेद – टेस्ट 1",
+   "subject": "hindi",
+   "date": null,
+   "count": 43,
+   "scored": 43,
+   "file": "t110.f4f4323f24.json"
+  },
+  {
+   "test": 111,
+   "title": "सामान्य हिंदी – तत्सम-तद्भव व शब्द-भेद – टेस्ट 2",
+   "subject": "hindi",
+   "date": null,
+   "count": 43,
+   "scored": 43,
+   "file": "t111.9bfaf7f8a0.json"
+  },
+  {
+   "test": 112,
+   "title": "सामान्य हिंदी – तत्सम-तद्भव व शब्द-भेद – टेस्ट 3",
+   "subject": "hindi",
+   "date": null,
+   "count": 43,
+   "scored": 43,
+   "file": "t112.b0e6de76f8.json"
+  },
+  {
+   "test": 113,
+   "title": "सामान्य हिंदी – तत्सम-तद्भव व शब्द-भेद – टेस्ट 4",
+   "subject": "hindi",
+   "date": null,
+   "count": 43,
+   "scored": 43,
+   "file": "t113.45b47d2c46.json"
+  },
+  {
+   "test": 114,
+   "title": "सामान्य हिंदी – तत्सम-तद्भव व शब्द-भेद – टेस्ट 5",
+   "subject": "hindi",
+   "date": null,
+   "count": 39,
+   "scored": 39,
+   "file": "t114.6f21445be8.json"
+  },
+  {
+   "test": 115,
+   "title": "सामान्य हिंदी – संधि – टेस्ट 1",
+   "subject": "hindi",
+   "date": null,
+   "count": 46,
+   "scored": 46,
+   "file": "t115.8aa33ee9b3.json"
+  },
+  {
+   "test": 116,
+   "title": "सामान्य हिंदी – संधि – टेस्ट 2",
+   "subject": "hindi",
+   "date": null,
+   "count": 46,
+   "scored": 46,
+   "file": "t116.e3e27a6e73.json"
+  },
+  {
+   "test": 117,
+   "title": "सामान्य हिंदी – संधि – टेस्ट 3",
+   "subject": "hindi",
+   "date": null,
+   "count": 46,
+   "scored": 46,
+   "file": "t117.84a8b468e3.json"
+  },
+  {
+   "test": 118,
+   "title": "सामान्य हिंदी – संधि – टेस्ट 4",
+   "subject": "hindi",
+   "date": null,
+   "count": 45,
+   "scored": 45,
+   "file": "t118.8799367e02.json"
+  },
+  {
+   "test": 119,
+   "title": "सामान्य हिंदी – समास – टेस्ट 1",
+   "subject": "hindi",
+   "date": null,
+   "count": 37,
+   "scored": 37,
+   "file": "t119.ff87486099.json"
+  },
+  {
+   "test": 120,
+   "title": "सामान्य हिंदी – समास – टेस्ट 2",
+   "subject": "hindi",
+   "date": null,
+   "count": 37,
+   "scored": 37,
+   "file": "t120.8b8d9a2c4d.json"
+  },
+  {
+   "test": 121,
+   "title": "सामान्य हिंदी – उपसर्ग व प्रत्यय – टेस्ट 1",
+   "subject": "hindi",
+   "date": null,
+   "count": 36,
+   "scored": 36,
+   "file": "t121.32f7173419.json"
+  },
+  {
+   "test": 122,
+   "title": "सामान्य हिंदी – उपसर्ग व प्रत्यय – टेस्ट 2",
+   "subject": "hindi",
+   "date": null,
+   "count": 35,
+   "scored": 35,
+   "file": "t122.2626130a91.json"
+  },
+  {
+   "test": 123,
+   "title": "सामान्य हिंदी – वाक्य भेद व वाक्य शुद्धि – टेस्ट 1",
+   "subject": "hindi",
+   "date": null,
+   "count": 41,
+   "scored": 41,
+   "file": "t123.a1aa74ed65.json"
+  },
+  {
+   "test": 124,
+   "title": "सामान्य हिंदी – वाक्य भेद व वाक्य शुद्धि – टेस्ट 2",
+   "subject": "hindi",
+   "date": null,
+   "count": 41,
+   "scored": 41,
+   "file": "t124.a40d5fb05c.json"
+  },
+  {
+   "test": 125,
+   "title": "सामान्य हिंदी – वाक्य भेद व वाक्य शुद्धि – टेस्ट 3",
+   "subject": "hindi",
+   "date": null,
+   "count": 41,
+   "scored": 41,
+   "file": "t125.53eb8d84f9.json"
+  },
+  {
+   "test": 126,
+   "title": "सामान्य हिंदी – वर्णमाला व शब्दकोश क्रम – टेस्ट 1",
+   "subject": "hindi",
+   "date": null,
+   "count": 36,
+   "scored": 36,
+   "file": "t126.c31b4d7bbf.json"
+  },
+  {
+   "test": 127,
+   "title": "सामान्य हिंदी – वर्णमाला व शब्दकोश क्रम – टेस्ट 2",
+   "subject": "hindi",
+   "date": null,
+   "count": 36,
+   "scored": 36,
+   "file": "t127.803710679a.json"
+  },
+  {
+   "test": 128,
+   "title": "सामान्य हिंदी – वर्णमाला व शब्दकोश क्रम – टेस्ट 3",
+   "subject": "hindi",
+   "date": null,
+   "count": 34,
+   "scored": 34,
+   "file": "t128.31142de2bd.json"
+  },
+  {
+   "test": 129,
+   "title": "सामान्य हिंदी – बैंकिंग व प्रशासनिक शब्दावली – टेस्ट 1",
+   "subject": "hindi",
+   "date": null,
+   "count": 31,
+   "scored": 31,
+   "file": "t129.61a18a66a8.json"
+  },
+  {
+   "test": 130,
+   "title": "सामान्य हिंदी – बैंकिंग व प्रशासनिक शब्दावली – टेस्ट 2",
+   "subject": "hindi",
+   "date": null,
+   "count": 30,
+   "scored": 30,
+   "file": "t130.99cce7c633.json"
   }
  ]
 }

@@ -124,7 +124,8 @@ def write_hashed(folder: Path, stem: str, data) -> str:
 
 
 def norm(s):
-    return re.sub(r'[^a-z0-9]', '', s.lower())
+    # \W keeps letters of every script (Devanagari vowel signs are \W, so keep the Mn/Mc range too)
+    return re.sub(r'[^\w\u0900-\u097F]|_', '', s.lower())
 
 
 def main():
@@ -152,7 +153,7 @@ def main():
         for n, p in enumerate(parsed, 1):
             if p['ctx'] is None:
                 errors.append(f'{f.name}:{p["line"]}: question before the first "## topic | Title" line')
-            k = norm(p['stem'])
+            k = norm(p['stem']) + '|' + '|'.join(sorted(norm(o) for o in p['options']))
             if k in seen:
                 warnings.append(f'{f.name}:{p["line"]}: same question as {seen[k]}')
             seen[k] = f'{f.name}:{p["line"]}'

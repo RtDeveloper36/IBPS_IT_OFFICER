@@ -14,5 +14,13 @@
   "code": "PK",
   "color": "#2563eb",
   "order": 1
+ },
+ {
+  "id": "hindi",
+  "name": "सामान्य हिंदी (General Hindi)",
+  "short": "Hindi",
+  "code": "HI",
+  "color": "#ea580c",
+  "order": 2
  }
 ]

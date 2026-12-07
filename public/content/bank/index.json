@@ -1,7 +1,7 @@
 {
- "version": "ea3c3f300c",
- "generated": "2026-12-06",
- "total": 6985,
+ "version": "cff8fa1976",
+ "generated": "2026-12-07",
+ "total": 9048,
  "subjects": [
   {
    "subject": "computer-awareness",
@@ -67,6 +67,45 @@
     "cloud-emerging": "Cloud & Emerging Technologies",
     "data-warehousing": "Data Warehousing, Data Mining & ML",
     "computer-organization": "Computer Organization & Architecture"
+   }
+  },
+  {
+   "subject": "hindi",
+   "count": 2063,
+   "file": "hindi.4a3205efcd.json",
+   "topics": {
+    "paryayvachi": 328,
+    "anekarthi": 13,
+    "vilom": 146,
+    "shrutisam": 32,
+    "ek-shabd": 209,
+    "muhavare": 163,
+    "lokokti": 94,
+    "vartani": 249,
+    "tatsam-tadbhav": 211,
+    "sandhi": 183,
+    "samas": 74,
+    "upsarg-pratyay": 71,
+    "vakya": 123,
+    "varn-kram": 106,
+    "shabdavali": 61
+   },
+   "titles": {
+    "paryayvachi": "पर्यायवाची शब्द",
+    "anekarthi": "अनेकार्थी शब्द",
+    "vilom": "विलोम शब्द",
+    "shrutisam": "श्रुतिसम-भिन्नार्थक शब्द",
+    "ek-shabd": "वाक्यांश के लिए एक शब्द",
+    "muhavare": "मुहावरे",
+    "lokokti": "लोकोक्तियाँ",
+    "vartani": "वर्तनी शुद्धि",
+    "tatsam-tadbhav": "तत्सम-तद्भव व शब्द-भेद",
+    "sandhi": "संधि",
+    "samas": "समास",
+    "upsarg-pratyay": "उपसर्ग व प्रत्यय",
+    "vakya": "वाक्य भेद व वाक्य शुद्धि",
+    "varn-kram": "वर्णमाला व शब्दकोश क्रम",
+    "shabdavali": "बैंकिंग व प्रशासनिक शब्दावली"
    }
   }
  ]
