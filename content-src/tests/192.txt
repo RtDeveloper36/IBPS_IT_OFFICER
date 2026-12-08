@@ -1,0 +1,274 @@
+TITLE: Professional Knowledge – Emerging Technologies – Test 1
+SUBJECT: pro-knowledge
+
+Q: A cloud environment that provides facilities for application development, testing,
+deployment, and hosting is known as:
+A) IaaS
+B) PaaS *
+C) SaaS
+D) DaaS
+E) NaaS
+EXP: [Unverified: answer worked out by Claude, not given in the source] PaaS provides a platform for developing, testing, deploying and hosting applications.
+Source: IBPS RRB SO IT - PYQs
+
+Q: A bank's IT administrator provisions additional virtual machines from a cloud portal
+without contacting the cloud provider's staff.
+Which cloud characteristic is primarily demonstrated?
+A) Broad network access
+B) Resource pooling
+C) On-demand self-service *
+D) Measured service
+E) Community cloud
+EXP: [Unverified: answer worked out by Claude, not given in the source] Self-provisioning without provider staff = on-demand self-service.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A company rents virtual machines, storage and networking from a cloud provider.
+The company installs and manages its own operating system and applications.
+Which service model is this?
+A) SaaS
+B) PaaS
+C) IaaS *
+D) Community Cloud
+E) FaaS only
+EXP: [Unverified: answer worked out by Claude, not given in the source] Renting VMs and managing the OS yourself = IaaS.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Google App Engine is commonly classified as:
+A) IaaS
+B) PaaS *
+C) SaaS
+D) Private cloud
+E) Community cloud
+EXP: [Unverified: answer worked out by Claude, not given in the source] Google App Engine is PaaS.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A large bank operates a cloud infrastructure exclusively for its own organizational
+use, with resources dedicated to that organization.
+This is:
+A) Public cloud
+B) Private cloud *
+C) Community cloud
+D) Hybrid cloud
+E) Multi-cloud by definition
+EXP: [Unverified: answer worked out by Claude, not given in the source] Infrastructure dedicated to one organisation = private cloud.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A cloud customer can provision computing resources automatically whenever
+required without requiring direct human interaction with the service provider.
+Which characteristic is being described?
+A) On-demand self-service *
+B) Broad network access
+C) Resource pooling
+D) Measured service
+E) Fault tolerance
+EXP: [Unverified: answer worked out by Claude, not given in the source] Provisioning without human interaction is on-demand self-service.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A bank uses a cloud-hosted CRM application through a web browser. The provider
+manages the application, infrastructure, operating system, and platform.
+Which cloud service model is this?
+A) IaaS
+B) PaaS
+C) SaaS *
+D) Bare-metal hosting
+E) Private networking
+EXP: [Unverified: answer worked out by Claude, not given in the source] A browser-based app fully managed by the provider is SaaS.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Which sequence correctly represents the increasing level of application-management
+responsibility generally given to the customer?
+A) SaaS → PaaS → IaaS *
+B) IaaS → PaaS → SaaS
+C) SaaS → IaaS → PaaS
+D) PaaS → SaaS → IaaS
+E) IaaS → SaaS → PaaS
+EXP: [Unverified: answer worked out by Claude, not given in the source] The customer manages least in SaaS, more in PaaS and most in IaaS.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A financial organization keeps highly sensitive workloads within its own controlled
+cloud environment but uses a public cloud for additional capacity during periods of
+high demand.
+Which deployment model best describes this arrangement?
+A) Public Cloud
+B) Private Cloud
+C) Hybrid Cloud *
+D) Community Cloud
+E) Local-only computing
+EXP: [Unverified: answer worked out by Claude, not given in the source] Private plus public bursting = hybrid cloud.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: An IoT system uses a low-power wireless communication technology to connect
+multiple devices over short distances. It is particularly useful for smart homes and home
+automation networks.
+Which communication technology is most suitable?
+A) Zigbee *
+B) Fibre Channel
+C) Ethernet WAN
+D) SMTP
+E) FTP
+EXP: [Unverified: answer worked out by Claude, not given in the source] Zigbee is low-power short-range home automation.
+Source: IBPS RRB SCALE-2-3 YT - Emerging Technologies
+
+Q: A bank wants to divide its customers into different groups based on their spending
+habits, transaction frequency and account balances.
+The dataset does not contain predefined customer categories.
+Which machine learning technique would be most suitable?
+A) Supervised Learning
+B) Unsupervised Learning *
+C) Reinforcement Learning
+D) Association Rule Learning
+E) Federated Learning
+EXP: [Unverified: answer worked out by Claude, not given in the source] Grouping without labels is unsupervised.
+Source: IBPS RRB SCALE-2-3 YT - Emerging Technologies
+
+Q: A software company provides customers with virtual machines, networking and
+storage facilities through the internet. Customers manage the operating systems and
+applications installed on this infrastructure.
+Which cloud service model is being offered?
+A) SaaS
+B) PaaS
+C) IaaS *
+D) DBaaS
+E) FaaS
+EXP: [Unverified: answer worked out by Claude, not given in the source] VMs, network and storage with customer-managed OS = IaaS.
+Source: IBPS RRB SCALE-2-3 YT - Emerging Technologies
+
+Q: An AI system is developed to perform a specific task, such as identifying fraudulent
+credit card transactions or recommending banking products. It cannot independently
+perform unrelated intellectual tasks outside its designated purpose.
+Which category of AI does this system represent?
+A) Artificial General Intelligence
+B) Artificial Super Intelligence
+C) Narrow Artificial Intelligence *
+D) Strong Artificial Intelligence
+E) Cognitive Super Intelligence
+EXP: [Unverified: answer worked out by Claude, not given in the source] A single-purpose AI is narrow AI.
+Source: IBPS RRB SCALE-2-3 YT - Emerging Technologies
+
+Q: A smart home monitoring system sends small messages from connected sensors to a
+central broker. The communication protocol is lightweight and follows a publish-
+subscribe messaging model.
+Which IoT communication protocol is being used?
+A) FTP
+B) SMTP
+C) MQTT *
+D) POP3
+E) Telnet
+EXP: [Unverified: answer worked out by Claude, not given in the source] MQTT uses publish-subscribe via a broker.
+Source: IBPS RRB SCALE-2-3 YT - Emerging Technologies
+
+Q: A bank develops a model to classify credit card transactions into two categories:
+fraudulent and legitimate. The model learns from historical transactions with predefined
+labels.
+Which Machine Learning task is being performed?
+A) Regression
+B) Classification *
+C) Clustering
+D) Dimensionality Reduction
+E) Reinforcement Learning
+EXP: [Unverified: answer worked out by Claude, not given in the source] Labelled two-category prediction is classification.
+Source: IBPS RRB SCALE-2-3 YT - Emerging Technologies
+
+Q: A cloud infrastructure administrator uses a service that distributes incoming network
+traffic across multiple servers to prevent any single server from becoming overloaded.
+Which technology performs this function?
+A) Firewall
+B) Load Balancer *
+C) Hypervisor
+D) Compiler
+E) Proxy Server
+EXP: [Unverified: answer worked out by Claude, not given in the source] Load balancers distribute traffic.
+Source: IBPS RRB SCALE-2-3 YT - Emerging Technologies
+
+Q: A bank wants to improve the accuracy of its loan approval prediction system.
+Instead of depending on a single decision tree, it combines predictions from multiple
+decision trees.
+Which algorithm uses this approach?
+A) Linear Regression
+B) Random Forest *
+C) K-Means
+D) Naive Bayes
+E) KNN
+EXP: [Unverified: answer worked out by Claude, not given in the source] Random Forest combines many decision trees.
+Source: IBPS RRB SCALE-2-3 YT - Emerging Technologies
+
+Q: An intelligent banking system learns to make decisions by performing actions and
+receiving rewards or penalties based on its performance.
+Which machine learning approach follows this learning mechanism?
+A) Supervised Learning
+B) Unsupervised Learning
+C) Reinforcement Learning *
+D) Batch Learning
+E) Transfer Learning
+EXP: [Unverified: answer worked out by Claude, not given in the source] Rewards and penalties = reinforcement learning.
+Source: IBPS RRB SCALE-2-3 YT - Emerging Technologies
+
+Q: A bank uses a generative AI-based application to prepare customer email responses,
+summarize financial reports and generate text based on user instructions.
+Which of the following best describes Generative AI?
+A) It only stores historical information.
+B) It generates new content based on patterns learned from training data. *
+C) It only performs database backup operations.
+D) It exclusively detects hardware failures.
+E) It converts physical devices into virtual machines.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Generative AI creates new content from learned patterns.
+Source: IBPS RRB SCALE-2-3 YT - Emerging Technologies
+
+Q: A financial organization uses a multilayer neural network to analyze complex
+financial data, identify patterns and make predictions.
+Which technology is most closely associated with the use of multiple layers of artificial
+neural networks?
+A) Data Mining
+B) Deep Learning *
+C) Blockchain
+D) Cloud Computing
+E) Data Encryption
+EXP: [Unverified: answer worked out by Claude, not given in the source] Multi-layer neural networks = deep learning.
+Source: IBPS RRB SCALE-2-3 YT - Emerging Technologies
+
+Q: A developer wants to build, test and deploy a banking application without managing
+the underlying servers, operating systems and networking infrastructure.
+Which cloud service model provides a platform for application development and
+deployment?
+A) Infrastructure as a Service
+B) Platform as a Service *
+C) Software as a Service
+D) Storage as a Service
+E) Hardware as a Service
+EXP: [Unverified: answer worked out by Claude, not given in the source] PaaS provides a development and deployment platform.
+Source: IBPS RRB SCALE-2-3 YT - Emerging Technologies
+
+Q: A government-owned bank wants to use cloud infrastructure that is exclusively
+dedicated to its own organization and offers greater control over its IT environment.
+Which cloud deployment model would be most appropriate?
+A) Public Cloud
+B) Private Cloud *
+C) Community Cloud
+D) Open Cloud
+E) Shared Public Cloud
+EXP: [Unverified: answer worked out by Claude, not given in the source] A dedicated environment = private cloud.
+Source: IBPS RRB SCALE-2-3 YT - Emerging Technologies
+
+Q: A banking consortium implements a distributed ledger system in which transaction
+records are shared among participating institutions without requiring a single central
+database administrator.
+Which technology is the broader concept that includes blockchain as one of its
+implementations?
+A) Distributed Ledger Technology *
+B) Relational Database Technology
+C) File Transfer Technology
+D) Virtual Desktop Infrastructure
+E) Operating System Technology
+EXP: [Unverified: answer worked out by Claude, not given in the source] Blockchain is a kind of DLT.
+Source: IBPS RRB SCALE-2-3 YT - Emerging Technologies
+
+Q: Several banks jointly establish a blockchain network to exchange trade finance
+information. No single bank has complete control over the network.
+Which blockchain model is most suitable for this arrangement?
+A) Public Blockchain
+B) Private Blockchain
+C) Consortium Blockchain *
+D) Standalone Blockchain
+E) Centralised Database
+EXP: [Unverified: answer worked out by Claude, not given in the source] Jointly governed by several banks = consortium blockchain.
+Source: IBPS RRB SCALE-2-3 YT - Emerging Technologies

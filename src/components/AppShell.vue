@@ -5,7 +5,7 @@ import { useRoute } from 'vue-router'
 import { useApp } from '@/stores/app'
 import { dueCounts } from '@/lib/progress'
 import {
-  House, FileStack, RotateCcw, BookOpen, Bookmark, Search, Settings, Sun, Moon, Monitor, ClipboardCheck, History, MoreHorizontal, Sparkles, ClipboardList } from 'lucide-vue-next'
+  House, FileStack, RotateCcw, BookOpen, Bookmark, Search, Settings, Sun, Moon, Monitor, ClipboardCheck, History, MoreHorizontal, Sparkles, ClipboardList, BriefcaseBusiness } from 'lucide-vue-next'
 import InstallBanner from './InstallBanner.vue'
 
 const app = useApp()
@@ -26,6 +26,7 @@ const nav = [
   { to: '/bookmarks', label: 'Bookmarks', icon: Bookmark },
   { to: '/search', label: 'Search', icon: Search },
   { to: '/settings', label: 'Settings', icon: Settings },
+  { to: '/professional', label: 'Professional Knowledge', short: 'Prof. Knowledge', icon: BriefcaseBusiness },
 ]
 const bottom = [nav[0], nav[1], nav[2], nav[3]]
 const more = nav.slice(4)

@@ -1,0 +1,204 @@
+TITLE: Professional Knowledge – Computer Organization & Architecture – Test 3
+SUBJECT: pro-knowledge
+
+Q: Which phase of a compiler is primarily responsible for converting a sequence of
+characters in source code into tokens such as identifiers, keywords, operators, and
+constants?
+A) Syntax Analysis
+B) Lexical Analysis *
+C) Semantic Analysis
+D) Code Generation
+E) Linking
+EXP: [Unverified: answer worked out by Claude, not given in the source] Lexical analysis turns characters into tokens.
+Source: IBPS SO (IT) 2026(MAINS) - YT- COA
+
+Q: Which phase of the instruction cycle involves reading the instruction's effective
+address from main memory when indirect addressing mode is utilized?
+A) Decode Phase
+B) Fetch Phase
+C) Write-Back Phase
+D) Execute Phase
+E) Indirect Memory Access Phase *
+EXP: [Unverified: answer worked out by Claude, not given in the source] With indirect addressing, an extra indirect (memory-access) cycle reads the effective address after decode.
+Source: IBPS SO (IT) 2026(MAINS) - YT- COA
+
+Q: Why is Static RAM (SRAM) preferred over Dynamic RAM (DRAM) for building CPU Level
+1 and Level 2 cache memories?
+A) SRAM uses storage capacitors that reduce power dissipation at high frequencies.
+B) SRAM achieves higher bit density per unit chip area than DRAM.
+C) SRAM retains data permanently when system main power is removed.
+D) SRAM is substantially cheaper per gigabyte than DRAM.
+E) SRAM uses flip-flops, offering significantly lower access latency and requiring no refresh cycles. *
+EXP: [Unverified: answer worked out by Claude, not given in the source] SRAM uses flip-flops: faster and no refresh, though costlier and less dense.
+Source: IBPS SO (IT) 2026(MAINS) - YT- COA
+
+Q: What is the primary function of a Linker in the software compilation and
+execution pipeline?
+A) Optimizing assembly language instructions to maximize CPU pipeline throughput.
+B) Translating source code directly into high-level bytecode instructions.
+C) Resolving external symbol references across multiple object files and libraries to produce an executable. *
+D) Parsing header file declarations to check function signature parameters.
+E) Loading executable binaries into physical RAM and setting up stack memory space.
+EXP: [Unverified: answer worked out by Claude, not given in the source] The linker resolves external symbols across object files and libraries into an executable.
+Source: IBPS SO (IT) 2026(MAINS) - YT- COA
+
+Q: Which type of Loader performs address relocation dynamically at runtime when an
+executable file is loaded into memory?
+A) Bootstrap Loader
+B) Linkage Editor Loader
+C) Compile-and-Go Loader
+D) Absolute Loader
+E) Relocating (Relocatable) Loader *
+EXP: [Unverified: answer worked out by Claude, not given in the source] A relocating loader adjusts addresses when the program is loaded.
+Source: IBPS SO (IT) 2026(MAINS) - YT- COA
+
+Q: Which of the following CPU components is primarily responsible for performing
+arithmetic and logical operations?
+A) Control Unit
+B) Program Counter
+C) ALU *
+D) Instruction Register
+E) Memory Address Register
+EXP: [Unverified: answer worked out by Claude, not given in the source] The ALU performs arithmetic and logic operations.
+Source: IBPS SO (IT) 2026(MAINS) - YT- COA
+
+Q: Which phase can eliminate redundant computations and improve the efficiency of
+generated code?
+A) Lexical Analysis
+B) Syntax Analysis
+C) Code Optimization *
+D) Linking
+E) Loading
+EXP: [Unverified: answer worked out by Claude, not given in the source] Code optimization removes redundant computations.
+Source: IBPS SO (IT) 2026(MAINS) - YT- COA
+
+Q: An executable program has been successfully linked. Before execution, the
+program must be placed into appropriate memory locations and required
+relocation/address adjustments may need to be performed.
+Which component primarily performs this task?
+A) Linker
+B) Loader *
+C) Parser
+D) Assembler
+E) Lexical Analyzer
+EXP: [Unverified: answer worked out by Claude, not given in the source] The loader places the program in memory and performs relocation.
+Source: IBPS SO (IT) 2026(MAINS) - YT- COA
+
+Q: A CPU receives an instruction to add two numbers stored in registers and store the
+result in another register. Which CPU component primarily performs the arithmetic
+addition?
+A) Control Unit
+B) Arithmetic Logic Unit *
+C) Program Counter
+D) Instruction Register
+E) Memory Address Register
+EXP: [Unverified: answer worked out by Claude, not given in the source] The ALU performs the addition.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: During instruction execution, the CPU retrieves an instruction from main memory
+and places it into the Instruction Register.
+Which phase of the instruction cycle is being performed?
+A) Decode
+B) Execute
+C) Fetch *
+D) Interrupt
+E) Write Back
+EXP: [Unverified: answer worked out by Claude, not given in the source] Bringing the instruction into the IR is fetch.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: During instruction execution, the CPU fetches an instruction from memory. Which
+register generally holds that instruction after it has been fetched?
+A) Program Counter
+B) Instruction Register *
+C) MDR
+D) MAR
+E) AC
+EXP: [Unverified: answer worked out by Claude, not given in the source] The fetched instruction goes into the IR.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A processor uses a small set of simple instructions, most of which execute
+in a single clock cycle. It also follows a load-store architecture, where only load
+and store instructions access memory.
+Which architecture does it most likely use?
+A) CISC
+B) RISC *
+C) VLIW
+D) EPIC
+E) SIMD
+EXP: [Unverified: answer worked out by Claude, not given in the source] Simple single-cycle instructions with load-store = RISC.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A CPU frequently accesses the same instructions and data while executing a
+program. Which memory principle helps explain why cache memory improves
+performance in this situation?
+A) Fragmentation
+B) Locality of reference *
+C) Deadlock
+D) Paging only
+E) Encryption
+EXP: [Unverified: answer worked out by Claude, not given in the source] Repeated access to the same data = locality of reference.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A bank has ten physical servers, each running a separate application but using only
+a small percentage of its available CPU and memory. The IT department wants to
+consolidate workloads onto fewer physical servers while maintaining isolation
+between applications.
+Which technology is most appropriate?
+A) Data Mining
+B) Virtualization *
+C) Load Balancing only
+D) Encryption
+E) Data Deduplication
+EXP: [Unverified: answer worked out by Claude, not given in the source] Virtualization consolidates isolated workloads.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A bank's database server has 32 GB of RAM and a 2 TB SSD. Which statement
+correctly distinguishes these two memory/storage components?
+A) Both are volatile primary memory.
+B) RAM provides working memory, while the SSD provides non-volatile persistent storage. *
+C) SSD is always faster than CPU cache.
+D) RAM retains all data after power failure.
+E) SSD is used exclusively to store CPU registers.
+EXP: [Unverified: answer worked out by Claude, not given in the source] RAM is working memory; SSD is persistent storage.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Which of the following correctly represents the general memory hierarchy from fastest to
+slowest?
+A) Hard disk → RAM → Cache → Registers
+B) Registers → Cache → RAM → Secondary storage *
+C) RAM → Hard disk → Registers → Cache
+D) Cache → Hard disk → Registers → RAM
+E) Secondary storage → Registers → RAM → Cache
+EXP: [Unverified: answer worked out by Claude, not given in the source] Registers → Cache → RAM → Secondary storage.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A CPU performs an arithmetic operation and temporarily stores its intermediate
+result before using it in another operation. Which register is traditionally associated
+with this role?
+A) Accumulator *
+B) Program Counter
+C) Instruction Register
+D) Memory Address Register
+E) Stack Pointer
+EXP: [Unverified: answer worked out by Claude, not given in the source] The accumulator holds intermediate results.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Which cache mapping technique generally offers the simplest hardware
+implementation but can suffer from conflict misses when multiple memory blocks map to
+the same cache line?
+A) Fully associative mapping
+B) Direct mapping *
+C) Four-way set-associative mapping
+D) Virtual memory mapping
+E) Page replacement mapping
+EXP: [Unverified: answer worked out by Claude, not given in the source] Direct mapping is simplest but prone to conflict misses.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: What is the primary purpose of cache mapping in computer architecture?
+A) To decide how blocks of main memory are placed into cache lines *
+B) To translate domain names into IP addresses
+C) To allocate CPU time among processes
+D) To convert source code into machine code
+E) To encrypt files stored on secondary storage
+EXP: [Unverified: answer worked out by Claude, not given in the source] Cache mapping places memory blocks into cache lines.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2

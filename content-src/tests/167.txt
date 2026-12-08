@@ -1,0 +1,295 @@
+TITLE: Professional Knowledge – Operating System – Test 3
+SUBJECT: pro-knowledge
+
+Q: Which of the following page replacement algorithms can suffer from Belady's
+Anomaly, in which increasing the number of page frames can result in an increase in
+page faults?
+A) Least Recently Used (LRU)
+B) Most Recently Used (MRU)
+C) First-In, First-Out (FIFO) *
+D) Least Frequently Used (LFU)
+E) Optimal Page Replacement (OPT)
+EXP: [Unverified: answer worked out by Claude, not given in the source] FIFO can show Belady's anomaly.
+Source: IBPS RRB SO (IT) - Operating System
+
+Q: What software engineering problem occurs when a high-priority process is blocked
+waiting for a resource held by a low-priority process, while medium-priority processes
+continue to execute and prevent the low-priority process from releasing the resource?
+A) Thrashing
+B) Belady's Anomaly
+C) Busy Waiting
+D) Priority Inversion *
+E) Convoy Effect
+EXP: [Unverified: answer worked out by Claude, not given in the source] This is priority inversion.
+Source: IBPS RRB SO (IT) - Operating System
+
+Q: Which memory management scheme divides a process's logical address space into
+variable-sized units corresponding to logical program components, such as functions,
+objects, code, data, and stacks?
+A) Overlay-Based Swapping
+B) Inverted Page Tables
+C) Fixed Partitioning
+D) Segmentation *
+E) Paging
+EXP: [Unverified: answer worked out by Claude, not given in the source] Segmentation uses variable-sized logical segments.
+Source: IBPS RRB SO (IT) - Operating System
+
+Q: Which scheduler is primarily responsible for selecting processes from the job pool on
+secondary storage and admitting them into main memory?
+A) Short-term scheduler
+B) Medium-term scheduler
+C) Long-term scheduler *
+D) I/O scheduler
+E) Dispatcher
+EXP: [Unverified: answer worked out by Claude, not given in the source] The long-term (job) scheduler admits jobs from the job pool into memory.
+Source: IBPS RRB SO (IT) - Operating System
+
+Q: What is the primary purpose of the Translation Lookaside Buffer (TLB) in virtual
+memory management?
+A) To synchronize process scheduling across multiple processor cores.
+B) To act as a high-speed associative cache for recently used virtual-to-physical address translations. *
+C) To detect deadlocks in multithreaded programs.
+D) To increase the data transfer speed of secondary storage used for swapping.
+E) To eliminate the need for page replacement algorithms.
+EXP: [Unverified: answer worked out by Claude, not given in the source] The TLB caches recent virtual-to-physical page translations.
+Source: IBPS RRB SO (IT) - Operating System
+
+Q: A process is executing when its time quantum expires. The scheduler selects another
+ready process.
+Which information is most appropriately associated with the first process's Process
+Control Block (PCB)?
+A) Only the source code and executable file path.
+B) Only the physical addresses of all files accessed by the process.
+C) Process state, saved CPU context, scheduling information, and memory-management information. *
+D) The complete contents of every disk sector accessible to the process.
+E) Only the process's priority and its program's total source-code length.
+EXP: [Unverified: answer worked out by Claude, not given in the source] The PCB holds the process state, saved CPU context, scheduling and memory information.
+Source: IBPS RRB SO (IT) - Operating System
+
+Q: Which statement about preemptive Shortest Remaining Time First (SRTF) is correct?
+A) Once a process starts, it must run until completion.
+B) The process with the smallest remaining CPU burst is selected among ready processes. *
+C) It always gives every process the same waiting time.
+D) It guarantees freedom from starvation.
+E) It always has lower context-switch overhead than FCFS.
+EXP: [Unverified: answer worked out by Claude, not given in the source] SRTF always runs the ready process with the smallest remaining burst.
+Source: IBPS RRB SO (IT) - Operating System
+
+Q: Two processes have the following characteristics:
+• P1: arrival time = 0, burst time = 6
+• P2: arrival time = 2, burst time = 3
+Under non-preemptive SJF, what is the average waiting time?
+A) 1.0 units
+B) 1.5 units
+C) 2.0 units *
+D) 2.5 units
+E) 3.0 units
+EXP: [Unverified: answer worked out by Claude, not given in the source] Non-preemptive: P1 runs 0–6, P2 waits 6 − 2 = 4; average (0 + 4)/2 = 2.
+Source: IBPS RRB SO (IT) - Operating System
+
+Q: What is the key difference between a monitor and a semaphore-based
+synchronization approach?
+A) A monitor encapsulates shared data and synchronization operations, commonly using condition variables; a semaphore is a lower-level synchronization primitive. *
+B) A monitor can never block a process.
+C) A semaphore automatically enforces all application-level invariants.
+D) Monitors are used only in distributed systems.
+E) Semaphores cannot be used to solve producer–consumer synchronization.
+EXP: [Unverified: answer worked out by Claude, not given in the source] A monitor bundles shared data with its synchronisation (condition variables); a semaphore is a lower-level primitive.
+Source: IBPS RRB SO (IT) - Operating System
+
+Q: A system has free memory blocks of 20 KB, 30 KB, 40 KB and 50 KB. A process
+requires 45 KB. Which allocation strategy selects the 50 KB block?
+A) Best Fit only
+B) Worst Fit only
+C) First Fit only
+D) Next Fit only
+E) None of the above *
+EXP: [Unverified: answer worked out by Claude, not given in the source] 50 KB is the only block that fits, so best, first, worst and next fit all choose it; no single strategy is "only".
+Source: IBPS RRB SO (IT) - Top 200 - Part 1
+
+Q: Three processes arrive at time 0:
+```
+Process  Burst Time
+P1       3
+P2       5
+P3       4
+```
+Using FCFS, calculate the average turnaround time.
+A) 7.00 units
+B) 7.67 units *
+C) 8.00 units
+D) 8.33 units
+E) 9.00 units
+EXP: [Unverified: answer worked out by Claude, not given in the source] Completion times 3, 8, 12 → TAT average 23/3 = 7.67.
+Source: IBPS RRB SO (IT) - Top 200 - Part 1
+
+Q: A system has 100 KB of total free memory distributed among different non-
+contiguous holes. A process requires 70 KB of contiguous memory, but allocation
+fails. Which problem is responsible?
+A) Internal Fragmentation
+B) External Fragmentation *
+C) Page Fault
+D) Thrashing
+E) Cache Miss
+EXP: [Unverified: answer worked out by Claude, not given in the source] Enough total but non-contiguous free memory = external fragmentation.
+Source: IBPS RRB SO (IT) - Top 200 - Part 1
+
+Q: A system assigns a unique numerical order to all resources and requires processes to
+request resources only in increasing order. Which condition is eliminated?
+A) Mutual Exclusion
+B) Hold and Wait
+C) Circular Wait *
+D) No Preemption
+E) Resource Sharing
+EXP: [Unverified: answer worked out by Claude, not given in the source] Ordered resource requests break circular wait.
+Source: IBPS RRB SO (IT) - Top 200 - Part 1
+
+Q: A logical address in a combined segmentation and paging system contains which
+components?
+A) Frame number and offset only
+B) Segment number, page number and offset *
+C) Process number and burst time
+D) Base address and CPU priority
+E) Page number and segment limit only
+EXP: [Unverified: answer worked out by Claude, not given in the source] Segment number, page number and offset.
+Source: IBPS RRB SO (IT) - Top 200 - Part 1
+
+Q: Which statement is correct regarding paging and segmentation?
+A) Both use only fixed-size blocks.
+B) Paging can cause external fragmentation but not internal fragmentation.
+C) Segmentation can cause external fragmentation, whereas paging can cause internal fragmentation. *
+D) Segmentation always eliminates fragmentation.
+E) Paging and segmentation are identical techniques.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Segmentation → external fragmentation; paging → internal fragmentation.
+Source: IBPS RRB SO (IT) - Top 200 - Part 1
+
+Q: ```
+Process  Burst Time
+P1       7 ms
+P2       2 ms
+P3       5 ms
+P4       1 ms
+```
+Consider the following processes. All arrive at time 0.
+Using Non-Preemptive Shortest Job First (SJF) scheduling, what is the average waiting time?
+A) 3.00 ms *
+B) 4.00 ms
+C) 4.25 ms
+D) 5.00 ms
+E) 5.25 ms
+EXP: [Unverified: answer worked out by Claude, not given in the source] Order P4, P2, P3, P1; waits 0, 1, 3, 8 → 12/4 = 3.00 ms.
+Source: IBPS RRB SO (IT) - Top 200 - Part 3
+
+Q: A process is currently waiting for an I/O operation to complete, such as reading data
+from a disk.
+Which process state is most appropriate?
+A) Running
+B) Ready
+C) New
+D) Waiting/Blocked *
+E) Terminated
+EXP: [Unverified: answer worked out by Claude, not given in the source] Waiting for I/O = Waiting/Blocked.
+Source: IBPS RRB SO (IT) - Top 200 - Part 3
+
+Q: Which type of operating system is most suitable for applications where the system
+must respond to events within strict, predictable time constraints?
+A) Batch Operating System
+B) Time-Sharing Operating System
+C) Real-Time Operating System *
+D) Multiprogramming Operating System
+E) Desktop Operating System
+EXP: [Unverified: answer worked out by Claude, not given in the source] Strict timing needs a real-time OS.
+Source: IBPS RRB SO (IT) - Top 200 - Part 3
+
+Q: Consider the following statements:
+1. A Process Control Block (PCB) stores process-related information such as process
+state and CPU register context.
+2. Context switching involves saving the state of one process/thread and restoring
+another.
+3. Context switching is always productive CPU execution and has no overhead.
+4. The scheduler may use PCB information to resume a previously suspended process.
+Which statements are correct?
+A) Only 1 and 2
+B) Only 1, 2 and 4 *
+C) Only 2 and 3
+D) Only 1, 3 and 4
+E) All 1, 2, 3 and 4
+EXP: [Unverified: answer worked out by Claude, not given in the source] Statement 3 is false; context switching is pure overhead.
+Source: IBPS RRB SO (IT) - Top 200 - Part 3
+
+Q: A CPU is executing Process P1. Suddenly, an interrupt occurs because an I/O
+operation requested by another process has completed. The operating system saves
+the current execution information of P1 and transfers CPU control to another ready
+process.
+Which of the following structures stores the information required to resume the
+execution of P1 later?
+A) Page Table
+B) Process Control Block (PCB) *
+C) File Allocation Table
+D) Interrupt Vector Table
+E) Translation Lookaside Buffer (TLB)
+EXP: [Unverified: answer worked out by Claude, not given in the source] The PCB stores the context needed to resume P1.
+Source: IBPS RRB SO (IT) - Top 200 - Part 6
+
+Q: A system uses paging with the following configuration:
+• Logical address size = 16 bits
+• Page size = 1 KB
+• Physical memory size = 64 KB
+Assuming byte-addressable memory, how many bits are required for the page number
+and frame number, respectively?
+A) 6 bits and 10 bits
+B) 10 bits and 6 bits
+C) 6 bits and 6 bits *
+D) 10 bits and 10 bits
+E) 8 bits and 8 bits
+EXP: [Unverified: answer worked out by Claude, not given in the source] Page number = 16 − 10 = 6 bits; frames = 64 KB / 1 KB = 64 → 6 bits.
+Source: IBPS RRB SO (IT) - Top 200 - Part 6
+
+Q: An operating system uses variable-sized memory partitioning. Over time, free memory
+becomes divided into several small non-contiguous holes. Although the total free
+memory is sufficient to satisfy a new process's memory request, no individual free block
+is large enough to accommodate it.
+Which statement correctly identifies the problem and a possible solution?
+A) Internal fragmentation; increase the page size.
+B) External fragmentation; perform memory compaction. *
+C) Internal fragmentation; use a larger fixed partition.
+D) Page fault; increase the TLB size.
+E) Thrashing; increase the CPU scheduling time quantum.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Scattered small holes = external fragmentation; compaction fixes it.
+Source: IBPS RRB SO (IT) - Top 200 - Part 6
+
+Q: A system has 3 available page frames, initially empty. The following page-reference
+string is generated:
+1, 2, 3, 1, 4, 5, 2, 1, 2, 3
+Using the Least Recently Used (LRU) page replacement algorithm, how many page faults
+will occur?
+A) 6
+B) 7
+C) 8 *
+D) 9
+E) 10
+EXP: [Unverified: answer worked out by Claude, not given in the source] LRU faults on 1,2,3,4,5,2,1,3 = 8.
+Source: IBPS RRB SO (IT) - Top 200 - Part 6
+
+Q: A software analyst wants to represent a banking system's data movement at a high
+level without showing internal process details. The analyst also wants to show how the
+system interacts with customers and external payment gateways.
+Which DFD level is most appropriate?
+A) Level 2 DFD
+B) Level 3 DFD
+C) Context-Level DFD *
+D) Detailed Process Specification
+E) Physical Database Schema
+EXP: [Unverified: answer worked out by Claude, not given in the source] A context-level DFD shows the system and its external entities.
+Source: IBPS RRB SO (IT) - Top 200 - Part 7
+
+Q: A bank installs smart ATMs equipped with sensors to monitor cash levels,
+temperature, door status and machine health. What is the primary role of sensors in this
+IoT-based system?
+A) To perform database normalization
+B) To collect physical-world data and send it for monitoring or processing *
+C) To replace the ATM operating system
+D) To generate cryptographic keys for every transaction
+E) To execute banking transactions without authentication
+EXP: [Unverified: answer worked out by Claude, not given in the source] Sensors collect physical data for monitoring.
+Source: IBPS RRB SO (IT) - Top 200 - Part 8

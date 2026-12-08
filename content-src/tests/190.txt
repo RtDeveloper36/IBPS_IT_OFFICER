@@ -1,0 +1,255 @@
+TITLE: Professional Knowledge – Web Technology & Internet – Test 2
+SUBJECT: pro-knowledge
+
+Q: A company allows employees to access internal resources remotely through a VPN
+after authentication.
+Which statement is correct?
+A) The resources may still belong to the company's intranet. *
+B) The network automatically becomes a public website.
+C) VPN access removes the need for authentication.
+D) The intranet can no longer use TCP/IP.
+E) The VPN converts the intranet into a search engine.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Remote VPN access to internal resources keeps them part of the intranet.
+Source: IBPS RRB SCALE-2-3 YT - Internet & Web
+
+Q: A hospital provides doctors with an internal patient-management portal and allows
+selected laboratories to upload test reports through a restricted interface. The most
+appropriate classification is:
+A) Both must be public websites.
+B) Both must be search engines.
+C) The internal portal is an extranet, and the laboratory interface is an intranet.
+D) Neither can use the Internet.
+E) The internal portal is an intranet, and the restricted laboratory interface can be an extranet. *
+EXP: [Unverified: answer worked out by Claude, not given in the source] The internal portal is an intranet; giving selected outside labs restricted access is an extranet.
+Source: IBPS RRB SCALE-2-3 YT - Internet & Web
+
+Q: An employee can view internal company announcements but cannot access payroll
+records. Which security concept determines whether the employee is permitted to view
+payroll records?
+A) Crawling
+B) Indexing
+C) Authorization *
+D) Domain registration
+E) Web hosting
+EXP: [Unverified: answer worked out by Claude, not given in the source] Authorization decides what an authenticated user may access.
+Source: IBPS RRB SCALE-2-3 YT - Internet & Web
+
+Q: Which protocol is responsible for logical addressing and routing packets between
+networks?
+A) IP *
+B) SMTP
+C) FTP
+D) HTTP
+E) POP3
+EXP: [Unverified: answer worked out by Claude, not given in the source] IP handles logical addressing and routing between networks.
+Source: IBPS RRB SCALE-2-3 YT - Internet & Web
+
+Q: Which HTTP method is generally used to partially update an existing resource in a
+RESTful API?
+A) GET
+B) POST
+C) PUT
+D) PATCH *
+E) TRACE
+EXP: [Unverified: answer worked out by Claude, not given in the source] PATCH does partial updates.
+Source: IBPS RRB SO (IT) - Miscellaneous Topics
+
+Q: A web application needs to exchange structured data between a client and server
+using a lightweight, human-readable format. Which format is commonly used?
+A) BIOS
+B) JSON *
+C) JPEG
+D) EXE
+E) DLL
+EXP: [Unverified: answer worked out by Claude, not given in the source] JSON is lightweight and readable.
+Source: IBPS RRB SO (IT) - Miscellaneous Topics
+
+Q: Consider the following JavaScript code:
+document.getElementById("demo").innerHTML = "Hello Banking";
+What does this statement do?
+A) Creates a new HTML element with ID demo.
+B) Changes the HTML content inside the element having ID demo. *
+C) Deletes the element having ID demo.
+D) Changes the CSS stylesheet of the entire document.
+E) Creates a JavaScript variable named demo.
+EXP: [Unverified: answer worked out by Claude, not given in the source] innerHTML changes the element's content.
+Source: IBPS RRB SO (IT) - Top 200 - Part
+
+Q: Which method is generally recommended for attaching an event handler to a DOM
+element?
+A) document.createElement()
+B) element.innerHTML()
+C) element.addEventListener() *
+D) document.getElementById()
+E) window.parseInt()
+EXP: [Unverified: answer worked out by Claude, not given in the source] addEventListener is the recommended way.
+Source: IBPS RRB SO (IT) - Top 200 - Part
+
+Q: Which HTML5 element is most appropriate for content that represents a self-
+contained, independently distributable composition, such as a blog post or news
+article?
+A) <div>
+B) <span>
+C) <article> *
+D) <br>
+E) <b>
+EXP: [Unverified: answer worked out by Claude, not given in the source] <article> is for self-contained content.
+Source: IBPS RRB SO (IT) - Top 200 - Part 3
+
+Q: A website stores a cookie on a user's device with an expiry date of 30 days. The cookie
+remains available even after the browser is closed and reopened.
+Which type of cookie is this?
+A) Session cookie
+B) Persistent cookie *
+C) HttpOnly cookie
+D) SameSite cookie
+E) Transient cookie
+EXP: [Unverified: answer worked out by Claude, not given in the source] A cookie with an expiry date is persistent.
+Source: IBPS RRB SO (IT) - Top 200 - Part 3
+
+Q: A user visits an online shopping website, and the website itself stores a cookie to
+remember the user's language preference.
+Which type of cookie is being described based on its origin?
+A) Third-party cookie
+B) Zombie cookie
+C) Tracking pixel
+D) First-party cookie *
+E) Session-only cookie
+EXP: [Unverified: answer worked out by Claude, not given in the source] A cookie set by the visited site itself is first-party.
+Source: IBPS RRB SO (IT) - Top 200 - Part 3
+
+Q: In a Stored Cross-Site Scripting (XSS) vulnerability discovered inside a banking
+customer support portal, how does setting the HttpOnly flag on session cookies
+protect users, and what remains vulnerable to the attacker's injected JavaScript?
+A) HttpOnly invalidates the session token immediately if a Content Security Policy (CSP) header is absent from the response.
+B) HttpOnly forces cookies to be transmitted only over TLS channels, leaving them readable by JavaScript during unencrypted HTTP fallback sessions.
+C) HttpOnly blocks cross-origin POST submissions completely, preventing attackers from reading any DOM elements on the page.
+D) HttpOnly automatically sanitizes HTML <script> tags during database insertion, neutralizing stored XSS payloads at rest.
+E) HttpOnly blocks JavaScript access to cookies through document.cookie, but injected scripts can still invoke authenticated API actions within the victim's browser. *
+EXP: [Unverified: answer worked out by Claude, not given in the source] HttpOnly hides cookies from JS, but injected script can still act as the user.
+Source: IBPS RRB SO (IT) - Top 200 - Part 5
+
+Q: Which HTTP status code category and specific status code indicate that a requested
+web resource has been permanently moved to a new URI, allowing clients to update their
+bookmarks?
+A) 403
+B) 301 *
+C) 200
+D) 404
+E) 503
+EXP: [Unverified: answer worked out by Claude, not given in the source] 301 Moved Permanently tells clients to use the new URI.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST -
+
+Q: A web application maintains user sessions using a session ID stored in a browser
+cookie.
+Which statement most accurately describes how this mechanism works?
+A) The complete session data must always be stored inside the browser cookie.
+B) The session ID can identify session data stored on the server, while the cookie carries the identifier between HTTP requests. *
+C) Cookies are automatically encrypted by HTTP, even when transmitted over an unencrypted HTTP connection.
+D) A session ID makes authentication unnecessary for all subsequent requests after the initial login.
+E) Server-side sessions cannot be used with HTTP because the protocol is stateless.
+EXP: [Unverified: answer worked out by Claude, not given in the source] The cookie carries the session ID; the session data stays on the server.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 4 (1)
+
+Q: Which HTML5 semantic element should generally contain the dominant,
+unique content of a webpage?
+A) <main> *
+B) <header>
+C) <footer>
+D) <nav>
+E) <aside>
+EXP: [Unverified: answer worked out by Claude, not given in the source] <main> holds the page's dominant content.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Which method is generally recommended for attaching an event handler to a DOM
+element?
+A) element.addEventListener("click", handler) *
+B) element.addEvent("click", handler)
+C) element.attach("click", handler)
+D) element.registerEvent("click", handler)
+E) document.createEventListener("click", handler)
+EXP: [Unverified: answer worked out by Claude, not given in the source] addEventListener("click", handler).
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: What is the purpose of the following JavaScript statement?
+document.getElementById("demo").innerHTML = "Hello";
+A) It creates a new HTML document.
+B) It selects an element with ID demo and changes its HTML content to Hello. *
+C) It deletes the element with ID demo.
+D) It changes the CSS class of every element.
+E) It attaches a click event listener automatically.
+EXP: [Unverified: answer worked out by Claude, not given in the source] It sets the HTML of #demo to Hello.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A banking website wants to maintain a user's login state across multiple HTTP
+requests. Which statement correctly describes cookies and sessions?
+A) HTTP is stateful by default, so cookies and sessions are unnecessary.
+B) Session data is always stored in the user's browser, while cookies are always stored on the server.
+C) Cookies are generally stored on the client side, whereas session data is commonly maintained on the server side. *
+D) Cookies and sessions are exactly the same mechanism.
+E) Sessions can only be used with HTTPS and cannot be used with HTTP.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Cookies live on the client; session data is on the server.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A banking application needs to retrieve account information without modifying any
+server-side resource.
+Which HTTP method is most appropriate?
+A) POST
+B) PUT
+C) DELETE
+D) GET *
+E) PATCH
+EXP: [Unverified: answer worked out by Claude, not given in the source] GET retrieves without modifying anything.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A bank wants to rent scalable virtual computing instances from Amazon Web
+Services (AWS) to host its banking application.
+Which AWS service should it use?
+A) Amazon S3
+B) Amazon EC2 *
+C) Amazon RDS
+D) Amazon Route 53
+E) Amazon CloudFront
+EXP: [Unverified: answer worked out by Claude, not given in the source] EC2 provides virtual compute instances.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A developer wants to apply the same visual styling to multiple HTML pages of an
+Internet banking application. Which approach is most appropriate?
+A) Inline CSS
+B) Internal CSS
+C) External CSS *
+D) HTML comments
+E) JavaScript variables
+EXP: [Unverified: answer worked out by Claude, not given in the source] An external stylesheet styles many pages.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A customer enters a bank's website address into a browser. Which sequence most
+accurately describes the simplified request-response process involved in accessing the
+website?
+A) Browser → HTTP request → DNS resolution → Server authentication → HTTP response
+B) Browser → DNS resolution → Server connection → HTTP request → HTTP response *
+C) DNS resolution → Web server processing → Browser connection → HTTP request → Database response
+D) Browser → DNS resolution → Database connection → HTTP response → Web server processing
+E) Browser → TCP connection → DNS resolution → HTTP request → Application server response
+EXP: [Unverified: answer worked out by Claude, not given in the source] DNS → connection → HTTP request → response.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A bank wants to reduce the risk of JavaScript accessing its authentication session
+cookie. Which cookie attribute should it enable?
+A) Secure
+B) HttpOnly *
+C) SameSite=None
+D) Domain
+E) Path
+EXP: [Unverified: answer worked out by Claude, not given in the source] HttpOnly blocks JS access to cookies.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: In a typical client-server architecture, which component primarily processes business
+logic and communicates with the database?
+A) Web browser
+B) Client-side HTML
+C) Application server *
+D) CSS stylesheet
+E) DNS resolver
+EXP: [Unverified: answer worked out by Claude, not given in the source] The application server runs business logic and talks to the DB.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2

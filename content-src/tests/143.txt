@@ -1,0 +1,265 @@
+TITLE: Professional Knowledge – DBMS & SQL – Test 1
+SUBJECT: pro-knowledge
+
+Q: In an e-commerce database, the Orders table contains a foreign key CustomerID
+referencing the Customers table. If a customer record is deleted, the CustomerID
+value in all related orders is automatically changed to NULL.
+Which integrity constraint and referential action enforce this behavior?
+A) User-Defined Integrity with ON DELETE CASCADE
+B) Entity Integrity with ON DELETE SET NULL
+C) Domain Integrity with CHECK constraint
+D) Referential Integrity with ON DELETE SET NULL *
+E) Referential Integrity with ON DELETE CASCADE
+EXP: [Unverified: answer worked out by Claude, not given in the source] Setting the FK to NULL on parent delete is referential integrity with ON DELETE SET NULL.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Analyze the following SQL query:
+SELECT DeptID, AVG(Salary) FROM Employee WHERE Salary > 30000 GROUP BY DeptID
+HAVING COUNT(\*) > 2;
+Which rows from Employee are considered when evaluating the HAVING condition?
+A) All rows belonging to the DeptID group, regardless of salary.
+B) The query will fail because WHERE cannot be used with GROUP BY.
+C) Only rows where Salary > 30000 within each DeptID group. *
+D) Only rows where Salary <= 30000 within each DeptID group.
+E) All rows in the table are combined into a single group.
+EXP: [Unverified: answer worked out by Claude, not given in the source] WHERE filters rows before grouping, so HAVING sees only Salary > 30000 rows.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A banking database stores the following information about a customer:
+•Customer\_ID
+•Name, consisting of First\_Name and Last\_Name
+•Date\_of\_Birth
+•Age, calculated from Date\_of\_Birth
+•Multiple Phone\_Numbers
+Which option correctly identifies the attribute types?
+A) Name–Simple, Age–Stored, Phone_Number–Derived
+B) Name–Composite, Age–Derived, Phone_Number–Multivalued *
+C) Name–Multivalued, Age–Composite, Phone_Number–Derived
+D) Name–Derived, Age–Simple, Phone_Number–Composite
+E) All are simple attributes
+EXP: [Unverified: answer worked out by Claude, not given in the source] Name is composite, Age derived, Phone_Number multivalued.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A bank has multiple customers, and each customer may hold multiple accounts.
+Further, a joint account may belong to multiple customers.
+What is the cardinality between CUSTOMER and ACCOUNT?
+A) 1:1
+B) 1:N
+C) N:1
+D) M:N *
+E) Cannot be represented in an ER model
+EXP: [Unverified: answer worked out by Claude, not given in the source] Many customers to many accounts = M:N.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Consider relation:
+STUDENT(Student\_ID, Aadhaar\_No, Email, Name, Department)
+Assume that:
+•Student\_ID is unique.
+•Aadhaar\_No is unique.
+•Email is unique.
+Which of the following is definitely a super key but not a candidate key?
+A) Student_ID
+B) Aadhaar_No
+C) Email
+D) {Student_ID, Name} *
+E) Name
+EXP: [Unverified: answer worked out by Claude, not given in the source] {Student_ID, Name} is a super key but not minimal.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Consider:
+ENROLLMENT(Student\_ID, Course\_ID, Semester, Grade)
+A student can enroll in the same course in different semesters, but a student cannot
+enroll in the same course more than once during the same semester.
+Which is the most appropriate candidate key?
+A) Student_ID
+B) Course_ID
+C) Semester
+D) {Student_ID, Course_ID}
+E) {Student_ID, Course_ID, Semester} *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Uniqueness holds only for the (Student, Course, Semester) combination.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Consider:
+EMPLOYEE(Emp\_ID, Emp\_Name, Dept\_ID, Dept\_Name)
+Functional dependencies are:
+•Emp\_ID → Emp\_Name, Dept\_ID
+•Dept\_ID → Dept\_Name
+Assume Emp\_ID is the primary key.
+Which dependency causes a transitive dependency?
+A) Emp_ID → Emp_Name
+B) Emp_ID → Dept_ID
+C) Dept_ID → Dept_Name *
+D) Emp_Name → Emp_ID
+E) Emp_ID → Dept_Name directly
+EXP: [Unverified: answer worked out by Claude, not given in the source] Emp_ID → Dept_ID → Dept_Name; the Dept_ID → Dept_Name dependency causes it.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A database administrator executes the following statements:
+CREATE TABLE Employee ( Emp\_ID INT PRIMARY KEY, Name VARCHAR(50) );
+ALTER TABLE Employee ADD Salary DECIMAL(10,2)
+These statements are classified as:
+A) DML
+B) DDL *
+C) DCL
+D) TCL
+E) Query Control Language
+EXP: [Unverified: answer worked out by Claude, not given in the source] CREATE and ALTER are DDL.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A database administrator allows user USER1 to execute SELECT queries on the
+EMPLOYEE table. Later, this permission is withdrawn.
+Which sequence is appropriate?
+A) COMMIT followed by ROLLBACK
+B) INSERT followed by DELETE
+C) GRANT SELECT followed by REVOKE SELECT *
+D) CREATE followed by DROP
+E) SAVEPOINT followed by COMMIT
+EXP: [Unverified: answer worked out by Claude, not given in the source] GRANT gives and REVOKE withdraws privileges.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A bank deploys a system that analyzes customer transactions and automatically
+identifies potentially fraudulent transactions. The system performs a task that normally
+requires human-like decision-making, but it is designed specifically for fraud detection.
+Which category best describes this system?
+A) Artificial General Intelligence
+B) Artificial Narrow Intelligence *
+C) Superintelligence
+D) Natural Intelligence
+E) Strong General Intelligence
+EXP: [Unverified: answer worked out by Claude, not given in the source] A task-specific AI is narrow (weak) AI.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: What does the following query do?
+SELECT \* FROM Employee WHERE Department IN ('IT', 'HR');
+A) Selects employees from IT only
+B) Selects employees from HR only
+C) Selects employees from IT or HR *
+D) Deletes IT and HR employees
+E) Creates IT and HR departments
+EXP: [Unverified: answer worked out by Claude, not given in the source] IN ('IT','HR') matches rows from either department.
+Source: IBPS RRB SO IT - PYQs
+
+Q: What is the purpose of the EXCEPT operator in SQL?
+A) Combines all rows including duplicates
+B) Returns common rows from two queries
+C) Returns rows from the first query that are not present in the second query *
+D) Deletes duplicate records
+E) Removes NULL values
+EXP: [Unverified: answer worked out by Claude, not given in the source] EXCEPT returns rows from the first query that are not in the second.
+Source: IBPS RRB SO IT - PYQs
+
+Q: What is the primary purpose of a Foreign Key in a relational database?
+A) Ensures uniqueness in a table
+B) Identifies every row uniquely
+C) Establishes a relationship between tables *
+D) Sorts records automatically
+E) Encrypts database records
+EXP: [Unverified: answer worked out by Claude, not given in the source] A foreign key links a table to another table's key, establishing a relationship.
+Source: IBPS RRB SO IT - PYQs
+
+Q: Which of the following is NOT typically a responsibility of a Database Administrator
+(DBA)?
+A) Managing database security and authorization
+B) Performing backup and recovery
+C) Defining storage structures and access methods
+D) Writing every application program that accesses the database *
+E) Monitoring database performance
+EXP: [Unverified: answer worked out by Claude, not given in the source] A DBA does not write every application program.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Consider an entity EMPLOYEE having the attribute:
+Address = {House\_No, Street, City, PIN\_Code}
+The attribute Address is best classified as:
+A) Simple attribute
+B) Derived attribute
+C) Composite attribute *
+D) Multivalued attribute
+E) Key attribute
+EXP: [Unverified: answer worked out by Claude, not given in the source] Address made of sub-parts is composite.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Consider the following situations:
+1.A transaction either completes completely or has no effect.
+2.Database constraints remain satisfied after a transaction.
+3.Concurrent transactions do not improperly interfere with each other.
+4.Committed changes survive a system crash.
+Which option correctly matches them?
+A) 1-Atomicity, 2-Consistency, 3-Isolation, 4-Durability *
+B) 1-Consistency, 2-Atomicity, 3-Durability, 4-Isolation
+C) 1-Isolation, 2-Durability, 3-Atomicity, 4-Consistency
+D) 1-Durability, 2-Isolation, 3-Consistency, 4-Atomicity
+E) 1-Atomicity, 2-Isolation, 3-Consistency, 4-Durability
+EXP: [Unverified: answer worked out by Claude, not given in the source] Atomicity, Consistency, Isolation, Durability.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Consider a 2D array:
+A\[3\]\[4\]
+Assuming zero-based indexing, how many elements does it contain?
+A) 7
+B) 21
+C) 16
+D) 12 *
+E) 24
+EXP: [Unverified: answer worked out by Claude, not given in the source] 3 × 4 = 12 elements.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Consider the relationship:
+DEPARTMENT — Employs — EMPLOYEE
+Each employee must belong to exactly one department, but a department may have zero
+or many employees.
+Which of the following is correct?
+A) 1:1 relationship with total participation of both entities
+B) 1:N relationship with total participation of EMPLOYEE *
+C) M:N relationship with partial participation of EMPLOYEE
+D) N:1 relationship with total participation of DEPARTMENT
+E) 1:1 relationship with partial participation of both entities
+EXP: [Unverified: answer worked out by Claude, not given in the source] One department to many employees; every employee must participate (total).
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Consider the relation:
+STUDENT(RollNo, Email, AadhaarNo, Name, Department)
+Assume that RollNo, Email, and AadhaarNo are each unique and minimal identifiers.
+If RollNo is selected as the primary key, then Email and AadhaarNo are:
+A) Foreign keys
+B) Composite keys
+C) Alternate keys *
+D) Surrogate keys
+E) Partial keys
+EXP: [Unverified: answer worked out by Claude, not given in the source] Unchosen candidate keys are alternate keys.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Consider:
+SELECT Department, AVG(Salary) FROM Employee WHERE Salary > 30000 GROUP BY
+Department HAVING AVG(Salary) > 50000;
+Which statement is correct?
+A) WHERE filters groups after aggregation.
+B) HAVING filters individual rows before grouping.
+C) WHERE filters rows before grouping, while HAVING filters groups after aggregation. *
+D) WHERE and HAVING are completely interchangeable.
+E) HAVING must always be used without GROUP BY.
+EXP: [Unverified: answer worked out by Claude, not given in the source] WHERE filters rows before grouping; HAVING filters groups.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which of the following best describes the purpose of a checkpoint in log-based
+database recovery?
+A) It permanently deletes all transaction logs.
+B) It reduces recovery time by recording a consistent recovery point and limiting the amount of log processing required. *
+C) It prevents all transaction failures.
+D) It automatically converts uncommitted transactions into committed transactions.
+E) It eliminates the need for backup and recovery mechanisms.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Checkpoints limit how much log must be replayed during recovery.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Consider the following sequence:
+INSERT INTO Accounts VALUES (101, 'A', 5000);
+SAVEPOINT S1;
+UPDATE Accounts SET Balance = 7000 WHERE AccountID = 101;
+ROLLBACK TO S1; COMMIT;
+What will be the final state?
+A) The inserted row and updated balance are both rolled back.
+B) The inserted row remains, but the balance update is rolled back. *
+C) The inserted row is rolled back, but the update remains.
+D) Both insert and update remain permanently.
+E) The entire transaction automatically fails.
+EXP: [Unverified: answer worked out by Claude, not given in the source] The rollback to S1 undoes only the update; COMMIT keeps the insert.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3

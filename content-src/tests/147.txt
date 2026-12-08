@@ -1,0 +1,241 @@
+TITLE: Professional Knowledge – DBMS & SQL – Test 5
+SUBJECT: pro-knowledge
+
+Q: A bank wants to identify customers who have never opened an account.
+Which query correctly achieves this?
+A) SELECT * FROM CUSTOMER C WHERE EXISTS ( SELECT 1 FROM ACCOUNT A WHERE A.Customer_ID = C.Customer_ID );
+B) SELECT * FROM CUSTOMER C WHERE NOT EXISTS ( SELECT 1 FROM ACCOUNT A WHERE A.Customer_ID = C.Customer_ID ); *
+C) SELECT * FROM CUSTOMER WHERE Customer_ID IN (SELECT Customer_ID FROM ACCOUNT);
+D) SELECT * FROM CUSTOMER WHERE Customer_ID = NULL;
+E) SELECT * FROM ACCOUNT WHERE Customer_ID IS NULL;
+EXP: [Unverified: answer worked out by Claude, not given in the source] NOT EXISTS finds customers with no account.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Transaction T1 executes:
+UPDATE ACCOUNT
+SET Balance = 5000
+WHERE Account\_No = 101;
+Transaction T1 has not yet committed.
+Meanwhile, transaction T2 reads the updated balance of 5000.
+Subsequently, T1 performs ROLLBACK.
+Which anomaly has occurred if T2 was allowed to read the uncommitted value?
+A) Non-repeatable read
+B) Phantom read
+C) Dirty read *
+D) Lost update
+E) Deadlock
+EXP: [Unverified: answer worked out by Claude, not given in the source] Reading uncommitted data that is later rolled back = dirty read.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A bank wants to create an ACCOUNT table with the following requirements:
+•   Account\_No must be unique and cannot be NULL.
+•   Balance cannot be negative.
+•   Account\_Type should have a default value of 'SAVINGS'.
+Which SQL statement is correct?
+A) CREATE TABLE ACCOUNT ( Account_No INT PRIMARY KEY, Balance DECIMAL(10,2) CHECK (Balance >= 0), Account_Type VARCHAR(20) DEFAULT 'SAVINGS' ); *
+B) CREATE TABLE ACCOUNT ( Account_No INT UNIQUE, Balance DECIMAL(10,2) DEFAULT 0, Account_Type VARCHAR(20) CHECK ('SAVINGS') );
+C) CREATE TABLE ACCOUNT ( Account_No INT NOT NULL, Balance DECIMAL(10,2) UNIQUE, Account_Type VARCHAR(20) DEFAULT NULL );
+D) CREATE TABLE ACCOUNT ( Account_No INT FOREIGN KEY, Balance DECIMAL(10,2) CHECK (Balance < 0), Account_Type VARCHAR(20) );
+E) CREATE TABLE ACCOUNT ( Account_No INT PRIMARY KEY, Balance DECIMAL(10,2) DEFAULT -1, Account_Type VARCHAR(20) UNIQUE );
+EXP: [Unverified: answer worked out by Claude, not given in the source] PRIMARY KEY, CHECK (Balance >= 0), DEFAULT 'SAVINGS'.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A bank has customer transaction data but no predefined customer categories.
+It wants to group customers according to their spending patterns.
+Which learning approach is most appropriate?
+A) Supervised Learning
+B) Unsupervised Learning *
+C) Reinforcement Learning
+D) Transfer Learning
+E) Rule-Based Programming
+EXP: [Unverified: answer worked out by Claude, not given in the source] Grouping without labels is unsupervised.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Consider the following tables:
+DEPARTMENT(DeptID PRIMARY KEY, DeptName)
+EMPLOYEE(EmpID PRIMARY KEY, EmpName, DeptID FOREIGN KEY REFERENCES
+DEPARTMENT(DeptID))
+Which operation necessarily violates referential integrity, assuming no cascading
+action is configured?
+A) Inserting an employee with a DeptID that exists in DEPARTMENT.
+B) Inserting an employee with DeptID = NULL, if the column permits NULL.
+C) Inserting a new department with a previously unused DeptID.
+D) Inserting an employee with DeptID = 50 when no department with DeptID = 50 exists. *
+E) Updating an employee's name without changing DeptID.
+EXP: [Unverified: answer worked out by Claude, not given in the source] An FK value with no matching parent violates referential integrity.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: Relation R(A,B,C,D,E) has Functional Dependencies: A→B, BC→D, and E→C.
+What is the closure of the attribute set {A,E}, denoted as {A,E}+ ?
+A) {A,B,C,D,E} *
+B) {A,B,D,E}
+C) {A,E}
+D) {A,B,C,E}
+E) {A,C,D,E}
+EXP: [Unverified: answer worked out by Claude, not given in the source] A → B, E → C, then BC → D: {A,B,C,D,E}.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: Consider the table SALES(EmpID, DeptID, Amount). Which query returns departments
+whose total sales exceed 100,000?
+A) SELECT DeptID FROM SALES WHERE SUM(Amount) > 100000 GROUP BY DeptID;
+B) SELECT DeptID, SUM(Amount) FROM SALES GROUP BY DeptID HAVING SUM(Amount) > 100000; *
+C) SELECT DeptID, Amount FROM SALES HAVING Amount > 100000;
+D) SELECT SUM(Amount) FROM SALES WHERE DeptID > 100000;
+E) SELECT DeptID FROM SALES GROUP BY Amount WHERE SUM(Amount) > 100000;
+EXP: [Unverified: answer worked out by Claude, not given in the source] Aggregate filters use GROUP BY ... HAVING SUM(Amount) > 100000.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: Consider two tables, A and B. Table A contains 5 rows, while table B contains 0
+rows.
+How many rows will be returned by the following query, assuming a valid join
+condition?
+SELECT \* FROM A LEFT OUTER JOIN B ON A.id = B.id;
+A) 10 rows
+B) Cannot be determined without knowing the join condition
+C) 0 rows
+D) 5 rows, with NULL values for columns from table B *
+E) A SQL runtime error will occur
+EXP: [Unverified: answer worked out by Claude, not given in the source] LEFT JOIN keeps all 5 A rows, with NULLs for B.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: A relation R(A,B,C,D) has F={A→B,B→C,C→D}.
+What is the highest normal form satisfied by R?
+A) Boyce-Codd Normal Form (BCNF)
+B) First Normal Form (1NF)
+C) Third Normal Form (3NF)
+D) Unnormalized (UNF)
+E) Second Normal Form (2NF) *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Key A; B → C and C → D are transitive, so R is in 2NF.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: Which ACID property of a database transaction guarantees that either all operations
+within the transaction are completed successfully or none of the changes are applied?
+A) Isolation
+B) Serializability
+C) Durability
+D) Consistency
+E) Atomicity *
+EXP: [Unverified: answer worked out by Claude, not given in the source] All-or-nothing = atomicity.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: Which of the following SQL statements belongs strictly to the Data Control Language
+(DCL) category?
+A) MERGE
+B) SAVEPOINT
+C) ALTER TABLE
+D) TRUNCATE TABLE
+E) REVOKE *
+EXP: [Unverified: answer worked out by Claude, not given in the source] GRANT/REVOKE are DCL.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: What happens when a foreign key is defined with the ON DELETE CASCADE action?
+A) Deleting a row in the parent table sets the foreign key values in matching child rows to NULL.
+B) Deleting a row in the parent table automatically deletes all referencing rows in the child table. *
+C) Deleting a row in the parent table raises a foreign key constraint violation and prevents the deletion.
+D) Deleting a row in the parent table automatically triggers a database backup.
+E) Deleting a row in the child table automatically deletes the corresponding parent row.
+EXP: [Unverified: answer worked out by Claude, not given in the source] ON DELETE CASCADE deletes referencing child rows.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: If candidate key X consists of attributes {A,B}, and non-prime attribute C is
+determined by attribute A alone ( A→C), what condition does this violate?
+A) Boyce–Codd Normal Form (BCNF)
+B) Third Normal Form (3NF)
+C) Fifth Normal Form (5NF)
+D) First Normal Form (1NF)
+E) Second Normal Form (2NF) *
+EXP: [Unverified: answer worked out by Claude, not given in the source] A non-prime attribute depending on part of the key violates 2NF.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: Which SQL integrity constraint explicitly ensures that all values in a designated
+column satisfy a specified Boolean condition?
+A) UNIQUE
+B) DEFAULT
+C) NOT NULL
+D) CHECK *
+E) FOREIGN KEY
+EXP: [Unverified: answer worked out by Claude, not given in the source] CHECK enforces a Boolean condition.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: Why are B-tree or B+ tree indexes commonly used for database indexing?
+A) They guarantee constant-time lookup regardless of table size.
+B) They eliminate the need to read data pages after locating an index entry in every database system.
+C) They maintain balanced search structures with efficient search, insertion, deletion, and ordered range scans. *
+D) They store only hash values and cannot support range queries.
+E) They guarantee that a query will use the index whenever one exists.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Balanced trees give efficient search, updates and range scans.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: Given relation R(A,B,C,D) with set F={A→B,B→C,C→A}.
+How many candidate keys does R possess?
+A) 1
+B) 6
+C) 3 *
+D) 2
+E) 4
+EXP: [Unverified: answer worked out by Claude, not given in the source] A, B and C determine each other, and D is never determined: keys AD, BD, CD.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: A bank analyses structured transaction tables, unstructured customer emails, audio
+recordings and social media information. Which Big Data characteristic is most directly
+illustrated?
+A) Volume
+B) Variety *
+C) Velocity
+D) Veracity
+E) Value
+EXP: [Unverified: answer worked out by Claude, not given in the source] Mixed data types = variety.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Which statement about a Data Protection Officer (DPO) in the DPDP context is most
+appropriate?
+A) The DPO is primarily associated with data-protection compliance responsibilities *
+B) The DPO replaces the bank's database administrator
+C) The DPO is responsible only for writing application code
+D) The DPO performs all customer transactions
+E) The DPO is necessarily the same person as the CEO
+EXP: [Unverified: answer worked out by Claude, not given in the source] A DPO handles data-protection compliance.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Miscellaneous Topics
+
+Q: A bank's IT audit discovers that employees retain system access even after leaving
+the organization.
+This represents a weakness primarily related to:
+A) Identity and access management *
+B) Database indexing
+C) CPU scheduling
+D) Network topology
+E) Data visualization
+EXP: [Unverified: answer worked out by Claude, not given in the source] Not removing leavers' access is an identity and access management weakness.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Miscellaneous Topics
+
+Q: A bank processes petabytes of customer and transaction data.
+Which Big Data characteristic is primarily being illustrated?
+A) Volume *
+B) Velocity
+C) Variety
+D) Veracity
+E) Value
+EXP: [Unverified: answer worked out by Claude, not given in the source] Petabytes of data illustrates Volume.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Miscellaneous Topics
+
+Q: A bank's fraud-detection system analyzes transaction amount, location, device
+information, transaction frequency and historical behavior to assign a fraud-risk
+score.
+Which technology combination is most directly relevant?
+A) AI/ML-based fraud detection and behavioral analytics *
+B) Compiler optimization and lexical analysis
+C) CPU pipelining and cache replacement
+D) File compression and disk defragmentation
+E) Manual transaction processing only
+EXP: [Unverified: answer worked out by Claude, not given in the source] Risk scoring from behaviour patterns uses AI/ML fraud detection.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Miscellaneous Topics
+
+Q: A TPS processes transactions immediately as they occur and updates the relevant
+database. This processing approach is generally known as:
+A) Batch processing
+B) Real-time processing *
+C) Sequential processing
+D) Offline processing
+E) Deferred processing
+EXP: [Unverified: answer worked out by Claude, not given in the source] Processing each transaction as it happens is real-time processing.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Miscellaneous Topics

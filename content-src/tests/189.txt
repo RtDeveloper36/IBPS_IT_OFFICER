@@ -1,0 +1,239 @@
+TITLE: Professional Knowledge – Web Technology & Internet – Test 1
+SUBJECT: pro-knowledge
+
+Q: Which protocol is generally used to receive emails from a mail server?
+A) FTP
+B) HTTP
+C) SMTP
+D) POP3 *
+E) SNMP
+EXP: [Unverified: answer worked out by Claude, not given in the source] POP3 retrieves email from a mail server (SMTP sends).
+Source: IBPS RRB SCALE-2-3 YT - 2026 PYQs
+
+Q: A user wants to store files and documents online so that they can be accessed,
+synchronized, and managed from multiple devices through the Internet.
+Which of the following is specifically designed to provide such cloud-based storage
+functionality?
+A) BIOS
+B) RAM
+C) CPU
+D) Google Drive *
+E) CMOS
+EXP: [Unverified: answer worked out by Claude, not given in the source] Google Drive is a cloud storage service.
+Source: IBPS RRB SCALE-2-3 YT - 2026 PYQs
+
+Q: Which HTTP method is generally used in REST APIs to update an existing
+resource completely?
+A) GET
+B) POST
+C) PUT *
+D) DELETE
+E) HEAD
+EXP: [Unverified: answer worked out by Claude, not given in the source] PUT replaces a resource completely.
+Source: IBPS RRB SO IT - PYQs
+
+Q: Which task is MOST commonly associated with the server side of a web application?
+A) Rendering CSS styles in the browser
+B) Processing a database query requested by the client *
+C) Displaying a webpage on the user's screen
+D) Executing browser UI interactions only
+E) Reading the user's monitor resolution
+EXP: [Unverified: answer worked out by Claude, not given in the source] Servers process database queries for clients.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A banking website wants to maintain a user's login state across multiple HTTP
+requests. Which statement is MOST appropriate?
+A) HTTP is inherently stateful, so no mechanism is needed
+B) A server-side session can maintain state, with a session identifier commonly associated with the client *
+C) Sessions can only exist inside HTML
+D) Cookies and sessions are exactly the same thing
+E) Sessions eliminate the need for authentication
+EXP: [Unverified: answer worked out by Claude, not given in the source] Server-side sessions tracked by a session ID maintain state over stateless HTTP.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which characteristic is most closely associated with REST?
+A) It requires XML for every request
+B) It commonly uses HTTP methods and resource-oriented URLs *
+C) It can only be used for local applications
+D) It requires SMTP
+E) It eliminates HTTP status codes
+EXP: [Unverified: answer worked out by Claude, not given in the source] REST uses HTTP methods on resource URLs.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A bank's customer-management API receives:
+PUT /customers/200
+with a complete representation of customer 200. The intention is to make the resource at
+URI /customers/200 match the supplied representation.
+Which statement is most appropriate?
+A) PUT is generally used for complete replacement of the target resource representation *
+B) PUT is used only for retrieving resources
+C) PUT always creates a duplicate resource
+D) PUT is equivalent to GET
+E) PUT is designed exclusively for deleting resources
+EXP: [Unverified: answer worked out by Claude, not given in the source] PUT replaces the target resource with the supplied representation.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A JavaScript program needs to locate an HTML element using its ID and change
+its displayed text.
+Which browser-side concept is primarily involved?
+A) DOM manipulation *
+B) Database indexing
+C) CPU scheduling
+D) DNS resolution
+E) File compression
+EXP: [Unverified: answer worked out by Claude, not given in the source] getElementById and changing text is DOM manipulation.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: In a typical web application, the browser sends a request to a web server, and the
+server processes the request and returns a response.
+Which architectural model is being described?
+A) Peer-to-peer only
+B) Client-server architecture *
+C) Token-ring architecture
+D) Compiler architecture
+E) Batch-processing architecture
+EXP: [Unverified: answer worked out by Claude, not given in the source] Request/response between browser and server = client-server.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Which pair consists of commonly used web server software?
+A) Apache and Nginx *
+B) MySQL and Oracle
+C) Python and Java
+D) HTML and CSS
+E) Linux and Windows
+EXP: [Unverified: answer worked out by Claude, not given in the source] Apache and Nginx are web servers.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Which browser feature stores copies of resources such as images and scripts to
+help pages load faster on subsequent visits?
+A) Bookmark
+B) Cache *
+C) Search index
+D) Firewall
+E) Domain registrar
+EXP: [Unverified: answer worked out by Claude, not given in the source] The browser cache keeps copies of resources for faster reloads.
+Source: IBPS RRB SCALE-2-3 YT - Internet & Web
+
+Q: Which sequence best represents the simplified process used by a traditional search
+engine?
+A) Ranking → Crawling → Deleting → Printing
+B) Crawling → Indexing → Serving and ranking results for a query *
+C) Printing → Encryption → Crawling → Indexing
+D) Indexing → Manufacturing → Crawling → Emailing
+E) DNS assignment → Keyboard input → Website installation
+EXP: [Unverified: answer worked out by Claude, not given in the source] Search engines crawl pages, index them, then rank and serve results for queries.
+Source: IBPS RRB SCALE-2-3 YT - Internet & Web
+
+Q: What is the primary function of a hyperlink in a web document?
+A) To establish a secure connection between a web server and a client
+B) To resolve a domain name into its corresponding IP address
+C) To transfer web page data using a predefined communication protocol
+D) To navigate users to another web page, resource within a document *
+E) To authenticate users before granting access to a web application
+EXP: [Unverified: answer worked out by Claude, not given in the source] A hyperlink takes the user to another page or resource.
+Source: IBPS RRB SCALE-2-3 YT - Internet & Web
+
+Q: Which keyboard shortcut commonly closes the current browser tab in Windows?
+A) Ctrl + T
+B) Ctrl + H
+C) Ctrl + J
+D) Ctrl + P
+E) Ctrl + W *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Ctrl + W closes the current tab.
+Source: IBPS RRB SCALE-2-3 YT - Internet & Web
+
+Q: Which of the following correctly matches a product with its category?
+A) Google Chrome — search engine
+B) Mozilla Firefox — web crawler
+C) Microsoft Bing — search engine *
+D) DNS — web browser
+E) SMTP — search engine
+EXP: [Unverified: answer worked out by Claude, not given in the source] Microsoft Bing is a search engine.
+Source: IBPS RRB SCALE-2-3 YT - Internet & Web
+
+Q: In a browser, what is the main function of a bookmark?
+A) To store a website link for quick future access *
+B) To encrypt every file on the computer
+C) To translate domain names into IP addresses
+D) To block all advertisements across the Internet automatically
+E) To assign an email address to the user
+EXP: [Unverified: answer worked out by Claude, not given in the source] A bookmark saves a link for quick access later.
+Source: IBPS RRB SCALE-2-3 YT - Internet & Web
+
+Q: Which search engine is particularly known for emphasizing user privacy and not
+building a traditional personal search history profile in the way many advertising-
+driven services do?
+A) Google Chrome
+B) Microsoft Edge
+C) DuckDuckGo *
+D) Mozilla Firefox
+E) Apple Safari
+EXP: [Unverified: answer worked out by Claude, not given in the source] DuckDuckGo is known for not building personal search profiles.
+Source: IBPS RRB SCALE-2-3 YT - Internet & Web
+
+Q: Which protocol suite serves as the fundamental framework for communication and
+data exchange over the Internet?
+A) OSI/IEEE
+B) HTTP/HTTPS
+C) UDP/DNS
+D) TCP/IP *
+E) Ethernet/ARP
+EXP: [Unverified: answer worked out by Claude, not given in the source] TCP/IP is the protocol suite the Internet is built on.
+Source: IBPS RRB SCALE-2-3 YT - Internet & Web
+
+Q: Which protocol is commonly used to test network reachability and report
+network errors?
+A) ICMP *
+B) SMTP
+C) POP3
+D) HTML
+E) IMAP
+EXP: [Unverified: answer worked out by Claude, not given in the source] ICMP (used by ping) tests reachability and reports network errors.
+Source: IBPS RRB SCALE-2-3 YT - Internet & Web
+
+Q: Which component receives HTTP requests from clients and sends web content in
+response?
+A) Web server *
+B) Keyboard controller
+C) CPU scheduler
+D) Compiler
+E) Printer driver
+EXP: [Unverified: answer worked out by Claude, not given in the source] A web server receives HTTP requests and returns content.
+Source: IBPS RRB SCALE-2-3 YT - Internet & Web
+
+Q: Which statement about HTTP and HTTPS is correct?
+A) HTTP is a programming language, and HTTPS is an operating system.
+B) HTTPS is used only for offline websites.
+C) HTTPS uses TLS to protect data in transit and authenticate the server's identity through its certificate. *
+D) HTTP and HTTPS are both types of web browsers.
+E) HTTPS guarantees that every website is honest and free of malware.
+EXP: [Unverified: answer worked out by Claude, not given in the source] HTTPS adds TLS, which encrypts traffic and authenticates the server via its certificate.
+Source: IBPS RRB SCALE-2-3 YT - Internet & Web
+
+Q: In a typical web transaction, which of the following acts as a web client?
+A) A DNS root server
+B) A server rack
+C) A network cable
+D) A database backup file
+E) A web browser requesting a page *
+EXP: [Unverified: answer worked out by Claude, not given in the source] The browser making the request is the client.
+Source: IBPS RRB SCALE-2-3 YT - Internet & Web
+
+Q: Which statement correctly distinguishes a browser from a search engine?
+A) A browser is a website, while a search engine is always an operating system.
+B) Both terms mean exactly the same thing.
+C) A search engine retrieves and displays all websites without using the Internet.
+D) A browser is used only for email, while a search engine is used only for videos.
+E) A browser accesses and displays web resources, while a search engine helps users find information. *
+EXP: [Unverified: answer worked out by Claude, not given in the source] A browser accesses and displays web resources; a search engine helps find them.
+Source: IBPS RRB SCALE-2-3 YT - Internet & Web
+
+Q: Which browser feature allows users to open multiple web pages within a single
+browser window?
+A) Tabs *
+B) Cookies
+C) Bookmarks
+D) Downloads
+E) Cache
+EXP: [Unverified: answer worked out by Claude, not given in the source] Tabs let several pages open in one window.
+Source: IBPS RRB SCALE-2-3 YT - Internet & Web

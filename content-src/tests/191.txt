@@ -1,0 +1,236 @@
+TITLE: Professional Knowledge – Web Technology & Internet – Test 3
+SUBJECT: pro-knowledge
+
+Q: A REST API allows a client to replace the complete representation of an existing
+customer profile. Which HTTP method is most appropriate?
+A) GET
+B) PUT *
+C) HEAD
+D) OPTIONS
+E) TRACE
+EXP: [Unverified: answer worked out by Claude, not given in the source] PUT replaces the full representation.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A user enters https://bank.example/login in a browser.
+Which sequence most accurately represents the high-level interaction?
+A) Browser directly executes server-side application code and then contacts DNS
+B) Browser resolves the server address, establishes communication with the server, sends an HTTP request, and receives an HTTP response *
+C) Web server first sends an HTTP response and then the browser generates the request
+D) Browser sends HTML directly to the database, which generates the HTTP response
+E) DNS server executes the requested web application and returns HTML to the browser
+EXP: [Unverified: answer worked out by Claude, not given in the source] Resolve the address, connect, send the HTTP request, get the response.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Web
+
+Q: Given:
+let div = document.getElementById("box");
+let p = document.createElement("p");
+div.appendChild\(p);
+What happens?
+A) p is removed from the document
+B) p becomes a child of div *
+C) div becomes a child of p
+D) p is converted into text
+E) Nothing happens because appendChild() does not exist
+EXP: [Unverified: answer worked out by Claude, not given in the source] appendChild makes p a child of div.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Web
+
+Q: What is the primary difference in semantic resource handling between HTTP PUT
+and HTTP PATCH requests?
+A) PUT replaces the complete target resource representation, whereas PATCH applies partial modifications. *
+B) PUT is non-idempotent; PATCH is strictly idempotent.
+C) PUT creates resources; PATCH only reads resources.
+D) PUT requires JSON payloads; PATCH requires XML schemas.
+E) PUT cannot be cached under any conditions.
+EXP: [Unverified: answer worked out by Claude, not given in the source] PUT replaces the whole resource; PATCH applies partial changes.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Web
+
+Q: A developer is creating the structure of a news website. The page contains a
+company logo and site-wide navigation at the top, the main news content in the
+center, and a set of related links that are independent of the main content.
+Which semantic structure is the most appropriate?
+A) <header> → <section> → <article> → <head>
+B) <section> → <menu> → <article> → <footer>
+C) <head> → <nav> → <body> → <aside>
+D) <header> → <nav> → <main> → <aside> *
+E) <nav> → <header> → <main> → <section>
+EXP: [Unverified: answer worked out by Claude, not given in the source] header, nav, main, aside fit those parts of the page.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Web
+
+Q: Which HTTP status code must a web server return when a client request contains
+valid authentication credentials, but the client lacks sufficient privileges for the target
+resource?
+A) 405 Method Not Allowed
+B) 407 Proxy Authentication Required
+C) 403 Forbidden *
+D) 401 Unauthorized
+E) 422 Unprocessable Entity
+EXP: [Unverified: answer worked out by Claude, not given in the source] Authenticated but not permitted is 403 Forbidden.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Web
+
+Q: Which combination correctly represents a basic HTML table structure?
+A) <table>, <tr>, <td> *
+B) <tab>, <row>, <column>
+C) <table>, <row>, <column>
+D) <table>, <td>, <line>
+E) <grid>, <tr>, <td>
+EXP: [Unverified: answer worked out by Claude, not given in the source] A table uses <table>, <tr> rows and <td> cells.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Web
+
+Q: A user visits news.com. An embedded service from another domain sets a cookie
+associated with that other domain.
+This is generally described as:
+A) First-party cookie
+B) Third-party cookie *
+C) Session cookie by definition
+D) HttpOnly cookie by definition
+E) Secure cookie by definition
+EXP: [Unverified: answer worked out by Claude, not given in the source] A cookie set by another domain's embedded content is a third-party cookie.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Web
+
+Q: Which combination of cookie attributes provides maximum defense against both
+Cross-Site Scripting (XSS) session hijacking and Cross-Site Request Forgery (CSRF)?
+A) HttpOnly, Secure, SameSite=Strict *
+B) HttpOnly, Path, SameSite=Lax
+C) Secure, Max-Age, Domain
+D) Domain, Path, SameSite=None
+E) HttpOnly, Expires, SameSite=None
+EXP: [Unverified: answer worked out by Claude, not given in the source] HttpOnly and Secure limit cookie theft; SameSite=Strict blocks cross-site requests (CSRF).
+Source: IBPS SO (IT) 2026(MAINS) - YT- Web
+
+Q: What is a key architectural difference between SOAP and REST web services?
+A) SOAP cannot operate over HTTP protocols.
+B) SOAP uses native HTTP GET operations for updates.
+C) SOAP relies strictly on XML and enforces rigid WS-Security/WSDL contracts. *
+D) REST requires stateful persistent TCP connections.
+E) REST is a strict protocol; SOAP is an architectural style.
+EXP: [Unverified: answer worked out by Claude, not given in the source] SOAP uses XML messages with formal WSDL contracts and WS-Security.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Web
+
+Q: A website creates the following cookies:
+Cookie A: Deleted when the browser session ends.
+Cookie B: Expires after 30 days.
+Cookie C: Sent only over HTTPS.
+Cookie D: Not accessible through document.cookie.
+Which mapping is correct?
+A) A = Persistent, B = Session, C = HttpOnly, D = Secure
+B) A = Session, B = Persistent, C = Secure, D = HttpOnly *
+C) A = Session, B = HttpOnly, C = Secure, D = Persistent
+D) A = HttpOnly, B = Secure, C = Persistent, D = Session
+E) A = Third-party, B = First-party, C = Session, D = Secure
+EXP: [Unverified: answer worked out by Claude, not given in the source] A session, B persistent, C Secure, D HttpOnly.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Web
+
+Q: According to HTTP specifications, which of the following HTTP methods is defined as
+Idempotent but NOT Safe?
+A) GET
+B) OPTIONS
+C) HEAD
+D) POST
+E) PUT *
+EXP: [Unverified: answer worked out by Claude, not given in the source] PUT is idempotent but changes server state, so it is not safe.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Web
+
+Q: A banking application has the following two vulnerabilities:
+1.An attacker injects JavaScript into a page served by the banking application.
+2.An attacker-controlled external website causes a logged-in user's browser to
+submit an unauthorized transfer request.
+Which mapping is correct?
+A) 1 = CSRF, 2 = XSS
+B) 1 = XSS, 2 = CSRF *
+C) 1 = SQL Injection, 2 = XSS
+D) 1 = Session Fixation, 2 = DNS Spoofing
+E) 1 = CSRF, 2 = Session Hijacking
+EXP: [Unverified: answer worked out by Claude, not given in the source] Injected script is XSS; a forged request from another site is CSRF.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Web
+
+Q: Consider:
+let x = document.getElementById("child");
+let y = x.parentElement;
+What does y represent?
+A) First child of x
+B) Parent element of x *
+C) Next sibling of x
+D) Previous sibling of x
+E) Entire document
+EXP: [Unverified: answer worked out by Claude, not given in the source] parentElement is the parent of x.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Web
+
+Q: Which tag inserts a line break without creating a new paragraph?
+A) <break>
+B) <lb>
+C) <br> *
+D) <newline>
+E) <line>
+EXP: [Unverified: answer worked out by Claude, not given in the source] <br> inserts a line break.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Web
+
+Q: What does this method return?
+document.getElementsByClassName("item");
+A) Single Element
+B) NodeList
+C) HTMLCollection *
+D) String
+E) CSSStyleDeclaration
+EXP: [Unverified: answer worked out by Claude, not given in the source] getElementsByClassName returns a live HTMLCollection.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Web
+
+Q: Which attack exploits the scenario where a user's browser automatically attaches
+stored session cookies to cross-site HTTP requests against a vulnerable target site?
+A) HTTP Request Smuggling
+B) SQL Injection
+C) Cross-Site Request Forgery (CSRF) *
+D) Server-Side Request Forgery (SSRF)
+E) Path Traversal
+EXP: [Unverified: answer worked out by Claude, not given in the source] Riding on automatically sent cookies in cross-site requests is CSRF.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Web
+
+Q: Which statement is incorrect?
+A) Secure restricts cookie transmission to secure connections
+B) HttpOnly prevents normal JavaScript access to the cookie
+C) SameSite can help mitigate CSRF
+D) A persistent cookie has an explicit lifetime
+E) HttpOnly prevents all XSS attacks against the application *
+EXP: [Unverified: answer worked out by Claude, not given in the source] HttpOnly only hides cookies from JavaScript; it does not stop all XSS.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Web
+
+Q: HTTP is considered stateless. Why are sessions commonly used in web applications?
+A) To convert HTTP into a transport-layer protocol
+B) To maintain user-specific state across multiple HTTP requests *
+C) To eliminate the need for a web server
+D) To store HTML permanently in the browser
+E) To replace DNS resolution
+EXP: [Unverified: answer worked out by Claude, not given in the source] Sessions keep user state across stateless HTTP requests.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Web
+
+Q: Which information is most appropriately maintained in a traditional server-side session?
+A) User's temporary authentication state *
+B) DNS zone records
+C) HTML specification
+D) TCP routing table
+E) Browser executable code
+EXP: [Unverified: answer worked out by Claude, not given in the source] A server-side session holds temporary state such as login status.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Web
+
+Q: What security risk can arise when session cookies are stored in Browser Local storage?
+A) Cross site Scripting *
+B) ARP poisoning
+C) DNS amplification
+D) Buffer overflow
+E) Race condition
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: Which HTML input declaration creates a radio button?
+A) <input type="checkbox">
+B) <input type="radio">M<br> *
+C) <radio input="true">
+D) <select type="button">
+E) None of the above
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: Which statement best describes API banking?
+A) Banks expose controlled APIs so authorized applications can access banking services or data *
+B) Banks replace all databases with public websites
+C) APIs are used only to encrypt ATM PINs
+D) It allows any application to access customer accounts without authorization
+E) It is a method of physically transferring cash between branches
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)

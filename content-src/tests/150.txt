@@ -1,0 +1,252 @@
+TITLE: Professional Knowledge – Data Communication & Networking – Test 1
+SUBJECT: pro-knowledge
+
+Q: In RAID 1, if one disk fails, what happens to the data?
+A) All data is permanently lost
+B) The system stops immediately
+C) Data can still be accessed from the mirrored disk *
+D) Only parity information remains
+E) Half of the data is lost
+EXP: [Unverified: answer worked out by Claude, not given in the source] RAID 1 mirrors data, so the other disk still serves it.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which RAID level uses block-level striping with distributed parity?
+A) RAID 0
+B) RAID 1
+C) RAID 3
+D) RAID 5 *
+E) RAID 10
+EXP: [Unverified: answer worked out by Claude, not given in the source] RAID 5 uses block striping with distributed parity.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A banking application transmits customer data over a network. Before transmission, the
+data is encrypted, converted into an appropriate format, and possibly compressed so that
+the receiving system can correctly interpret it.
+Which OSI layer is primarily responsible for these functions?
+A) Application Layer
+B) Session Layer
+C) Presentation Layer *
+D) Transport Layer
+E) Data Link Layer
+EXP: [Unverified: answer worked out by Claude, not given in the source] The Presentation layer handles format conversion, encryption and compression.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A firewall has the following rules evaluated from top to bottom:
+Rule 1: DENY TCP traffic from 10.0.0.0/8 to port 22
+Rule 2: ALLOW TCP traffic from 10.0.5.0/24 to port 22
+Rule 3: ALLOW all remaining traffic
+A packet originates from 10.0.5.20 and is destined for TCP port 22.
+Assuming first-match processing, what will happen?
+A) The packet is allowed by Rule 2.
+B) The packet is denied by Rule 1. *
+C) The packet is allowed by Rule 3.
+D) The packet is dropped because two rules conflict.
+E) The packet is encrypted before Rule 2.
+EXP: [Unverified: answer worked out by Claude, not given in the source] First match: 10.0.5.20 falls in 10.0.0.0/8, so Rule 1 denies it.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: During TCP transmission, the sender initially increases the congestion window
+rapidly, approximately doubling it every RTT until a threshold is reached. After that,
+the growth becomes more gradual.
+Which sequence best describes this behavior?
+A) Congestion Avoidance → Slow Start
+B) Slow Start → Congestion Avoidance *
+C) Fast Retransmit → Slow Start
+D) Flow Control → Fragmentation
+E) Sliding Window → NAT
+EXP: [Unverified: answer worked out by Claude, not given in the source] Exponential growth (slow start) then linear growth (congestion avoidance).
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A routing protocol periodically exchanges routing information with neighboring
+routers and makes decisions primarily based on distance or metric information.
+This is characteristic of:
+A) Link-State Routing
+B) Distance-Vector Routing *
+C) Path Vector Routing
+D) Static Routing
+E) Flooding only
+EXP: [Unverified: answer worked out by Claude, not given in the source] Periodic exchange of distance metrics with neighbours = distance-vector routing.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A user accesses a secure banking website, while the organization uses a protocol
+to automatically assign IP configuration information such as IP address, subnet mask,
+and default gateway to new devices.
+Which pair of protocols is most appropriate?
+A) FTP and DNS
+B) HTTPS and DHCP *
+C) SMTP and ARP
+D) SSH and NAT
+E) Telnet and ICMP
+EXP: [Unverified: answer worked out by Claude, not given in the source] HTTPS for a secure website; DHCP for automatic IP configuration.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A bank branch has hundreds of internal devices using private IP addresses but
+accesses the Internet using a smaller number of public IP addresses.
+Which technology enables this translation?
+A) DHCP
+B) DNS
+C) NAT *
+D) ARP
+E) ICMP
+EXP: [Unverified: answer worked out by Claude, not given in the source] NAT translates private addresses to public ones.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Consider the IPv4 address:
+172.16.25.40
+with the default Class B subnet mask.
+Which portion represents the network portion?
+A) 172 only
+B) 16.25.40
+C) 172.16 *
+D) 25.40
+E) Entire 32-bit address
+EXP: [Unverified: answer worked out by Claude, not given in the source] The Class B default mask 255.255.0.0 makes 172.16 the network part.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A firewall examines each packet primarily using information such as:
+•source IP address
+•destination IP address
+•protocol
+•port number
+It makes an allow/deny decision without maintaining detailed connection state.
+Which type of firewall is being described?
+A) Stateful firewall
+B) Packet-filtering firewall *
+C) Proxy firewall
+D) Application gateway only
+E) Next-generation firewall
+EXP: [Unverified: answer worked out by Claude, not given in the source] Decisions on IP/port/protocol without state = packet-filtering firewall.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which of the following is the safest connection for transmitting data over
+an untrusted network?
+A) HTTP
+B) FTP
+C) Telnet
+D) HTTPS *
+E) SMTP
+EXP: [Unverified: answer worked out by Claude, not given in the source] HTTPS encrypts traffic with TLS.
+Source: IBPS RRB SCALE-2-3 YT - 2026 PYQs
+
+Q: In a computer network, a device may need to communicate with another device
+located on a different IP network or subnet.
+Which networking device is primarily responsible for forwarding such packets toward
+the appropriate destination network?
+A) Hub
+B) Switch
+C) Repeater
+D) Router *
+E) Bridge
+EXP: [Unverified: answer worked out by Claude, not given in the source] A router forwards packets between different networks.
+Source: IBPS RRB SCALE-2-3 YT - 2026 PYQs
+
+Q: What is the subnet mask corresponding to /24 CIDR notation?
+A) 255.0.0.0
+B) 255.255.0.0
+C) 255.255.255.0 *
+D) 255.255.255.128
+E) 255.255.255.255
+EXP: [Unverified: answer worked out by Claude, not given in the source] /24 = 255.255.255.0.
+Source: IBPS RRB SO IT - PYQs
+
+Q: Which of the following fields is NOT present in a UDP header?
+A) Source Port
+B) Destination Port
+C) Sequence Number *
+D) Length
+E) Checksum
+EXP: [Unverified: answer worked out by Claude, not given in the source] UDP has no sequence number.
+Source: IBPS RRB SO IT - PYQs
+
+Q: A Class C network has a default subnet mask of /24. If it is subnetted to /28,
+how many subnets are created?
+A) 2
+B) 4
+C) 8
+D) 16 *
+E) 32
+EXP: [Unverified: answer worked out by Claude, not given in the source] 4 borrowed bits give 2^4 = 16 subnets.
+Source: IBPS RRB SO IT - PYQs
+
+Q: Which port is traditionally associated with SMTP?
+A) 21
+B) 23
+C) 25 *
+D) 53
+E) 110
+EXP: [Unverified: answer worked out by Claude, not given in the source] SMTP uses port 25.
+Source: IBPS RRB SO IT - PYQs
+
+Q: Which command-line utility in Windows is used to display and manage TCP/IP
+network configuration?
+A) ping
+B) tracert
+C) ipconfig *
+D) netstat
+E) nslookup
+EXP: [Unverified: answer worked out by Claude, not given in the source] ipconfig displays and manages TCP/IP configuration in Windows.
+Source: IBPS RRB SO IT - PYQs
+
+Q: Which command is used in Windows to obtain a new IP address from a DHCP server?
+A) ipconfig /flushdns
+B) ipconfig /release
+C) ipconfig /renew *
+D) netstat -r
+E) ping /renew
+EXP: [Unverified: answer worked out by Claude, not given in the source] ipconfig /renew requests a new lease from the DHCP server.
+Source: IBPS RRB SO IT - PYQs
+
+Q: Which DNS record maps a domain name to an IPv6 address?
+A) A
+B) AAAA *
+C) MX
+D) CNAME
+E) PTR
+EXP: [Unverified: answer worked out by Claude, not given in the source] AAAA records map names to IPv6 addresses.
+Source: IBPS RRB SO IT - PYQs
+
+Q: Consider the following situations:
+1.A firewall examines packets mainly using source/destination IP addresses, ports, and
+protocols.
+2.A firewall maintains information about active connections and uses connection state
+when making filtering decisions.
+3.A firewall acts as an intermediary between clients and destination servers.
+4.A firewall provides traditional filtering along with advanced application awareness,
+intrusion prevention, and other security capabilities.
+Which option correctly matches them?
+A) 1-Packet-filtering, 2-Stateful, 3-Proxy, 4-NGFW *
+B) 1-Stateful, 2-Packet-filtering, 3-NGFW, 4-Proxy
+C) 1-Proxy, 2-Stateful, 3-Packet-filtering, 4-NGFW
+D) 1-NGFW, 2-Proxy, 3-Stateful, 4-Packet-filtering
+E) 1-Packet-filtering, 2-Proxy, 3-NGFW, 4-Stateful
+EXP: [Unverified: answer worked out by Claude, not given in the source] Packet-filtering, Stateful, Proxy, NGFW.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which of the following is generally the least expensive and most commonly used
+medium in traditional Ethernet LANs?
+A) Fiber Optic
+B) Twisted Pair *
+C) Satellite
+D) Microwave
+E) Infrared
+EXP: [Unverified: answer worked out by Claude, not given in the source] Twisted pair is the cheap, common Ethernet medium.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which transmission medium is most suitable for long-distance, high-speed
+communication with very low signal attenuation?
+A) UTP
+B) Coaxial Cable
+C) Fiber Optic Cable *
+D) Infrared
+E) Radio Wave
+EXP: [Unverified: answer worked out by Claude, not given in the source] Fiber suits long-distance, high-speed links.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: The Protocol Data Unit (PDU) at the Transport Layer is generally called:
+A) Bits
+B) Frames
+C) Packets
+D) Segments *
+E) Messages
+EXP: [Unverified: answer worked out by Claude, not given in the source] The Transport-layer PDU is a segment.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3

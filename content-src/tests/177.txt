@@ -1,0 +1,329 @@
+TITLE: Professional Knowledge – OOPs – Test 4
+SUBJECT: pro-knowledge
+
+Q: Consider the following Java code snippet:
+```
+class Base {
+    static void display() { System.out.print("Base "); }
+}
+class Derived extends Base {
+    static void display() { System.out.print("Derived "); }
+}
+public class Test {
+    public static void main(String[] args) {
+        Base b = new Derived();
+​        b.display();
+    }
+}
+```
+What will be the output of executing Test?
+A) Derived
+B) Runtime Exception: NoSuchMethodError
+C) Compilation error due to invalid static method overriding
+D) Base *
+E) Base Derived
+EXP: [Unverified: answer worked out by Claude, not given in the source] Static methods are hidden, not overridden; the call is resolved by the reference type Base, so it prints "Base".
+Source: IBPS SO IT 2026MAINS - YT- OOPs
+
+Q: A payment system has:
+Payment
+↓
+CreditCardPayment
+UPIPayment
+NetBankingPayment
+The application calls:
+payment.process()
+without needing to know which payment method is actually being used.
+Which concept allows the same operation to behave differently depending on the actual object?
+A) Encapsulation
+B) Abstraction
+C) Inheritance only
+D) Polymorphism *
+E) Data hiding
+EXP: [Unverified: answer worked out by Claude, not given in the source] The same call behaving differently by actual object type is polymorphism.
+Source: IBPS SO IT 2026MAINS - YT- OOPs
+
+Q: Consider:
+```
+class Test {
+public:
+    Test() {
+        cout << "C";
+    }
+
+    ~Test() {
+        cout << "D";
+    }
+};
+
+int main() {
+    Test t;
+}
+```
+What is the order of output?
+A) D C
+B) C D *
+C) C C D
+D) D D C
+E) No output
+EXP: [Unverified: answer worked out by Claude, not given in the source] The constructor prints C when t is created and the destructor prints D when main ends.
+Source: IBPS SO IT 2026MAINS - YT- OOPs
+
+Q: In C++, how can the Diamond Problem be avoided to ensure only a single shared
+instance of the base class exists in the derived class?
+A) Declaring all base class members as static
+B) Using virtual inheritance for the intermediate classes *
+C) Using explicit keyword in the constructor of the derived class
+D) Overriding all base class methods using override keyword
+E) Marking base class constructors as private
+EXP: [Unverified: answer worked out by Claude, not given in the source] Virtual inheritance in the intermediate classes keeps one shared base.
+Source: IBPS SO IT 2026MAINS - YT- OOPs
+
+Q: Consider:
+```
+class Test {
+    int x;
+
+public:
+    void setX(int v) {
+        x = v;
+    }
+
+    int getX() {
+        return x;
+    }
+};
+```
+What is the accessibility of x from outside the class?
+A) Accessible directly because getX() is public
+B) Accessible directly because Test is public
+C) Accessible only through inheritance
+D) Not directly accessible *
+E) Accessible only using a friend function
+EXP: [Unverified: answer worked out by Claude, not given in the source] x is private (default in a class), so it cannot be accessed directly from outside; only via the public methods.
+Source: IBPS SO IT 2026MAINS - YT- OOPs
+
+Q: Which of the following access specifiers allows class members to be accessible within
+the defining class, subclasses in any package, and other classes within the same
+package, but NOT by non-subclasses in different packages in Java?
+A) protected *
+B) Package-private (default)
+C) private
+D) private protected
+E) public
+EXP: [Unverified: answer worked out by Claude, not given in the source] protected allows same-package classes and subclasses in any package.
+Source: IBPS SO IT 2026MAINS - YT- OOPs
+
+Q: Which of the following constructor types in C++ is automatically invoked when an
+object is initialized as a copy of another existing object of the same class?
+A) Conversion Constructor
+B) Default Constructor
+C) Delegating Constructor
+D) Copy Constructor *
+E) Move Constructor
+EXP: [Unverified: answer worked out by Claude, not given in the source] The copy constructor runs when an object is initialised from another of the same class.
+Source: IBPS SO IT 2026MAINS - YT- OOPs
+
+Q: Consider:
+```
+class Employee:
+    company = "ABC"
+
+    def __init__(self, name):
+        self.name = name
+
+e1 = Employee("A")
+e2 = Employee("B")
+```
+Which statement is correct?
+A) company is an instance variable
+B) name is a class variable
+C) company is a class variable shared through the class *
+D) Both variables are static methods
+E) Neither variable belongs to an object
+EXP: [Unverified: answer worked out by Claude, not given in the source] company is defined in the class body, so it is a class variable shared by all instances; name is an instance variable.
+Source: IBPS SO IT 2026MAINS - YT- OOPs
+
+Q: What is the primary function of a friend function in C++?
+A) Granting non-member functions access to private and protected members of a class *
+B) Preventing garbage collection of instance pointers
+C) Enabling derived classes to access private members of the base class without inheritance
+D) Automatically initializing static data members across files
+E) Allowing global functions to automatically override class virtual functions
+EXP: [Unverified: answer worked out by Claude, not given in the source] A friend function is a non-member given access to private and protected members.
+Source: IBPS SO IT 2026MAINS - YT- OOPs
+
+Q: Now consider:
+```
+class Base {
+public:
+    void show() {
+        cout << "Base";
+    }
+};
+
+class Derived : public Base {
+public:
+    void show() {
+        cout << "Derived";
+    }
+};
+
+Base *p = new Derived();
+p->show();
+```
+What is printed?
+A) Derived
+B) Base *
+C) BaseDerived
+D) Compilation error
+E) Runtime error
+EXP: [Unverified: answer worked out by Claude, not given in the source] show() is not virtual, so the call is bound by the pointer type Base* and prints "Base".
+Source: IBPS SO IT 2026MAINS - YT- OOPs
+
+Q: In Java, what is the consequence of declaring a method as final inside a parent class?
+A) Subclasses cannot call or inherit the method
+B) The method is executed automatically during object instantiation
+C) The method must be implemented inside an interface
+D) The method can only access static data members
+E) Subclasses cannot override the method *
+EXP: [Unverified: answer worked out by Claude, not given in the source] A final method cannot be overridden.
+Source: IBPS SO IT 2026MAINS - YT- OOPs
+
+Q: What is the result of attempting to instantiate an abstract class directly in Java (e.g.,
+Shape s = new Shape(); where Shape is abstract)?
+A) Compilation Error *
+B) The JVM converts the abstract class to a concrete interface
+C) The object is created with all fields initialized to null or 0
+D) Runtime Exception: InstantiationException
+E) An anonymous inner class is silently generated
+EXP: [Unverified: answer worked out by Claude, not given in the source] An abstract class cannot be instantiated; javac reports an error.
+Source: IBPS SO IT 2026MAINS - YT- OOPs
+
+Q: Which of the following statements correctly describes a pure virtual function in C++?
+A) A virtual function declared with = 0; that makes the class abstract *
+B) A function that is defined inside a private block without the virtual keyword
+C) A function that can only be invoked by static utility methods
+D) A function that has no parameter list and returns void
+E) An inline constructor function that cannot be overloaded
+EXP: [Unverified: answer worked out by Claude, not given in the source] A pure virtual function is declared with = 0 and makes the class abstract.
+Source: IBPS SO IT 2026MAINS - YT- OOPs
+
+Q: A class contains a private data member balance and provides public methods
+deposit() and withdraw() to modify it.
+Which OOP principle is MOST directly demonstrated?
+A) Abstraction
+B) Polymorphism
+C) Encapsulation *
+D) Inheritance
+E) Method overriding
+EXP: [Unverified: answer worked out by Claude, not given in the source] Private data accessed only through public methods is encapsulation.
+Source: IBPS SO IT 2026MAINS - YT- OOPs
+
+Q: A banking application contains:
+```
+class Account {
+    void calculateInterest() {
+        System.out.println("Generic");
+    }
+}
+
+class SavingsAccount extends Account {
+    void calculateInterest() {
+        System.out.println("Savings");
+    }
+}
+
+Account a = new SavingsAccount();
+​a.calculateInterest();
+```
+What is printed?
+A) Generic
+B) Savings *
+C) Generic Savings
+D) Compilation error
+E) Runtime exception
+EXP: [Unverified: answer worked out by Claude, not given in the source] Java methods are virtual by default, so the SavingsAccount override runs and prints "Savings".
+Source: IBPS SO IT 2026MAINS - YT- OOPs
+
+Q: A banking application supports:
+transfer(int account, double amount)
+transfer(int account, double amount, String remarks)
+Both methods perform a transfer but accept different parameters.
+Which OOP mechanism is being used?
+A) Method overriding
+B) Runtime polymorphism
+C) Method overloading *
+D) Inheritance
+E) Abstraction
+EXP: [Unverified: answer worked out by Claude, not given in the source] Same name, different parameter lists: method overloading.
+Source: IBPS SO IT 2026MAINS - YT- OOPs
+
+Q: A financial application uses the following design:
+1.Account hides balance using private access.
+2.Account provides withdraw() without exposing internal validation logic.
+3.SavingsAccount inherits from Account.
+4.withdraw() behaves differently for SavingsAccount and CurrentAccount.
+Which mapping is correct?
+A) Encapsulation → 1, Abstraction → 2, Inheritance → 3, Polymorphism → 4 *
+B) Abstraction → 1, Encapsulation → 2, Polymorphism → 3, Inheritance → 4
+C) Inheritance → 1, Polymorphism → 2, Encapsulation → 3, Abstraction → 4
+D) Polymorphism → 1, Inheritance → 2, Abstraction → 3, Encapsulation → 4
+E) All four represent encapsulation
+EXP: [Unverified: answer worked out by Claude, not given in the source] 1 is encapsulation, 2 abstraction, 3 inheritance, 4 polymorphism.
+Source: IBPS SO IT 2026MAINS - YT- OOPs
+
+Q: Consider the following Java code:
+```
+public class Main {
+    public static void main(String[] args) {
+        String s1 = "IT";
+        String s2 = "IT";
+        String s3 = new String("IT");
+
+        System.out.println(s1 == s2);
+        System.out.println(s1 == s3);
+        System.out.println(s1.equals(s3));
+    }
+}
+```
+What will be the output?
+A) true true true
+B) false false true
+C) true false true *
+D) true false false
+E) false true false
+EXP: [Unverified: answer worked out by Claude, not given in the source] Literals share the pool (true); new String is a different object (false); equals compares content (true).
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Which Java keyword prevents a class from being subclassed?
+A) static
+B) abstract
+C) final *
+D) private
+E) volatile
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: Which of the following are valid types of constructors in C++?
+A) Default, parameterized and copy constructors *
+B) Friend, virtual and static constructors
+C) Default, friend and destructor
+D) Parameterized, abstract and inline constructors
+E) Friend function, operator and copy function
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: What is the purpose of the async keyword in C#?
+A) It makes a method execute on the GPU
+B) It marks a method as asynchronous and enables use of await within it *
+C) It converts every method into a constructor
+D) It prevents a method from returning a value
+E) It guarantees that code runs on a separate processor core
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: In ASP.NET Core, a controller requires a service managed by the dependency-injection container. Which approach is generally preferred for injecting a mandatory dependency?
+A) Field injection
+B) Constructor injection *
+C) Global-variable injection
+D) Manual service creation inside every action
+E) Static method injection
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)

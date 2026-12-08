@@ -1,0 +1,388 @@
+TITLE: Professional Knowledge – Programming (C, C++, Java, Python) – Test 3
+SUBJECT: pro-knowledge
+
+Q: Consider the following file-handling code:
+```
+with open("data.txt", "w") as f:
+    f.write("BANK")
+
+with open("data.txt", "a+") as f:
+    f.write("IT")
+    f.seek(0)
+    print(f.read())
+```
+Assuming both operations succeed, what will be printed?
+A) BANK
+B) IT
+C) BANKIT *
+D) BANK IT
+E) FileNotFoundError
+EXP: [Unverified: answer worked out by Claude, not given in the source] Append adds IT after BANK: BANKIT.
+Source: IBPS RRB SO (IT) - Programming
+
+Q: Which keyword is responsible for defining a block that normally executes
+after the try-catch construct?
+A) throw
+B) throws
+C) finally *
+D) final
+E) transient
+EXP: [Unverified: answer worked out by Claude, not given in the source] The finally block runs after try-catch.
+Source: IBPS RRB SO (IT) - Programming
+
+Q: Consider the following code:
+```
+f = open("data.txt", "w+")
+f.write("PYTHON")
+f.seek(0)
+
+print(f.read(3))
+print(f.tell())
+
+f.close()
+```
+What will be the output?
+A) PYT 3 *
+B) PYT 6
+C) PYTHON 6
+D) YTH 3
+E) TypeError
+EXP: [Unverified: answer worked out by Claude, not given in the source] read(3) gives PYT; tell() is 3.
+Source: IBPS RRB SO (IT) - Programming
+
+Q: Consider the following code:
+```
+class Test {
+    static void display() {
+        System.out.println("Static");
+    }
+
+    void display(int x) {
+        System.out.println("Instance");
+    }
+
+    public static void main(String[] args) {
+        display();
+        Test t = new Test();
+        t.display(10);
+    }
+}
+```
+What will be printed?
+A) Static Instance *
+B) Instance Static
+C) Compilation error due to method overloading.
+D) Compilation error because static and non-static methods cannot coexist.
+E) Runtime exception.
+EXP: [Unverified: answer worked out by Claude, not given in the source] The static display() prints Static; the overload prints Instance.
+Source: IBPS RRB SO (IT) - Programming
+
+Q: Predict the output:
+```
+class Test {
+    public static void main(String[] args) {
+        try {
+            int a[] = new int[3];
+            a[5] = 10;
+        }
+        catch (ArrayIndexOutOfBoundsException e) {
+            System.out.println("Array");
+        }
+        catch (Exception e) {
+            System.out.println("Exception");
+        }
+    }
+}
+```
+A) Exception
+B) Array *
+C) Compilation error
+D) Runtime error without output
+E) NullPointerException
+EXP: [Unverified: answer worked out by Claude, not given in the source] The out-of-bounds index is caught by the first matching catch: Array.
+Source: IBPS RRB SO (IT) - Programming
+
+Q: ```
+class Test {
+    public static void main(String[] args) {
+        int x = 5;
+
+        System.out.println(x++ + ++x);
+    }
+}
+```
+What will be the output?
+A) 10
+B) 11
+C) 12 *
+D) 13
+E) 14
+EXP: [Unverified: answer worked out by Claude, not given in the source] x++ gives 5 (x = 6), ++x gives 7 → 12.
+Source: IBPS RRB SO (IT) - Programming
+
+Q: ```
+class Test {
+    public static void main(String[] args) {
+        final int x = 10;
+​        // x = 20;
+    }
+}
+```
+Which statement about the following Java declaration is correct?
+A) final variables can be reassigned any number of times.
+B) A final local variable must be initialized at declaration in all cases.
+C) A final variable cannot be reassigned after it has been initialized. *
+D) final makes an object completely immutable.
+E) final is applicable only to methods.
+EXP: [Unverified: answer worked out by Claude, not given in the source] final variables cannot be reassigned.
+Source: IBPS RRB SO (IT) - Programming
+
+Q: Consider the following code:
+```
+class Test {
+    static void display() {
+        System.out.println("Static");
+    }
+
+    public static void main(String[] args) {
+        Test.display();
+    }
+}
+```
+Which keyword allows display() to be called using the class name without
+creating an object?
+A) final
+B) abstract
+C) static *
+D) synchronized
+E) native
+EXP: [Unverified: answer worked out by Claude, not given in the source] static allows calls via the class name.
+Source: IBPS RRB SO (IT) - Programming
+
+Q: What is the main advantage of using the with statement for file handling in Python?
+A) It automatically converts text files into binary files.
+B) It automatically closes the file when the context is exited, including when an exception occurs. *
+C) It prevents all file-related exceptions.
+D) It automatically deletes the file after reading.
+E) It allows multiple processes to write simultaneously without conflicts.
+EXP: [Unverified: answer worked out by Claude, not given in the source] with closes the file automatically, even on exceptions.
+Source: IBPS RRB SO (IT) - Programming
+
+Q: Consider the following code:
+f = open("data.txt", "w+")
+f.write("COMPUTER")
+f.seek(3)
+print(f.read(2))
+f.close()
+What will be printed?
+A) CO
+B) MP
+C) PU *
+D) UT
+E) ER
+EXP: [Unverified: answer worked out by Claude, not given in the source] "COMPUTER" from index 3, two characters: PU.
+Source: IBPS RRB SO (IT) - Programming
+
+Q: A segment has a base address of 5000 and a limit of 1200. If the offset is 800,
+what is the physical address?
+A) 5200
+B) 5400
+C) 5600
+D) 5800 *
+E) 6200
+EXP: [Unverified: answer worked out by Claude, not given in the source] 800 < limit 1200, so 5000 + 800 = 5800.
+Source: IBPS RRB SO (IT) - Top 200 - Part 1
+
+Q: Consider the following Python code:
+```
+f = open("data.txt", "w")
+f.write("BANKING")
+f.close()
+
+f = open("data.txt", "a")
+f.write(" EXAM")
+f.close()
+
+f = open("data.txt", "r")
+print(f.read())
+f.close()
+```
+What will be displayed?
+A) EXAM
+B) BANKING
+C) BANKING EXAM *
+D) BANKINGBANKING EXAM
+E) FileNotFoundError
+EXP: [Unverified: answer worked out by Claude, not given in the source] Write BANKING, append " EXAM": BANKING EXAM.
+Source: IBPS RRB SO (IT) - Top 200 - Part
+
+Q: Consider the following C code:
+```
+int main() {
+    int x = 10;
+    int *p = &x;
+
+    *p = *p + 5;
+
+    printf("%d %d", x, *p);
+
+    return 0;
+}
+```
+What will be the output?
+A) 10 15
+B) 15 10
+C) 15 15 *
+D) Address of x and 15
+E) Compilation error
+EXP: [Unverified: answer worked out by Claude, not given in the source] *p changes x to 15; both print 15.
+Source: IBPS RRB SO (IT) - Top 200 - Part
+
+Q: Consider the following singly linked list:
+10 → 20 → 30 → 40 → NULL
+A pointer p initially points to the first node. The following operation is performed:
+p = p->next->next;
+What will p point to after execution?
+A) Node containing 10
+B) Node containing 20
+C) Node containing 30 *
+D) Node containing 40
+E) NULL
+EXP: [Unverified: answer worked out by Claude, not given in the source] Two hops from 10 is node 30.
+Source: IBPS RRB SO (IT) - Top 200 - Part
+
+Q: Which of the following statements regarding malloc() and free() in C is correct?
+A) malloc() allocates memory and initializes all allocated bytes to zero.
+B) malloc() returns a pointer to allocated memory, which is uninitialized; free() releases the allocated memory. *
+C) free() initializes allocated memory to zero.
+D) malloc() can allocate memory only for integer variables.
+E) Memory allocated using malloc() is automatically released immediately after the function returns.
+EXP: [Unverified: answer worked out by Claude, not given in the source] malloc returns uninitialised memory; free releases it.
+Source: IBPS RRB SO (IT) - Top 200 - Part
+
+Q: Consider the following recursive function:
+```
+def fib(n):
+    if n <= 1:
+        return n
+    return fib(n - 1) + fib(n - 2)
+
+print(fib(6))
+```
+What will be printed?
+A) 5
+B) 6
+C) 8 *
+D) 13
+E) 21
+EXP: [Unverified: answer worked out by Claude, not given in the source] fib(6) = 8.
+Source: IBPS RRB SO (IT) - Top 200 - Part 3
+
+Q: Consider the following Python code:
+```
+arr = [10, 20, 30, 40, 50]
+
+for i in range(len(arr)-1):
+    arr[i] = arr[i+1]
+
+print(arr)
+```
+What will be the output?
+A) [20, 30, 40, 50, 50] *
+B) [10, 20, 30, 40, 50]
+C) [20, 30, 40, 50]
+D) [50, 40, 30, 20, 10]
+E) [10, 10, 20, 30, 40]
+EXP: [Unverified: answer worked out by Claude, not given in the source] Each element shifts left; the last stays 50: [20, 30, 40, 50, 50].
+Source: IBPS RRB SO (IT) - Top 200 - Part 4
+
+Q: Consider the following access modifiers in Java:
+1. public
+2. private
+3. protected
+4. Default (package-private)
+Which modifier provides the widest accessibility?
+A) private
+B) protected
+C) Default
+D) public *
+E) All provide identical accessibility
+EXP: [Unverified: answer worked out by Claude, not given in the source] public is the widest.
+Source: IBPS RRB SO (IT) - Top 200 - Part 5
+
+Q: ```
+a = [1, 2, 3, 4, 5]
+print(a[1:4])
+print(a[::-1])
+```
+What will be the output?
+A) [1, 2, 3] and [5, 4, 3, 2, 1]
+B) [2, 3, 4] and [5, 4, 3, 2, 1] *
+C) [2, 3, 4, 5] and [1, 2, 3, 4, 5]
+D) [1, 2, 3, 4] and [5, 4, 3, 2]
+E) Error due to negative slicing.
+EXP: [Unverified: answer worked out by Claude, not given in the source] a[1:4] = [2, 3, 4]; a[::-1] reverses the list.
+Source: IBPS RRB SO (IT) - Top 200 - Part 8
+
+Q: ```
+x = {1, 2, 3, 4}
+y = {3, 4, 5}
+print(x & y)
+print(x | y)
+```
+What will be the output?
+A) {1, 2, 3, 4} and {3, 4}
+B) {3, 4} and {1, 2, 3, 4, 5} *
+C) {1, 2} and {3, 4, 5}
+D) {3, 4, 5} and {1, 2, 3, 4}
+E) TypeError because sets cannot use operators.
+EXP: [Unverified: answer worked out by Claude, not given in the source] & is intersection {3, 4}; | is union {1, 2, 3, 4, 5}.
+Source: IBPS RRB SO (IT) - Top 200 - Part 8
+
+Q: Consider the following C program:
+```
+int main() {
+    int *p = (int*)malloc(3 * sizeof(int));
+    p[0] = 10;
+    p[1] = 20;
+    p[2] = 30;
+    printf("%d", *(p + 1));
+    free(p);
+    return 0;
+}
+```
+What will be printed?
+A) 10
+B) 20 *
+C) 30
+D) Address of allocated memory
+E) Undefined value
+EXP: [Unverified: answer worked out by Claude, not given in the source] *(p+1) is p[1] = 20.
+Source: IBPS RRB SO (IT) - Top 200 - Part 8
+
+Q: ```
+try:
+    x = 10 / 0
+except ZeroDivisionError:
+    print("Division Error")
+finally:
+    print("Execution Completed")
+```
+What will be the output?
+A) Division Error
+B) Execution Completed
+C) Division Error followed by Execution Completed *
+D) Program terminates without output
+E) Syntax Error
+EXP: [Unverified: answer worked out by Claude, not given in the source] 10/0 raises ZeroDivisionError, so the except block prints "Division Error"; the finally block always runs and prints "Execution Completed".
+Source: IBPS RRB SO (IT) - Top 200 - Part 9
+
+Q: What happens if the run() method of a Thread object is called directly instead of
+calling start()?
+A) A new thread is always created.
+B) The method executes like a normal method call in the current thread. *
+C) The JVM automatically creates two threads.
+D) The program throws a mandatory exception.
+E) The thread enters the terminated state without execution.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Calling run() directly runs it as an ordinary method in the current thread; only start() creates a new thread.
+Source: IBPS RRB SO (IT) - Top 200 - Part 9

@@ -1,0 +1,325 @@
+TITLE: Professional Knowledge – OOPs – Test 1
+SUBJECT: pro-knowledge
+
+Q: Which option correctly represents the first-octet ranges of Class A, B and C respectively?
+A) 1–126, 128–191, 192–223 *
+B) 0–127, 128–191, 192–255
+C) 1–127, 128–192, 193–223
+D) 1–126, 127–191, 192–224
+E) 0–126, 128–190, 192–222
+EXP: [Unverified: answer worked out by Claude, not given in the source] Class A 1–126, B 128–191, C 192–223 (127 is reserved for loopback).
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A program uses an Employee reference to refer to objects of Manager and Clerk. Both
+subclasses override the calculate\_salary() method. When the method is called, the
+implementation corresponding to the actual object is executed.
+Which concept is being demonstrated?
+A) Compile-time polymorphism
+B) Runtime polymorphism *
+C) Encapsulation
+D) Constructor overloading
+E) Static binding only
+EXP: [Unverified: answer worked out by Claude, not given in the source] Calling an overridden method via a base reference is runtime polymorphism.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Consider:
+```
+class Account:
+    def __init__(self, balance):
+        self.balance = balance
+
+    def display(self):
+        print(self.balance)
+
+a1 = Account(5000)
+a2 = Account(10000)
+
+a1.display()
+a2.display()
+```
+Which statement is correct?
+A) a1 and a2 share the same balance instance attribute.
+B) __init__() is a destructor and executes when the object is deleted.
+C) a1 and a2 are separate objects with their own instance attributes. *
+D) display() is automatically converted into a static method.
+E) Account is an instance of a1.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Each object has its own instance attributes.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which statement regarding the Java import statement is correct?
+A) It imports a package at runtime
+B) It allows classes from other packages to be used without fully qualified names *
+C) It creates a new package
+D) It imports private members of a class
+E) It is mandatory in every Java program
+EXP: [Unverified: answer worked out by Claude, not given in the source] import lets you use classes from other packages without fully qualified names.
+Source: IBPS RRB SO IT - PYQs
+
+Q: Method overriding in Java occurs when:
+A) Two methods have the same name but different parameters
+B) A subclass provides its own implementation of an inherited method *
+C) A method is declared private
+D) A constructor calls another constructor
+E) A class contains multiple methods
+EXP: [Unverified: answer worked out by Claude, not given in the source] Overriding is a subclass giving its own implementation of an inherited method.
+Source: IBPS RRB SO IT - PYQs
+
+Q: Consider:
+class Account {
+Account() {}
+Account(int x) {}
+Account(int x, int y) {}
+}
+What does this demonstrate?
+A) Method overriding
+B) Constructor overriding
+C) Constructor overloading *
+D) Runtime polymorphism
+E) Multiple inheritance
+EXP: [Unverified: answer worked out by Claude, not given in the source] Multiple constructors with different parameters = constructor overloading.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A banking application provides a withdraw() method to customers. The customer
+knows what the method does but does not need to know the internal validation,
+database queries, and transaction-processing logic.
+This primarily demonstrates:
+A) Encapsulation
+B) Abstraction *
+C) Inheritance
+D) Method overloading
+E) Constructor chaining
+EXP: [Unverified: answer worked out by Claude, not given in the source] Hiding internal details behind withdraw() is abstraction.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which statement correctly distinguishes method overloading and method
+overriding?
+A) Overloading occurs only at runtime, whereas overriding occurs only at compile time
+B) Overloading generally involves same method name with different parameter lists, whereas overriding involves a subclass providing a new implementation of an inherited method *
+C) Both require inheritance
+D) Overriding changes only the return type while keeping everything else identical
+E) Overloading and overriding are exactly the same mechanism
+EXP: [Unverified: answer worked out by Claude, not given in the source] Overloading: same name, different parameters; overriding: subclass reimplements.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Consider the following statements:
+1.Encapsulation primarily deals with bundling data and methods and controlling access.
+2.Abstraction focuses on exposing essential behavior while hiding unnecessary
+implementation details.
+3.Runtime polymorphism is commonly achieved through method overriding.
+4.Method overloading generally requires inheritance.
+5.Static members are associated with the class rather than individual objects.
+Which statements are correct?
+A) 1, 2 and 3 only
+B) 1, 2, 3 and 5 only *
+C) 2, 3 and 4 only
+D) 1, 3, 4 and 5 only
+E) All are correct
+EXP: [Unverified: answer worked out by Claude, not given in the source] Statement 4 is false; overloading doesn't need inheritance.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which of the following correctly represents the three levels of DBMS architecture
+from highest abstraction to lowest abstraction?
+A) Internal → Conceptual → External
+B) Conceptual → External → Internal
+C) External → Conceptual → Internal *
+D) External → Internal → Conceptual
+E) Internal → External → Conceptual
+EXP: [Unverified: answer worked out by Claude, not given in the source] External → Conceptual → Internal.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Analyze the following C code snippet:
+\#include int main() {
+int arr\[\] = {10, 20, 30, 40, 50};
+int \*ptr = arr;
+printf("%d, %d", \*ptr++, \*++ptr);
+return 0;
+}
+What is the output of this code on a standard C compiler (considering evaluation
+order of function arguments)?
+A) 20, 30
+B) 10, 20
+C) Undefined or Unspecified Behavior *
+D) 10, 30
+E) Compilation Error
+EXP: [Unverified: answer worked out by Claude, not given in the source] Modifying ptr twice in one argument list is undefined/unspecified behaviour.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A developer wants to design an abstract Payment type that guarantees every
+concrete payment class provides a processPayment() operation. The developer does
+not want to create objects directly from Payment. Which statement is most
+appropriate?
+A) Use a concrete class with only static methods
+B) Use an abstract class containing an abstract method *
+C) Use a private constructor only
+D) Use method overloading in the parent class
+E) Use a final class so that subclasses cannot modify it
+EXP: [Unverified: answer worked out by Claude, not given in the source] An abstract class with an abstract method forces subclasses to implement it.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Consider the following inheritance scenario:
+A class Person has two subclasses Student and Employee. A new class WorkingStudent
+needs characteristics of both Student and Employee.
+Which statement is correct regarding inheritance?
+A) This is simple single inheritance because WorkingStudent has one immediate parent
+B) This represents multiple inheritance if WorkingStudent directly inherits from both Student and Employee *
+C) This is multilevel inheritance because three levels of classes are involved
+D) This is hierarchical inheritance because WorkingStudent has two parents
+E) Multiple inheritance is identical to method overloading
+EXP: [Unverified: answer worked out by Claude, not given in the source] Inheriting directly from two classes is multiple inheritance.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Consider the following situation:
+A Vehicle class contains a startEngine() method. A Car subclass overrides it.
+The programmer creates:
+Vehicle v = new Car();
+Later, the programmer invokes:
+v.startEngine();
+Which combination correctly identifies the concepts involved?
+A) Inheritance + runtime polymorphism *
+B) Encapsulation + constructor overloading
+C) Abstraction + multiple inheritance only
+D) Method overloading + static binding
+E) Destructor + hierarchical inheritance
+EXP: [Unverified: answer worked out by Claude, not given in the source] A subclass override called through a base reference = inheritance + runtime polymorphism.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Which organization operates the Unified Payments Interface (UPI) infrastructure in India?
+A) Reserve Bank of India
+B) National Payments Corporation of India *
+C) Securities and Exchange Board of India
+D) Indian Banks' Association
+E) Ministry of Finance
+EXP: [Unverified: answer worked out by Claude, not given in the source] NPCI operates UPI.
+Source: IBPS RRB SO (IT) - Miscellaneous Topics
+
+Q: In Java, if a class contains a static nested class, which statement regarding access to
+the enclosing outer class's members is strictly true?
+A) It inherits all instance and static fields of the outer class directly.
+B) It can directly access static members of the outer class, including private members. *
+C) It can directly access non-static private instance members of the outer class without an outer class instance.
+D) It requires creating an instance of the outer class to access any static member.
+E) It can access only public static members of the enclosing outer class.
+EXP: [Unverified: answer worked out by Claude, not given in the source] A static nested class can directly use the outer class's static members, even private ones.
+Source: IBPS RRB SO (IT) - OOPs
+
+Q: Which access modifier in Java allows a class member to be accessed by classes
+within the same package and by subclasses located in other packages?
+A) public
+B) protected *
+C) private
+D) sealed
+E) Default (package-private)
+EXP: [Unverified: answer worked out by Claude, not given in the source] protected gives package access plus access from subclasses in other packages.
+Source: IBPS RRB SO (IT) - OOPs
+
+Q: ```
+class Base {
+public:
+    virtual void show() { cout << "Base "; }
+};
+
+class Derived : public Base {
+public:
+    void show() override { cout << "Derived "; }
+};
+
+int main() {
+    Derived d;
+    Base *p = &d;
+    p->show();
+}
+```
+What is the output?
+A) Base
+B) Derived *
+C) Base Derived
+D) Compilation error because a base pointer cannot point to a derived object
+E) Undefined behavior
+EXP: [Unverified: answer worked out by Claude, not given in the source] show() is virtual, so the Derived version runs.
+Source: IBPS RRB SO (IT) - OOPs
+
+Q: How does C++ resolve the diamond problem in hybrid inheritance to avoid multiple
+copies of a base-class subobject when accessing a member variable inherited from the
+common base class?
+A) By using abstract interfaces for all intermediate classes.
+B) By using dynamic cast operators at runtime.
+C) By using static binding during template instantiation.
+D) By using virtual base classes during intermediate derivation. *
+E) By using explicit method overriding in the most derived class.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Virtual base classes keep one shared copy of the common base.
+Source: IBPS RRB SO (IT) - OOPs
+
+Q: ```
+class A {
+public:
+    A() { cout << "A "; }
+};
+
+class B : public A {
+public:
+    B() { cout << "B "; }
+};
+
+class C : public B {
+public:
+    C() { cout << "C "; }
+};
+
+int main() {
+    C obj;
+}
+```
+What is the output?
+A) C B A
+B) A B C *
+C) B A C
+D) A C B
+E) Compilation error
+EXP: [Unverified: answer worked out by Claude, not given in the source] Constructors run from base to most derived: A B C.
+Source: IBPS RRB SO (IT) - OOPs
+
+Q: In Java, how must ambiguity be resolved when a class implements two unrelated
+interfaces that provide default methods with identical signatures?
+A) The compiler automatically selects the default method with broader access privileges.
+B) The conflict is deferred until runtime through dynamic method resolution.
+C) The implementing class must explicitly override the conflicting method. *
+D) The default method from the first interface listed in the implements clause is selected automatically.
+E) Both default methods are automatically converted into abstract method declarations.
+EXP: [Unverified: answer worked out by Claude, not given in the source] The class must override the conflicting default method itself.
+Source: IBPS RRB SO (IT) - OOPs
+
+Q: Which keyword in Java prevents a class from being extended or inherited by
+another class?
+A) The abstract keyword in the class declaration
+B) The final keyword in the class declaration *
+C) The private access modifier in a top-level class declaration
+D) The static keyword in the class declaration
+E) The sealed keyword without a permits clause
+EXP: [Unverified: answer worked out by Claude, not given in the source] A final class cannot be extended.
+Source: IBPS RRB SO (IT) - OOPs
+
+Q: ```
+class Base {
+private:
+    int x = 10;
+protected:
+    int y = 20;
+public:
+    int z = 30;
+};
+
+class Derived : public Base {
+public:
+    void show() {
+​        // Which members can be accessed here?
+    }
+};
+```
+Which statement is correct for the following code?
+A) Only z can be accessed.
+B) Both x and y can be accessed.
+C) Both y and z can be accessed, but not x. *
+D) All three members can be accessed.
+E) None of the members can be accessed.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Derived can use protected y and public z, but not private x.
+Source: IBPS RRB SO (IT) - OOPs

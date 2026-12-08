@@ -1,0 +1,284 @@
+TITLE: Professional Knowledge – Data Communication & Networking – Test 5
+SUBJECT: pro-knowledge
+
+Q: Which technology enables a persistent, full-duplex communication channel between
+a client and server over a single TCP connection?
+A) FTP
+B) SMTP
+C) WebSocket *
+D) POP3
+E) DHCP
+EXP: [Unverified: answer worked out by Claude, not given in the source] WebSocket gives persistent full-duplex communication.
+Source: IBPS RRB SO (IT) - Miscellaneous Topics
+
+Q: Which framework is primarily associated with enterprise IT governance, management
+of IT resources and alignment of IT with business objectives?
+A) COBIT *
+B) HTML
+C) SMTP
+D) TCP/IP
+E) UML
+EXP: [Unverified: answer worked out by Claude, not given in the source] COBIT is an IT governance framework.
+Source: IBPS RRB SO (IT) - Miscellaneous Topics
+
+Q: A process has a page number 3 and offset 200. If page 3 is mapped to frame 7 and
+page size is 1024 bytes, what is the physical address?
+A) 6200
+B) 7200
+C) 7368 *
+D) 7388
+E) 7400
+EXP: [Unverified: answer worked out by Claude, not given in the source] 7 × 1024 + 200 = 7368.
+Source: IBPS RRB SO (IT) - Top 200 - Part 1
+
+Q: Which of the following architectural distinctions accurately describes how the 4-
+layer TCP/IP reference model maps to the 7-layer OSI model, particularly regarding
+session management, data encapsulation, and multiplexing?
+A) The OSI Network layer supports both connectionless and connection-oriented communication, whereas the TCP/IP Transport layer supports only connection-oriented communication.
+B) The TCP/IP Application layer combines the functions of OSI layers 5–7, while the TCP/IP Link layer combines the functions of OSI layers 1–2. *
+C) The TCP/IP Internet layer handles reliable end-to-end sequencing, while the Transport layer handles logical routing.
+D) The OSI model mandates strict vertical layer independence, whereas TCP/IP prohibits cross-layer protocol encapsulation.
+E) The TCP/IP Transport layer separates presentation syntax encoding from port-based process multiplexing.
+EXP: [Unverified: answer worked out by Claude, not given in the source] TCP/IP Application = OSI 5–7; Link = OSI 1–2.
+Source: IBPS RRB SO (IT) - Top 200 - Part 1
+
+Q: A banking application uses two communication services:
+• Service X transfers critical financial transaction records and requires reliable,
+ordered delivery.
+• Service Y provides real-time voice communication where low latency is more
+important than retransmission of lost packets.
+Which combination is most appropriate?
+A) TCP for X and TCP for Y
+B) UDP for X and UDP for Y
+C) UDP for X and TCP for Y
+D) TCP for X and UDP for Y *
+E) IP for X and ICMP for Y
+EXP: [Unverified: answer worked out by Claude, not given in the source] TCP for reliable records; UDP for real-time voice.
+Source: IBPS RRB SO (IT) - Top 200 - Part 1
+
+Q: A bank allocates the IPv4 network 192.168.10.0/26 to a branch office.
+Which of the following correctly identifies the number of usable host addresses and
+the broadcast address of this subnet?
+A) 64 usable hosts, 192.168.10.63
+B) 62 usable hosts, 192.168.10.63 *
+C) 62 usable hosts, 192.168.10.64
+D) 126 usable hosts, 192.168.10.127
+E) 60 usable hosts, 192.168.10.62
+EXP: [Unverified: answer worked out by Claude, not given in the source] /26 → 64 addresses, 62 usable; broadcast .63.
+Source: IBPS RRB SO (IT) - Top 200 - Part 1
+
+Q: A user enters www.bankexample.com into a browser. The DNS resolver does not
+have the requested IP address cached.
+Which sequence correctly represents the typical iterative DNS lookup process?
+A) Root DNS → Recursive Resolver → Authoritative DNS → TLD DNS
+B) Recursive Resolver → Root DNS → TLD DNS → Authoritative DNS *
+C) Authoritative DNS → Root DNS → TLD DNS → Recursive Resolver
+D) TLD DNS → Root DNS → Authoritative DNS → Recursive Resolver
+E) Recursive Resolver → Authoritative DNS → Root DNS → TLD DNS
+EXP: [Unverified: answer worked out by Claude, not given in the source] Resolver → Root → TLD → Authoritative.
+Source: IBPS RRB SO (IT) - Top 200 - Part 1
+
+Q: A banking organization uses different application-layer protocols for its IT
+infrastructure:
+1. Sending outgoing emails.
+2. Secure remote administration of Linux servers.
+3. Automatically assigning IP addresses to employee systems.
+4. Resolving domain names into IP addresses.
+5. Transferring files between two systems.
+Which option correctly identifies the protocols in the same order?
+A) POP3, Telnet, DNS, DHCP, HTTP
+B) SMTP, SSH, DHCP, DNS, FTP *
+C) IMAP, SSH, FTP, DNS, DHCP
+D) SMTP, Telnet, DHCP, FTP, DNS
+E) HTTP, SSH, DNS, DHCP, SMTP
+EXP: [Unverified: answer worked out by Claude, not given in the source] SMTP, SSH, DHCP, DNS, FTP.
+Source: IBPS RRB SO (IT) - Top 200 - Part 1
+
+Q: Which of the following devices is primarily associated with operating at the Network
+Layer (Layer 3) of the OSI model?
+A) Hub
+B) Repeater
+C) Bridge
+D) Router *
+E) Switch
+EXP: [Unverified: answer worked out by Claude, not given in the source] Routers work at Layer 3.
+Source: IBPS RRB SO (IT) - Top 200 - Part 3
+
+Q: A banking network uses two routing protocols:
+• Protocol X maintains information about the entire network topology and uses
+Dijkstra's shortest-path algorithm.
+• Protocol Y periodically exchanges routing information with neighboring routers and
+uses hop count as its routing metric.
+Identify Protocol X and Protocol Y respectively.
+A) RIP and OSPF
+B) OSPF and RIP *
+C) BGP and OSPF
+D) RIP and BGP
+E) OSPF and BGP
+EXP: [Unverified: answer worked out by Claude, not given in the source] Link-state with Dijkstra = OSPF; hop-count distance vector = RIP.
+Source: IBPS RRB SO (IT) - Top 200 - Part 4
+
+Q: A customer connects to a public Wi-Fi network to access internet banking.
+An attacker secretly positions themselves between the customer and the banking
+server, intercepting and potentially modifying communication.
+Which attack is being described?
+A) Buffer Overflow
+B) Man-in-the-Middle *
+C) Distributed Denial of Service
+D) Dictionary Attack
+E) DNS Zone Transfer
+EXP: [Unverified: answer worked out by Claude, not given in the source] Intercepting between client and server is man-in-the-middle.
+Source: IBPS RRB SO (IT) - Top 200 - Part 4
+
+Q: Consider the following attack scenarios:
+1. An attacker injects malicious JavaScript into a banking website, which executes in
+another user's browser.
+2. An attacker sends forged ARP messages on a local network to associate their MAC
+address with the IP address of the default gateway.
+3. An attacker floods a server with traffic originating from multiple compromised
+systems.
+4. An attacker intercepts communication between two parties and potentially modifies
+transmitted data.
+Which combination correctly identifies the attacks in the same order?
+A) SQL Injection, DNS Spoofing, DoS, Phishing
+B) XSS, ARP Poisoning, DDoS, Man-in-the-Middle *
+C) XSS, MAC Flooding, DoS, Session Hijacking
+D) CSRF, ARP Poisoning, DDoS, SQL Injection
+E) SQL Injection, ARP Spoofing, Phishing, Man-in-the-Middle
+EXP: [Unverified: answer worked out by Claude, not given in the source] Injected JS = XSS; forged ARP = ARP poisoning; many sources = DDoS; interception = MITM.
+Source: IBPS RRB SO (IT) - Top 200 - Part 4
+
+Q: A bank wants to establish high-speed communication between two buildings located
+several kilometres apart. The communication medium must provide high bandwidth, low
+signal attenuation, immunity to electromagnetic interference and resistance to signal
+tapping.
+Which transmission medium is most appropriate?
+A) UTP twisted-pair cable
+B) Coaxial cable
+C) Optical fiber *
+D) Infrared
+E) Radio waves
+EXP: [Unverified: answer worked out by Claude, not given in the source] Optical fiber gives high bandwidth, low attenuation, EMI immunity and is hard to tap.
+Source: IBPS RRB SO (IT) - Top 200 - Part 4
+
+Q: A network application transfers a large file using TCP. The receiver advertises a smaller
+receive window because its buffer has limited available space. The sender reduces the
+amount of unacknowledged data accordingly.
+Which TCP mechanism is primarily responsible for this behavior?
+A) Congestion Control
+B) Flow Control *
+C) Routing Control
+D) Error Detection
+E) Fragmentation Control
+EXP: [Unverified: answer worked out by Claude, not given in the source] The receiver-advertised window is TCP flow control.
+Source: IBPS RRB SO (IT) - Top 200 - Part 4
+
+Q: A bank deploys IoT-enabled ATMs. The sensors collect information about machine
+conditions, a communication network transfers the information, and a central platform
+analyses it to generate alerts.
+Which sequence best represents the basic IoT architecture?
+A) Application → Sensor → Network → Processing
+B) Sensor → Connectivity/Network → Data Processing → Application *
+C) Network → Application → Sensor → Processing
+D) Processing → Sensor → Application → Network
+E) Database → Printer → Scanner → Application
+EXP: [Unverified: answer worked out by Claude, not given in the source] Sensors → network → processing → application.
+Source: IBPS RRB SO (IT) - Top 200 - Part 4
+
+Q: A Layer 2 switch receives an Ethernet frame whose destination MAC address is not
+present in its MAC address table. However, the frame fails the Cyclic Redundancy
+Check (CRC) validation.
+What action does a store-and-forward switch take?
+A) Discards the frame silently without updating its MAC address table. *
+B) Forwards the frame to the default gateway router.
+C) Sends an ICMP Destination Unreachable message to the sender.
+D) Recomputes a valid CRC and broadcasts the repaired frame.
+E) Floods the frame out all ports except the incoming port.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Store-and-forward switches drop frames that fail the CRC.
+Source: IBPS RRB SO (IT) - Top 200 - Part 5
+
+Q: A commercial bank connects 45 local branches located across a single metropolitan
+city to its regional clearing center using high-speed leased dark fiber with Metro
+Ethernet.
+Which network classification and primary architectural advantage does this represent?
+A) PAN; restricts wireless POS terminals to local branch vaults.
+B) CAN; eliminates the need for Layer 3 routing protocols.
+C) WAN; provides global satellite fallback redundancy.
+D) MAN; delivers low-latency, high-bandwidth, city-wide network aggregation. *
+E) SAN; enables block-level storage replication across branches.
+EXP: [Unverified: answer worked out by Claude, not given in the source] City-wide Metro Ethernet = MAN.
+Source: IBPS RRB SO (IT) - Top 200 - Part 5
+
+Q: During the DHCP DORA process in a branch LAN, why are both the DHCPDISCOVER
+and DHCPREQUEST messages typically sent as Layer 2 and Layer 3 broadcasts
+(255.255.255.255)?
+A) To inform all listening DHCP servers which offer was accepted. *
+B) To trigger ARP cache poisoning protection on the default gateway.
+C) To bypass VLAN trunking restrictions on access switches.
+D) Because UDP does not support unicast socket binding prior to lease expiry.
+E) To force the DNS server to pre-register the client's hostname.
+EXP: [Unverified: answer worked out by Claude, not given in the source] The client has no IP yet, and the broadcast REQUEST tells every server which offer was accepted.
+Source: IBPS RRB SO (IT) - Top 200 - Part 5
+
+Q: A network security audit identifies an administrator using Telnet instead of SSHv2 to
+configure core routers. Beyond encrypting the payload, which architectural features of
+SSHv2 help prevent Man-in-the-Middle (MitM) attacks, session hijacking, and command
+injection?
+A) Stateless packet filtering at the Physical Layer.
+B) Clear-text challenge-response authentication over TCP port 23.
+C) Automatic fallback to UDP port 22 when packet loss exceeds 5%.
+D) Disabling sequence numbers in the Transport Layer header.
+E) Cryptographic host key verification and per-packet Message Authentication Code (MAC) integrity checks. *
+EXP: [Unverified: answer worked out by Claude, not given in the source] SSH host keys and per-packet MACs stop MITM and tampering.
+Source: IBPS RRB SO (IT) - Top 200 - Part 5
+
+Q: An attacker positioned on a branch LAN executes ARP spoofing to intercept traffic
+between teller workstations and the default gateway. What inherent design flaw in the
+IPv4 Address Resolution Protocol (ARP) makes this Man-in-the-Middle (MitM) attack
+possible?
+A) ARP is stateless, and hosts accept unsolicited ARP replies without verifying whether a corresponding request was sent. *
+B) ARP transmits Layer 2 mappings in plaintext over UDP port 67, allowing any switch port to modify DHCP leases.
+C) ARP binds IPv4 addresses permanently in NVRAM until the workstation undergoes a cold hardware reboot.
+D) ARP relies on SHA-1 checksums that suffer from trivial hash collisions on modern Gigabit Ethernet switches.
+E) ARP broadcasts are automatically forwarded across Layer 3 routers by default, exposing internal MAC tables externally.
+EXP: [Unverified: answer worked out by Claude, not given in the source] ARP accepts unsolicited replies without verification.
+Source: IBPS RRB SO (IT) - Top 200 - Part 5
+
+Q: A bank deploys a stateful firewall to protect its internal banking network. An
+employee initiates an HTTPS connection to an external banking service. The firewall
+records the connection details in its state table. When the external server sends
+response packets, the firewall allows them without requiring a separate inbound rule
+for each response packet.
+Which of the following best explains this behaviour?
+A) The firewall examines only the source and destination IP addresses of every packet.
+B) The firewall maintains information about active connections and permits packets belonging to established sessions. *
+C) The firewall decrypts all HTTPS traffic and checks the application payload before allowing packets.
+D) The firewall creates a separate VPN tunnel for every outgoing connection.
+E) The firewall allows all inbound traffic originating from previously contacted IP addresses, irrespective of connection state.
+EXP: [Unverified: answer worked out by Claude, not given in the source] A stateful firewall tracks connections and allows established-session replies.
+Source: IBPS RRB SO (IT) - Top 200 - Part 6
+
+Q: A bank deploys a Network Intrusion Detection System (NIDS). It detects a previously
+unknown attack pattern that does not match any existing attack signature. The system
+identifies the activity because it significantly deviates from the established baseline of
+normal network behaviour.
+Which detection technique is being used?
+A) Signature-based detection
+B) Anomaly-based detection *
+C) Static packet filtering
+D) Port-based detection
+E) Rule-based NAT inspection
+EXP: [Unverified: answer worked out by Claude, not given in the source] Detecting deviation from a baseline is anomaly-based detection.
+Source: IBPS RRB SO (IT) - Top 200 - Part 6
+
+Q: A banking application communicates with an external financial service. Before
+transmitting sensitive information, the application encrypts the data and compresses it
+to reduce transmission size.
+Which OSI layer is traditionally associated with these functions?
+A) Application Layer
+B) Presentation Layer *
+C) Session Layer
+D) Transport Layer
+E) Network Layer
+EXP: [Unverified: answer worked out by Claude, not given in the source] Encryption and compression belong to the Presentation layer.
+Source: IBPS RRB SO (IT) - Top 200 - Part 6

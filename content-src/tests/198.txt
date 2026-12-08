@@ -1,0 +1,52 @@
+TITLE: Professional Knowledge – Miscellaneous
+SUBJECT: pro-knowledge
+
+Q: What is the size of an IPv4 address?
+A) 16 bits
+B) 32 bits *
+C) 64 bits
+D) 128 bits
+E) 256 bits
+EXP: [Unverified: answer worked out by Claude, not given in the source] An IPv4 address is 32 bits.
+Source: IBPS RRB SCALE-2-3 YT - 2026 PYQs
+
+Q: Which MS Word feature allows a user to create multiple personalized letters
+using a common document and a list containing names and addresses?
+A) AutoCorrect
+B) Mail Merge *
+C) Track Changes
+D) Word Count
+E) Page Setup
+EXP: [Unverified: answer worked out by Claude, not given in the source] Mail Merge produces personalised letters from a data list.
+Source: IBPS RRB SCALE-2-3 YT - 2026 PYQs
+
+Q: In MS Excel, a user wants to calculate the total of values present in cells
+A1 through A10.
+Which formula should be used?
+A) =COUNT(A1:A10)
+B) =TOTAL(A1:A10)
+C) =SUM(A1:A10) *
+D) =ADD(A1:A10)
+E) =CALC(A1:A10)
+EXP: [Unverified: answer worked out by Claude, not given in the source] =SUM(A1:A10) adds the values.
+Source: IBPS RRB SCALE-2-3 YT - 2026 PYQs
+
+Q: Which of the following is the default file extension used for a document created in
+modern versions of Microsoft Word (Word 2007 and later)?
+A) .doc
+B) .docm
+C) .docx *
+D) .dotx
+E) .dotm
+EXP: [Unverified: answer worked out by Claude, not given in the source] .docx is the default format since Word 2007.
+Source: IBPS RRB SCALE-2-3 YT - 2026 PYQs
+
+Q: Which MS PowerPoint feature is used to apply predefined formatting
+and design to slides?
+A) Formula
+B) Slide Master *
+C) Mail Merge
+D) Track Changes
+E) AutoFilter
+EXP: [Unverified: answer worked out by Claude, not given in the source] Slide Master applies predefined formatting and design to slides.
+Source: IBPS RRB SCALE-2-3 YT - 2026 PYQs

@@ -1,0 +1,278 @@
+TITLE: Professional Knowledge – Operating System – Test 1
+SUBJECT: pro-knowledge
+
+Q: Consider the following sequence:
+1.Several processes are in the ready queue.
+2.The OS determines which process should get the CPU.
+3.The selected process's context is loaded.
+4.CPU control is transferred to that process.
+Which option correctly identifies the components primarily involved in steps 2 and 3–4,
+respectively?
+A) Dispatcher and Long-Term Scheduler
+B) Short-Term Scheduler and Dispatcher *
+C) Long-Term Scheduler and Short-Term Scheduler
+D) Dispatcher and Medium-Term Scheduler
+E) Medium-Term Scheduler and Long-Term Scheduler
+EXP: [Unverified: answer worked out by Claude, not given in the source] The short-term scheduler selects; the dispatcher loads the context and transfers control.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A running process P1 is executing on the CPU. A hardware timer interrupt occurs,
+indicating that P1's time quantum has expired. The OS saves P1's context, selects P2
+from the ready queue, and then transfers CPU control to P2.
+Which option correctly identifies the major components involved?
+A) Long-term scheduler → Loader → Compiler
+B) Interrupt → Short-term scheduler → Dispatcher *
+C) Dispatcher → Long-term scheduler → Interrupt
+D) Medium-term scheduler → Dispatcher → Compiler
+E) Short-term scheduler → Long-term scheduler → Linker
+EXP: [Unverified: answer worked out by Claude, not given in the source] Timer interrupt → short-term scheduler picks P2 → dispatcher switches.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A process has:
+•Arrival Time = 4 ms
+•Completion Time = 19 ms
+•CPU Burst Time = 7 ms
+What are its Turnaround Time and Waiting Time, respectively?
+A) 15 ms and 8 ms *
+B) 15 ms and 7 ms
+C) 19 ms and 12 ms
+D) 11 ms and 4 ms
+E) 23 ms and 16 ms
+EXP: [Unverified: answer worked out by Claude, not given in the source] TAT = 19 − 4 = 15; WT = 15 − 7 = 8.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Two processes simultaneously access and update a shared bank-account balance.
+Depending on the timing of their execution, the final balance may be incorrect because
+both processes can read and modify the shared data concurrently.
+This problem is primarily caused by:
+A) Starvation
+B) Race condition *
+C) Thrashing
+D) Internal fragmentation
+E) Belady's anomaly
+EXP: [Unverified: answer worked out by Claude, not given in the source] Unsynchronised concurrent updates cause a race condition.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Four processes are involved in a system. Each process holds at least one resource
+while waiting for another resource held by another process, and the resources cannot
+be forcibly taken away.
+Which combination of conditions is necessary for deadlock?
+A) Mutual exclusion, hold and wait, no preemption, circular wait *
+B) Mutual exclusion, starvation, paging, circular wait
+C) Preemption, hold and wait, starvation, paging
+D) Mutual exclusion, context switching, fragmentation, starvation
+E) Circular wait and time-sharing only
+EXP: [Unverified: answer worked out by Claude, not given in the source] The four Coffman conditions: mutual exclusion, hold and wait, no preemption, circular wait.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A process is temporarily removed from the CPU because the scheduler selects
+another process. To resume the original process later, the OS must preserve information
+such as the program counter, CPU registers, process state and scheduling information.
+Where is this information primarily maintained?
+A) Page Table
+B) File Allocation Table
+C) Process Control Block *
+D) Interrupt Vector Table
+E) Cache
+EXP: [Unverified: answer worked out by Claude, not given in the source] The PCB stores the process context.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A system uses paging. A logical address consists of a page number and an offset.
+The page number is used to index the page table to obtain the corresponding frame
+number.
+Which statement is correct?
+A) The offset is used to locate the page-table entry.
+B) The page number identifies the physical frame directly.
+C) The page-table entry maps the logical page to a physical frame. *
+D) Paging requires every process to occupy contiguous physical memory.
+E) The offset is replaced by the frame number.
+EXP: [Unverified: answer worked out by Claude, not given in the source] The page table maps each logical page to a physical frame.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which of the following is NOT typically considered a function of the dispatcher?
+A) Context switching
+B) Switching to user mode
+C) Jumping to the proper location in the selected process
+D) Selecting which process should run next from the ready queue *
+E) Transferring CPU control to the selected process
+EXP: [Unverified: answer worked out by Claude, not given in the source] Selecting the next process is the short-term scheduler's job, not the dispatcher's.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Process P1 is waiting for disk I/O and is therefore in the Blocked/Waiting state.
+When the disk operation completes, the device generates an interrupt.
+What is the most appropriate subsequent state transition for P1?
+A) Blocked → Ready *
+B) Blocked → Running directly in all cases
+C) Blocked → Terminated
+D) Ready → Blocked
+E) Running → Blocked
+EXP: [Unverified: answer worked out by Claude, not given in the source] When I/O completes, the process moves Blocked → Ready.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A computer requires software to manage hardware resources, memory, files and
+processes and provide an interface to users.
+Which type of software performs these functions?
+A) Utility Software
+B) Application Software
+C) System Software *
+D) Programming Language
+E) Firmware
+EXP: [Unverified: answer worked out by Claude, not given in the source] System software (the OS) manages hardware, memory, files and processes.
+Source: IBPS RRB SCALE-2-3 YT - 2026 PYQs
+
+Q: A bank deploys chatbots that can understand customer questions and respond
+using human-like language.
+Which technology is primarily responsible for understanding and processing the
+customer's language?
+A) Natural Language Processing *
+B) Blockchain
+C) RPA
+D) Computer Vision
+E) Edge Computing
+EXP: [Unverified: answer worked out by Claude, not given in the source] NLP lets systems understand and generate human language.
+Source: IBPS RRB SCALE-2-3 YT - 2026 PYQs
+
+Q: Which of the following is an example of firmware?
+A) MS Word
+B) BIOS *
+C) Google Chrome
+D) Calculator
+E) Notepad
+EXP: [Unverified: answer worked out by Claude, not given in the source] BIOS is firmware.
+Source: IBPS RRB SCALE-2-3 YT - 2026 PYQs
+
+Q: A user presses Ctrl + Shift + Esc in a Windows system while troubleshooting an
+unresponsive application.
+Which system utility can this shortcut directly open?
+A) File Explorer
+B) Control Panel
+C) Task Manager *
+D) Command Prompt
+E) Device Manager
+EXP: [Unverified: answer worked out by Claude, not given in the source] Ctrl+Shift+Esc opens Task Manager directly.
+Source: IBPS RRB SCALE-2-3 YT - 2026 PYQs
+
+Q: In paging, logical memory is divided into \_\_\_\_\_\_ and physical memory is divided
+into \_\_\_\_\_\_.
+A) Segments, pages
+B) Pages, frames *
+C) Frames, pages
+D) Blocks, segments
+E) Segments, frames
+EXP: [Unverified: answer worked out by Claude, not given in the source] Logical memory is split into pages, physical memory into frames.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which OS type is specifically designed to respond to events within a strictly
+defined time constraint?
+A) Batch OS
+B) Time-sharing OS
+C) Real-time OS *
+D) Distributed OS
+E) Multiprogramming OS
+EXP: [Unverified: answer worked out by Claude, not given in the source] A real-time OS meets strict timing constraints.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which data structure contains information such as process state, program
+counter, CPU registers, and scheduling information?
+A) Page Table
+B) File Control Block
+C) Process Control Block *
+D) Interrupt Vector
+E) Semaphore Table
+EXP: [Unverified: answer worked out by Claude, not given in the source] The PCB holds process state, PC, registers and scheduling information.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which CPU scheduling algorithm is non-preemptive by default and selects the
+process with the smallest CPU burst time?
+A) FCFS
+B) Round Robin
+C) SJF *
+D) Priority Scheduling
+E) Multilevel Queue
+EXP: [Unverified: answer worked out by Claude, not given in the source] SJF picks the smallest burst and is non-preemptive by default.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: In Round Robin scheduling, the main parameter that determines how long a process
+can execute before being preempted is:
+A) Burst time
+B) Arrival time
+C) Time quantum *
+D) Waiting time
+E) Turnaround time
+EXP: [Unverified: answer worked out by Claude, not given in the source] The time quantum limits each RR turn.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: If a process has arrival time = 2 and completion time = 12, its turnaround time is:
+A) 8
+B) 10 *
+C) 12
+D) 14
+E) 24
+EXP: [Unverified: answer worked out by Claude, not given in the source] TAT = 12 − 2 = 10.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which of the following is NOT one of the four necessary conditions for deadlock?
+A) Mutual exclusion
+B) Hold and wait
+C) No preemption
+D) Circular wait
+E) Resource sharing *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Resource sharing is not one of the Coffman conditions.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which page replacement algorithm is theoretically optimal because it replaces the
+page that will not be used for the longest period in the future?
+A) FIFO
+B) LRU
+C) LFU
+D) Optimal *
+E) Second Chance
+EXP: [Unverified: answer worked out by Claude, not given in the source] The Optimal (Belady's) algorithm replaces the page used farthest in the future.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which operating system paradigm provides high computation speed and resource
+availability by distributing computations among several physical processors
+connected via a high-speed communication network?
+A) Network OS
+B) Multiprogramming OS
+C) Batch Processing OS
+D) Time-Sharing OS
+E) Distributed OS *
+EXP: [Unverified: answer worked out by Claude, not given in the source] A distributed OS spreads computation across networked processors.
+Source: IBPS SO IT 2026MAINS - YT- Operating System
+
+Q: Which overhead component is primarily responsible for performance loss during a
+Context Switch between two different processes?
+A) TLB (Translation Lookaside Buffer) invalidation and cache flushing *
+B) Resetting physical RAM hardware clock frequencies
+C) Parsing environment variable configuration files
+D) Re-compiling executable instructions in main memory
+E) Writing the entire process heap back to the hard disk drive
+EXP: [Unverified: answer worked out by Claude, not given in the source] Switching processes means switching address spaces, which invalidates the TLB and hurts cache use.
+Source: IBPS SO IT 2026MAINS - YT- Operating System
+
+Q: Suppose resources R1, R2, R3 and R4 are assigned a strict ordering:
+R1 < R2 < R3 < R4
+A process can request resources only in increasing order.
+Which deadlock condition is directly prevented?
+A) Mutual exclusion
+B) Hold and wait
+C) No preemption
+D) Circular wait *
+E) Starvation
+EXP: [Unverified: answer worked out by Claude, not given in the source] Requesting resources in a fixed order prevents circular wait.
+Source: IBPS SO IT 2026MAINS - YT- Operating System
+
+Q: A system has 10 instances of resource R.
+Currently:
+•P1 holds 3 and may need 4 more
+•P2 holds 2 and may need 2 more
+•P3 holds 2 and may need 3 more
+How many instances of R are currently available?
+A) 1
+B) 2
+C) 3 *
+D) 4
+E) 5
+EXP: [Unverified: answer worked out by Claude, not given in the source] Allocated 3 + 2 + 2 = 7 of 10, so 3 are free.
+Source: IBPS SO IT 2026MAINS - YT- Operating System

@@ -1,0 +1,211 @@
+TITLE: Professional Knowledge – Linux / Unix Commands – Test 2
+SUBJECT: pro-knowledge
+
+Q: A file has permissions 754. Which of the following correctly represents its
+permissions?
+A) Owner: Read and Write; Group: Read; Others: Execute
+B) Owner: Read, Write and Execute; Group: Read and Execute; Others: Read *
+C) Owner: Read and Execute; Group: Write and Execute; Others: Read
+D) Owner: Read, Write and Execute; Group: Write; Others: Read
+E) Owner: Read only; Group: Read and Execute; Others: Read
+EXP: [Unverified: answer worked out by Claude, not given in the source] 7 = rwx, 5 = r-x, 4 = r--.
+Source: IBPS RRB SO (IT) - Linux-Unix Command
+
+Q: Which command is primarily used to display the MAC address and other
+information about network interfaces?
+A) ip link *
+B) ip route
+C) dig
+D) host
+E) who
+EXP: [Unverified: answer worked out by Claude, not given in the source] ip link shows interfaces and their MAC addresses.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Linux-Unix Command
+
+Q: What does the following command do?
+grep -v "ERROR" application.log
+A) Displays only lines containing ERROR
+B) Deletes all lines containing ERROR from the file
+C) Displays lines that do not match ERROR *
+D) Replaces ERROR with blank text
+E) Counts the number of ERROR lines
+EXP: [Unverified: answer worked out by Claude, not given in the source] grep -v prints lines that do not match.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Linux-Unix Command
+
+Q: An administrator wants to terminate a process with PID 2450 by sending it the
+SIGTERM signal. Which command should be used?
+A) kill -9 2450
+B) kill -STOP 2450
+C) kill -TERM 2450 *
+D) kill -CONT 2450
+E) kill -HUP 2450
+EXP: [Unverified: answer worked out by Claude, not given in the source] kill -TERM sends SIGTERM.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Linux-Unix Command
+
+Q: What occurs when the command cp -a dir1/ dir2/ is executed on standard POSIX Linux
+distributions?
+A) Copies only ASCII text files recursively while converting line endings.
+B) Asynchronously copies directories in the background using thread pooling.
+C) Recursively copies files while preserving attributes, symlinks, ownership, and timestamps. *
+D) Appends directory contents without overwriting existing files in the destination.
+E) Creates hard links for all files inside dir2 pointing back to dir1.
+EXP: [Unverified: answer worked out by Claude, not given in the source] cp -a copies recursively and preserves attributes, links, ownership and timestamps.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Linux-Unix Command
+
+Q: Which command can be used to create an empty file if it does not exist, or update
+its access/modification timestamps if it already exists?
+A) touch *
+B) make
+C) create
+D) mkfile
+E) newfile
+EXP: [Unverified: answer worked out by Claude, not given in the source] touch creates an empty file or updates timestamps.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Linux-Unix Command
+
+Q: A file named script.sh has the following permissions:
+-rwxr-xr-\-
+Which statement correctly describes its permissions?
+A) Owner has read and write permissions, group has read and execute permissions, others have read-only permission.
+B) Owner has read, write and execute permissions, group has read and execute permissions, others have read-only permission. *
+C) Owner has read and execute permissions, group has read-only permission, others have no permissions.
+D) Owner has all permissions, group has read-only permission, others have read and execute permissions.
+E) Owner has read and write permissions, group has read-only permission, others have execute permission.
+EXP: [Unverified: answer worked out by Claude, not given in the source] rwx for owner, r-x for group, r-- for others.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Linux-Unix Command
+
+Q: Which rmdir command flag allows deleting a directory structure like a/b/c in one
+command, provided all specified directories are empty?
+A) rmdir --recursive a/b/c
+B) rmdir -r a/b/c
+C) rmdir -f a/b/c
+D) rmdir -a a/b/c
+E) rmdir -p a/b/c *
+EXP: [Unverified: answer worked out by Claude, not given in the source] rmdir -p removes a directory and its empty parents.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Linux-Unix Command
+
+Q: What is the primary function of the traceroute command option -I (capital i)?
+A) Inspects IPv6 interfaces exclusively.
+B) Ignores gateway routing rules and forces local subnet broadcasts.
+C) Increases IP packet size dynamically up to MTU limits.
+D) Uses ICMP ECHO requests instead of default UDP datagrams for probing route hops. *
+E) Inverts DNS host address lookup to prevent reverse resolution delays.
+EXP: [Unverified: answer worked out by Claude, not given in the source] traceroute -I uses ICMP Echo instead of UDP probes.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Linux-Unix Command
+
+Q: Which command assigns read, write and execute permissions to the owner, read and
+execute permissions to the group, and read-only permissions to others?
+A) chmod 764 file.txt
+B) chmod 754 file.txt *
+C) chmod 745 file.txt
+D) chmod 744 file.txt
+E) chmod 755 file.txt
+EXP: [Unverified: answer worked out by Claude, not given in the source] 7 = rwx, 5 = r-x, 4 = r--, so chmod 754.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Linux-Unix Command
+
+Q: A Linux administrator wants to copy a directory named project along with all its
+subdirectories and files to /backup.
+Which command should be used?
+A) cp project /backup
+B) cp -r project /backup *
+C) mv -r project /backup
+D) copy -a project /backup
+E) cp -d project /backup
+EXP: [Unverified: answer worked out by Claude, not given in the source] cp -r copies a directory recursively.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Linux-Unix Command
+
+Q: Which command can display active network connections, listening ports and
+socket information?
+A) ss *
+B) cp
+C) sed
+D) mount
+E) uname
+EXP: [Unverified: answer worked out by Claude, not given in the source] ss shows sockets, connections and listening ports.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Linux-Unix Command
+
+Q: Which Linux command is commonly used to display the IP addresses assigned to
+network interfaces on a modern Linux system?
+A) ip addr *
+B) netstat -r
+C) nslookup -a
+D) route -n
+E) arp -s
+EXP: [Unverified: answer worked out by Claude, not given in the source] ip addr shows interface IP addresses.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Linux-Unix Command
+
+Q: Which command is used to display the routing table on a modern Linux system
+using the ip utility?
+A) ip link show
+B) ip route show *
+C) ip addr flush
+D) ip neigh add
+E) ip netns list
+EXP: [Unverified: answer worked out by Claude, not given in the source] ip route show displays the routing table.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Linux-Unix Command
+
+Q: An administrator executes the following command:
+ping -c 5 192.168.1.1
+What does the -c 5 option specify?
+A) Send five packets simultaneously.
+B) Wait for five seconds before sending the first packet.
+C) Limit the ping operation to five packets. *
+D) Repeat the ping operation five times every second.
+E) Display only five bytes from each response.
+EXP: [Unverified: answer worked out by Claude, not given in the source] -c 5 sends five echo requests and stops.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Linux-Unix Command
+
+Q: Which command displays a snapshot of currently running processes, including their
+process IDs, CPU usage and memory usage?
+A) pwd
+B) ps aux *
+C) chmod -l
+D) df -h
+E) uname -a
+EXP: [Unverified: answer worked out by Claude, not given in the source] ps aux lists running processes with PID, CPU and memory use.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Linux-Unix Command
+
+Q: Which command displays the total, used, free and available memory of a Linux
+system in a human-readable format?
+A) df -h
+B) du -sh
+C) free -h *
+D) top -d
+E) lsmem -f
+EXP: [Unverified: answer worked out by Claude, not given in the source] free -h shows total, used, free and available memory.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Linux-Unix Command
+
+Q: An administrator wants to find the PID of a running process whose command name
+is nginx. Which command is specifically designed to search for matching process
+names and return their PIDs?
+A) pwd nginx
+B) pidof nginx *
+C) chmod nginx
+D) who nginx
+E) df nginx
+EXP: [Unverified: answer worked out by Claude, not given in the source] pidof returns the PIDs of processes with that name.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Linux-Unix Command
+
+Q: An administrator wants to check filesystem disk space usage for all mounted
+filesystems in a human-readable format. Which command should be used?
+A) du -h
+B) free -m
+C) lsblk -f
+D) df -h *
+E) fdisk -l
+EXP: [Unverified: answer worked out by Claude, not given in the source] df -h shows filesystem usage for mounted filesystems.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Linux-Unix Command
+
+Q: Which Linux command searches recursively for the word 'error' in files under the current directory?
+A) find . -name error
+B) grep -rn "error" . *
+C) pwd -r error
+D) cat -R error
+E) ls -grep error
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: Which Linux command records a terminal session, including input and output, into a file?
+A) history
+B) script *
+C) log
+D) record
+E) screenlog
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)

@@ -1,0 +1,282 @@
+TITLE: Professional Knowledge – DBMS & SQL – Test 2
+SUBJECT: pro-knowledge
+
+Q: Which command is used to undo changes made during the current transaction
+before they are committed?
+A) REVOKE
+B) CANCEL
+C) ROLLBACK *
+D) DROP
+E) UNDO
+EXP: [Unverified: answer worked out by Claude, not given in the source] ROLLBACK undoes uncommitted changes.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A banking system executes transaction T1 which transfers $500 from Account A to
+Account B. Midway through the transaction, after deducting $500 from Account A but
+before adding it to Account B, a system power outage occurs. Upon recovery, the
+system uses write-ahead logging (WAL) to restore Account A to its original balance.
+Which ACID property directly guarantees that Account A is restored to its pre-
+transaction state rather than leaving the system in a partially updated state?
+A) Serializability
+B) Durability
+C) Consistency
+D) Atomicity *
+E) Isolation
+EXP: [Unverified: answer worked out by Claude, not given in the source] All-or-nothing rollback of a partial transaction is atomicity.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: If a relation has a single-attribute candidate key, which type of dependency cannot
+occur?
+A) Functional dependency
+B) Transitive dependency
+C) Partial dependency *
+D) Trivial dependency
+E) Non-trivial dependency
+EXP: [Unverified: answer worked out by Claude, not given in the source] Partial dependency needs a composite key, so it cannot occur.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Consider two concurrent transactions: T1 reads data item X, updates X, and then
+writes X. Before T1 commits, transaction T2 reads X, modifies X, and successfully
+commits. Subsequently, T1 encounters an error and executes a ROLLBACK. The system
+is forced to abort T2 after T2 has already committed, violating durability.
+What type of concurrency anomaly has occurred here, and what schedule property
+prevents it?
+A) Lost Update anomaly, prevented by View Serializability.
+B) Unrecoverable Schedule anomaly prevented by Recoverable Schedules. *
+C) Dirty Read anomaly, prevented by Recoverable Schedules.
+D) Non-repeatable Read anomaly, prevented by Strict Schedules.
+E) Dirty Read anomaly, prevented by Cascadeless Schedules.
+EXP: [Unverified: answer worked out by Claude, not given in the source] T2 committed after reading T1's uncommitted data, so the schedule is unrecoverable; recoverable schedules prevent this.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A database table StudentGrades
+(StudentID, CourseID, Department, HeadOfDept, Grade) has primary key
+(StudentID, CourseID). The following functional dependencies hold:
+• (StudentID, CourseID) -> Grade
+• CourseID -> Department
+• Department -> HeadOfDept
+Which normal form does StudentGrades currently satisfy, and what anomaly occurs upon
+inserting a new department before assigning any course to students?
+A) 1NF; Insertion Anomaly because a new department cannot be inserted without a valid StudentID and CourseID. *
+B) 2NF; Transitive Anomaly because Department transitively determines HeadOfDept.
+C) 3NF; Deletion Anomaly when deleting a student record removes the department information.
+D) BCNF; Modification Anomaly when changing the HeadOfDept requires updating multiple rows.
+E) Unnormalized (0NF); Update Anomaly due to repeated department names across courses.
+EXP: [Unverified: answer worked out by Claude, not given in the source] CourseID → Department is a partial dependency, so the table is only in 1NF; a department can't be added without a key.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: In 2-Phase Locking (2PL), suppose transaction T1 holds a Shared Lock (S) on item
+X. Transaction T2 requests an Exclusive Lock (X) on item X. Subsequently, transaction
+T3 requests a Shared Lock (S) on item X. If the system grants T3's request immediately
+because T1 already holds an S-lock, and continuously grants subsequent read
+requests ahead of T2, what anomaly does T2 suffer from?
+A) Dirty Read
+B) Phantom Read
+C) Cascading Abort
+D) Deadlock
+E) Starvation *
+EXP: [Unverified: answer worked out by Claude, not given in the source] T2 waits indefinitely as reads keep being granted: starvation.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Which normal form primarily eliminates transitive dependencies of non-prime attributes
+on candidate keys?
+A) 1NF
+B) 2NF
+C) 3NF *
+D) 4NF
+E) 5NF
+EXP: [Unverified: answer worked out by Claude, not given in the source] 3NF removes transitive dependencies.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Consider the statement:
+“An attribute is dependent on the key through another non-key attribute.”
+This statement most directly describes:
+A) Partial dependency
+B) Functional dependency
+C) Transitive dependency *
+D) Multivalued dependency
+E) Trivial dependency
+EXP: [Unverified: answer worked out by Claude, not given in the source] Dependency through a non-key attribute is transitive.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: In a Core Banking Solution (CBS), which architecture allows customers to access
+banking services from different branches using a centralized database?
+A) Standalone architecture
+B) Distributed file architecture without central synchronization
+C) Centralized database architecture *
+D) Peer-to-peer architecture
+E) Offline batch-processing architecture
+EXP: [Unverified: answer worked out by Claude, not given in the source] CBS uses a centralised database.
+Source: IBPS RRB SO (IT) - Miscellaneous Topics
+
+Q: Which payment system is specifically designed for processing bulk and recurring
+transactions such as salaries, pensions and loan EMIs?
+A) NACH *
+B) RTGS
+C) SWIFT
+D) UPI Lite
+E) BBPS
+EXP: [Unverified: answer worked out by Claude, not given in the source] NACH handles bulk and recurring payments.
+Source: IBPS RRB SO (IT) - Miscellaneous Topics
+
+Q: A bank's application experiences sudden increases in customer traffic during peak
+transaction hours. The infrastructure automatically increases or decreases the number of
+running instances according to demand.
+Which cloud capability is being used?
+A) Data Deduplication
+B) Auto Scaling *
+C) Data Warehousing
+D) Static Routing
+E) Disk Mirroring
+EXP: [Unverified: answer worked out by Claude, not given in the source] Automatic instance adjustment = auto scaling.
+Source: IBPS RRB SO (IT) - Miscellaneous Topics
+
+Q: A bank digitally signs an electronic transaction document using its private key.
+The recipient verifies the signature using the corresponding public key.
+Which statement correctly describes the process?
+A) The sender encrypts the entire document using the recipient's public key to generate a digital signature.
+B) The sender uses the public key to create the signature, and the recipient uses the private key to verify it.
+C) The sender creates a signature using the private key, and the recipient uses the corresponding public key to verify it. *
+D) Both sender and receiver must use the same symmetric key for digital signature verification.
+E) Digital signatures provide confidentiality only and do not support integrity verification.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Sign with the private key, verify with the public key.
+Source: IBPS RRB SO (IT) - Top 200 - Part 1
+
+Q: A bank creates an ACCOUNT table using the following SQL statement:
+CREATE TABLE ACCOUNT ( Account\_ID INT PRIMARY KEY, Email VARCHAR(100) UNIQUE, Age
+INT CHECK (Age >= 18), Status VARCHAR(20) DEFAULT 'ACTIVE', Customer\_Name
+VARCHAR(50) NOT NULL );
+Which of the following statements is correct?
+A) The DEFAULT constraint automatically inserts a value into every column whenever a row is inserted.
+B) CHECK (Age >= 18) allows an age of 15 if the Email is unique.
+C) NOT NULL prevents Customer_Name from containing NULL values. *
+D) UNIQUE and PRIMARY KEY constraints always permit multiple NULL values in every DBMS.
+E) DEFAULT automatically prevents duplicate values in the Status column.
+EXP: [Unverified: answer worked out by Claude, not given in the source] NOT NULL prevents NULLs in Customer_Name.
+Source: IBPS RRB SO (IT) - Top 200 - Part 1
+
+Q: Consider the following query:
+SELECT Department, COUNT(\*) AS Employee\_Count FROM EMPLOYEE GROUP BY
+Department HAVING COUNT(\*) >= 3;
+Which statement correctly describes the HAVING condition?
+A) It filters individual employees before grouping.
+B) It returns departments having at least three employees. *
+C) It returns departments having exactly three employees.
+D) It returns employees whose IDs are greater than or equal to 3.
+E) It counts only employees having non-NULL salaries.
+EXP: [Unverified: answer worked out by Claude, not given in the source] HAVING COUNT(*) >= 3 keeps departments with at least three employees.
+Source: IBPS RRB SO (IT) - Top 200 - Part 1
+
+Q: Consider the relation:
+ENROLLMENT(Student\_ID, Course\_ID, Student\_Name, Course\_Name, Marks)
+Functional dependencies:
+• (Student\_ID, Course\_ID) → Marks
+• Student\_ID → Student\_Name
+• Course\_ID → Course\_Name
+What is the main normalization problem in this relation?
+A) Transitive dependency
+B) Multivalued dependency
+C) Partial dependency *
+D) Join dependency
+E) No dependency exists.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Non-key attributes depend on part of the composite key: partial dependency.
+Source: IBPS RRB SO (IT) - Top 200 - Part 1
+
+Q: Consider the relation:
+R(Student, Course, Instructor)
+Functional dependencies:
+• (Student, Course) → Instructor
+• Instructor → Course
+Assume the candidate keys are:
+• (Student, Course)
+• (Student, Instructor)
+Which statement is correct?
+A) The relation is not in 1NF.
+B) The relation is in 3NF but violates BCNF. *
+C) The relation violates both 2NF and 3NF.
+D) The relation is already in BCNF.
+E) The relation cannot have two candidate keys.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Instructor → Course: Course is prime (3NF holds) but Instructor isn't a superkey (BCNF fails).
+Source: IBPS RRB SO (IT) - Top 200 - Part 1
+
+Q: Two concurrent transactions operate on the same bank account:
+• T1 reads the account balance as ₹50,000.
+• T2 updates the balance to ₹40,000 and commits.
+• T1 reads the same account balance again and gets ₹40,000.
+Which concurrency anomaly is demonstrated?
+A) Dirty Read
+B) Non-repeatable Read *
+C) Phantom Read
+D) Lost Update
+E) Cascading Rollback
+EXP: [Unverified: answer worked out by Claude, not given in the source] Reading a different committed value on re-read = non-repeatable read.
+Source: IBPS RRB SO (IT) - Top 200 - Part
+
+Q: Consider the following attributes of a banking customer entity:
+1. Customer\_Name – consisting of First Name, Middle Name and Last Name.
+2. Age – calculated from Date of Birth.
+3. Phone\_Number – a customer can have multiple phone numbers.
+4. Customer\_ID – uniquely identifies each customer.
+Which option correctly classifies these attributes?
+A) Composite, Derived, Multivalued, Key *
+B) Simple, Composite, Derived, Multivalued
+C) Derived, Simple, Composite, Key
+D) Multivalued, Derived, Simple, Composite
+E) Composite, Multivalued, Simple, Derived
+EXP: [Unverified: answer worked out by Claude, not given in the source] Composite, Derived, Multivalued, Key.
+Source: IBPS RRB SO (IT) - Top 200 - Part
+
+Q: A banking system has the following requirements:
+• Every employee must belong to exactly one branch.
+• A branch may have zero or more employees.
+• Each employee is associated with only one branch.
+Which option correctly represents the relationship between Branch and Employee?
+A) One-to-One with total participation of both entities.
+B) One-to-Many with total participation of Employee and partial participation of Branch. *
+C) Many-to-Many with total participation of Employee.
+D) Many-to-One with partial participation of Employee and total participation of Branch.
+E) One-to-One with partial participation of both entities.
+EXP: [Unverified: answer worked out by Claude, not given in the source] One branch to many employees; total participation of Employee.
+Source: IBPS RRB SO (IT) - Top 200 - Part
+
+Q: A customer transfers ₹10,000 from Account A to Account B. The database
+successfully deducts ₹10,000 from Account A, but a system crash occurs before the
+amount is credited to Account B.
+Which ACID property ensures that the transaction is rolled back so that the database
+does not retain a partially completed transfer?
+A) Consistency
+B) Isolation
+C) Durability
+D) Atomicity *
+E) Serializability
+EXP: [Unverified: answer worked out by Claude, not given in the source] Rolling back a partial transfer = atomicity.
+Source: IBPS RRB SO (IT) - Top 200 - Part
+
+Q: Consider a relation:
+ENROLLMENT(Student\_ID, Course\_ID, Student\_Name, Course\_Name, Marks)
+The composite primary key is (Student\_ID, Course\_ID). Assume the following functional
+dependencies:
+• Student\_ID → Student\_Name
+• Course\_ID → Course\_Name
+• (Student\_ID, Course\_ID) → Marks
+Which decomposition best eliminates partial dependencies and achieves 2NF?
+A) Keep the relation unchanged because it already has a composite primary key.
+B) Create STUDENT(Student_ID, Student_Name), COURSE(Course_ID, Course_Name), and ENROLLMENT(Student_ID, Course_ID, Marks). *
+C) Create STUDENT(Student_ID, Course_Name), COURSE(Course_ID, Student_Name), and MARKS(Student_ID, Marks).
+D) Remove Student_ID from the primary key and retain Course_ID as the key.
+E) Split Marks into a separate table but keep Student_Name and Course_Name in ENROLLMENT.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Separate tables for each partial dependency achieve 2NF.
+Source: IBPS RRB SO (IT) - Top 200 - Part 3
+
+Q: Consider the relation R(A, B, C) with functional dependencies:
+• AB → C
+• C→B
+Candidate keys are AB and AC.
+Which statement is correct regarding BCNF?
+A) R is in BCNF because AB and AC are candidate keys.
+B) R violates BCNF because C is not a superkey, yet C → B holds. *
+C) R violates 1NF because C determines B.
+D) R is in 3NF but not 2NF.
+E) R cannot be normalized because it has two candidate keys.
+EXP: [Unverified: answer worked out by Claude, not given in the source] C → B with C not a superkey violates BCNF.
+Source: IBPS RRB SO (IT) - Top 200 - Part 3

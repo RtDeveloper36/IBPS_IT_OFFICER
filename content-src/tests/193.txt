@@ -1,0 +1,275 @@
+TITLE: Professional Knowledge – Emerging Technologies – Test 2
+SUBJECT: pro-knowledge
+
+Q: A bank has collected customer information containing dozens of variables. Before
+building a Machine Learning model, it wants to reduce the number of variables while
+retaining as much variation in the data as possible.
+Which algorithm is most suitable?
+A) KNN
+B) PCA *
+C) Decision Tree
+D) Apriori
+E) Logistic Regression
+EXP: [Unverified: answer worked out by Claude, not given in the source] PCA reduces dimensions while keeping variance.
+Source: IBPS RRB SCALE-2-3 YT - Emerging Technologies
+
+Q: A bank wants to create several isolated computing environments on a single
+physical server. Each environment should operate independently and should not
+directly interfere with the others.
+Which technology provides this capability?
+A) Virtual Machine *
+B) Data Warehouse
+C) Firewall
+D) Proxy Server
+E) Compiler
+EXP: [Unverified: answer worked out by Claude, not given in the source] Virtual machines give isolated environments on one host.
+Source: IBPS RRB SCALE-2-3 YT - Emerging Technologies
+
+Q: A cloud-based banking application encrypts sensitive data while it is being
+transferred between a customer's browser and the bank's server. It uses a security
+protocol that provides encrypted communication over a network.
+Which protocol is commonly used?
+A) FTP
+B) Telnet
+C) TLS *
+D) SMTP
+E) POP3
+EXP: [Unverified: answer worked out by Claude, not given in the source] TLS encrypts data in transit.
+Source: IBPS RRB SCALE-2-3 YT - Emerging Technologies
+
+Q: A bank wants to strengthen its cloud account security by requiring users to provide
+two different forms of verification before accessing sensitive applications.
+Which security mechanism is being used?
+A) Single Sign-On
+B) Multi-Factor Authentication *
+C) Data Deduplication
+D) Load Balancing
+E) Virtualization
+EXP: [Unverified: answer worked out by Claude, not given in the source] Two verification factors = MFA.
+Source: IBPS RRB SCALE-2-3 YT - Emerging Technologies
+
+Q: A bank uses a blockchain-based application to automate the execution of an
+agreement when predefined conditions are satisfied, such as releasing payment after
+successful delivery of goods.
+Which blockchain feature enables this functionality?
+A) Smart Contract *
+B) Hypervisor
+C) Data Warehouse
+D) Firewall
+E) Virtual Machine Monitor
+EXP: [Unverified: answer worked out by Claude, not given in the source] Smart contracts self-execute on conditions.
+Source: IBPS RRB SCALE-2-3 YT - Emerging Technologies
+
+Q: A cloud-based banking application needs to deliver website content, images and
+other static resources to users from geographically distributed servers to reduce loading
+time.
+Which technology is most appropriate?
+A) Content Delivery Network *
+B) Hypervisor
+C) Database Normalization
+D) Virtual Machine Monitor
+E) Data Warehouse
+EXP: [Unverified: answer worked out by Claude, not given in the source] A CDN serves content from nearby servers.
+Source: IBPS RRB SCALE-2-3 YT - Emerging Technologies
+
+Q: A blockchain-based banking system uses cryptographic hashing to generate a fixed-
+length output from transaction data.
+Which of the following statements correctly describes a cryptographic hash function?
+A) It always produces an output longer than the original input.
+B) It converts encrypted data into its original form using a private key.
+C) It generates a fixed-length digest for an input of arbitrary length, depending on the algorithm. *
+D) It is primarily used to increase internet bandwidth.
+E) It requires a public key to execute every operation.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Hashes map any input to a fixed-length digest.
+Source: IBPS RRB SCALE-2-3 YT - Emerging Technologies
+
+Q: A bank's IT department allows employees to provision computing resources such as
+storage and virtual machines automatically through a self-service portal without directly
+contacting the cloud provider.
+Which essential characteristic of cloud computing is demonstrated?
+A) Broad Network Access
+B) On-Demand Self-Service *
+C) Measured Service
+D) Resource Pooling
+E) Manual Provisioning
+EXP: [Unverified: answer worked out by Claude, not given in the source] Self-service provisioning = on-demand self-service.
+Source: IBPS RRB SCALE-2-3 YT - Emerging Technologies
+
+Q: A bank stores large amounts of unstructured data such as images, scanned documents,
+videos and backup files in a cloud environment.
+Which cloud storage type is generally most suitable for storing such data at scale using
+unique identifiers and metadata?
+A) Block Storage
+B) Object Storage *
+C) Register Storage
+D) Cache Storage
+E) Temporary Memory
+EXP: [Unverified: answer worked out by Claude, not given in the source] Object storage holds unstructured data with IDs and metadata.
+Source: IBPS RRB SCALE-2-3 YT - Emerging Technologies
+
+Q: An IoT-based agricultural monitoring system collects soil moisture, temperature and
+humidity information using sensors installed in a field.
+In a typical three-layer IoT architecture, which layer is primarily responsible for collecting
+information from the physical environment?
+A) Application Layer
+B) Processing Layer
+C) Perception Layer *
+D) Business Layer
+E) Presentation Layer
+EXP: [Unverified: answer worked out by Claude, not given in the source] The perception layer gathers sensor data.
+Source: IBPS RRB SCALE-2-3 YT - Emerging Technologies
+
+Q: Consider the relationship between Artificial Intelligence, Machine Learning and Deep
+Learning in modern computing systems.
+Which of the following statements correctly represents their relationship?
+A) AI is a subset of ML, and ML is a subset of Deep Learning.
+B) Deep Learning is a subset of ML, and ML is a subset of AI. *
+C) ML and AI are completely unrelated technologies.
+D) Deep Learning is a subset of AI, but ML is unrelated to AI.
+E) AI, ML and Deep Learning represent exactly the same concept.
+EXP: [Unverified: answer worked out by Claude, not given in the source] DL ⊂ ML ⊂ AI.
+Source: IBPS RRB SCALE-2-3 YT - Emerging Technologies
+
+Q: A bank deploys a virtual assistant that understands customer queries written in
+natural language and responds with relevant information about account services.
+Which AI technology is primarily involved in understanding human language?
+A) Computer Vision
+B) Natural Language Processing *
+C) Robotic Process Automation
+D) Data Mining
+E) Blockchain
+EXP: [Unverified: answer worked out by Claude, not given in the source] NLP handles human language.
+Source: IBPS RRB SO (IT) - Emerging Technologies
+
+Q: A bank trains a model using historical customer data in which each record is labelled
+as either a fraudulent or legitimate transaction. The model learns from these labelled
+examples to classify future transactions.
+Which type of Machine Learning is being used?
+A) Unsupervised Learning
+B) Reinforcement Learning
+C) Supervised Learning *
+D) Association Rule Learning
+E) Random Search
+EXP: [Unverified: answer worked out by Claude, not given in the source] Labelled examples → supervised learning.
+Source: IBPS RRB SO (IT) - Emerging Technologies
+
+Q: A bank develops a fraud detection model using a large dataset containing hundreds of
+input features. A single Decision Tree gives unstable predictions when the training data
+changes slightly.
+Which algorithm can improve stability by combining predictions from multiple decision
+trees?
+A) Random Forest *
+B) Linear Regression
+C) K-Means
+D) PCA
+E) Apriori
+EXP: [Unverified: answer worked out by Claude, not given in the source] Random Forest averages many trees for stability.
+Source: IBPS RRB SO (IT) - Emerging Technologies
+
+Q: Which IoT communication protocol is lightweight and commonly follows a publish-
+subscribe messaging model, making it suitable for devices with limited resources and
+bandwidth?
+A) HTTP
+B) FTP
+C) MQTT *
+D) SMTP
+E) SNMP
+EXP: [Unverified: answer worked out by Claude, not given in the source] MQTT is a lightweight publish-subscribe protocol.
+Source: IBPS RRB SO (IT) - Emerging Technologies
+
+Q: A financial institution wants to divide its customers into different groups based on
+spending behaviour without having predefined customer categories.
+Which machine learning approach is most suitable?
+A) Supervised Classification
+B) Unsupervised Learning *
+C) Reinforcement Learning
+D) Linear Regression
+E) Rule-Based Programming
+EXP: [Unverified: answer worked out by Claude, not given in the source] Grouping without labels is unsupervised learning.
+Source: IBPS RRB SO (IT) - Emerging Technologies
+
+Q: A bank uses K-Means to segment customers into five groups. However, it does not
+know the actual customer categories in advance. What does the value K = 5 represent?
+A) Number of input features
+B) Number of clusters to be formed *
+C) Number of training iterations
+D) Number of output classes already labelled
+E) Number of hidden layers
+EXP: [Unverified: answer worked out by Claude, not given in the source] K is the number of clusters.
+Source: IBPS RRB SO (IT) - Emerging Technologies
+
+Q: A bank subscribes to an online CRM application and accesses it through a web
+browser without installing or maintaining the application infrastructure.
+Which cloud service model is being used?
+A) Infrastructure as a Service
+B) Platform as a Service
+C) Software as a Service *
+D) Storage as a Service
+E) Network as a Service
+EXP: [Unverified: answer worked out by Claude, not given in the source] A browser-based CRM is SaaS.
+Source: IBPS RRB SO (IT) - Emerging Technologies
+
+Q: Which of the following is the correct example of Software as a Service (SaaS)?
+A) Amazon EC2
+B) Google Workspace *
+C) Amazon Elastic Block Store
+D) Microsoft Azure Virtual Machines
+E) Google Compute Engine
+EXP: [Unverified: answer worked out by Claude, not given in the source] Google Workspace is SaaS; the others are IaaS.
+Source: IBPS RRB SO (IT) - Emerging Technologies
+
+Q: Multiple banks and financial institutions share a cloud infrastructure designed to
+meet their common security and compliance requirements. Which cloud deployment
+model is this?
+A) Public Cloud
+B) Private Cloud
+C) Hybrid Cloud
+D) Community Cloud *
+E) Personal Cloud
+EXP: [Unverified: answer worked out by Claude, not given in the source] Shared infrastructure for organisations with common needs = community cloud.
+Source: IBPS RRB SO (IT) - Emerging Technologies
+
+Q: A bank is building a machine learning model to predict customer loan defaults. It has
+thousands of input variables, including customer age, salary, credit score and loan
+history. Before training, it selects only the most relevant variables to improve efficiency
+and reduce unnecessary information.
+What is this process called?
+A) Feature Selection *
+B) Data Encryption
+C) Clustering
+D) Reinforcement
+E) Data Replication
+EXP: [Unverified: answer worked out by Claude, not given in the source] Choosing the relevant variables is feature selection.
+Source: IBPS RRB SO (IT) - Emerging Technologies
+
+Q: A machine learning model learns through interaction with an environment and
+improves its actions based on rewards and penalties.
+Which learning approach is being described?
+A) Supervised Learning
+B) Unsupervised Learning
+C) Reinforcement Learning *
+D) Batch Learning
+E) Transfer Learning
+EXP: [Unverified: answer worked out by Claude, not given in the source] Rewards and penalties = reinforcement learning.
+Source: IBPS RRB SO (IT) - Emerging Technologies
+
+Q: Which of the following algorithms is primarily used for predicting continuous
+numerical values such as loan amounts or customer expenditure?
+A) K-Means
+B) Linear Regression *
+C) K-Nearest Neighbors Classification
+D) Apriori
+E) DBSCAN
+EXP: [Unverified: answer worked out by Claude, not given in the source] Linear regression predicts continuous values.
+Source: IBPS RRB SO (IT) - Emerging Technologies
+
+Q: A bank wants to divide customers into clusters based on transaction frequency,
+income and spending patterns.
+Which algorithm is commonly used for this purpose?
+A) Linear Regression
+B) Logistic Regression
+C) K-Means Clustering *
+D) Support Vector Machine
+E) Decision Tree Regression
+EXP: [Unverified: answer worked out by Claude, not given in the source] K-Means clusters customers.
+Source: IBPS RRB SO (IT) - Emerging Technologies

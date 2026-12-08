@@ -1,7 +1,7 @@
 {
- "version": "7991ea2413",
- "generated": "2026-12-07",
- "total": 9599,
+ "version": "a5d72c11d2",
+ "generated": "2026-12-08",
+ "total": 10836,
  "subjects": [
   {
    "subject": "computer-awareness",
@@ -114,6 +114,45 @@
     "punarvyavastha": "वाक्यांश व वाक्यों का क्रम",
     "varn-kram": "वर्णमाला व शब्दकोश क्रम",
     "shabdavali": "बैंकिंग व प्रशासनिक शब्दावली"
+   }
+  },
+  {
+   "subject": "pro-knowledge",
+   "count": 1237,
+   "file": "pro-knowledge.6a7fcb7a82.json",
+   "topics": {
+    "dbms": 154,
+    "networking": 201,
+    "network-security": 74,
+    "cyber-security": 63,
+    "os": 97,
+    "linux": 43,
+    "software-engineering": 68,
+    "oops": 91,
+    "programming": 91,
+    "dsa": 99,
+    "coa": 57,
+    "web": 71,
+    "emerging": 94,
+    "data-warehousing": 29,
+    "misc": 5
+   },
+   "titles": {
+    "dbms": "DBMS & SQL",
+    "networking": "Data Communication & Networking",
+    "network-security": "Network Security & Cryptography",
+    "cyber-security": "Cyber Security",
+    "os": "Operating System",
+    "linux": "Linux / Unix Commands",
+    "software-engineering": "Software Engineering",
+    "oops": "OOPs",
+    "programming": "Programming (C, C++, Java, Python)",
+    "dsa": "Data Structures & Algorithms",
+    "coa": "Computer Organization & Architecture",
+    "web": "Web Technology & Internet",
+    "emerging": "Emerging Technologies",
+    "data-warehousing": "Data Warehousing & Data Mining",
+    "misc": "Miscellaneous"
    }
   }
  ]

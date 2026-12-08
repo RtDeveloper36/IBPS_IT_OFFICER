@@ -1,0 +1,264 @@
+TITLE: Professional Knowledge – Software Engineering – Test 2
+SUBJECT: pro-knowledge
+
+Q: Which of the following statements correctly compares Waterfall and Agile?
+A) Waterfall welcomes continuous requirement changes, whereas Agile discourages customer feedback
+B) Waterfall is sequential and generally less flexible toward changing requirements, whereas Agile emphasizes iterative development and continuous feedback *
+C) Both models require fixed-length Sprints
+D) Agile performs testing only after development is completely finished
+E) Waterfall is primarily a risk-driven model, whereas Agile is primarily a mathematical model
+EXP: [Unverified: answer worked out by Claude, not given in the source] Waterfall is sequential; Agile is iterative with feedback.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A banking system must allow customers to transfer money between two accounts.
+This describes what the system should do.
+What type of requirement is this?
+A) Non-functional requirement
+B) Functional requirement *
+C) Hardware requirement
+D) Environmental requirement
+E) Performance constraint only
+EXP: [Unverified: answer worked out by Claude, not given in the source] What the system should do is a functional requirement.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: During an SDLC project, the requirements identified during the earlier stage are
+transformed into system architecture, database structures, interfaces, and detailed
+technical specifications.
+Which phase is primarily responsible for this activity?
+A) Requirement Analysis
+B) Design *
+C) Maintenance
+D) Deployment
+E) Retirement
+EXP: [Unverified: answer worked out by Claude, not given in the source] The design phase turns requirements into architecture and specifications.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A bank wants to implement a RAID configuration that provides both data striping and
+mirroring.
+Which RAID level satisfies this requirement?
+A) RAID 0
+B) RAID 1
+C) RAID 5
+D) RAID 6
+E) RAID 10 *
+EXP: [Unverified: answer worked out by Claude, not given in the source] RAID 10 = striping + mirroring.
+Source: IBPS RRB SO (IT) - Miscellaneous Topics
+
+Q: A defense organization is developing automated missile-guidance software in which
+catastrophic risks must be identified, assessed, and mitigated before proceeding to
+subsequent development cycles.
+Which Software Development Life Cycle (SDLC) model is most suitable for this project?
+A) V-Model
+B) Waterfall Model
+C) Spiral Model *
+D) Agile Model
+E) Prototyping Model
+EXP: [Unverified: answer worked out by Claude, not given in the source] The Spiral model includes explicit risk analysis in every cycle.
+Source: IBPS RRB SO (IT) - Software Engineering
+
+Q: Which phase of the Software Development Life Cycle (SDLC) transforms the
+requirements documented in the Software Requirements Specification (SRS) into system
+architecture, structural design, interface specifications, and data models?
+A) Maintenance Phase
+B) Design Phase *
+C) Implementation Phase
+D) Feasibility Study Phase
+E) Requirements Analysis Phase
+EXP: [Unverified: answer worked out by Claude, not given in the source] The design phase turns the SRS into architecture, interface and data designs.
+Source: IBPS RRB SO (IT) - Software Engineering
+
+Q: Which of the following best represents a Non-Functional Requirement (NFR) in the
+Software Requirements Specification (SRS) of a banking application?
+A) Providing a credit card application submission feature
+B) Allowing customers to download mini-statements
+C) Executing fund transfers between bank accounts
+D) Ensuring that authentication data is protected using encryption *
+E) Providing an account balance lookup service
+EXP: [Unverified: answer worked out by Claude, not given in the source] Protecting authentication data with encryption is a security (non-functional) requirement.
+Source: IBPS RRB SO (IT) - Software Engineering
+
+Q: Which of the following rules must be followed when representing
+data flows in a Data Flow Diagram (DFD)?
+A) A Level 0 DFD must contain detailed subprocesses for every major process.
+B) Processes cannot split a single incoming data flow into multiple outgoing data flows.
+C) Direct data flow between two external entities is not permitted within a DFD. *
+D) Data stores can exchange data directly without an intervening process.
+E) External entities must store data before sending it to a process.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Data cannot flow directly between two external entities in a DFD.
+Source: IBPS RRB SO (IT) - Software Engineering
+
+Q: In Data Flow Diagram (DFD) modeling, a Context Diagram corresponds to which level
+of DFD abstraction?
+A) Primitive DFD
+B) Level 2 DFD
+C) Level 1 DFD
+D) Level 0 DFD *
+E) Level 3 DFD
+EXP: [Unverified: answer worked out by Claude, not given in the source] A context diagram is the Level 0 DFD.
+Source: IBPS RRB SO (IT) - Software Engineering
+
+Q: Which type of software testing verifies that integrated software components interact
+correctly by checking interfaces, data exchange, and communication between
+modules?
+A) Unit Testing
+B) Acceptance Testing
+C) Integration Testing *
+D) Alpha Testing
+E) System Testing
+EXP: [Unverified: answer worked out by Claude, not given in the source] Integration testing checks interfaces and data exchange between combined modules.
+Source: IBPS RRB SO (IT) - Software Engineering
+
+Q: Which type of software maintenance involves modifying system components to
+ensure compatibility with changes in peripheral hardware, operating systems, or external
+third-party APIs?
+A) Preventive Maintenance
+B) Adaptive Maintenance *
+C) Emergency Maintenance
+D) Perfective Maintenance
+E) Corrective Maintenance
+EXP: [Unverified: answer worked out by Claude, not given in the source] Changing software to suit new hardware, OS or external APIs is adaptive maintenance.
+Source: IBPS RRB SO (IT) - Software Engineering
+
+Q: Refactoring source code to reduce cyclomatic complexity and improve readability
+without changing the software’s external behavior is an example of which software
+maintenance category?
+A) Deferential Maintenance
+B) Corrective Maintenance
+C) Adaptive Maintenance
+D) Preventive Maintenance *
+E) Perfective Maintenance
+EXP: [Unverified: answer worked out by Claude, not given in the source] Refactoring to improve maintainability and reduce future problems, without changing behaviour, is preventive maintenance.
+Source: IBPS RRB SO (IT) - Software Engineering
+
+Q: Which prototyping strategy involves building a temporary mock-up to clarify
+ambiguous user requirements and discarding it completely before designing the final
+system architecture?
+A) Throwaway Prototyping *
+B) Evolutionary Prototyping
+C) Operational Prototyping
+D) Extreme Prototyping
+E) Incremental Prototyping
+EXP: [Unverified: answer worked out by Claude, not given in the source] Throwaway prototyping builds a mock-up to clarify requirements and then discards it.
+Source: IBPS RRB SO (IT) - Software Engineering
+
+Q: Consider the following statements regarding software verification and validation:
+1. Verification checks whether software is being developed according to specified requirements
+and design.
+2. Validation checks whether the resulting software meets user needs and its intended purpose.
+3. Verification can involve reviews and inspections without executing the program.
+4. Validation is restricted to static code analysis.
+Which of the following combinations of statements is correct?
+A) Statements 1 and 2 only
+B) Statements 2 and 4 only
+C) Statements 1, 3 and 4 only
+D) Statements 1, 2 and 3 only *
+E) Statements 1, 2, 3 and 4
+EXP: [Unverified: answer worked out by Claude, not given in the source] Statements 1, 2 and 3 are correct; validation is not limited to static analysis.
+Source: IBPS RRB SO (IT) - Software Engineering
+
+Q: Consider the following statements regarding iterative and incremental software
+development approaches:
+1. Iterative development improves and refines a system through repeated development
+cycles.
+2. Incremental development delivers the system in smaller, functional portions.
+3. Iterative development necessarily requires every iteration to deliver a separately
+deployable feature.
+4. A software project can combine iterative refinement with incremental delivery.
+Which of the following combinations of statements is correct?
+A) Statements 1 and 2 only
+B) Statements 1 and 3 only
+C) Statements 2 and 3 only
+D) Statements 1, 2 and 4 only *
+E) Statements 1, 2, 3 and 4
+EXP: [Unverified: answer worked out by Claude, not given in the source] 1, 2 and 4 are correct; an iteration need not produce a separately deployable feature.
+Source: IBPS RRB SO (IT) - Software Engineering
+
+Q: Users cannot clearly define the requirements for a new digital banking interface. The
+development team builds an early working model, gathers user feedback, clarifies
+requirements, and refines the interface before proceeding with full-scale development.
+Which SDLC approach is most appropriate?
+A) Prototyping Model *
+B) Waterfall Model
+C) V-Model
+D) Pure Incremental Development without Prototyping
+E) Big Bang Model
+EXP: [Unverified: answer worked out by Claude, not given in the source] Building an early model to clarify unclear requirements is the Prototyping model.
+Source: IBPS RRB SO (IT) - Software Engineering
+
+Q: A context-level Data Flow Diagram (DFD) for an ATM system represents the ATM
+System as a single process. It exchanges authentication data and transaction requests
+with a customer and sends authorization requests to a banking server.
+Which statement is most accurate?
+A) A context diagram must show all internal subprocesses and data stores.
+B) The banking server must be represented as an internal data store because it stores account information.
+C) The context diagram should show the system boundary, external entities, and major data flows, while internal decomposition is represented at lower DFD levels. *
+D) A context diagram primarily illustrates the sequence of conditional decisions.
+E) A context diagram is invalid unless it contains at least five processes.
+EXP: [Unverified: answer worked out by Claude, not given in the source] A context diagram shows the system boundary, external entities and main data flows only.
+Source: IBPS RRB SO (IT) - Software Engineering
+
+Q: A tester understands the internal control flow of a program and designs test cases to
+exercise decision branches and statement paths.
+Which testing approach is being used?
+A) Black-Box Testing
+B) Acceptance Testing
+C) Usability Testing
+D) White-Box Testing *
+E) Exploratory Testing Without Knowledge of the Internal Code
+EXP: [Unverified: answer worked out by Claude, not given in the source] Designing tests from internal control flow is white-box testing.
+Source: IBPS RRB SO (IT) - Software Engineering
+
+Q: Two independently tested software modules—a payment service and a transaction
+ledger—are combined. The testing objective is to identify incorrect interactions, data-
+transfer problems, and interface defects between these modules.
+Which level of software testing is most appropriate?
+A) Unit Testing
+B) Acceptance Testing
+C) System Testing
+D) Usability Testing
+E) Integration Testing *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Testing interactions and interfaces between combined modules is integration testing.
+Source: IBPS RRB SO (IT) - Software Engineering
+
+Q: A bank wants to develop a new mobile banking interface. Users are unsure about
+the layout and workflow, so the development team builds a preliminary working model,
+collects feedback and refines it repeatedly.
+Which SDLC model is most appropriate?
+A) Waterfall Model
+B) V-Model
+C) Prototyping Model *
+D) Spiral Model
+E) Meta Model
+EXP: [Unverified: answer worked out by Claude, not given in the source] Unclear requirements refined via working models = prototyping.
+Source: IBPS RRB SO (IT) - Top 200 - Part 3
+
+Q: Two banking modules—Customer Management and Loan Processing—are individually
+tested and now need to be checked for correct data exchange and interaction.
+Which testing level is most appropriate?
+A) Unit Testing
+B) Integration Testing *
+C) Acceptance Testing
+D) Static Testing
+E) Regression Testing only
+EXP: [Unverified: answer worked out by Claude, not given in the source] Testing interaction between modules is integration testing.
+Source: IBPS RRB SO (IT) - Top 200 - Part 3
+
+Q: In a Data Flow Diagram (DFD), which symbol or component represents a person,
+organization or external system that interacts with the system being modelled?
+A) Data Store
+B) Data Flow
+C) External Entity *
+D) Process
+E) Decision Node
+EXP: [Unverified: answer worked out by Claude, not given in the source] External entities are people or systems outside the system.
+Source: IBPS RRB SO (IT) - Top 200 - Part 5
+
+Q: Which of the following is generally considered a non-functional requirement for a
+banking application?
+A) The system shall allow customers to check account balances.
+B) The system shall generate monthly account statements.
+C) The system shall allow users to update their contact details.
+D) The system shall support 10,000 concurrent users. *
+E) The system shall allow customers to transfer funds.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Supporting 10,000 concurrent users is a performance (non-functional) requirement.
+Source: IBPS RRB SO (IT) - Top 200 - Part 5

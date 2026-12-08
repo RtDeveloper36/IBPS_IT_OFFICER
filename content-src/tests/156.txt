@@ -1,0 +1,246 @@
+TITLE: Professional Knowledge – Data Communication & Networking – Test 7
+SUBJECT: pro-knowledge
+
+Q: A workstation sends an ARP Request to discover the hardware (MAC) address of its
+default gateway.
+What are the destination MAC address in the Layer 2 Ethernet frame header and the
+target IP address in the ARP message, respectively?
+A) Destination MAC: 00:00:00:00:00:00; Target IP: 0.0.0.0
+B) Destination MAC: Gateway's actual MAC address; Target IP: 255.255.255.255
+C) Destination MAC: FF:FF:FF:FF:FF:FF; Target IP: Gateway's IP address *
+D) Destination MAC: Multicast 01:00:5E:00:00:01; Target IP: 127.0.0.1
+E) Destination MAC: FF:FF:FF:FF:FF:FF; Target IP: Client's own IP address
+EXP: [Unverified: answer worked out by Claude, not given in the source] An ARP request is broadcast to FF:FF:FF:FF:FF:FF and its target IP is the gateway's IP.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST -
+
+Q: A stateful inspection firewall receives an incoming TCP packet with the ACK flag set.
+Which approach does it use to determine whether the packet should be permitted or
+blocked?
+A) It checks its connection state table to verify that the packet matches an established session using relevant connection details, such as IP addresses and port numbers. *
+B) It permits the packet unconditionally because ACK packets always belong to legitimate active connections.
+C) It forwards the packet to an internal proxy server to rewrite the source IP address in the packet header.
+D) It drops the packet because incoming TCP connections must begin with a SYN-ACK flag combination.
+E) It checks whether the packet payload matches a known malicious signature before making any decision.
+EXP: [Unverified: answer worked out by Claude, not given in the source] A stateful firewall checks its state table for a matching established session.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 3
+
+Q: Which type of firewall operates at Layer 7 of the OSI model, terminates incoming
+client connections, inspects complete request headers and payloads, and establishes a
+separate connection to the destination server on behalf of the client?
+A) Stateless Packet-Filtering Firewall
+B) Dynamic Packet Filter
+C) Application-Level Gateway (Proxy Firewall) *
+D) Circuit-Level Gateway
+E) Stateful Inspection Firewall
+EXP: [Unverified: answer worked out by Claude, not given in the source] An application-level gateway (proxy) works at Layer 7 and makes a separate connection for the client.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 3
+
+Q: A system administrator needs to establish an encrypted remote shell session with
+another machine to execute commands securely over a network.
+Which Linux command is commonly used for this purpose?
+A) ftp
+B) telnet
+C) ssh *
+D) ping
+E) traceroute
+EXP: [Unverified: answer worked out by Claude, not given in the source] ssh gives an encrypted remote shell.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 3
+
+Q: A network administrator configures a static route to reach a remote network. Later, the
+next-hop router fails, but the static route remains configured, and no route-tracking or
+automatic failover mechanism is enabled.
+What is the most likely consequence for traffic destined for the remote network?
+A) The router automatically discovers a replacement route using RIP.
+B) The router automatically recalculates the route using Dijkstra’s algorithm.
+C) Traffic may continue to be forwarded toward the failed next hop, resulting in a routing black hole. *
+D) The router automatically converts the static route into a BGP route.
+E) The static route is automatically removed immediately upon next-hop failure in all implementations.
+EXP: [Unverified: answer worked out by Claude, not given in the source] With no failover, traffic keeps going to the dead next hop (a black hole).
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 3
+
+Q: Which transmission mode requires separate frequency channels or frequency bands
+when implemented over a single physical wireless medium to support simultaneous
+bidirectional communication?
+A) Asynchronous transmission mode
+B) Serial transmission mode
+C) Full-duplex transmission mode *
+D) Simplex transmission mode
+E) Half-duplex transmission mode
+EXP: [Unverified: answer worked out by Claude, not given in the source] Full-duplex over one wireless medium needs separate channels/bands for each direction.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 4 (1)
+
+Q: Which optical multiplexing technique combines multiple light signals of different
+wavelengths onto a single optical fiber, using optical components such as prisms or
+diffraction gratings to combine or separate the signals?
+A) Wavelength-Division Multiplexing (WDM) *
+B) Code-Division Multiplexing (CDM)
+C) Frequency-Division Multiplexing (FDM)
+D) Orthogonal Frequency-Division Multiplexing (OFDM)
+E) Statistical Time-Division Multiplexing (STDM)
+EXP: [Unverified: answer worked out by Claude, not given in the source] Wavelength-division multiplexing combines different light wavelengths on one fibre.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 4 (1)
+
+Q: Which sublayer of the OSI Data Link Layer provides an interface to the Network Layer
+and is associated with logical link management, flow control, and error control?
+A) Medium Access Control (MAC) Sublayer
+B) Physical Medium Dependent (PMD) Sublayer
+C) Physical Layer Convergence Protocol (PLCP) Sublayer
+D) Logical Link Control (LLC) Sublayer *
+E) Network Interface Layer (NIL)
+EXP: [Unverified: answer worked out by Claude, not given in the source] The LLC sublayer interfaces with the Network layer and handles flow and error control.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 4 (1)
+
+Q: Which protocol is used in IPv4 networks to resolve an IP address into its corresponding
+physical hardware (MAC) address on a local network?
+A) Dynamic Host Configuration Protocol (DHCP)
+B) Internet Group Management Protocol (IGMP)
+C) Reverse Address Resolution Protocol (RARP)
+D) Address Resolution Protocol (ARP) *
+E) Internet Control Message Protocol (ICMP)
+EXP: [Unverified: answer worked out by Claude, not given in the source] ARP resolves an IPv4 address to a MAC address.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 4 (1)
+
+Q: Which two OSI layers are primarily responsible for data encryption and compression,
+and end-to-end dialogue control with checkpointing and resynchronization, respectively?
+A) Application Layer and Transport Layer
+B) Session Layer and Transport Layer
+C) Transport Layer and Network Layer
+D) Presentation Layer and Session Layer *
+E) Presentation Layer and Application Layer
+EXP: [Unverified: answer worked out by Claude, not given in the source] Presentation handles encryption/compression; Session handles dialogue control and checkpoints.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 4 (1)
+
+Q: During the standard TCP three-way handshake, which TCP header flag is set along
+with the ACK flag in the server’s response to the client’s initial connection request?
+A) FIN
+B) RST
+C) URG
+D) SYN *
+E) PSH
+EXP: [Unverified: answer worked out by Claude, not given in the source] The server replies with SYN + ACK.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 4 (1)
+
+Q: Which OSI Layer 7 protocol commonly uses UDP port 53 for standard client queries to
+resolve domain names into IP addresses?
+A) Simple Network Management Protocol (SNMP)
+B) Hypertext Transfer Protocol (HTTP)
+C) File Transfer Protocol (FTP)
+D) Dynamic Host Configuration Protocol (DHCP)
+E) Domain Name System (DNS) *
+EXP: [Unverified: answer worked out by Claude, not given in the source] DNS uses UDP port 53 for standard queries.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 4 (1)
+
+Q: A client sends an HTTP request to create a new customer record. The server
+successfully creates the resource and returns its URI in the response.
+Which HTTP status code is most appropriate?
+A) 200 OK, which is mandatory for all successful resource-creation requests
+B) 201 Created, indicating that a new resource has been successfully created *
+C) 301 Moved Permanently, indicating that the requested resource has a new permanent URI
+D) 400 Bad Request, indicating that the server cannot process the request due to a client-side error
+E) 503 Service Unavailable, indicating that the server is temporarily unable to handle the request
+EXP: [Unverified: answer worked out by Claude, not given in the source] 201 Created is returned when a new resource is created.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 4 (1)
+
+Q: What is the primary feature that distinguishes a Next-Generation Firewall (NGFW)
+from a traditional stateful inspection firewall?
+A) Filtering packets strictly based on source IP addresses, destination IP addresses, and TCP/UDP port numbers.
+B) Executing implicit allow rules for unmapped high-numbered dynamic ports.
+C) Performing Deep Packet Inspection (DPI) to inspect application-layer content and contextual metadata. *
+D) Relying exclusively on circuit-level gateways to validate SOCKS session handshakes.
+E) Implementing dynamic Network Address Translation (NAT) rule translation tables.
+EXP: [Unverified: answer worked out by Claude, not given in the source] NGFWs add DPI at the application layer.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: In a SYN Flood Distributed Denial of Service (DDoS) attack, how does the attacker
+exploit the TCP three-way handshake mechanism to exhaust server resources?
+A) By injecting malformed HTTP GET headers to trigger persistent thread starvation on the web server.
+B) By transmitting oversized ICMP Echo Request packets to overwhelm network interface drivers.
+C) By flooding the server with TCP SYN requests, often using spoofed source IP addresses, without completing the handshake, thereby exhausting resources allocated to half-open connections. *
+D) By sending forged TCP ACK packets to terminate established client-server connections prematurely.
+E) By exploiting recursive DNS resolvers to amplify response traffic toward the target network.
+EXP: [Unverified: answer worked out by Claude, not given in the source] SYN flood leaves half-open connections.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: During TCP congestion control, what action does TCP take upon receiving three
+duplicate ACKs for a segment without experiencing a retransmission timeout (RTO)?
+A) Enters Fast Retransmit, sets ssthresh to half of cwnd, and sets cwnd to ssthresh + 3 MSS. *
+B) Resets cwnd to 1 MSS and immediately re-enters the Slow Start phase.
+C) Terminates the TCP session by sending an immediate RST packet to the peer.
+D) Increases cwnd linearly by 1 MSS per Round-Trip Time (RTT).
+E) Doubles the cwnd size exponentially until it reaches ssthresh.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Three duplicate ACKs trigger fast retransmit/fast recovery: ssthresh = cwnd/2, cwnd = ssthresh + 3 MSS.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: During the TCP three-way handshake, Host A sends a SYN packet with a Sequence
+Number of 4000.
+What values will Host B include in its SYN-ACK response?
+A) Acknowledgment Number = 4001, and Sequence Number = 4001
+B) Acknowledgment Number = 4000, and Sequence Number = 4000
+C) Acknowledgment Number = 4001, and a newly generated Initial Sequence Number (ISN) *
+D) Acknowledgment Number = 4000, and a newly generated Initial Sequence Number (ISN)
+E) Acknowledgment Number = 0, and Sequence Number = 4001
+EXP: [Unverified: answer worked out by Claude, not given in the source] ACK = 4001 with B's own ISN.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: An enterprise network is allocated the IPv4 address block 192.168.10.0/24. An
+administrator needs to create subnets, each supporting at least 28 usable host IP
+addresses.
+What is the maximum number of subnets that can be created?
+A) 6 subnets
+B) 32 subnets
+C) 8 subnets *
+D) 4 subnets
+E) 16 subnets
+EXP: [Unverified: answer worked out by Claude, not given in the source] 28 hosts need /27 → 2³ = 8 subnets.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: At which layers of the OSI model do a Switch, a Router, and a Gateway typically
+operate, respectively?
+A) Layer 1, Layer 2, and Layer 3
+B) Layer 2, Layer 3, and Layer 7 *
+C) Layer 3, Layer 3, and Layer 4
+D) Layer 1, Layer 3, and Layer 5
+E) Layer 2, Layer 4, and Layer 7
+EXP: [Unverified: answer worked out by Claude, not given in the source] Switch L2, Router L3, Gateway up to L7.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Which Application Layer email protocol allows a banking professional to read,
+organize, and delete emails directly on a remote mail server while keeping mail folders
+synchronized across multiple devices?
+A) FTP (File Transfer Protocol)
+B) SMTP (Simple Mail Transfer Protocol)
+C) SNMP (Simple Network Management Protocol)
+D) POP3 (Post Office Protocol version 3)
+E) IMAP (Internet Message Access Protocol) *
+EXP: [Unverified: answer worked out by Claude, not given in the source] IMAP keeps mail on the server, synchronised.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: According to HTTP specifications, which of the following methods is defined
+as non-idempotent?
+A) POST *
+B) HEAD
+C) DELETE
+D) GET
+E) PUT
+EXP: [Unverified: answer worked out by Claude, not given in the source] POST is not idempotent.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: How does DHCP dynamically allocate network configurations through its four-step
+DORA process?
+A) Direct (Unicast) → Offer (Broadcast) → Register (Unicast) → Acknowledge (Broadcast)
+B) Detect (Unicast) → Obtain (Broadcast) → Receive (Unicast) → Accept (Broadcast)
+C) Domain (Broadcast) → Option (Broadcast) → Renew (Unicast) → Assign (Unicast)
+D) Discover (Broadcast) → Offer (Unicast/Broadcast) → Request (Broadcast) → Acknowledge (Unicast/Broadcast) *
+E) Discover (Unicast) → Offer (Unicast) → Request (Unicast) → Acknowledge (Unicast)
+EXP: [Unverified: answer worked out by Claude, not given in the source] Discover (broadcast), Offer, Request (broadcast), Acknowledge.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Which of the following TCP/UDP default port number combinations is correctly
+mapped to its corresponding application layer protocols?
+A) HTTPS: TCP 443 | DNS: UDP 123 | SSH: TCP 3389 | FTP Control: TCP 110
+B) HTTPS: TCP 80 | DNS: UDP 67 | SSH: TCP 23 | FTP Control: TCP 20
+C) HTTPS: TCP 445 | DNS: TCP 389 | SSH: TCP 22 | FTP Control: TCP 69
+D) HTTPS: TCP 8080 | DNS: TCP 161 | SSH: UDP 22 | FTP Control: TCP 25
+E) HTTPS: TCP 443 | DNS: UDP/TCP 53 | SSH: TCP 22 | FTP Control: TCP 21 *
+EXP: [Unverified: answer worked out by Claude, not given in the source] HTTPS 443, DNS 53, SSH 22, FTP control 21.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon

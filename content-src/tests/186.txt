@@ -1,0 +1,209 @@
+TITLE: Professional Knowledge – Computer Organization & Architecture – Test 1
+SUBJECT: pro-knowledge
+
+Q: The Boolean expression for a NAND gate with inputs A and B is:
+A) A · B
+B) A + B
+C) (A · B)' *
+D) (A + B)'
+E) A ⊕ B
+EXP: [Unverified: answer worked out by Claude, not given in the source] NAND = (A·B)'.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: An operating system has a large pool of jobs waiting on secondary storage.
+A component periodically selects some jobs and loads them into main memory so that
+they can compete for CPU time.
+Which scheduler performs this function?
+A) Short-Term Scheduler
+B) Long-Term Scheduler *
+C) Medium-Term Scheduler
+D) Dispatcher
+E) I/O Scheduler
+EXP: [Unverified: answer worked out by Claude, not given in the source] The long-term scheduler admits jobs into memory.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A hexadecimal number system uses sixteen distinct symbols, including
+digits 0–9 and letters A–F.
+What is the decimal equivalent of hexadecimal 2F?
+A) 45
+B) 46
+C) 47 *
+D) 48
+E) 49
+EXP: [Unverified: answer worked out by Claude, not given in the source] 2F = 2×16 + 15 = 47.
+Source: IBPS RRB SCALE-2-3 YT - 2026 PYQs
+
+Q: Which of the following is the nearest memory to the CPU?
+A) Hard Disk
+B) RAM
+C) Cache Memory *
+D) Optical Disk
+E) Pen Drive
+EXP: [Unverified: answer worked out by Claude, not given in the source] Cache is the memory closest to the CPU among these options (registers are not listed).
+Source: IBPS RRB SCALE-2-3 YT - 2026 PYQs
+
+Q: A digital circuit produces an output of 1 when the two input values are
+different and produces 0 when they are the same.
+Which logic gate performs this operation?
+A) AND
+B) OR
+C) XOR *
+D) NAND
+E) NOR
+EXP: [Unverified: answer worked out by Claude, not given in the source] XOR outputs 1 when the inputs differ.
+Source: IBPS RRB SCALE-2-3 YT - 2026 PYQs
+
+Q: A computer has insufficient RAM and temporarily uses a portion of secondary
+storage to hold memory pages.
+Which concept is associated with this mechanism?
+A) Spooling
+B) Virtual Memory *
+C) Cache Mapping
+D) Booting
+E) Buffering
+EXP: [Unverified: answer worked out by Claude, not given in the source] Using disk space as an extension of RAM is virtual memory.
+Source: IBPS RRB SCALE-2-3 YT - 2026 PYQs
+
+Q: Which register generally holds the instruction currently being decoded/executed?
+A) Program Counter
+B) Memory Address Register
+C) Instruction Register *
+D) Stack Pointer
+E) Status Register
+EXP: [Unverified: answer worked out by Claude, not given in the source] The IR holds the current instruction.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: During the fetch phase, the CPU primarily:
+A) Performs the arithmetic operation specified by the instruction
+B) Determines the meaning of the opcode only
+C) Retrieves the instruction from memory and loads it into the appropriate CPU register *
+D) Stores the final result permanently on disk
+E) Compiles the instruction into machine code
+EXP: [Unverified: answer worked out by Claude, not given in the source] Fetch retrieves the instruction into the IR.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which ordering is generally correct from fastest and most expensive per bit to
+slower and cheaper per bit?
+A) Secondary Storage → RAM → Cache → Registers
+B) Registers → Cache → RAM → Secondary Storage *
+C) RAM → Registers → Cache → Secondary Storage
+D) Cache → Registers → RAM → Secondary Storage
+E) Registers → RAM → Cache → Secondary Storage
+EXP: [Unverified: answer worked out by Claude, not given in the source] Registers → Cache → RAM → Secondary storage.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which statement most accurately describes the primary function of the Control Unit
+(CU) in a CPU?
+A) It permanently stores programs and user data
+B) It performs all arithmetic calculations independently of the ALU
+C) It coordinates and directs CPU operations by generating control signals *
+D) It stores frequently accessed data permanently
+E) It replaces the need for registers during instruction execution
+EXP: [Unverified: answer worked out by Claude, not given in the source] The CU directs operations via control signals.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A CPU is executing a program. It first obtains an instruction from memory,
+determines what operation the instruction specifies, and then performs the required
+operation.
+Which sequence correctly represents the basic instruction cycle?
+A) Execute → Decode → Fetch
+B) Decode → Fetch → Execute
+C) Fetch → Decode → Execute *
+D) Fetch → Execute → Decode
+E) Decode → Execute → Fetch
+EXP: [Unverified: answer worked out by Claude, not given in the source] Fetch → Decode → Execute.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A processor repeatedly accesses the same small set of data. The system is designed
+so that frequently accessed data can be stored in a smaller, faster memory located
+closer to the CPU, reducing average memory access time.
+Which memory is primarily being utilized?
+A) Secondary Storage
+B) RAM
+C) Cache Memory *
+D) Optical Storage
+E) Virtual Memory only
+EXP: [Unverified: answer worked out by Claude, not given in the source] Cache stores frequently used data near the CPU.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A CPU is executing a machine instruction. The processor performs the following
+activities:
+1.Uses the address of the next instruction.
+2.Retrieves the instruction from memory.
+3.Places the fetched instruction into a register for interpretation.
+4.The Control Unit decodes the instruction.
+5.The ALU performs the required arithmetic operation.
+Which combination correctly identifies the relevant components?
+A) PC → Fetch → IR → CU → ALU *
+B) ALU → PC → CU → IR → RAM
+C) IR → ALU → PC → CU → Cache
+D) CU → ALU → PC → IR → Secondary Storage
+E) MAR → Cache → ALU → PC → RAM
+EXP: [Unverified: answer worked out by Claude, not given in the source] PC → fetch → IR → CU decodes → ALU executes.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Which register in the 8085 microprocessor holds the address of the next instruction to
+be executed?
+A) Accumulator
+B) Stack Pointer
+C) Program Counter *
+D) Instruction Register
+E) Flag Register
+EXP: [Unverified: answer worked out by Claude, not given in the source] The PC holds the next instruction's address.
+Source: IBPS RRB SO (IT) - COA
+
+Q: Consider the following CPU register operations:
+1. MAR holds the address of the memory location to be accessed.
+2. MDR holds the data being transferred to or from memory.
+3. IR stores the currently executing instruction.
+Which of the above statements are correct?
+A) Only 1
+B) Only 1 and 2
+C) Only 2 and 3
+D) Only 1 and 3
+E) 1, 2 and 3 *
+EXP: [Unverified: answer worked out by Claude, not given in the source] All three statements are correct.
+Source: IBPS RRB SO (IT) - COA
+
+Q: Consider the following statement:
+int count = 100;
+How many tokens are generated by the lexical analyzer, assuming each keyword,
+identifier, operator, literal and separator represents one token?
+A) 3
+B) 4
+C) 5 *
+D) 6
+E) 7
+EXP: [Unverified: answer worked out by Claude, not given in the source] int, count, =, 100, ; → 5 tokens.
+Source: IBPS RRB SO (IT) - COA
+
+Q: A processor executes 500 million instructions in 2 seconds. If its average CPI is 4,
+what is the approximate clock frequency of the processor?
+A) 250 MHz
+B) 500 MHz
+C) 750 MHz
+D) 1 GHz *
+E) 2 GHz
+EXP: [Unverified: answer worked out by Claude, not given in the source] 500M × 4 cycles / 2 s = 1 GHz.
+Source: IBPS RRB SO (IT) - COA
+
+Q: Which of the following statements correctly differentiates RISC and CISC
+architectures?
+A) RISC generally uses complex instructions requiring multiple clock cycles, whereas CISC uses only simple instructions.
+B) RISC generally emphasizes simpler instructions, while CISC supports a richer and more complex instruction set. *
+C) RISC does not support pipelining.
+D) CISC processors cannot use registers.
+E) RISC architecture requires every instruction to access main memory.
+EXP: [Unverified: answer worked out by Claude, not given in the source] RISC = simple instructions; CISC = rich, complex instruction set.
+Source: IBPS RRB SO (IT) - COA
+
+Q: A compiler translates a source program written in a high-level programming language
+into an equivalent target program. Which of the following represents the correct sequence
+of major compiler phases?
+A) Syntax Analysis → Lexical Analysis → Semantic Analysis → Code Generation → Optimization
+B) Lexical Analysis → Syntax Analysis → Semantic Analysis → Intermediate Code Generation → Code Optimization → Code Generation *
+C) Semantic Analysis → Lexical Analysis → Code Generation → Syntax Analysis → Optimization
+D) Lexical Analysis → Semantic Analysis → Code Generation → Syntax Analysis → Intermediate Code Generation
+E) Code Optimization → Lexical Analysis → Syntax Analysis → Semantic Analysis → Code Generation
+EXP: [Unverified: answer worked out by Claude, not given in the source] Lexical → Syntax → Semantic → Intermediate → Optimisation → Code generation.
+Source: IBPS RRB SO (IT) - COA

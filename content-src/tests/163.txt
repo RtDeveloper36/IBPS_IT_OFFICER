@@ -1,0 +1,233 @@
+TITLE: Professional Knowledge – Cyber Security – Test 2
+SUBJECT: pro-knowledge
+
+Q: Which level of the OSI model does a traditional simple packet-filtering firewall primarily
+operate at to inspect network traffic?
+A) Physical Layer
+B) Network and Transport Layers *
+C) Application Layer
+D) Data Link Layer
+E) Session Layer
+EXP: [Unverified: answer worked out by Claude, not given in the source] Packet filters inspect IP addresses and ports (Network and Transport layers).
+Source: IBPS RRB SO (IT) - Cyber Security
+
+Q: A financial institution needs a firewall that can identify applications, inspect encrypted
+traffic after authorized decryption, detect intrusion attempts, and enforce policies based
+on users and application behavior. Which solution is most appropriate?
+A) Basic packet-filtering firewall
+B) Next-generation firewall (NGFW) *
+C) Stateless access control list
+D) Circuit-level gateway
+E) Traditional NAT device
+EXP: [Unverified: answer worked out by Claude, not given in the source] A next-generation firewall adds application awareness, decryption, IPS and user-based policy.
+Source: IBPS RRB SO (IT) - Cyber Security
+
+Q: Consider the following firewall rules, evaluated from top to bottom, with the first
+matching rule applied:
+• Rule 1: Allow TCP traffic from 192.168.1.0/24 to destination port 443.
+• Rule 2: Deny all TCP traffic to destination port 443.
+• Rule 3: Allow all other traffic.
+A packet arrives from 192.168.1.25 using TCP with destination port 443. What will the
+firewall do?
+A) Deny the packet because Rule 2 blocks HTTPS
+B) Allow the packet because Rule 3 permits all remaining traffic
+C) Evaluate both Rule 1 and Rule 2 and apply the stricter rule
+D) Drop the packet because HTTPS requires UDP
+E) Allow the packet because Rule 1 is the first matching rule *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Rules are checked top-down and Rule 1 matches first, so the packet is allowed.
+Source: IBPS RRB SO (IT) - Cyber Security
+
+Q: An organization wants to deploy a security device inline with network traffic so that
+it can detect malicious packets and immediately drop them before they reach the
+internal server. Which technology should be used?
+A) Passive IDS
+B) Network monitoring system
+C) Log management system
+D) Intrusion Prevention System *
+E) Security Information and Event Management system
+EXP: [Unverified: answer worked out by Claude, not given in the source] An inline IPS can drop malicious packets.
+Source: IBPS RRB SO (IT) - Cyber Security
+
+Q: A user downloads an infected executable file. When the file is executed, the malicious
+code attaches itself to other executable files and spreads when those files are shared or
+executed. Which type of malware is most likely involved?
+A) Worm
+B) Trojan
+C) Spyware
+D) Adware
+E) Virus *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Malware that attaches to other executables and spreads when they run is a virus.
+Source: IBPS RRB SO (IT) - Cyber Security
+
+Q: A website displays user-submitted comments without properly encoding the content.
+An attacker submits a malicious JavaScript payload that executes in another user's
+browser when that user views the comments. Which attack is this?
+A) SQL Injection
+B) CSRF
+C) Buffer Overflow
+D) Session Hijacking
+E) Cross-Site Scripting *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Script stored in comments and run in other users' browsers is XSS.
+Source: IBPS RRB SO (IT) - Cyber Security
+
+Q: An attacker sends fraudulent SMS messages claiming that a user's bank account will
+be suspended unless the user immediately verifies their credentials through a provided
+link. Which attack is this?
+A) Vishing
+B) Smishing *
+C) Whaling
+D) Tailgating
+E) Impersonation
+EXP: [Unverified: answer worked out by Claude, not given in the source] Phishing by SMS is smishing.
+Source: IBPS RRB SO (IT) - Cyber Security
+
+Q: An attacker sends an email containing a link to a malicious website that exploits a
+browser vulnerability when the victim visits the site. The victim does not need to download
+or execute a file manually. Which technique is most closely associated with this attack?
+A) Dumpster Diving
+B) Quid Pro Quo
+C) Drive-by Download *
+D) Shoulder Surfing
+E) Tailgating
+EXP: [Unverified: answer worked out by Claude, not given in the source] Infection just by visiting a malicious site is a drive-by download.
+Source: IBPS RRB SO (IT) - Cyber Security
+
+Q: How does a Trojan Horse primarily trick users into executing its malicious payload?
+A) By attaching its code directly to the Master Boot Record
+B) By exploiting memory buffer overflows automatically on startup
+C) By encrypting system files and demanding digital currency
+D) By disguising itself as a desirable, legitimate application *
+E) By modifying host ARP routing tables
+EXP: [Unverified: answer worked out by Claude, not given in the source] A Trojan pretends to be legitimate software.
+Source: IBPS RRB SO (IT) - Cyber Security
+
+Q: Malware that encrypts the victim's critical data files and demands financial payment
+in exchange for a decryption key is known as what?
+A) Scareware
+B) Spyware
+C) Ransomware *
+D) Keylogger
+E) Adware
+EXP: [Unverified: answer worked out by Claude, not given in the source] Encrypting files and demanding payment is ransomware.
+Source: IBPS RRB SO (IT) - Cyber Security
+
+Q: A keylogger program is installed covertly to record keystrokes and forward sensitive
+credentials to an attacker. Under which malware category is this activity primarily
+classified?
+A) Adware
+B) Macro Virus
+C) Spyware *
+D) Worm
+E) Ransomware
+EXP: [Unverified: answer worked out by Claude, not given in the source] A keylogger that steals credentials is spyware.
+Source: IBPS RRB SO (IT) - Cyber Security
+
+Q: What distinguishes a Distributed Denial of Service (DDoS) attack from a standard
+Denial of Service (DoS) attack?
+A) DDoS utilizes multiple compromised system sources (botnets) simultaneously. *
+B) DDoS is prevented entirely by using static ARP tables.
+C) DDoS encrypts client traffic to consume SSL bandwidth.
+D) DDoS targets database servers exclusively.
+E) DDoS relies on physical wiretapping of fiber cables.
+EXP: [Unverified: answer worked out by Claude, not given in the source] DDoS uses many compromised sources (a botnet) at once.
+Source: IBPS RRB SO (IT) - Cyber Security
+
+Q: Which security protocol provides authentication and encryption specifically designed
+to secure web transactions at the Transport Layer?
+A) ICMP
+B) SNMP
+C) ARP
+D) FTP
+E) TLS *
+EXP: [Unverified: answer worked out by Claude, not given in the source] TLS secures web transactions with authentication and encryption.
+Source: IBPS RRB SO (IT) - Cyber Security
+
+Q: A senior executive receives a highly personalized email pretending to be
+from a government authority. The message requests confidential corporate
+information. Which classification is most specific?
+A) Baiting
+B) Whaling *
+C) Tailgating
+D) Smishing
+E) Dumpster diving
+EXP: [Unverified: answer worked out by Claude, not given in the source] A targeted attack on a senior executive is whaling.
+Source: IBPS RRB SO (IT) - Cyber Security
+
+Q: Under the DPDP Act, an individual to whom personal data relates is known as:
+A) Data Fiduciary
+B) Data Processor
+C) Data Principal *
+D) Data Auditor
+E) Data Controller
+EXP: [Unverified: answer worked out by Claude, not given in the source] The person the data relates to is the Data Principal.
+Source: IBPS RRB SO (IT) - Miscellaneous Topics
+
+Q: Which international standard specifies requirements for establishing, implementing,
+maintaining and continually improving an Information Security Management System
+(ISMS)?
+A) ISO 9001
+B) ISO 14001
+C) ISO/IEC 27001 *
+D) ISO 22301
+E) ISO 20000-1
+EXP: [Unverified: answer worked out by Claude, not given in the source] ISO/IEC 27001 specifies an ISMS.
+Source: IBPS RRB SO (IT) - Miscellaneous Topics
+
+Q: A banking website displays customer-provided text without proper output encoding
+or sanitization. An attacker submits malicious JavaScript that executes in another
+user's browser when the content is viewed.
+Which vulnerability is demonstrated?
+A) CSRF
+B) SQL Injection
+C) XSS *
+D) DoS
+E) Session Timeout
+EXP: [Unverified: answer worked out by Claude, not given in the source] Executing injected script in other users' browsers = XSS.
+Source: IBPS RRB SO (IT) - Top 200 - Part 3
+
+Q: An attacker sends an unusually large volume of requests to a bank's online banking
+server using multiple compromised computers distributed across different
+geographical locations. Legitimate customers are unable to access the service.
+Which attack is most likely responsible?
+A) DoS
+B) DDoS *
+C) Man-in-the-Middle
+D) Cross-Site Scripting
+E) SQL Injection
+EXP: [Unverified: answer worked out by Claude, not given in the source] Many distributed compromised machines = DDoS.
+Source: IBPS RRB SO (IT) - Top 200 - Part 4
+
+Q: An attacker sends a large volume of malicious traffic from multiple compromised
+devices to make a banking website unavailable to legitimate customers. This attack is
+known as:
+A) Phishing
+B) Trojan Horse
+C) DDoS *
+D) Spyware
+E) ARP Spoofing
+EXP: [Unverified: answer worked out by Claude, not given in the source] Traffic from many compromised devices to make a service unavailable is a Distributed Denial of Service (DDoS) attack.
+Source: IBPS RRB SO (IT) - Top 200 - Part 9
+
+Q: A website displays user-submitted comments without properly encoding or
+sanitizing the content. An attacker submits a malicious script that executes in other
+users' browsers when they view the affected page.
+Which type of attack is being performed?
+A) SQL Injection
+B) XSS *
+C) ARP Poisoning
+D) IP Spoofing
+E) SYN Flooding
+EXP: [Unverified: answer worked out by Claude, not given in the source] Injecting a script that runs in other users' browsers is cross-site scripting (XSS).
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST -
+
+Q: A website displays user-submitted comments without properly encoding the
+content. An attacker submits a comment containing JavaScript that executes in
+another user’s browser when the user opens the page.
+Which security vulnerability is most directly illustrated?
+A) Cross-Site Request Forgery (CSRF)
+B) Cross-Site Scripting (XSS) *
+C) Distributed Denial-of-Service (DDoS)
+D) SQL Injection, regardless of whether a database query is involved
+E) Address Resolution Protocol (ARP) Poisoning
+EXP: [Unverified: answer worked out by Claude, not given in the source] Stored script executing in other users' browsers is XSS.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 4 (1)

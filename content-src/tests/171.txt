@@ -1,0 +1,270 @@
+TITLE: Professional Knowledge – Software Engineering – Test 1
+SUBJECT: pro-knowledge
+
+Q: A software architect wants to represent the different users of a banking
+application and the interactions or functions they can perform, such as:
+•Customer → Withdraw Cash
+•Customer → Check Balance
+•Administrator → Manage Users
+Which UML diagram is most appropriate?
+A) Class Diagram
+B) Sequence Diagram
+C) Use Case Diagram *
+D) Activity Diagram
+E) Component Diagram
+EXP: [Unverified: answer worked out by Claude, not given in the source] Actors and their functions are shown in a use case diagram.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A tester validates a banking application's login functionality by providing different
+username/password combinations and checking whether the expected output is
+produced. The tester does not examine the internal source-code logic.
+Which testing approach is being used?
+A) White-box testing
+B) Black-box testing *
+C) Integration testing only
+D) Structural testing
+E) Mutation testing
+EXP: [Unverified: answer worked out by Claude, not given in the source] Testing inputs/outputs without code knowledge is black-box testing.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which SDLC model explicitly ties each development phase directly to a corresponding
+testing phase prior to code execution?
+A) Incremental Build Model
+B) Iterative Enhancement Model
+C) Spiral Model
+D) Big Bang Model
+E) V-Model *
+EXP: [Unverified: answer worked out by Claude, not given in the source] The V-Model pairs each phase with a test phase.
+Source: IBPS SO IT 2026MAINS - YT-Software Engineering
+
+Q: Module A accesses and directly modifies the internal local variable state of Module B
+without invoking any public interface method.
+What type of coupling exists between Module A and Module B?
+A) Stamp Coupling
+B) Common Coupling
+C) Data Coupling
+D) Control Coupling
+E) Content Coupling *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Directly changing another module's internals is content coupling.
+Source: IBPS SO IT 2026MAINS - YT-Software Engineering
+
+Q: During an SDLC project, the development team has already identified and documented
+system requirements. The next activity involves transforming these requirements into:
+•System architecture,
+•Database structure,
+•Module specifications, and
+•Interface designs.
+In which SDLC phase are the identified requirements primarily incorporated into the design
+of the new system?
+A) Requirement Analysis Phase
+B) Feasibility Study Phase
+C) Design Phase *
+D) Implementation Phase
+E) Maintenance Phase
+EXP: [Unverified: answer worked out by Claude, not given in the source] Requirements are turned into architecture and module designs in the Design phase.
+Source: IBPS SO IT 2026MAINS - YT-Software Engineering
+
+Q: A bank has deployed a core banking application. Consider the following changes:
+1.Fixing an error that causes incorrect interest calculation.
+2.Modifying the software to support a new operating system.
+3.Improving system performance and adding a new reporting feature.
+4.Restructuring internal code to reduce the probability of future failures.
+The correct classification of these maintenance activities is:
+A) 1-Corrective, 2-Adaptive, 3-Perfective, 4-Preventive *
+B) 1-Adaptive, 2-Corrective, 3-Preventive, 4-Perfective
+C) 1-Perfective, 2-Adaptive, 3-Corrective, 4-Preventive
+D) 1-Corrective, 2-Preventive, 3-Adaptive, 4-Perfective
+E) 1-Preventive, 2-Perfective, 3-Adaptive, 4-Corrective
+EXP: [Unverified: answer worked out by Claude, not given in the source] 1 corrective, 2 adaptive, 3 perfective, 4 preventive.
+Source: IBPS SO IT 2026MAINS - YT-Software Engineering
+
+Q: In software engineering, during which phase are the identified requirements formally
+transformed into system structure and module specifications?
+A) Feasibility Study Phase
+B) Requirement Analysis Phase
+C) Implementation Phase
+D) Maintenance Phase
+E) Design Phase *
+EXP: [Unverified: answer worked out by Claude, not given in the source] The Design phase turns requirements into system structure and module specifications.
+Source: IBPS SO IT 2026MAINS - YT-Software Engineering
+
+Q: Consider the following requirements for an online banking application:
+I. The system shall allow customers to transfer funds between accounts.
+II. The system shall respond to 95% of requests within 2 seconds.
+III. The system shall support 50,000 concurrent users.
+IV. The system shall generate a monthly transaction statement.
+Which of the following contains only non-functional requirements?
+A) I and II
+B) II and III *
+C) I and IV
+D) I, II and III
+E) II, III and IV
+EXP: [Unverified: answer worked out by Claude, not given in the source] II (response time) and III (concurrent users) are non-functional.
+Source: IBPS SO IT 2026MAINS - YT-Software Engineering
+
+Q: A module contains operations that perform unrelated actions such as printing a
+salary slip, calculating taxes, and initializing a database connection, grouped together
+solely because they are executed at system startup.
+Which type of cohesion does this module exhibit?
+A) Temporal Cohesion *
+B) Procedural Cohesion
+C) Coincidental Cohesion
+D) Logical Cohesion
+E) Communicational Cohesion
+EXP: [Unverified: answer worked out by Claude, not given in the source] Grouping tasks because they run at the same time is temporal cohesion.
+Source: IBPS SO IT 2026MAINS - YT-Software Engineering
+
+Q: A system requirement states: “The payment gateway must process credit card
+transactions within 1.5 seconds under a load of 5,000 concurrent users.”
+How is this requirement classified?
+A) Business Process Requirement
+B) Structural Requirement
+C) Functional Requirement
+D) Non-Functional Requirement *
+E) Domain Requirement
+EXP: [Unverified: answer worked out by Claude, not given in the source] A response-time requirement is non-functional (performance).
+Source: IBPS SO IT 2026MAINS - YT-Software Engineering
+
+Q: Which testing technique primarily focuses on:
+•Internal control paths,
+•Decision coverage,
+•Statement coverage, and
+•Program logic?
+A) Black-box Testing
+B) White-box Testing *
+C) Acceptance Testing
+D) Beta Testing
+E) Exploratory Testing only
+EXP: [Unverified: answer worked out by Claude, not given in the source] Control paths, decision and statement coverage are white-box testing.
+Source: IBPS SO IT 2026MAINS - YT-Software Engineering
+
+Q: A software product is initially developed with basic functionality. After receiving
+feedback, the product is repeatedly improved and refined through multiple development
+cycles.
+Which model BEST describes this approach?
+A) Waterfall Model
+B) Iterative Model *
+C) V-Model
+D) Big Bang Model
+E) Static Model
+EXP: [Unverified: answer worked out by Claude, not given in the source] Repeated refinement through cycles is the iterative model.
+Source: IBPS SO IT 2026MAINS - YT-Software Engineering
+
+Q: In Data Flow Diagrams (DFDs), what symbol represents an external entity
+(source/sink) according to standard Yourdon and DeMarco notation?
+A) Rectangle *
+B) Circle
+C) Diamond
+D) Ellipse
+E) Open-ended Rectangle
+EXP: [Unverified: answer worked out by Claude, not given in the source] In Yourdon/DeMarco notation an external entity is a rectangle.
+Source: IBPS SO IT 2026MAINS - YT-Software Engineering
+
+Q: A software architect wants to represent:
+•Objects/actors involved in a scenario,
+•The chronological order of messages exchanged between them, and
+•Interactions over time.
+Which UML diagram is MOST appropriate?
+A) Use Case Diagram
+B) Class Diagram
+C) Sequence Diagram *
+D) Component Diagram
+E) Deployment Diagram
+EXP: [Unverified: answer worked out by Claude, not given in the source] A sequence diagram shows the order of messages between objects over time.
+Source: IBPS SO IT 2026MAINS - YT-Software Engineering
+
+Q: Which level of testing focuses on detecting defects in the interfaces and interaction
+mechanisms between integrated modules?
+A) Unit Testing
+B) System Testing
+C) Regression Testing
+D) Acceptance Testing
+E) Integration Testing *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Integration testing targets interfaces between modules.
+Source: IBPS SO IT 2026MAINS - YT-Software Engineering
+
+Q: A production software bug caused by a change in tax laws requires developers to
+modify calculation formulas without changing existing system interfaces.
+What category of maintenance is this?
+A) Preventive Maintenance
+B) Emergency Maintenance
+C) Corrective Maintenance
+D) Perfective Maintenance
+E) Adaptive Maintenance *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Changing software because of a change in its environment (new tax laws) is adaptive maintenance.
+Source: IBPS SO IT 2026MAINS - YT-Software Engineering
+
+Q: A development team tests a newly created calculateInterest() function independently
+using controlled inputs and expected outputs before integrating it with other modules.
+This testing is:
+A) System Testing
+B) Acceptance Testing
+C) Integration Testing
+D) Unit Testing *
+E) Regression Testing
+EXP: [Unverified: answer worked out by Claude, not given in the source] Testing one function in isolation is unit testing.
+Source: IBPS SO IT 2026MAINS - YT-Software Engineering
+
+Q: An IT maintenance team continuously receives bug fixes, support requests, and
+small enhancement tasks. There is no fixed requirement for development to occur in
+time-boxed iterations.
+The organization wants to visualize workflow and limit work currently in progress.
+Which approach is MOST appropriate?
+A) Scrum
+B) Kanban *
+C) Waterfall
+D) Spiral
+E) V-Model
+EXP: [Unverified: answer worked out by Claude, not given in the source] Kanban visualises the workflow and limits work in progress.
+Source: IBPS SO IT 2026MAINS - YT-Software Engineering
+
+Q: A developer fixes a defect and then tests unaffected existing features to detect side
+effects.
+Which testing is this?
+A) Retesting
+B) Regression Testing *
+C) Integration Testing
+D) System Testing
+E) Unit Testing
+EXP: [Unverified: answer worked out by Claude, not given in the source] Re-testing unchanged features for side effects after a change is regression testing.
+Source: IBPS RRB SO IT - PYQs
+
+Q: At which SDLC phase are the identified and analyzed requirements incorporated
+into the new system's design?
+A) Requirement Gathering
+B) Analysis
+C) Design *
+D) Testing
+E) Maintenance
+EXP: [Unverified: answer worked out by Claude, not given in the source] Requirements become the system design in the Design phase.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which of the following is NOT a standard component of a Data Flow Diagram (DFD)?
+A) Process
+B) Data Flow
+C) Data Store
+D) External Entity
+E) Class *
+EXP: [Unverified: answer worked out by Claude, not given in the source] A class is UML, not a DFD component.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which sequence correctly represents common testing levels from smallest scope to
+largest scope?
+A) System → Unit → Integration → Acceptance
+B) Unit → Integration → System → Acceptance *
+C) Acceptance → Unit → System → Integration
+D) Integration → Unit → Acceptance → System
+E) Unit → System → Integration → Acceptance
+EXP: [Unverified: answer worked out by Claude, not given in the source] Unit → Integration → System → Acceptance.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A developer fixes a defect in the fund-transfer module. Testers then execute previously
+working test cases in other related modules to ensure the change has not introduced new
+problems.
+A) Unit testing
+B) Acceptance testing
+C) Regression testing *
+D) Black-box testing only
+E) Prototyping
+EXP: [Unverified: answer worked out by Claude, not given in the source] Re-running earlier tests after a fix is regression testing.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3

@@ -1,0 +1,139 @@
+TITLE: Professional Knowledge – Data Warehousing & Data Mining – Test 2
+SUBJECT: pro-knowledge
+
+Q: Which of the following algorithms is primarily used for predicting continuous
+numerical values?
+A) K-means Clustering
+B) Linear Regression *
+C) K-Nearest Neighbours Classification
+D) Apriori Algorithm
+E) Hierarchical Clustering
+EXP: [Unverified: answer worked out by Claude, not given in the source] Linear regression predicts continuous values.
+Source: IBPS RRB SO (IT) - Top 200 - Part 8
+
+Q: A banking application uses deep learning to identify suspicious objects and characters
+in images of cheque deposits.
+Which neural network architecture is particularly suitable for image processing?
+A) RNN
+B) CNN *
+C) K-means
+D) Linear Regression
+E) Decision Tree
+EXP: [Unverified: answer worked out by Claude, not given in the source] CNNs suit image processing.
+Source: IBPS RRB SO (IT) - Top 200 - Part 8
+
+Q: Which Hadoop component is primarily responsible for storing large datasets across
+multiple machines in a distributed environment?
+A) MapReduce
+B) HDFS *
+C) YARN
+D) Apache Hive
+E) Apache Pig
+EXP: [Unverified: answer worked out by Claude, not given in the source] HDFS stores data across a cluster.
+Source: IBPS RRB SO (IT) - Top 200 - Part 8
+
+Q: A bank uses an AI system to identify forged cheque images and detect visual patterns
+such as altered signatures and unusual marks. Which deep learning architecture is
+particularly suitable for image-related tasks?
+A) RNN
+B) CNN *
+C) K-means
+D) Linear regression
+E) Apriori
+EXP: [Unverified: answer worked out by Claude, not given in the source] CNNs suit image tasks.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A machine learning model performs extremely well on training data but produces
+poor predictions on unseen customer records. What is the most likely problem?
+A) Underfitting
+B) Overfitting *
+C) Data normalization
+D) Feature scaling
+E) Data encryption
+EXP: [Unverified: answer worked out by Claude, not given in the source] Great on training data, poor on unseen data = overfitting.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: An automated trading system learns to select actions based on rewards received for
+profitable decisions and penalties for poor decisions. Which learning approach is
+represented?
+A) Supervised learning
+B) Unsupervised learning
+C) Reinforcement learning *
+D) Batch learning only
+E) Linear regression
+EXP: [Unverified: answer worked out by Claude, not given in the source] Rewards and penalties = reinforcement learning.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A bank wants to segment customers into groups based on spending patterns without
+providing predefined group labels. Which algorithm is commonly suitable?
+A) Linear regression
+B) K-means *
+C) Logistic regression
+D) Naive Bayes
+E) Decision tree classification
+EXP: [Unverified: answer worked out by Claude, not given in the source] K-means groups unlabelled data.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Which component of the Hadoop ecosystem is responsible for distributed storage
+of large datasets across multiple machines?
+A) MapReduce
+B) HDFS *
+C) Power BI
+D) Tableau
+E) DAX
+EXP: [Unverified: answer worked out by Claude, not given in the source] HDFS provides distributed storage.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Which of the following algorithms is primarily used for predicting a continuous
+numerical value, such as the estimated amount of a customer's future expenditure?
+A) K-means
+B) Linear regression *
+C) Apriori
+D) DBSCAN
+E) Association rule mining
+EXP: [Unverified: answer worked out by Claude, not given in the source] Linear regression predicts continuous values.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Which architecture is particularly well suited to extracting spatial features from images?
+A) CNN *
+B) RNN
+C) FIFO
+D) DSS
+E) OLTP
+EXP: [Unverified: answer worked out by Claude, not given in the source] CNNs are built to extract spatial features from images.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Miscellaneous Topics
+
+Q: A smart electricity meter automatically measures consumption and transmits
+readings to the utility provider.
+Which technology concept is most directly involved?
+A) IoT *
+B) Compiler design
+C) DSS only
+D) RAID
+E) OLAP
+EXP: [Unverified: answer worked out by Claude, not given in the source] A connected smart meter is an IoT device.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Miscellaneous Topics
+
+Q: A machine-learning model has TP = 90, FP = 30 and FN = 10. What is its precision?
+A) 0.60
+B) 0.70
+C) 0.75 *
+D) 0.80
+E) 0.90
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: A machine-learning model has hundreds of correlated input features. Which dimensionality-reduction technique transforms the data into fewer components while retaining as much variance as possible?
+A) K-means clustering
+B) Principal Component Analysis *
+C) Apriori algorithm
+D) Linear regression
+E) Decision tree pruning
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: What is meant by resilience in business or IT systems?
+A) The ability to prevent every possible failure
+B) The ability to withstand disruption, adapt and recover while maintaining or restoring operations *
+C) The ability to increase processor clock speed
+D) The process of deleting backup data
+E) The use of a single server for all services
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)

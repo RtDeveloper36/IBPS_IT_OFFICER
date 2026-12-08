@@ -1,0 +1,242 @@
+TITLE: Professional Knowledge – Linux / Unix Commands – Test 1
+SUBJECT: pro-knowledge
+
+Q: Which command-line operating system was developed by Microsoft and
+was widely used before Windows became dominant?
+A) UNIX
+B) MS-DOS *
+C) Linux
+D) macOS
+E) Solaris
+EXP: [Unverified: answer worked out by Claude, not given in the source] MS-DOS was Microsoft's command-line OS.
+Source: IBPS RRB SCALE-2-3 YT - 2026 PYQs
+
+Q: Which system call replaces the current process image with a new process image in
+Linux?
+A) fork()
+B) wait()
+C) exec() *
+D) exit()
+E) kill()
+EXP: [Unverified: answer worked out by Claude, not given in the source] exec() replaces the current process image with a new program.
+Source: IBPS RRB SO IT - PYQs
+
+Q: What does $# represent in Shell scripting?
+A) Name of the script
+B) Process ID of the script
+C) Number of command-line arguments *
+D) First command-line argument
+E) Exit status of the previous command
+EXP: [Unverified: answer worked out by Claude, not given in the source] $# is the number of command-line arguments.
+Source: IBPS RRB SO IT - PYQs
+
+Q: A system administrator is working in the /home/banking/reports directory. He wants to
+identify the complete path of the current working directory.
+Which command should he execute?
+A) ls
+B) pwd *
+C) cd
+D) whoami
+E) hostname
+EXP: [Unverified: answer worked out by Claude, not given in the source] pwd prints the working directory.
+Source: IBPS RRB SO (IT) - Linux-Unix Command
+
+Q: A bank's Linux server contains several hidden configuration files in a user's home
+directory. The administrator wants to list all files, including hidden files, along with their
+detailed permissions and ownership information.
+Which command is appropriate?
+A) ls -l
+B) ls -h
+C) ls -a
+D) ls -la *
+E) pwd -a
+EXP: [Unverified: answer worked out by Claude, not given in the source] ls -la shows hidden files in long format.
+Source: IBPS RRB SO (IT) - Linux-Unix Command
+
+Q: A banking application generates a large log file named server.log. An administrator
+wants to display only the first 10 lines of the file without opening the entire file.
+Which command should be used?
+A) head server.log *
+B) tail server.log
+C) cat server.log
+D) more server.log
+E) wc server.log
+EXP: [Unverified: answer worked out by Claude, not given in the source] head shows the first 10 lines.
+Source: IBPS RRB SO (IT) - Linux-Unix Command
+
+Q: A Linux administrator wants to count how many lines contain the word
+ERROR in a log file.
+Which command is appropriate?
+A) grep -n "ERROR" app.log
+B) wc -w "ERROR" app.log
+C) sort "ERROR" app.log
+D) grep -c "ERROR" app.log *
+E) cut -c "ERROR" app.log
+EXP: [Unverified: answer worked out by Claude, not given in the source] grep -c counts matching lines.
+Source: IBPS RRB SO (IT) - Linux-Unix Command
+
+Q: A bank maintains a directory named monthly\_reports containing several
+subdirectories and files. The administrator wants to remove the entire directory
+structure recursively.
+Which command is appropriate?
+A) rmdir monthly_reports
+B) rm -r monthly_reports *
+C) touch monthly_reports
+D) rm monthly_reports
+E) delete -all monthly_reports
+EXP: [Unverified: answer worked out by Claude, not given in the source] rm -r removes recursively.
+Source: IBPS RRB SO (IT) - Linux-Unix Command
+
+Q: A user wants to create a new directory named backup and then create an empty file
+named data.txt inside it.
+Which sequence of commands is correct?
+A) touch backup followed by mkdir backup/data.txt
+B) mkdir data.txt followed by touch backup
+C) mkdir backup followed by touch backup/data.txt *
+D) rm backup followed by touch data.txt
+E) cd backup followed by mkdir data.txt
+EXP: [Unverified: answer worked out by Claude, not given in the source] mkdir backup, then touch backup/data.txt.
+Source: IBPS RRB SO (IT) - Linux-Unix Command
+
+Q: A Linux administrator wants to count the total number of lines, words and bytes in a
+file named transactions.txt.
+Which command should be used?
+A) sort transactions.txt
+B) grep transactions.txt
+C) cut transactions.txt
+D) head transactions.txt
+E) wc transactions.txt *
+EXP: [Unverified: answer worked out by Claude, not given in the source] wc counts lines, words and bytes.
+Source: IBPS RRB SO (IT) - Linux-Unix Command
+
+Q: A security administrator wants to display all lines from access.log that do not contain
+the word SUCCESS.
+Which command is correct?
+A) grep -i "SUCCESS" access.log
+B) grep -c "SUCCESS" access.log
+C) grep -v "SUCCESS" access.log *
+D) grep -n "SUCCESS" access.log
+E) grep -r "SUCCESS" access.log
+EXP: [Unverified: answer worked out by Claude, not given in the source] grep -v inverts the match.
+Source: IBPS RRB SO (IT) - Linux-Unix Command
+
+Q: An administrator wants to identify the executable path of the python3 command
+available in the system's PATH.
+Which command is suitable?
+A) which python3 *
+B) grep python3
+C) find python3
+D) pwd python3
+E) touch python3
+EXP: [Unverified: answer worked out by Claude, not given in the source] which shows a command's path.
+Source: IBPS RRB SO (IT) - Linux-Unix Command
+
+Q: A system administrator wants to give the file owner read, write and execute
+permissions, while giving the group and others only read and execute permissions.
+Which numeric permission should be used?
+A) 644
+B) 700
+C) 777
+D) 755 *
+E) 744
+EXP: [Unverified: answer worked out by Claude, not given in the source] rwx r-x r-x = 755.
+Source: IBPS RRB SO (IT) - Linux-Unix Command
+
+Q: A bank administrator executes the command:
+chmod 640 salary.txt
+What permissions will be assigned to the file?
+A) Owner: Read and Write; Group: Read; Others: No permissions *
+B) Owner: Read and Execute; Group: Write; Others: No permissions
+C) Owner: Read, Write and Execute; Group: Read; Others: Read
+D) Owner: Read; Group: Read and Write; Others: Execute
+E) Owner: Read and Write; Group: Read and Execute; Others: No permissions
+EXP: [Unverified: answer worked out by Claude, not given in the source] 6 = rw-, 4 = r--, 0 = ---.
+Source: IBPS RRB SO (IT) - Linux-Unix Command
+
+Q: A file belongs to user admin, but a banking application must run under the ownership
+of user bankapp.
+Which command changes the file owner?
+A) chmod bankapp report.txt
+B) chgrp bankapp report.txt
+C) chown bankapp report.txt *
+D) usermod report.txt
+E) passwd bankapp
+EXP: [Unverified: answer worked out by Claude, not given in the source] chown changes the owner.
+Source: IBPS RRB SO (IT) - Linux-Unix Command
+
+Q: A process with PID 2450 is not responding. The administrator first wants to request
+its normal termination, allowing it to perform cleanup operations.
+Which command should be used?
+A) kill -9 2450
+B) kill -STOP 2450
+C) kill -TERM 2450 *
+D) kill -CONT 2450
+E) kill -HUP 2450
+EXP: [Unverified: answer worked out by Claude, not given in the source] SIGTERM requests graceful termination.
+Source: IBPS RRB SO (IT) - Linux-Unix Command
+
+Q: A critical process is completely unresponsive, and the administrator wants to
+terminate it immediately without allowing it to handle a termination request.
+Which signal is generally used?
+A) SIGTERM
+B) SIGHUP
+C) SIGCONT
+D) SIGSTOP
+E) SIGKILL *
+EXP: [Unverified: answer worked out by Claude, not given in the source] SIGKILL terminates immediately.
+Source: IBPS RRB SO (IT) - Linux-Unix Command
+
+Q: An administrator has suspended a running job in the shell and now wants to
+resume it in the background.
+Which command should be used?
+A) fg
+B) kill
+C) jobs
+D) bg *
+E) ps
+EXP: [Unverified: answer worked out by Claude, not given in the source] bg resumes a job in the background.
+Source: IBPS RRB SO (IT) - Linux-Unix Command
+
+Q: A Linux administrator wants to view information about user accounts, including their
+usernames, user IDs, group IDs and home directories.
+Which file should be inspected?
+A) /etc/group
+B) /etc/shadow
+C) /etc/hosts
+D) /etc/fstab
+E) /etc/passwd *
+EXP: [Unverified: answer worked out by Claude, not given in the source] /etc/passwd lists user accounts.
+Source: IBPS RRB SO (IT) - Linux-Unix Command
+
+Q: A network administrator wants to query DNS records to find the IP address
+associated with a domain name.
+Which command is suitable?
+A) df
+B) ps
+C) dig *
+D) chmod
+E) wc
+EXP: [Unverified: answer worked out by Claude, not given in the source] dig queries DNS.
+Source: IBPS RRB SO (IT) - Linux-Unix Command
+
+Q: A system administrator needs to securely log in to a remote Linux server over an
+encrypted network connection.
+Which protocol and command are commonly used?
+A) FTP using ftp
+B) Telnet using telnet
+C) HTTP using curl
+D) SSH using ssh *
+E) SMTP using mail
+EXP: [Unverified: answer worked out by Claude, not given in the source] SSH provides encrypted remote login.
+Source: IBPS RRB SO (IT) - Linux-Unix Command
+
+Q: A shell script needs to accept a customer's account number as the first command-
+line argument.
+Which special variable should be used?
+A) $0
+B) $#
+C) $?
+D) $1 *
+E) $$
+EXP: [Unverified: answer worked out by Claude, not given in the source] $1 is the first argument.
+Source: IBPS RRB SO (IT) - Linux-Unix Command

@@ -1,0 +1,257 @@
+TITLE: Professional Knowledge – Software Engineering – Test 3
+SUBJECT: pro-knowledge
+
+Q: A bank wants to identify employees whose salary is greater than the average salary
+of their respective departments.
+Which query correctly implements this requirement?
+A) SELECT * FROM EMPLOYEE E WHERE SALARY > ( SELECT AVG(SALARY) FROM EMPLOYEE );
+B) SELECT * FROM EMPLOYEE E WHERE SALARY > ( SELECT AVG(SALARY) FROM EMPLOYEE WHERE DEPT_ID = E.DEPT_ID ); *
+C) SELECT * FROM EMPLOYEE WHERE SALARY > AVG(SALARY);
+D) SELECT * FROM EMPLOYEE E WHERE DEPT_ID IN ( SELECT AVG(SALARY) FROM EMPLOYEE );
+E) SELECT * FROM EMPLOYEE WHERE SALARY = ( SELECT MAX(SALARY) FROM EMPLOYEE );
+EXP: [Unverified: answer worked out by Claude, not given in the source] A correlated subquery compares with the employee's own department average.
+Source: IBPS RRB SO (IT) - Top 200 - Part 6
+
+Q: A banking organization is developing a core banking system. The project has clearly
+defined requirements, strict documentation requirements and fixed development stages.
+Changes are expected to be minimal after the requirements are approved.
+Which SDLC model is most suitable?
+A) Agile Model
+B) Spiral Model
+C) Waterfall Model *
+D) Prototyping Model
+E) Iterative Model
+EXP: [Unverified: answer worked out by Claude, not given in the source] Stable, well-defined requirements suit Waterfall.
+Source: IBPS RRB SO (IT) - Top 200 - Part 7
+
+Q: In an SDLC model, software development activities are directly associated with
+corresponding testing activities. For example, system design is associated with system
+testing, and detailed design is associated with unit testing.
+Which model follows this approach?
+A) Spiral Model
+B) Agile Model
+C) V-Model *
+D) Prototyping Model
+E) Waterfall Model
+EXP: [Unverified: answer worked out by Claude, not given in the source] The V-Model pairs each development phase with a testing phase.
+Source: IBPS RRB SO (IT) - Top 200 - Part 7
+
+Q: A banking application was modified to fix a defect in the fund transfer module. After
+the modification, the testing team executes previously successful test cases to ensure
+that existing functionalities have not been affected.
+Which type of testing is being performed?
+A) Smoke Testing
+B) Regression Testing *
+C) Acceptance Testing
+D) Performance Testing
+E) Alpha Testing
+EXP: [Unverified: answer worked out by Claude, not given in the source] Re-running earlier tests after a change is regression testing.
+Source: IBPS RRB SO (IT) - Top 200 - Part 7
+
+Q: A Level 0 DFD shows the following data flows:
+• Customer → Banking System: Account Details
+• Banking System → Customer: Account Status
+When this system is decomposed into a Level 1 DFD, what is the correct balancing
+requirement?
+A) Level 1 must introduce additional external entities.
+B) Level 1 must preserve the same external inputs and outputs represented at the parent level. *
+C) Level 1 must remove all external data flows.
+D) Level 1 must contain exactly one process.
+E) Level 1 must use the same number of processes as Level 0.
+EXP: [Unverified: answer worked out by Claude, not given in the source] DFD balancing keeps the parent's external inputs and outputs.
+Source: IBPS RRB SO (IT) - Top 200 - Part 7
+
+Q: A development team builds an early working model of a banking application because
+users cannot clearly articulate their requirements. Users review the model, provide
+feedback, and refine their requirements.
+Which software development model best matches this scenario?
+A) Waterfall Model
+B) V-Model
+C) Spiral Model
+D) Big Bang Model
+E) Prototyping Model *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Building an early model for users to react to is the Prototyping model.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 1
+
+Q: After two banking application modules are combined, the team tests whether they
+correctly exchange account and transaction data. Which testing level is being performed?
+A) Unit testing
+B) Integration testing *
+C) Acceptance testing
+D) Installation testing
+E) Usability testing
+EXP: [Unverified: answer worked out by Claude, not given in the source] Testing data exchange between combined modules is integration testing.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 1
+
+Q: Which statement about DFD levels is correct?
+A) A context diagram commonly represents the whole system as a single process and shows its interactions with external entities. *
+B) A context diagram must show every internal program statement.
+C) A Level-1 DFD cannot decompose a process from the context diagram.
+D) DFDs are used exclusively to show the chronological order of method calls.
+E) DFDs cannot represent data stores.
+EXP: [Unverified: answer worked out by Claude, not given in the source] A context diagram shows the whole system as one process with its external entities.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 1
+
+Q: After a banking application has been deployed, the bank makes the following changes:
+•   Change I: Fixes a defect that causes incorrect interest calculations.
+•   Change II: Updates the application to support a newly introduced operating system.
+•   Change III: Improves report-generation speed in response to business requirements.
+•   Change IV: Refactors fragile code to reduce the likelihood of future failures, without changing
+the application's current external functionality.
+Which sequence correctly classifies Changes I, II, III and IV?
+A) Corrective, adaptive, perfective, preventive *
+B) Adaptive, corrective, preventive, perfective
+C) Perfective, adaptive, corrective, preventive
+D) Corrective, perfective, adaptive, preventive
+E) Preventive, adaptive, perfective, corrective
+EXP: [Unverified: answer worked out by Claude, not given in the source] Corrective, adaptive, perfective, preventive.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: A tester checks a loan eligibility application using valid and invalid input values,
+boundary values and expected outputs. The tester has no access to the source code
+and does not examine the internal program logic.
+Which testing approach is being used?
+A) White-box testing
+B) Statement coverage testing
+C) Black-box testing *
+D) Path coverage testing
+E) Branch coverage testing
+EXP: [Unverified: answer worked out by Claude, not given in the source] No code access, only inputs and outputs: black-box.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: A software team wants to represent the chronological interactions between a
+customer, the banking application and the core banking server during an online fund
+transfer. The diagram must show the order in which messages are exchanged.
+Which diagram is most suitable?
+A) Class diagram
+B) Data Flow Diagram (DFD)
+C) Use case diagram
+D) Sequence diagram *
+E) Entity-relationship diagram
+EXP: [Unverified: answer worked out by Claude, not given in the source] Ordered message exchange = sequence diagram.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: A development team performs two activities:
+• Activity I: Reviews the software design document to check whether it conforms to
+the specified requirements and design standards.
+• Activity II: Executes the completed application to determine whether it meets the
+actual needs of banking customers.
+Which classification is correct?
+A) Activity I is validation; Activity II is verification.
+B) Activity I is verification; Activity II is validation. *
+C) Both activities are verification because they are performed by the development team.
+D) Both activities are validation because they concern software quality.
+E) Activity I is unit testing; Activity II is integration testing.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Reviewing documents = verification; running against real needs = validation.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: A banking organization is developing a high-risk financial transaction system. The
+requirements are not completely clear, and the project involves significant technical and
+financial risks. The team wants to identify and evaluate risks during every development
+cycle before proceeding further.
+Which SDLC model is most appropriate?
+A) Waterfall model, because it requires all requirements to be finalized before development.
+B) Spiral model, because it emphasizes iterative risk analysis and risk reduction. *
+C) V-model, because every development phase is performed without risk assessment.
+D) Prototyping model, because it eliminates the need for formal risk analysis.
+E) RAD model, because it guarantees that all risks are eliminated through rapid development.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Spiral focuses on risk analysis each cycle.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: A software architect is redesigning a banking application. Each module should
+perform a clearly defined responsibility, and changes to one module should have
+minimal impact on other modules.
+Which design approach best satisfies these objectives?
+A) Low cohesion and high coupling
+B) High cohesion and high coupling
+C) Low cohesion and low coupling
+D) High cohesion and low coupling *
+E) Coincidental cohesion and content coupling
+EXP: [Unverified: answer worked out by Claude, not given in the source] High cohesion, low coupling.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: A bank adds a new beneficiary-management feature to its existing internet banking
+application. After deployment to the test environment, the development team wants to
+ensure that previously working fund transfers, balance enquiries and login functions
+have not been adversely affected by the changes.
+Which testing activity is most directly suited to this objective?
+A) Acceptance testing
+B) Regression testing *
+C) Alpha testing
+D) Initial unit testing only
+E) Feasibility testing
+EXP: [Unverified: answer worked out by Claude, not given in the source] Re-checking existing features after a change is regression testing.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: A bank specifies the following requirements for its internet banking application:
+1. Customers must be able to transfer funds between eligible accounts.
+2. The system must process 95% of balance enquiries within two seconds under the specified
+workload.
+How should these requirements be classified, respectively?
+A) Both are functional requirements.
+B) Both are non-functional requirements.
+C) The first is a non-functional requirement, and the second is a functional requirement.
+D) The first is a functional requirement, and the second is a non-functional performance requirement. *
+E) The first is a design constraint, and the second is a functional requirement.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Transfer is functional; the response-time target is a non-functional performance requirement.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: A financial institution needs an internal loan-processing application within a very
+short deadline. The requirements are reasonably understood, reusable software
+components are available, and users can actively participate in development
+workshops.
+Which model is most appropriate?
+A) Spiral
+B) Waterfall
+C) RAD *
+D) Big Bang
+E) Formal Methods
+EXP: [Unverified: answer worked out by Claude, not given in the source] A tight deadline, reusable components and user workshops = RAD.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A bank is developing two independent systems:
+System X: A regulatory reporting application with fixed requirements and strict documentation.
+System Y: A customer-facing mobile application with frequently changing features and continuous user
+feedback.
+Which combination is most appropriate?
+A) Agile for X and Waterfall for Y
+B) Spiral for X and Big Bang for Y
+C) Waterfall for X and Agile for Y *
+D) RAD for X and V-Model for Y
+E) Big Bang for both
+EXP: [Unverified: answer worked out by Claude, not given in the source] Waterfall for fixed requirements; Agile for changing ones.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: In the traditional V-Model, which testing level is most directly associated with the
+architectural or high-level design phase?
+A) Unit Testing
+B) Integration Testing *
+C) System Testing
+D) Acceptance Testing
+E) Regression Testing
+EXP: [Unverified: answer worked out by Claude, not given in the source] High-level/architectural design pairs with integration testing.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Which software development model is appropriate when software is delivered in small, frequent increments?
+A) Waterfall model
+B) Big Bang model
+C) Agile model *
+D) Prototype Model
+E) Code-and-fix model
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: Which testing technique uses cyclomatic complexity to identify a set of independent program execution paths?
+A) Boundary-value analysis
+B) Basis path testing *
+C) Usability testing
+D) Acceptance testing
+E) Mutation testing
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: A system must recover from a crash within 45 minutes, and the maximum acceptable data loss is 10 minutes. Which pair correctly represents these requirements?
+A) RTO = 10 minutes; RPO = 45 minutes
+B) RTO = 45 minutes; RPO = 10 minutes *
+C) RTO = 45 minutes; RPO = 45 minutes
+D) RTO = 10 minutes; RPO = 10 minutes
+E) RTO = 55 minutes; RPO = 0 minutes
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)

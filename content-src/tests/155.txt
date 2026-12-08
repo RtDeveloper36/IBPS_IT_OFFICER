@@ -1,0 +1,253 @@
+TITLE: Professional Knowledge – Data Communication & Networking – Test 6
+SUBJECT: pro-knowledge
+
+Q: A bank has 200 employees using private IPv4 addresses. All employees access the
+internet through a single public IPv4 address assigned to the bank's gateway.
+The gateway maintains different port mappings to distinguish the communication
+sessions of different employees.
+Which NAT mechanism is being used?
+A) Static NAT
+B) Dynamic NAT
+C) Port Address Translation (PAT) *
+D) Destination NAT only
+E) IPv6 Stateless Address Autoconfiguration
+EXP: [Unverified: answer worked out by Claude, not given in the source] Many private hosts sharing one public IP via ports = PAT (NAT overload).
+Source: IBPS RRB SO (IT) - Top 200 - Part 6
+
+Q: A bank operates a large enterprise network with multiple routers. The network
+administrator wants a routing protocol that:
+•   Maintains a topology database.
+•   Uses Dijkstra's Shortest Path First (SPF) algorithm.
+•   Exchanges link-state advertisements.
+•   Supports hierarchical network design using areas.
+Which routing protocol satisfies these requirements?
+A) RIP
+B) OSPF *
+C) BGP
+D) EIGRP
+E) Static Routing
+EXP: [Unverified: answer worked out by Claude, not given in the source] OSPF is link-state, uses SPF and supports areas.
+Source: IBPS RRB SO (IT) - Top 200 - Part 6
+
+Q: A communication system allows both devices to transmit and receive data, but only
+one device can transmit at a time. Walkie-talkies are a common example.
+Which transmission mode is being used?
+A) Simplex
+B) Half-Duplex *
+C) Full-Duplex
+D) Multiplex
+E) Asynchronous
+EXP: [Unverified: answer worked out by Claude, not given in the source] Two-way, one at a time = half-duplex.
+Source: IBPS RRB SO (IT) - Top 200 - Part 7
+
+Q: A bank uses a centralized network architecture in which all branch computers
+connect to a central networking device. If the central device fails, communication
+between connected computers is disrupted.
+Which network topology is most likely being used?
+A) Bus
+B) Ring
+C) Mesh
+D) Star *
+E) Hybrid
+EXP: [Unverified: answer worked out by Claude, not given in the source] A central device with a single point of failure = star topology.
+Source: IBPS RRB SO (IT) - Top 200 - Part 7
+
+Q: An employee accesses the same email account from a laptop and smartphone.
+The organization wants email folders, read/unread status and message changes
+synchronized across both devices.
+Which protocol is most suitable?
+A) SMTP
+B) POP3
+C) FTP
+D) IMAP *
+E) Telnet
+EXP: [Unverified: answer worked out by Claude, not given in the source] IMAP synchronises mailboxes across devices.
+Source: IBPS RRB SO (IT) - Top 200 - Part 8
+
+Q: A network administrator remotely accesses a server using Telnet. During packet
+analysis, the administrator discovers that login credentials are visible in readable form.
+What is the primary security weakness of Telnet?
+A) It does not support TCP communication.
+B) It transmits data, including credentials, without encryption by default. *
+C) It uses public-key encryption for all communications.
+D) It does not support remote login.
+E) It automatically disables authentication.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Telnet sends everything, including credentials, in plaintext.
+Source: IBPS RRB SO (IT) - Top 200 - Part 8
+
+Q: A customer accesses internet banking through HTTPS. Which mechanism primarily
+provides confidentiality of communication between the browser and the banking server?
+A) DNS Encryption
+B) TLS Encryption *
+C) FTP Authentication
+D) DHCP Encryption
+E) SMTP Authentication
+EXP: [Unverified: answer worked out by Claude, not given in the source] TLS provides the confidentiality in HTTPS.
+Source: IBPS RRB SO (IT) - Top 200 - Part 8
+
+Q: A DNS resolver queries a root DNS server for the IP address of www.example.com.
+What type of information does the root server generally provide?
+A) The final IP address of the web server.
+B) The IP address of the user's default gateway.
+C) A referral to the appropriate TLD name servers. *
+D) The website's SSL/TLS certificate.
+E) The MAC address of the destination server
+EXP: [Unverified: answer worked out by Claude, not given in the source] Root servers refer the resolver to the TLD servers.
+Source: IBPS RRB SO (IT) - Top 200 - Part 8
+
+Q: Which TCP mechanism allows a sender to transmit multiple segments before receiving
+an acknowledgment for every individual segment?
+A) DNS caching
+B) Sliding window *
+C) ARP
+D) CRC
+E) Circuit switching
+EXP: [Unverified: answer worked out by Claude, not given in the source] The sliding window lets several segments be in flight.
+Source: IBPS RRB SO (IT) - Top 200 - Part 9
+
+Q: A communication system transmits multiple signals simultaneously over different
+frequency bands using a single communication medium. This technique is known as:
+A) TDM
+B) FDM *
+C) WDM
+D) CDM
+E) PCM
+EXP: [Unverified: answer worked out by Claude, not given in the source] Frequency Division Multiplexing sends several signals at once, each in its own frequency band of the shared medium.
+Source: IBPS RRB SO (IT) - Top 200 - Part 9
+
+Q: Which OSI layer is responsible for framing, MAC addressing and error detection using
+techniques such as CRC?
+A) Physical Layer
+B) Data Link Layer *
+C) Network Layer
+D) Transport Layer
+E) Session Layer
+EXP: [Unverified: answer worked out by Claude, not given in the source] The Data Link layer does framing, MAC (physical) addressing and error detection such as CRC.
+Source: IBPS RRB SO (IT) - Top 200 - Part 9
+
+Q: A bank wants to establish a wireless communication link between two buildings with a
+clear line of sight.
+Which transmission medium is most appropriate?
+A) Twisted Pair
+B) Microwave *
+C) Coaxial Cable
+D) Infrared
+E) Fiber Optic
+EXP: [Unverified: answer worked out by Claude, not given in the source] Terrestrial microwave needs line of sight and suits point-to-point wireless links between buildings.
+Source: IBPS RRB SO (IT) - Top 200 - Part 9
+
+Q: Which of the following IPv4 addresses is used for loopback testing?
+A) 0.0.0.0
+B) 127.0.0.1 *
+C) 192.168.1.1
+D) 255.255.255.255
+E) 169.254.1.1
+EXP: [Unverified: answer worked out by Claude, not given in the source] 127.0.0.1 (the 127.0.0.0/8 block) is the loopback address.
+Source: IBPS RRB SO (IT) - Top 200 - Part 9
+
+Q: Which routing protocol is primarily used for exchanging routing information
+between different Autonomous Systems on the Internet?
+A) RIP
+B) OSPF
+C) BGP *
+D) ARP
+E) ICMP
+EXP: [Unverified: answer worked out by Claude, not given in the source] BGP (Border Gateway Protocol) is the exterior gateway protocol that exchanges routes between Autonomous Systems.
+Source: IBPS RRB SO (IT) - Top 200 - Part 9
+
+Q: Which network topology provides the highest redundancy through multiple direct
+connections between nodes but requires comparatively more cabling?
+A) Bus
+B) Star
+C) Ring
+D) Full Mesh *
+E) Tree
+EXP: [Unverified: answer worked out by Claude, not given in the source] A full mesh links every node directly to every other node: highest redundancy, but n(n-1)/2 links of cabling.
+Source: IBPS RRB SO (IT) - Top 200 - Part 9
+
+Q: An IT administrator observes that data stream transmission requires synchronization
+points (checkpoints) to resynchronize the transfer during large file exchanges without
+restarting the entire transmission from the beginning.
+At which OSI layer are checkpointing and dialog control traditionally implemented?
+A) Presentation Layer
+B) Session Layer *
+C) Application Layer
+D) Data Link Layer
+E) Transport Layer
+EXP: [Unverified: answer worked out by Claude, not given in the source] Checkpointing and dialog control belong to the Session layer.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 1
+
+Q: A protocol analyst captures network traffic and observes SSL/TLS handshake
+negotiations,encoding, and data compression routines.
+Which OSI layer is primarily associated with these functions?
+A) Application Layer (Layer 7)
+B) Transport Layer (Layer 4)
+C) Network Layer (Layer 3)
+D) Presentation Layer (Layer 6) *
+E) Session Layer (Layer 5)
+EXP: [Unverified: answer worked out by Claude, not given in the source] Encoding, encryption/TLS negotiation and compression are Presentation-layer functions in OSI terms.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 1
+
+Q: Which of the following correctly pairs the OSI Protocol Data Unit (PDU) name with its
+corresponding layer?
+A) Layer 4 = Segment, Layer 3 = Packet, Layer 2 = Frame, Layer 1 = Bit *
+B) Layer 4 = Packet, Layer 3 = Segment, Layer 2 = Frame, Layer 1 = Bit
+C) Layer 4 = Datagram, Layer 3 = Frame, Layer 2 = Segment, Layer 1 = Bit
+D) Layer 4 = Frame, Layer 3 = Packet, Layer 2 = Segment, Layer 1 = Bit
+E) Layer 4 = Segment, Layer 3 = Frame, Layer 2 = Packet, Layer 1 = Bit
+EXP: [Unverified: answer worked out by Claude, not given in the source] Segment (L4), Packet (L3), Frame (L2), Bit (L1).
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 1
+
+Q: Which protocol and standard port combination is correctly mapped to its respective
+primary OSI layer of operation?
+A) BGP (Port 179) → Layer 2 Data Link Layer
+B) SNMP (Port 161) → Layer 3 Network Layer
+C) DNS (Port 53) → Layer 7 Application Layer *
+D) ICMP (Type 8) → Layer 4 Transport Layer
+E) HTTPS (Port 443) → Layer 4 Transport Layer
+EXP: [Unverified: answer worked out by Claude, not given in the source] DNS (port 53) is an Application-layer protocol.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 1
+
+Q: An enterprise network engineer allocates /28 subnets for point-to-point server
+monitoring links. How many total subnets and usable hosts per subnet are created when a
+/24 network is subnetted using a /28 mask?
+A) 16 subnets and 16 usable hosts per subnet
+B) 32 subnets and 6 usable hosts per subnet
+C) 16 subnets and 14 usable hosts per subnet *
+D) 8 subnets and 30 usable hosts per subnet
+E) 4 subnets and 62 usable hosts per subnet
+EXP: [Unverified: answer worked out by Claude, not given in the source] /28 from /24 gives 2^4 = 16 subnets with 2^4 − 2 = 14 usable hosts each.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 1
+
+Q: A router receives a packet destined for IP address 192.168.140.75 with a subnet mask
+of 255.255.240.0.
+What is the network address to which this packet belongs?
+A) 192.168.144.0
+B) 192.168.136.0
+C) 192.168.140.0
+D) 192.168.128.0 *
+E) 192.168.0.0
+EXP: [Unverified: answer worked out by Claude, not given in the source] Third octet 140 AND 240 = 128, so the network is 192.168.128.0.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 1
+
+Q: Which statement accurately compares the operations of Distance Vector and Link State
+routing protocols?
+A) Distance Vector protocols converge faster and consume more memory resources than Link State protocols.
+B) Link State protocols suffer from the count-to-infinity problem, whereas Distance Vector protocols are immune to it.
+C) Link State protocols use periodic full routing table dumps, while Distance Vector protocols send only triggered incremental updates.
+D) Link State protocols flood topology information to routers within an area, whereas Distance Vector protocols exchange distance metrics and routing information with directly connected neighbors. *
+E) Distance Vector protocols recalculate routes using Dijkstra's algorithm, while Link State protocols rely on the Bellman-Ford algorithm.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Link-state routers flood topology information in an area; distance-vector routers exchange distances with neighbours.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST -
+
+Q: A user opens a web browser and enters www.ibps.in. The local OS resolver cache and
+HOSTS file do not contain the corresponding entry.
+What is the correct sequence of DNS server queries performed by the recursive resolver
+to resolve the domain name to an IP address?
+A) HTTP Proxy Server → Root Name Server (.) → WINS Server
+B) Root Name Server (.) → Top-Level Domain (TLD) Name Server (.in) → Authoritative Name Server (ibps.in) *
+C) Authoritative Name Server → Top-Level Domain (TLD) Name Server → Root Name Server
+D) Top-Level Domain (TLD) Name Server (.in) → Root Name Server (.) → DHCP Server
+E) Authoritative Name Server (ibps.in) → Root Name Server (.) → Top-Level Domain (TLD) Name Server (.in)
+EXP: [Unverified: answer worked out by Claude, not given in the source] A recursive resolver queries root, then the .in TLD server, then the authoritative server for ibps.in.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST -

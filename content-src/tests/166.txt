@@ -1,0 +1,268 @@
+TITLE: Professional Knowledge – Operating System – Test 2
+SUBJECT: pro-knowledge
+
+Q: Which process state transition occurs when a running process requires an I/O
+operation or a system service that cannot be immediately satisfied?
+A) Running to Ready
+B) Ready to Running
+C) Running to Blocked / Waiting *
+D) Running to Terminated
+E) Blocked to Ready
+EXP: [Unverified: answer worked out by Claude, not given in the source] Waiting for I/O moves the process from Running to Blocked.
+Source: IBPS SO IT 2026MAINS - YT- Operating System
+
+Q: In Banker's algorithm, what condition must be true for the Need matrix entry
+Need\[i\]\[j\] for a process Pi and resource Rj?
+A) Need[i][j] = Allocation[i][j] − Max[i][j]
+B) Need[i][j] = Max[i][j] + Allocation[i][j]
+C) Need[i][j] = Available[j] − Allocation[i][j]
+D) Need[i][j] = Max[i][j] − Allocation[i][j] *
+E) Need[i][j] = Max[i][j] − Available[j]
+EXP: [Unverified: answer worked out by Claude, not given in the source] Need = Max − Allocation.
+Source: IBPS SO IT 2026MAINS - YT- Operating System
+
+Q: Consider the reference string:
+1, 2, 3, 1, 4, 2, 5
+There are 3 page frames, initially empty.
+Using FIFO, how many page faults occur?
+A) 4
+B) 5 *
+C) 6
+D) 7
+E) 3
+EXP: [Unverified: answer worked out by Claude, not given in the source] FIFO: faults on 1, 2, 3, 4, 5; 1 and 2 hit; total 5.
+Source: IBPS SO IT 2026MAINS - YT- Operating System
+
+Q: Which of the following conditions for a deadlock is eliminated by requiring a process to
+request all its required resources simultaneously at the beginning of its execution?
+A) No Preemption
+B) Hold and Wait *
+C) Circular Wait
+D) Starvation
+E) Mutual Exclusion
+EXP: [Unverified: answer worked out by Claude, not given in the source] Requesting everything at the start removes hold and wait.
+Source: IBPS SO IT 2026MAINS - YT- Operating System
+
+Q: Which dynamic memory allocation algorithm searches the entire list of free memory
+blocks from beginning to end to allocate the SMALLEST hole that is large enough to
+satisfy a request?
+A) Next Fit
+B) First Fit
+C) Quick Fit
+D) Best Fit *
+E) Worst Fit
+EXP: [Unverified: answer worked out by Claude, not given in the source] Best fit searches the whole list for the smallest adequate hole.
+Source: IBPS SO IT 2026MAINS - YT- Operating System
+
+Q: Using the same segment:
+Segment 2: Base = 5000 Limit = 1200
+Which logical address will cause an invalid memory reference?
+A) (2, 0)
+B) (2, 500)
+C) (2, 999)
+D) (2, 1199)
+E) (2, 1200) *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Valid offsets are 0 to 1199, so offset 1200 exceeds the limit.
+Source: IBPS SO IT 2026MAINS - YT- Operating System
+
+Q: A fixed partition has a size of 100 KB. A process requires 72 KB and is allocated the
+entire partition.
+How much internal fragmentation occurs?
+A) 0 KB
+B) 18 KB
+C) 28 KB *
+D) 72 KB
+E) 100 KB
+EXP: [Unverified: answer worked out by Claude, not given in the source] 100 − 72 = 28 KB.
+Source: IBPS SO IT 2026MAINS - YT- Operating System
+
+Q: A process arrives at time 3 and completes at time 11.
+What are its Turnaround Time and Waiting Time, respectively, if its CPU burst time is 5
+units?
+A) 8, 3 *
+B) 8, 5
+C) 5, 8
+D) 11, 3
+E) 3, 8
+EXP: [Unverified: answer worked out by Claude, not given in the source] Turnaround = 11 − 3 = 8; waiting = 8 − 5 = 3.
+Source: IBPS SO IT 2026MAINS - YT- Operating System
+
+Q: During a process state transition, which entity is responsible for selecting a process
+from the Ready queue and allocating CPU time to it?
+A) Short-Term Scheduler *
+B) Medium-Term Scheduler
+C) Device Scheduler
+D) Long-Term Scheduler
+E) Interrupt Handler
+EXP: [Unverified: answer worked out by Claude, not given in the source] The short-term scheduler picks the next ready process for the CPU.
+Source: IBPS SO IT 2026MAINS - YT- Operating System
+
+Q: Consider the following situation:
+A system has multiple processes in memory. Whenever the currently executing process
+requests I/O, the CPU is immediately assigned to another ready process. The system uses
+a time quantum, and a process whose quantum expires is moved back to the Ready
+queue.
+Which combination best describes the system?
+A) Batch processing + non-preemptive execution
+B) Multiprogramming + preemptive multitasking *
+C) Real-time processing + cooperative multitasking
+D) Single-tasking + multiprocessing
+E) Distributed processing + non-preemptive scheduling
+EXP: [Unverified: answer worked out by Claude, not given in the source] Switching on I/O is multiprogramming; time quanta make it preemptive multitasking.
+Source: IBPS SO IT 2026MAINS - YT- Operating System
+
+Q: What is the key functional difference between a Counting Semaphore and a Binary
+Semaphore?
+A) Binary Semaphores use hardware spinlocks, whereas Counting Semaphores use software busy-waiting.
+B) Binary Semaphores can only be accessed by kernel threads, while Counting Semaphores are for user threads.
+C) Counting Semaphores prevent deadlocks, whereas Binary Semaphores are prone to priority inversion.
+D) Counting Semaphores do not cause blocking, while Binary Semaphores always block processes.
+E) A Counting Semaphore's value can range over an unrestricted integer domain, whereas a Binary Semaphore ranges only between 0 and 1. *
+EXP: [Unverified: answer worked out by Claude, not given in the source] A counting semaphore can take any non-negative count; a binary one only 0 or 1.
+Source: IBPS SO IT 2026MAINS - YT- Operating System
+
+Q: A system has a resource state that is currently safe. A process requests additional
+resources.
+What should the Banker's Algorithm do before granting the request?
+A) Grant the request immediately
+B) Deny every request from that process
+C) Temporarily allocate the resources and check whether the resulting state remains safe *
+D) Terminate the requesting process
+E) Allocate resources only if circular wait already exists
+EXP: [Unverified: answer worked out by Claude, not given in the source] Banker's algorithm pretends to grant the request and checks the state is still safe.
+Source: IBPS SO IT 2026MAINS - YT- Operating System
+
+Q: In a pure Segmentation memory management hardware unit, a logical address is
+specified as a tuple ⟨s, d⟩, where s is the segment number and d is the offset.
+What hardware condition triggers a Segmentation Fault exception?
+A) d = 0
+B) s > Offset
+C) d ≥ Limit[s] *
+D) d < Limit[s]
+E) Base[s] + d > RAM Size
+EXP: [Unverified: answer worked out by Claude, not given in the source] A segmentation fault is raised when the offset d is greater than or equal to the segment limit.
+Source: IBPS SO IT 2026MAINS - YT- Operating System
+
+Q: A queue follows which fundamental principle?
+A) LIFO
+B) FIFO *
+C) Random access
+D) Last inserted element is always processed first
+E) Priority-based removal in every implementation
+EXP: [Unverified: answer worked out by Claude, not given in the source] A queue is FIFO.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Which operating system classification is designed to guarantee strict maximum
+latency bounds for task execution rather than optimize average throughput or fairness?
+A) Hard Real-Time Operating System *
+B) Clustered Multiprocessor System
+C) Distributed Operating System
+D) Time-Sharing Operating System
+E) Batch Processing System
+EXP: [Unverified: answer worked out by Claude, not given in the source] A hard real-time OS guarantees maximum response times.
+Source: IBPS RRB SO (IT) - Operating System
+
+Q: Consider a process in the blocked state waiting for disk I/O. The I/O operation
+completes.
+Which transition normally occurs next?
+A) Blocked → Running directly, without scheduling.
+B) Blocked → Ready, followed by Ready → Running when scheduled. *
+C) Blocked → Terminated, followed by Terminated → Ready.
+D) Blocked → New, followed by New → Running.
+E) Blocked → Suspended permanently, regardless of scheduling policy.
+EXP: [Unverified: answer worked out by Claude, not given in the source] After I/O completes the process becomes Ready and runs when the scheduler picks it.
+Source: IBPS RRB SO (IT) - Operating System
+
+Q: Which scheduler is also known as the CPU scheduler?
+A) Long-term scheduler
+B) Short-term scheduler *
+C) Medium-term scheduler
+D) Job scheduler
+E) Swapper
+EXP: [Unverified: answer worked out by Claude, not given in the source] The short-term scheduler is the CPU scheduler.
+Source: IBPS RRB SO (IT) - Operating System
+
+Q: Which component of a Process Control Block (PCB) stores the processor register
+values required to resume a process after a context switch?
+A) Memory Management Information
+B) Process Accounting Information
+C) I/O Status Information
+D) Processor State Information *
+E) Process Identification Number
+EXP: [Unverified: answer worked out by Claude, not given in the source] Processor state information in the PCB holds register values.
+Source: IBPS RRB SO (IT) - Operating System
+
+Q: Why is context switching between kernel-level threads of the same process generally
+faster than context switching between distinct processes?
+A) Thread switching avoids executing kernel-mode instructions entirely.
+B) Thread switching uses asynchronous memory access without updating stack pointers.
+C) Threads of the same process share a virtual address space, generally avoiding the need to switch address spaces and reducing TLB-related overhead. *
+D) Thread Control Blocks (TCBs) reside permanently inside CPU cache registers.
+E) Thread switching bypasses CPU hardware interrupts during state updates.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Threads of one process share the address space, so no address-space switch (and less TLB overhead) is needed.
+Source: IBPS RRB SO (IT) - Operating System
+
+Q: Consider the following page reference string:
+1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5
+How many page faults occur when the FIFO (First-In, First-Out) page replacement algorithm
+is used with 3 initially empty page frames?
+A) 10
+B) 9 *
+C) 12
+D) 8
+E) 7
+EXP: [Unverified: answer worked out by Claude, not given in the source] FIFO with 3 frames on this string gives 9 page faults.
+Source: IBPS RRB SO (IT) - Operating System
+
+Q: Consider three processes P1, P2, and P3 arriving at time (t = 0) with burst times of 8
+ms, 4 ms, and 2 ms, respectively.
+What is the average waiting time under non-preemptive Shortest Job First (SJF)
+scheduling?
+A) 2 ms
+B) 2.67 ms *
+C) 3.33 ms
+D) 4 ms
+E) 4.67 ms
+EXP: [Unverified: answer worked out by Claude, not given in the source] SJF order 2, 4, 8: waits 0, 2, 6; average 8/3 ≈ 2.67 ms.
+Source: IBPS RRB SO (IT) - Operating System
+
+Q: Which of the following is NOT one of the four necessary conditions for a system
+deadlock to occur?
+A) Preemption Enabled *
+B) No Preemption
+C) Mutual Exclusion
+D) Hold and Wait
+E) Circular Wait
+EXP: [Unverified: answer worked out by Claude, not given in the source] The four conditions are mutual exclusion, hold and wait, no preemption and circular wait.
+Source: IBPS RRB SO (IT) - Operating System
+
+Q: Which memory management technique reduces external fragmentation by relocating
+allocated memory blocks and combining scattered free spaces into a larger contiguous
+block?
+A) Paging
+B) Thrashing
+C) Demand Paging
+D) Segmentation
+E) Compaction *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Compaction moves allocations together to merge free holes.
+Source: IBPS RRB SO (IT) - Operating System
+
+Q: A system uses fixed-size memory partitions. A process of size 18 KB is placed in a
+24 KB partition. Ignoring all other overhead, how much internal fragmentation occurs?
+A) 0 KB
+B) 4 KB
+C) 6 KB *
+D) 18 KB
+E) 24 KB
+EXP: [Unverified: answer worked out by Claude, not given in the source] 24 − 18 = 6 KB wasted inside the partition.
+Source: IBPS RRB SO (IT) - Operating System
+
+Q: Which memory allocation strategy selects the smallest available memory partition
+that is large enough to accommodate an incoming process?
+A) Next-Fit
+B) Best-Fit *
+C) Quick-Fit
+D) First-Fit
+E) Worst-Fit
+EXP: [Unverified: answer worked out by Claude, not given in the source] Best-fit picks the smallest hole that is big enough.
+Source: IBPS RRB SO (IT) - Operating System

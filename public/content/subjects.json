@@ -22,5 +22,14 @@
   "code": "HI",
   "color": "#ea580c",
   "order": 2
+ },
+ {
+  "id": "pro-knowledge",
+  "name": "Professional Knowledge",
+  "short": "Prof. Knowledge",
+  "code": "PRK",
+  "color": "#7c3aed",
+  "section": true,
+  "order": 3
  }
 ]

@@ -1,0 +1,269 @@
+TITLE: Professional Knowledge – Emerging Technologies – Test 3
+SUBJECT: pro-knowledge
+
+Q: Which of the following correctly describes the working principle of the K-Nearest
+Neighbors (K-NN) algorithm?
+A) It creates clusters using only random centroids.
+B) It predicts the output based on the nearest training examples. *
+C) It uses only neural network layers.
+D) It works exclusively with unlabelled data.
+E) It identifies fraud using cryptographic hashes.
+EXP: [Unverified: answer worked out by Claude, not given in the source] K-NN predicts from the nearest training examples.
+Source: IBPS RRB SO (IT) - Emerging Technologies
+
+Q: In the commonly used three-layer IoT architecture, which layer is responsible for
+collecting information from the physical environment using sensors and actuators?
+A) Application Layer
+B) Network Layer
+C) Perception Layer *
+D) Business Layer
+E) Presentation Layer
+EXP: [Unverified: answer worked out by Claude, not given in the source] The perception layer senses the environment.
+Source: IBPS RRB SO (IT) - Emerging Technologies
+
+Q: Big Data is commonly characterized by the 5 Vs. Which of the following correctly
+identifies all five characteristics?
+A) Volume, Velocity, Variety, Veracity, Value *
+B) Volume, Visibility, Virtualization, Version, Value
+C) Velocity, Verification, Validation, Volume, Variable
+D) Variety, Virtualization, Value, Verification, Version
+E) Volume, Velocity, Visibility, Virtualization, Value
+EXP: [Unverified: answer worked out by Claude, not given in the source] Volume, Velocity, Variety, Veracity, Value.
+Source: IBPS RRB SO (IT) - Emerging Technologies
+
+Q: A machine learning model performs extremely well on training data but produces poor
+results on previously unseen test data.
+Which problem is most likely responsible?
+A) Underfitting
+B) Overfitting *
+C) Normalization
+D) Data Encryption
+E) Dimensionality Reduction
+EXP: [Unverified: answer worked out by Claude, not given in the source] Good on training data but poor on unseen data = overfitting.
+Source: IBPS RRB SO (IT) - Emerging Technologies
+
+Q: An Artificial Neural Network (ANN) is designed to process information through
+interconnected computational units inspired by biological neurons.
+Which of the following represents its basic layer structure?
+A) Database Layer → Network Layer → Application Layer
+B) Input Layer → Hidden Layer → Output Layer *
+C) Storage Layer → Processing Layer → Security Layer
+D) Input Layer → Cache Layer → Memory Layer
+E) Encoder Layer → Decoder Layer → Compiler Layer
+EXP: [Unverified: answer worked out by Claude, not given in the source] Input → Hidden → Output layers.
+Source: IBPS RRB SO (IT) - Emerging Technologies
+
+Q: A financial institution wants to analyze sequential data such as historical stock
+prices, transaction sequences and time-dependent patterns.
+Which neural network architecture is particularly suitable for such tasks?
+A) CNN
+B) RNN *
+C) Decision Tree
+D) K-Means
+E) Naive Bayes
+EXP: [Unverified: answer worked out by Claude, not given in the source] RNNs suit sequential data.
+Source: IBPS RRB SO (IT) - Emerging Technologies
+
+Q: A banking system generates millions of transaction records every second and requires
+rapid processing of this continuously generated information.
+Which characteristic of Big Data is primarily being highlighted?
+A) Volume
+B) Velocity *
+C) Variety
+D) Veracity
+E) Value
+EXP: [Unverified: answer worked out by Claude, not given in the source] Speed of data generation = velocity.
+Source: IBPS RRB SO (IT) - Emerging Technologies
+
+Q: Blockchain is commonly described as a distributed ledger technology.
+What does this concept primarily mean?
+A) All transaction records are stored on one centralized server only.
+B) Records are maintained and shared across multiple participating nodes in a network. *
+C) Data can be modified by any user without authorization.
+D) Transactions are stored exclusively in a bank's local computer.
+E) Every transaction requires a separate physical database.
+EXP: [Unverified: answer worked out by Claude, not given in the source] A distributed ledger is shared across nodes.
+Source: IBPS RRB SO (IT) - Emerging Technologies
+
+Q: A financial institution collects customer information from structured databases, emails,
+scanned documents, images and social media platforms.
+Which Big Data characteristic describes the diversity of these data formats?
+A) Volume
+B) Velocity
+C) Variety *
+D) Veracity
+E) Value
+EXP: [Unverified: answer worked out by Claude, not given in the source] Diverse formats = variety.
+Source: IBPS RRB SO (IT) - Emerging Technologies
+
+Q: Which of the following statements about cryptographic hashing in blockchain is
+correct?
+A) Hashing is a reversible process that retrieves the original message.
+B) Hashing generates a fixed-length output from input data and helps ensure data integrity. *
+C) Hashing always produces different output for identical inputs.
+D) Hashing requires a private key for every operation.
+E) Hashing is used only for compressing images.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Hashing gives a fixed-length digest for integrity.
+Source: IBPS RRB SO (IT) - Emerging Technologies
+
+Q: Which of the following correctly describes Proof of Work (PoW)?
+A) Participants validate blocks by solving computationally difficult cryptographic puzzles. *
+B) Participants are selected exclusively based on their internet speed.
+C) Blocks are validated without any computational effort.
+D) Participants validate transactions using only biometric authentication.
+E) It is a data storage technique used by HDFS.
+EXP: [Unverified: answer worked out by Claude, not given in the source] PoW validators solve hard cryptographic puzzles.
+Source: IBPS RRB SO (IT) - Emerging Technologies
+
+Q: The Reserve Bank of India has introduced the Digital Rupee (e₹). Which of the
+following correctly describes CBDC?
+A) A privately issued cryptocurrency without central bank backing.
+B) A digital form of central bank money issued by the central bank. *
+C) A reward point system operated by commercial banks.
+D) A digital payment application that is identical to UPI.
+E) A decentralized token whose value is determined only by mining.
+EXP: [Unverified: answer worked out by Claude, not given in the source] CBDC is central-bank-issued digital money.
+Source: IBPS RRB SO (IT) - Emerging Technologies
+
+Q: Which type of hypervisor runs directly on the physical hardware without requiring a
+conventional host operating system?
+A) Type 1 Hypervisor *
+B) Type 2 Hypervisor
+C) Application Hypervisor
+D) Container Hypervisor
+E) Hosted Hypervisor
+EXP: [Unverified: answer worked out by Claude, not given in the source] Type 1 (bare-metal) hypervisors run on the hardware.
+Source: IBPS RRB SO (IT) - Miscellaneous Topics
+
+Q: Which of the following is the primary difference between containers and traditional
+virtual machines?
+A) Containers always require a separate guest operating system.
+B) Virtual machines share the host operating system kernel directly.
+C) Containers generally share the host OS kernel, whereas VMs run separate guest operating systems. *
+D) Containers cannot run applications independently.
+E) Virtual machines do not support resource isolation.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Containers share the host kernel; VMs run guest OSes.
+Source: IBPS RRB SO (IT) - Miscellaneous Topics
+
+Q: Which responsibility is generally retained by the customer in all three cloud service
+models— IaaS, PaaS and SaaS?
+A) Physical server maintenance
+B) Physical datacenter security
+C) Responsibility for appropriate user access and data governance *
+D) Hypervisor maintenance
+E) Physical network hardware replacement
+EXP: [Unverified: answer worked out by Claude, not given in the source] The customer always keeps user access and data governance.
+Source: IBPS RRB SO (IT) - Top 200 - Part 3
+
+Q: A consortium of several banks shares a cloud infrastructure designed specifically to
+meet common regulatory, security and operational requirements. The infrastructure is
+shared among member institutions.
+Which cloud deployment model is most appropriate?
+A) Public Cloud
+B) Private Cloud
+C) Community Cloud *
+D) Single-tenant SaaS
+E) Edge-only Cloud
+EXP: [Unverified: answer worked out by Claude, not given in the source] Shared by institutions with common needs = community cloud.
+Source: IBPS RRB SO (IT) - Top 200 - Part 3
+
+Q: A bank installs IoT-enabled devices in its ATMs. Whenever an ATM's cash level falls
+below a predefined threshold, the system automatically generates an alert for cash
+replenishment.
+Which technology combination is MOST directly involved?
+A) Sensor-based monitoring and automated alerts *
+B) Blockchain mining and consensus
+C) Optical character recognition and digital signatures
+D) Virtualization and container orchestration
+E) Compiler optimization and code generation
+EXP: [Unverified: answer worked out by Claude, not given in the source] Sensors plus automated alerts.
+Source: IBPS RRB SO (IT) - Top 200 - Part 5
+
+Q: Which of the following correctly represents the general layered architecture of an IoT
+system?
+A) Application → Network → Perception
+B) Perception → Network → Application *
+C) Network → Application → Perception
+D) Database → Operating System → Application
+E) Sensor → Compiler → Processor
+EXP: [Unverified: answer worked out by Claude, not given in the source] Perception → Network → Application.
+Source: IBPS RRB SO (IT) - Top 200 - Part 5
+
+Q: Employees access a cloud-hosted banking application through laptops, smartphones
+and tablets over a network using standard mechanisms.
+Which cloud characteristic is most directly demonstrated?
+A) On-Demand Self-Service
+B) Broad Network Access *
+C) Rapid Elasticity
+D) Resource Pooling
+E) Measured Service
+EXP: [Unverified: answer worked out by Claude, not given in the source] Access from varied devices over the network = broad network access.
+Source: IBPS RRB SO (IT) - Top 200 - Part 7
+
+Q: A software development company uses Google App Engine to deploy its application.
+The cloud provider manages the underlying servers, operating system and runtime
+environment, while developers focus on application code.
+Which service model is being used?
+A) IaaS
+B) SaaS
+C) PaaS *
+D) Community Cloud
+E) Private Cloud
+EXP: [Unverified: answer worked out by Claude, not given in the source] Google App Engine is PaaS.
+Source: IBPS RRB SO (IT) - Top 200 - Part 7
+
+Q: A company wants to develop and deploy applications without managing servers,
+operating systems, middleware or runtime environments. It wants to concentrate primarily
+on application development.
+Which service model best meets this requirement?
+A) IaaS
+B) PaaS *
+C) SaaS
+D) Private Cloud
+E) Hybrid Cloud
+EXP: [Unverified: answer worked out by Claude, not given in the source] PaaS lets developers focus on code only.
+Source: IBPS RRB SO (IT) - Top 200 - Part 7
+
+Q: Consider the following statements regarding Artificial Intelligence:
+1. Artificial Narrow Intelligence is designed to perform tasks within a specific or
+restricted domain.
+2. Artificial General Intelligence aims to perform a broad range of intellectual tasks
+across different domains.
+3. An AI system that defeats a human chess champion must necessarily qualify as
+Artificial General Intelligence.
+4. Artificial Superintelligence is a hypothetical level of intelligence that exceeds
+human intellectual capabilities across a broad range of domains.
+Which of the following combinations is correct?
+A) 1 and 3 only
+B) 2 and 3 only
+C) 1, 2 and 4 only *
+D) 1, 3 and 4 only
+E) 1, 2, 3 and 4
+EXP: [Unverified: answer worked out by Claude, not given in the source] 1, 2 and 4 are true; a chess-playing AI is narrow AI.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Emerging Technologies
+
+Q: A bank wants to develop a machine learning model to predict whether a loan applicant
+is likely to default. The historical dataset contains customer income, credit history, loan
+amount and a label indicating whether each previous applicant defaulted.
+Which machine learning approach is most appropriate for this task?
+A) Unsupervised learning, because the algorithm must identify hidden patterns in financial information.
+B) Reinforcement learning, because the model must maximize rewards by approving or rejecting loan applications.
+C) Unsupervised learning, because loan default is a financial risk rather than a numerical variable.
+D) Supervised learning, because the historical dataset contains input features and known target labels. *
+E) Reinforcement learning, because the historical loan records can be used as direct rewards without target labels.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Labelled historical outcomes mean supervised learning (classification).
+Source: IBPS SO (IT) 2026(MAINS) - YT- Emerging Technologies
+
+Q: A banking institution has a large dataset containing customer transaction amounts,
+transaction frequency, average account balance and digital banking usage. However, it
+does not have predefined customer categories. The bank wants to automatically
+identify groups of customers with similar transaction behaviour for targeted service
+analysis.
+Which of the following is the most suitable approach?
+A) Linear Regression
+B) K-means Clustering *
+C) Support Vector Machine
+D) Logistic Regression
+E) Reinforcement Learning
+EXP: [Unverified: answer worked out by Claude, not given in the source] Grouping unlabelled customers is clustering, e.g. k-means.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Emerging Technologies

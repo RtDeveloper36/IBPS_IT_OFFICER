@@ -43,14 +43,16 @@ export const useApp = defineStore('app', () => {
   const ready = ref(false)
   const loadError = ref<string | null>(null)
   const manifest = ref<Manifest | null>(null)
+  /** Main subjects (Question Bank, Test Series, Home). Section subjects such as Professional Knowledge are kept apart. */
   const subjects = ref<Subject[]>([])
+  const allSubjects = ref<Subject[]>([])
   const settings = ref<Settings>({ ...DEFAULTS })
   const theme = ref<Theme>((localStorage.getItem('hp-theme') as Theme) || 'system')
   const persisted = ref(false)
   const lastBackup = ref<number | null>(null)
   const toast = ref<{ text: string; kind: 'ok' | 'err' | 'info'; id: number } | null>(null)
 
-  const subjectById = computed(() => Object.fromEntries(subjects.value.map((s) => [s.id, s])))
+  const subjectById = computed(() => Object.fromEntries(allSubjects.value.map((s) => [s.id, s])))
 
   function applyTheme() {
     const dark = theme.value === 'dark' || (theme.value === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches)
@@ -78,7 +80,8 @@ export const useApp = defineStore('app', () => {
       await loadOverrides()
       const [m, s] = await Promise.all([loadManifest(), loadSubjects()])
       manifest.value = m
-      subjects.value = s.sort((a, b) => a.order - b.order)
+      allSubjects.value = s.sort((a, b) => a.order - b.order)
+      subjects.value = allSubjects.value.filter((x) => !x.section)
       if (!(await kvGet<number | null>('firstOpen', null))) await kvSet('firstOpen', Date.now())
     } catch (e: any) {
       loadError.value = e?.message ?? String(e)
@@ -105,5 +108,5 @@ export const useApp = defineStore('app', () => {
     location.href = '/'
   }
 
-  return { ready, loadError, manifest, subjects, subjectById, settings, theme, persisted, lastBackup, toast, init, applyTheme, refreshStorage, notify, resetAll }
+  return { ready, loadError, manifest, subjects, allSubjects, subjectById, settings, theme, persisted, lastBackup, toast, init, applyTheme, refreshStorage, notify, resetAll }
 })

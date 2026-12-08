@@ -1,0 +1,244 @@
+TITLE: Professional Knowledge – Data Communication & Networking – Test 2
+SUBJECT: pro-knowledge
+
+Q: Which error-detection technique is commonly associated with the Data Link Layer?
+A) Routing Table
+B) CRC *
+C) TCP Handshake
+D) DNS Resolution
+E) Encryption
+EXP: [Unverified: answer worked out by Claude, not given in the source] CRC is Data Link error detection.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which pair of devices primarily operates at the Physical Layer?
+A) Router and Gateway
+B) Switch and Bridge
+C) Hub and Repeater *
+D) Router and Switch
+E) Bridge and Repeater
+EXP: [Unverified: answer worked out by Claude, not given in the source] Hubs and repeaters work at Layer 1.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which OSI layer is responsible for end-to-end communication, flow
+control, and error control?
+A) Session
+B) Transport *
+C) Network
+D) Data Link
+E) Presentation
+EXP: [Unverified: answer worked out by Claude, not given in the source] The Transport layer handles end-to-end, flow and error control.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which application is generally more suitable for UDP due to its low overhead and
+preference for speed over guaranteed delivery?
+A) File transfer using FTP
+B) Email transfer using SMTP
+C) Web browsing using TCP
+D) Live audio/video streaming *
+E) Reliable database transaction
+EXP: [Unverified: answer worked out by Claude, not given in the source] Live streaming prefers UDP's low overhead.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which of the following protocols is correctly matched with the Application Layer?
+A) TCP
+B) UDP
+C) IP
+D) HTTP *
+E) Ethernet
+EXP: [Unverified: answer worked out by Claude, not given in the source] HTTP is an Application-layer protocol.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which IPv4 address class traditionally has the default subnet mask 255.255.0.0?
+A) Class A
+B) Class B *
+C) Class C
+D) Class D
+E) Class E
+EXP: [Unverified: answer worked out by Claude, not given in the source] Class B default mask is 255.255.0.0.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which device primarily forwards packets between different networks based
+on logical (IP) addresses?
+A) Hub
+B) Bridge
+C) Switch
+D) Router *
+E) Repeater
+EXP: [Unverified: answer worked out by Claude, not given in the source] Routers forward by IP address.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which topology has a central connecting device, such as a switch or hub, and failure of
+that central device can affect the entire network?
+A) Bus
+B) Star *
+C) Ring
+D) Mesh
+E) Point-to-Point
+EXP: [Unverified: answer worked out by Claude, not given in the source] A star topology depends on its central device.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which topology is generally considered the most reliable because multiple paths may
+exist between devices, but is expensive to implement?
+A) Bus
+B) Star
+C) Ring
+D) Mesh *
+E) Tree
+EXP: [Unverified: answer worked out by Claude, not given in the source] Mesh is the most reliable but expensive.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which network type is most suitable for connecting personal devices such as a
+smartphone, smartwatch, and wireless earbuds over a short range?
+A) LAN
+B) MAN
+C) WAN
+D) PAN *
+E) VPN
+EXP: [Unverified: answer worked out by Claude, not given in the source] A PAN connects personal devices over a short range.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which protocol is primarily used for sending email from a client to a mail server or
+between mail servers?
+A) POP3
+B) IMAP
+C) SMTP *
+D) FTP
+E) Telnet
+EXP: [Unverified: answer worked out by Claude, not given in the source] SMTP sends email.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which statement correctly differentiates POP3 and IMAP?
+A) POP3 is used for sending emails, while IMAP resolves domain names.
+B) IMAP generally keeps and synchronizes email with the server, while POP3 traditionally downloads email to the client. *
+C) POP3 provides encryption, while IMAP performs routing.
+D) IMAP is used to assign IP addresses automatically.
+E) Both are primarily used for sending email.
+EXP: [Unverified: answer worked out by Claude, not given in the source] IMAP syncs with the server; POP3 downloads to the client.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which protocol automatically assigns IP configuration information, such as an IP
+address, subnet mask, default gateway, and often DNS server details, to a host?
+A) DNS
+B) DHCP *
+C) FTP
+D) SSH
+E) SMTP
+EXP: [Unverified: answer worked out by Claude, not given in the source] DHCP assigns IP configuration.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: In DHCP communication, which port is normally used by the DHCP client?
+A) 25
+B) 53
+C) 67
+D) 68 *
+E) 443
+EXP: [Unverified: answer worked out by Claude, not given in the source] DHCP clients use UDP port 68 (servers use 67).
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A network administrator wants to provide secure remote login to a server. Which
+protocol and default port should be used?
+A) Telnet — 23
+B) FTP — 21
+C) SSH — 22 *
+D) HTTP — 80
+E) SMTP — 25
+EXP: [Unverified: answer worked out by Claude, not given in the source] SSH on port 22 provides secure remote login.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which option contains only correctly matched protocol-port pairs?
+A) HTTP–80, HTTPS–443, SSH–22 *
+B) HTTP–443, HTTPS–80, SSH–23
+C) FTP–22, Telnet–21, SMTP–53
+D) DNS–25, SMTP–53, POP3–143
+E) IMAP–110, POP3–143, HTTPS–80
+EXP: [Unverified: answer worked out by Claude, not given in the source] HTTP 80, HTTPS 443, SSH 22.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: An organization uses the subnet 172.16.32.0/20. A network engineer needs to
+determine the network portion, host portion, and number of usable hosts supported by
+each subnet.
+Which option is correct?
+A) Network bits = 20, Host bits = 12, Usable hosts = 4094 *
+B) Network bits = 20, Host bits = 12, Usable hosts = 4096
+C) Network bits = 16, Host bits = 16, Usable hosts = 65534
+D) Network bits = 12, Host bits = 20, Usable hosts = 1,048,574
+E) Network bits = 24, Host bits = 8, Usable hosts = 254
+EXP: [Unverified: answer worked out by Claude, not given in the source] /20 → 12 host bits → 2¹² − 2 = 4094 usable hosts.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: An enterprise host needs to resolve the IP address for mail.internal.bank.com.
+Assuming the local client cache and host file are empty,
+which of the following sequences accurately describes the iterative DNS query
+resolution process initiated by the local Recursive DNS resolver?
+A) Local Gateway Router → ISP Edge Router → .com TLD Server.
+B) Authoritative DNS Server → .com TLD Server → Root DNS Server.
+C) Root DNS Server → Local DHCP Server → bank.com Authoritative DNS Server.
+D) Root DNS Server → .com TLD Server → bank.com Authoritative DNS Server. *
+E) .com TLD Server → Root DNS Server → Local Recursive DNS Server.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Root → .com TLD → authoritative server for bank.com.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: An IT security auditor conducts a vulnerability assessment on network
+administration access controls. The report highlights that legacy remote
+administration tools transmit authentication credentials in cleartext over the wire,
+whereas secure alternatives protect management sessions using strong encryption.
+Which pair of protocols represents the insecure legacy tool and its secure
+replacement respectively?
+A) TFTP (UDP Port 69) replaced by HTTP (TCP Port 80).
+B) SFTP (TCP Port 20) replaced by FTP (TCP Port 21).
+C) HTTP (TCP Port 8080) replaced by SNMPv1 (UDP Port 161).
+D) SSH (TCP Port 22) replaced by Telnet (TCP Port 23).
+E) Telnet (TCP Port 23) replaced by SSH (TCP Port 22). *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Telnet (cleartext, port 23) is replaced by SSH (encrypted, port 22).
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: An enterprise network topology connects multiple branches across different
+geographical locations running distinct IP subnets. To route traffic between these subnets,
+translate protocol formats at network boundaries,
+and isolate broadcast domains, which combination of OSI Layer 3 and higher devices is
+required?
+A) Layer 2 Switch for broadcast domain separation and Hub for cross-subnet path determination.
+B) Router (Layer 3) for IP path selection and Gateway (Layer 4–7) for protocol conversion. *
+C) Bridge (Layer 1) for physical signal boosting and Switch (Layer 2) for packet routing.
+D) Hub (Layer 2) for MAC filtering and Repeater (Layer 3) for routing path optimization.
+E) Access Point (Layer 1) for packet translation and Router (Layer 2) for collision separation.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Routers route between subnets; gateways convert protocols.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: During a TCP connection teardown, host A sends a segment with the FIN flag set to
+Host B. Host B acknowledges this with an ACK segment but continues sending pending
+data payload segments to Host A.
+What state is Host A in during this phase, and what final step completes the TCP four-way
+handshake?
+A) Host A enters ESTABLISHED; termination completes when Host B drops all active socket descriptors without responding.
+B) Host A enters CLOSED immediately; connection teardown completes when Host B sends a RST control packet.
+C) Host A enters SYN-RECEIVED; termination completes when Host B sends a SYN-ACK handshake frame.
+D) Host A enters LAST-ACK; termination completes when Host B issues a DHCP release request.
+E) Host A enters FIN-WAIT-1 then FIN-WAIT-2; termination completes when Host B sends a FIN and Host A responds with a final ACK before entering TIME-WAIT. *
+EXP: [Unverified: answer worked out by Claude, not given in the source] A goes FIN-WAIT-1 → FIN-WAIT-2; B's FIN and A's final ACK lead to TIME-WAIT.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A network administrator configures a boundary stateless packet-filtering firewall on a
+edge router. A rule is added to inspect incoming traffic on port 80. What network layer
+header information does this stateless packet filter inspect when evaluating incoming IP
+packets against its access control list?
+A) User authentication credentials and HTTP URL paths.
+B) Source and destination IP addresses, protocol type (TCP/UDP), and source/destination port numbers. *
+C) Dynamic TCP connection state tables and SYN-ACK sequence number history.
+D) Source and destination MAC addresses exclusively.
+E) Application layer payload contents, active HTTP session tokens, and SSL handshake signatures.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Stateless filters check IPs, protocol and ports.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Analyst is evaluating security solutions to protect a datacenter network. The
+organization wants a solution that not only monitors network traffic to detect
+suspicious signatures and anomalies, but can also actively drop malicious packets
+inline in real time before they reach target servers.
+Which system must be deployed inline?
+A) Intrusion Prevention System (IPS) deployed inline with traffic flow. *
+B) Honeypot trap system placed inside the demilitarized zone (DMZ).
+C) Network Tap monitor connected to a SIEM logging platform.
+D) Intrusion Detection System (IDS) operating via a mirror/SPAN port.
+E) Stateless Syslog collector with SNMP trap triggers.
+EXP: [Unverified: answer worked out by Claude, not given in the source] An inline IPS can drop packets in real time.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1

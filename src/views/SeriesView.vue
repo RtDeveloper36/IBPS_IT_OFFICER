@@ -45,7 +45,9 @@ const groups = computed(() => {
     return { s, rows, done: tests.filter((t) => t.subject === s.id).map(rowOf).filter((r) => r.tries > 0).length, total: tests.filter((t) => t.subject === s.id).length }
   }).filter((g) => g.total > 0)
 })
-const doneCount = computed(() => (idx.value?.tests ?? []).filter((t) => rowOf(t).tries > 0).length)
+const mainIds = computed(() => new Set(['mixed', ...app.subjects.map((s) => s.id)]))
+const mainTests = computed(() => (idx.value?.tests ?? []).filter((t) => mainIds.value.has(t.subject)))
+const doneCount = computed(() => mainTests.value.filter((t) => rowOf(t).tries > 0).length)
 const pct = (a: number, b: number) => (b ? Math.round((a / b) * 100) : 0)
 function toggle(id: string) { const s = new Set(closed.value); s.has(id) ? s.delete(id) : s.add(id); closed.value = s }
 
@@ -71,7 +73,7 @@ const dateLabel = (d: string | null) => (d ? fmtDate(new Date(d + 'T00:00:00').g
   <div class="space-y-6">
     <div>
       <h1 class="text-2xl sm:text-3xl font-bold tracking-tight flex items-center gap-2"><ClipboardList class="h-7 w-7 text-accent" />Test Series</h1>
-      <p class="muted mt-1" v-if="idx">{{ idx.tests.length }} tests · {{ idx.total }} questions · {{ doneCount }} attempted</p>
+      <p class="muted mt-1" v-if="idx">{{ mainTests.length }} tests · {{ mainTests.reduce((n, t) => n + t.count, 0) }} questions · {{ doneCount }} attempted</p>
     </div>
 
     <div class="card card-pad flex gap-3 text-sm">

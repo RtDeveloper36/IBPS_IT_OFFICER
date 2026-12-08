@@ -1,0 +1,282 @@
+TITLE: Professional Knowledge – DBMS & SQL – Test 3
+SUBJECT: pro-knowledge
+
+Q: A storage system contains six disks, each having 2 TB capacity. It is configured
+using RAID 6.
+What is the approximate usable storage capacity, ignoring formatting and overhead?
+A) 12 TB
+B) 10 TB
+C) 8 TB *
+D) 6 TB
+E) 4 TB
+EXP: [Unverified: answer worked out by Claude, not given in the source] RAID 6 loses two disks to parity: (6 − 2) × 2 TB = 8 TB.
+Source: IBPS RRB SO (IT) - Top 200 - Part 3
+
+Q: Consider a relation R(A, B, C, D) with the following functional dependencies:
+•   A→B
+•   B→C
+•   AC → D
+•   D→A
+Which of the following represents the complete set of candidate keys?
+A) A and D only *
+B) A, D and BC
+C) A, AB and D
+D) A, D and AC
+E) AB and BD only
+EXP: [Unverified: answer worked out by Claude, not given in the source] A+ and D+ cover all attributes; BC does not reach A, so the candidate keys are A and D.
+Source: IBPS RRB SO (IT) - Top 200 - Part 4
+
+Q: A database table is physically organized according to the values of a particular search
+key. The index is created on the same ordering field used for physical record storage.
+Which type of index is being described?
+A) Secondary Index
+B) Non-Clustered Index
+C) Clustered Index *
+D) Hash Index
+E) Bitmap Index
+EXP: [Unverified: answer worked out by Claude, not given in the source] An index on the physical ordering field is a clustered index.
+Source: IBPS RRB SO (IT) - Top 200 - Part 4
+
+Q: A banking database contains the following tables:
+• Customer(Customer\_ID, Customer\_Name)
+• Account(Account\_ID, Customer\_ID, Balance)
+The requirement is to display all customers, including those who do not have any bank
+account, along with their account details wherever available.
+Which SQL query is most appropriate?
+A) SELECT * FROM Customer C INNER JOIN Account A ON C.Customer_ID = A.Customer_ID;
+B) SELECT * FROM Customer C LEFT JOIN Account A ON C.Customer_ID = A.Customer_ID; *
+C) SELECT * FROM Customer C RIGHT JOIN Account A ON C.Customer_ID = A.Customer_ID;
+D) SELECT * FROM Customer C CROSS JOIN Account A;
+E) SELECT * FROM Customer C FULL JOIN Account A ON C.Customer_ID = A.Customer_ID;
+EXP: [Unverified: answer worked out by Claude, not given in the source] LEFT JOIN keeps all customers.
+Source: IBPS RRB SO (IT) - Top 200 - Part 4
+
+Q: Consider two relations:
+•   Table A contains 8 rows.
+•   Table B contains 6 rows.
+•   The join condition produces 4 matching row pairs.
+•   Two rows in Table A have no matching records in Table B.
+•   Three rows in Table B have no matching records in Table A.
+What will be the number of rows returned by a FULL OUTER JOIN?
+A) 4
+B) 6
+C) 7
+D) 9 *
+E) 11
+EXP: [Unverified: answer worked out by Claude, not given in the source] Full outer join = 4 matched + 2 unmatched A + 3 unmatched B = 9.
+Source: IBPS RRB SO (IT) - Top 200 - Part 4
+
+Q: Which of the following statements correctly describes the difference between
+COMMIT, ROLLBACK and SAVEPOINT?
+A) COMMIT creates a temporary checkpoint, while SAVEPOINT permanently stores changes.
+B) ROLLBACK permanently saves changes, while COMMIT reverses them.
+C) SAVEPOINT creates an intermediate point within a transaction to which partial rollback can be performed. *
+D) SAVEPOINT automatically commits all preceding SQL statements.
+E) ROLLBACK TO SAVEPOINT always terminates the entire transaction.
+EXP: [Unverified: answer worked out by Claude, not given in the source] SAVEPOINT marks a point for a partial rollback.
+Source: IBPS RRB SO (IT) - Top 200 - Part 4
+
+Q: Consider the following transaction:
+```
+START TRANSACTION;
+UPDATE Account SET Balance = Balance - 5000 WHERE Account_ID = 101;
+SAVEPOINT S1;
+UPDATE Account SET Balance = Balance + 5000 WHERE Account_ID = 102;
+ROLLBACK TO S1;
+COMMIT;
+```
+What will happen after execution, assuming all statements
+execute successfully?
+A) Both UPDATE operations will be rolled back.
+B) Both UPDATE operations will be committed.
+C) Only the first UPDATE operation will be committed. *
+D) Only the second UPDATE operation will be committed.
+E) The entire transaction will remain uncommitted.
+EXP: [Unverified: answer worked out by Claude, not given in the source] The rollback to S1 undoes only the second update; COMMIT saves the first.
+Source: IBPS RRB SO (IT) - Top 200 - Part 4
+
+Q: A bank's primary data center interconnects 6 core database servers using a full-
+mesh physical topology to eliminate single points of failure. If the bank adds 2 more
+core servers while maintaining the full-mesh topology, how many additional point-to-
+point links must be provisioned?
+A) 14 links
+B) 11 links
+C) 28 links
+D) 13 links *
+E) 15 links
+EXP: [Unverified: answer worked out by Claude, not given in the source] 8C2 − 6C2 = 28 − 15 = 13 links.
+Source: IBPS RRB SO (IT) - Top 200 - Part 5
+
+Q: A development team wants to represent classes such as Customer, Account and
+Transaction, along with their attributes, methods and relationships.
+Which UML diagram should be used?
+A) Sequence Diagram
+B) Use Case Diagram
+C) Class Diagram *
+D) Activity Diagram
+E) State Machine Diagram
+EXP: [Unverified: answer worked out by Claude, not given in the source] Classes, attributes and relationships go in a class diagram.
+Source: IBPS RRB SO (IT) - Top 200 - Part 5
+
+Q: An AI-based fraud detection model correctly identifies most fraudulent transactions
+but also incorrectly flags many genuine transactions as fraudulent.
+Which evaluation metric is particularly useful for understanding the proportion of flagged
+transactions that are actually fraudulent?
+A) Recall
+B) Precision *
+C) Accuracy only
+D) Mean Squared Error
+E) R-squared
+EXP: [Unverified: answer worked out by Claude, not given in the source] Precision = flagged items that are truly fraud.
+Source: IBPS RRB SO (IT) - Top 200 - Part 5
+
+Q: A database administrator executes the following commands:
+CREATE TABLE EMPLOYEE ( EMP\_ID INT PRIMARY KEY, NAME VARCHAR(50) );
+INSERT INTO EMPLOYEE VALUES (101, 'Rahul');
+ALTER TABLE EMPLOYEE ADD SALARY DECIMAL(10,2);
+UPDATE EMPLOYEE SET SALARY = 50000 WHERE EMP\_ID = 101;
+DROP TABLE EMPLOYEE;
+Which option correctly identifies the SQL command categories in the same order?
+A) DDL, DML, DDL, DML, DDL *
+B) DML, DDL, DML, DDL, DML
+C) DDL, DCL, DDL, TCL, DDL
+D) DML, DML, DDL, DCL, DDL
+E) DDL, DML, DML, DML, TCL
+EXP: [Unverified: answer worked out by Claude, not given in the source] CREATE DDL, INSERT DML, ALTER DDL, UPDATE DML, DROP DDL.
+Source: IBPS RRB SO (IT) - Top 200 - Part 6
+
+Q: A bank creates a view to provide customer service employees with access to customer
+names and account numbers without exposing sensitive customer information such as
+passwords and PINs.
+Which statement about views is CORRECT?
+A) A view always stores a separate physical copy of all the underlying table data.
+B) A view is a virtual table based on a SQL query and can be used to restrict access to selected columns. *
+C) A view automatically encrypts all columns of the underlying table.
+D) A view cannot be created using multiple tables.
+E) Deleting a view always deletes its underlying base table.
+EXP: [Unverified: answer worked out by Claude, not given in the source] A view is a virtual table that can restrict columns.
+Source: IBPS RRB SO (IT) - Top 200 - Part 6
+
+Q: Consider the relation EMPLOYEE(Emp\_ID, Email, Aadhaar\_No, Dept\_ID, Emp\_Name).
+The following constraints apply:
+•   Emp\_ID is unique and NOT NULL.
+•   Email is unique and NOT NULL.
+•   Aadhaar\_No is unique but may contain NULL values.
+•   Dept\_ID references DEPARTMENT(Dept\_ID).
+Which statement is correct?
+A) Emp_ID and Email are both candidate keys, and either can be selected as the primary key. *
+B) Emp_ID is the only super key, while Email is a foreign key.
+C) Aadhaar_No must be selected as the primary key because it is unique.
+D) Dept_ID is a candidate key because it references another relation.
+E) Emp_Name and Dept_ID together automatically form a candidate key.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Emp_ID and Email are unique and NOT NULL, so both are candidate keys.
+Source: IBPS RRB SO (IT) - Top 200 - Part 7
+
+Q: Two transactions execute as follows:
+```
+T1: Read(X)
+T1: Write(X)
+T2: Read(X)
+T2: Write(X)
+T1: Commit
+T2: Commit
+```
+Assume both transactions read the original value of X before
+either write occurs.
+Which issue is most likely if no suitable concurrency control is
+used?
+A) Dirty Read
+B) Lost Update *
+C) Phantom Read
+D) Referential Integrity Violation
+E) Durability Failure
+EXP: [Unverified: answer worked out by Claude, not given in the source] Both write based on the original X, so one update is lost.
+Source: IBPS RRB SO (IT) - Top 200 - Part 7
+
+Q: A database transaction successfully updates a customer's fixed deposit maturity
+amount and commits. Immediately afterward, a power failure occurs. When the database
+restarts, the updated maturity amount is still available.
+Which ACID property guarantees this behavior?
+A) Atomicity
+B) Consistency
+C) Isolation
+D) Durability *
+E) Concurrency Control
+EXP: [Unverified: answer worked out by Claude, not given in the source] Committed changes surviving a failure = durability.
+Source: IBPS RRB SO (IT) - Top 200 - Part 7
+
+Q: A banking organization develops an intelligent system that can perform only one
+specific task, such as detecting fraudulent credit card transactions.
+This system is an example of:
+A) Artificial General Intelligence
+B) Artificial Super Intelligence
+C) Narrow Artificial Intelligence *
+D) Strong Artificial Intelligence
+E) Human-level Intelligence
+EXP: [Unverified: answer worked out by Claude, not given in the source] A single-task AI is narrow AI.
+Source: IBPS RRB SO (IT) - Top 200 - Part 8
+
+Q: A banking system processes millions of digital payment transactions every second.
+The speed at which this data is generated and processed is associated with which Big
+Data characteristic?
+A) Volume
+B) Variety
+C) Velocity *
+D) Veracity
+E) Value
+EXP: [Unverified: answer worked out by Claude, not given in the source] Speed of data generation = velocity.
+Source: IBPS RRB SO (IT) - Top 200 - Part 8
+
+Q: A blockchain network requires participating nodes to agree on the validity and order of
+transactions before adding a new block. This process is known as:
+A) Data Mining
+B) Consensus Mechanism *
+C) Data Normalization
+D) Load Balancing
+E) Data Replication
+EXP: [Unverified: answer worked out by Claude, not given in the source] Agreement among nodes = consensus mechanism.
+Source: IBPS RRB SO (IT) - Top 200 - Part 8
+
+Q: Consider a database where the storage structure is changed from sequential file
+organization to B+ tree indexing without modifying the conceptual schema.
+Which type of data independence is demonstrated?
+A) Logical Data Independence
+B) Physical Data Independence *
+C) Structural Data Independence
+D) External Data Independence
+E) Procedural Data Independence
+EXP: [Unverified: answer worked out by Claude, not given in the source] Changing the physical storage structure (sequential file to B+ tree index) without changing the conceptual schema is physical data independence.
+Source: IBPS RRB SO (IT) - Top 200 - Part 9
+
+Q: A university maintains a STUDENT entity and a COURSE entity. A student can enroll
+in multiple courses, and each course can have multiple students. This relationship is:
+A) One-to-One
+B) One-to-Many
+C) Many-to-One
+D) Many-to-Many *
+E) Recursive relationship
+EXP: [Unverified: answer worked out by Claude, not given in the source] Each student takes many courses and each course has many students, so STUDENT–COURSE is a many-to-many relationship (resolved with an ENROLLMENT table).
+Source: IBPS RRB SO (IT) - Top 200 - Part 9
+
+Q: A relation has a composite primary key consisting of (Student\_ID, Course\_ID).
+An attribute Course\_Name depends only on Course\_ID.
+This dependency violates which normal form?
+A) 1NF
+B) 2NF *
+C) 3NF
+D) BCNF
+E) 4NF
+EXP: [Unverified: answer worked out by Claude, not given in the source] Course_Name depends on only part of the composite key (Course_ID): a partial dependency, which violates 2NF.
+Source: IBPS RRB SO (IT) - Top 200 - Part 9
+
+Q: Consider relation R(A, B, C) with functional dependencies:
+• A→B
+• B→C
+Which of the following is necessarily implied?
+A) C → A
+B) B → A
+C) A → C *
+D) C → B
+E) A and B are candidate keys
+EXP: [Unverified: answer worked out by Claude, not given in the source] By transitivity, A→B and B→C give A→C (Armstrong's axioms).
+Source: IBPS RRB SO (IT) - Top 200 - Part 9

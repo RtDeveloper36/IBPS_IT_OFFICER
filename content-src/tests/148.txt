@@ -1,0 +1,286 @@
+TITLE: Professional Knowledge – DBMS & SQL – Test 6
+SUBJECT: pro-knowledge
+
+Q: A database represents records as nodes connected through multiple links, allowing
+one record to have multiple parent records.
+Which data model best represents this structure?
+A) Hierarchical model
+B) Relational model
+C) Network model *
+D) Entity-Relationship model
+E) Object-oriented model
+EXP: [Unverified: answer worked out by Claude, not given in the source] Records with multiple parents form the network model.
+Source: IBPS SO IT 2026MAINS - YT-DBMS
+
+Q: Suppose:
+CUSTOMER(Customer\_ID, Name)
+ORDERS(Order\_ID, Customer\_ID)
+A bank wants a report containing all customers, including customers who have never
+placed an order.
+Which join is most appropriate?
+A) INNER JOIN
+B) CROSS JOIN
+C) FULL OUTER JOIN
+D) LEFT OUTER JOIN with CUSTOMER on the left *
+E) RIGHT OUTER JOIN with ORDERS on the right only
+EXP: [Unverified: answer worked out by Claude, not given in the source] LEFT OUTER JOIN with CUSTOMER on the left keeps customers without orders.
+Source: IBPS SO IT 2026MAINS - YT-DBMS
+
+Q: A banking application frequently executes the following query:
+Find all transactions where Transaction\_Amount is between ₹50,000 and ₹1,00,000.
+Which indexing technique is generally more suitable for efficient range queries?
+A) Static hashing
+B) B+ Tree indexing *
+C) Direct file organization only
+D) Random heap organization
+E) Simple hash function with buckets only
+EXP: [Unverified: answer worked out by Claude, not given in the source] B+ trees support efficient range queries.
+Source: IBPS SO IT 2026MAINS - YT-DBMS
+
+Q: An analytics team wants to write a query to list departments (DeptID) where the total
+salary expenditure of employees earning over $50,000 exceeds $500,000.
+Which SQL query correctly implements this logic without syntax or logical errors?
+A) SELECT DeptID, SUM(Salary) FROM Employees HAVING SUM(Salary) > 500000 AND Salary > 50000;
+B) SELECT DeptID, SUM(Salary) FROM Employees WHERE Salary > 50000 GROUP BY DeptID HAVING SUM(Salary) > 500000; *
+C) SELECT DeptID, SUM(Salary) FROM Employees WHERE SUM(Salary) > 500000 GROUP BY DeptID HAVING Salary > 50000;
+D) SELECT DeptID, SUM(Salary) FROM Employees GROUP BY DeptID WHERE Salary > 50000 AND SUM(Salary) > 500000;
+E) SELECT DeptID, SUM(Salary) FROM Employees GROUP BY DeptID WHERE Salary > 50000 AND SUM(Salary) > 500000;
+EXP: [Unverified: answer worked out by Claude, not given in the source] Filter rows with WHERE, group, then filter groups with HAVING.
+Source: IBPS SO IT 2026MAINS - YT-DBMS
+
+Q: Consider:
+SELECT Name FROM EMPLOYEE E WHERE Salary > ( SELECT AVG(Salary) FROM
+EMPLOYEE WHERE Dept\_ID = E.Dept\_ID );
+What is the purpose of this query?
+A) Finds employees earning above the company-wide average
+B) Finds employees earning above the average salary of their own department *
+C) Finds the highest-paid employee in each department
+D) Finds departments with above-average salaries
+E) Finds employees with duplicate salaries
+EXP: [Unverified: answer worked out by Claude, not given in the source] The correlated subquery compares each salary with that employee's department average.
+Source: IBPS SO IT 2026MAINS - YT-DBMS
+
+Q: A table Accounts has a column TxnFee containing 5 rows with values: 100, 200, 300,
+NULL, and 0.
+What are the outputs returned by COUNT(\*), COUNT(TxnFee), and AVG(TxnFee)
+respectively?
+A) COUNT(*) = 5, COUNT(TxnFee) = 5, AVG(TxnFee) = 120
+B) COUNT(*) = 5, COUNT(TxnFee) = 4, AVG(TxnFee) = 150 *
+C) COUNT(*) = 4, COUNT(TxnFee) = 4, AVG(TxnFee) = 150
+D) COUNT(*) = 5, COUNT(TxnFee) = 4, AVG(TxnFee) = 120
+E) COUNT(*) = 4, COUNT(TxnFee) = 5, AVG(TxnFee) = 200
+EXP: [Unverified: answer worked out by Claude, not given in the source] COUNT(*) = 5, COUNT(TxnFee) = 4, AVG = 600/4 = 150.
+Source: IBPS SO IT 2026MAINS - YT-DBMS
+
+Q: A physical table contains 100,000 records distributed across 1,000 disk blocks (100
+records per block). The table is physically ordered on its candidate key column
+AccountNo. A database engineer constructs an index that contains exactly one index
+entry for each disk block.
+Which type of index structure is this, and how many index entries does it contain?
+A) Dense Index with 100,000 entries
+B) Sparse Index with 1,000 entries *
+C) Dense Index with 1,000 entries
+D) Secondary Index with 100,000 entries
+E) Dynamic Hash Index with 10,000 entries
+EXP: [Unverified: answer worked out by Claude, not given in the source] One entry per block on an ordered file is a sparse index with 1,000 entries.
+Source: IBPS SO IT 2026MAINS - YT-DBMS
+
+Q: Consider relation:
+RESULT(Student\_ID, Subject\_ID, Marks, Student\_Name)
+Primary Key = (Student\_ID, Subject\_ID)
+Functional dependencies:
+•Student\_ID → Student\_Name
+•(Student\_ID, Subject\_ID) → Marks
+Which attribute is fully functionally dependent on the complete primary key?
+A) Student_Name
+B) Student_ID
+C) Subject_ID
+D) Marks *
+E) None of the above
+EXP: [Unverified: answer worked out by Claude, not given in the source] Marks depends on the whole key (Student_ID, Subject_ID).
+Source: IBPS SO IT 2026MAINS - YT-DBMS
+
+Q: Consider:
+R(A, B, C, D, E)
+Primary Key = (A, B)
+Functional dependencies:
+•A → C
+•B → D
+•(A, B) → E
+Assuming R is in 1NF, which statement is correct?
+A) R is in 2NF because E depends on the full key
+B) R violates 2NF because C and D have partial dependencies *
+C) R violates only 3NF
+D) R is in BCNF
+E) R has only transitive dependencies
+EXP: [Unverified: answer worked out by Claude, not given in the source] C and D depend on parts of the key (partial dependencies), so 2NF is violated.
+Source: IBPS SO IT 2026MAINS - YT-DBMS
+
+Q: Consider:
+ACCOUNT(Account\_No PRIMARY KEY, Balance)
+The database has a constraint:
+Balance >= 0
+A transaction attempts to withdraw ₹50,000 from an account whose balance is only
+₹20,000. Assuming the DBMS correctly enforces the constraint, the transaction cannot
+leave the database in a state where the balance is negative.
+Which ACID property is primarily involved?
+A) Atomicity
+B) Consistency *
+C) Isolation
+D) Durability
+E) Availability
+EXP: [Unverified: answer worked out by Claude, not given in the source] Keeping the Balance >= 0 constraint valid is the consistency property.
+Source: IBPS SO IT 2026MAINS - YT-DBMS
+
+Q: Two transactions execute concurrently:
+T1: Updates the balance of Account A.
+T2: Reads the balance of Account A before T1 commits.
+If T2 reads the value written by T1 even though T1 later rolls back, which isolation-related
+problem has occurred?
+A) Lost update
+B) Dirty read *
+C) Deadlock
+D) Phantom read
+E) Cascading commit
+EXP: [Unverified: answer worked out by Claude, not given in the source] Reading uncommitted data that is rolled back is a dirty read.
+Source: IBPS SO IT 2026MAINS - YT-DBMS
+
+Q: A database administrator creates a new table called CUSTOMER, modifies its
+structure to add an Email column, and later removes the table completely.
+Which sequence of SQL command categories is involved?
+A) DML → DML → DML
+B) DDL → DDL → DDL *
+C) DCL → DDL → DML
+D) DML → DCL → TCL
+E) TCL → DDL → DCL
+EXP: [Unverified: answer worked out by Claude, not given in the source] CREATE, ALTER and DROP are all DDL.
+Source: IBPS SO IT 2026MAINS - YT-DBMS
+
+Q: Consider:
+CREATE TABLE EMPLOYEE (
+Emp\_ID INT PRIMARY KEY, Emp\_Name VARCHAR(50) NOT NULL,
+Age INT CHECK (Age >= 18),
+Email VARCHAR(100) UNIQUE,
+Department VARCHAR(30) DEFAULT 'IT'
+);
+Which statement is correct?
+A) Emp_Name can always contain NULL because NOT NULL applies only to primary keys
+B) Multiple employees can have the same Email value
+C) An employee with Age = 16 can be inserted successfully
+D) If Department is omitted during insertion, the default value may be used *
+E) Emp_ID can contain NULL because UNIQUE allows NULL
+EXP: [Unverified: answer worked out by Claude, not given in the source] If Department is omitted, the DEFAULT 'IT' is used.
+Source: IBPS SO IT 2026MAINS - YT-DBMS
+
+Q: Consider:
+DELETE FROM EMPLOYEE WHERE Emp\_ID = 105; ROLLBACK;
+Assuming the DELETE occurred within the current transaction and no commit intervened,
+what should happen?
+A) Employee 105 remains deleted permanently
+B) Employee 105 is restored *
+C) The EMPLOYEE table is dropped
+D) All employees are restored regardless of earlier operations
+E) The DELETE privilege is revoked
+EXP: [Unverified: answer worked out by Claude, not given in the source] ROLLBACK undoes the uncommitted DELETE.
+Source: IBPS SO IT 2026MAINS - YT-DBMS
+
+Q: A relation contains attributes:
+R(A, B, C, D, E)
+with functional dependencies:
+A→B
+B→C
+A→D
+D→E
+Which of the following is definitely a super key?
+A) {B}
+B) {D}
+C) {A} *
+D) {B, C}
+E) {C, D}
+EXP: [Unverified: answer worked out by Claude, not given in the source] A determines B, C, D and E, so {A} is a superkey.
+Source: IBPS SO IT 2026MAINS - YT-DBMS
+
+Q: Suppose the following relation exists:
+STUDENT(Student\_ID, Name, Email)
+Student\_ID is the primary key.
+Which situation violates entity integrity?
+A) Two students have the same city.
+B) Two students have the same department.
+C) Student_ID is NULL for one student. *
+D) Email contains a duplicate value.
+E) Name contains NULL.
+EXP: [Unverified: answer worked out by Claude, not given in the source] A NULL primary key breaks entity integrity.
+Source: IBPS SO IT 2026MAINS - YT-DBMS
+
+Q: Which of the following is the BEST example of a simple attribute?
+A) Address → Street, City, State
+B) Name → First_Name, Last_Name
+C) Date_of_Birth *
+D) Phone_Numbers = {P1, P2, P3}
+E) Age derived from Date_of_Birth
+EXP: [Unverified: answer worked out by Claude, not given in the source] Date_of_Birth is a simple (atomic, stored) attribute.
+Source: IBPS SO IT 2026MAINS - YT-DBMS
+
+Q: Consider:
+R(A, B, C, D)
+Candidate key = (A, B)
+Functional dependencies:
+•A → C
+•(A, B) → D
+Assume all attributes contain atomic values.
+What is the highest normal form satisfied by R?
+A) UNF
+B) 1NF *
+C) 2NF
+D) 3NF
+E) BCNF
+EXP: [Unverified: answer worked out by Claude, not given in the source] A → C is a partial dependency, so R is only in 1NF.
+Source: IBPS SO IT 2026MAINS - YT-DBMS
+
+Q: Consider:
+SELECT Name FROM Employee WHERE Dept\_ID IN (SELECT Dept\_ID FROM Department
+WHERE Location = 'Mumbai');
+What does the query retrieve?
+A) Employees whose names contain Mumbai.
+B) Employees working in departments located in Mumbai. *
+C) All departments located in Mumbai.
+D) Employees whose salary equals Mumbai's average salary.
+E) Only employees without departments.
+EXP: [Unverified: answer worked out by Claude, not given in the source] The subquery returns the Mumbai department IDs, so the query lists employees working in those departments.
+Source: IBPS RRB SO IT - DBMS
+
+Q: Assume a table is physically ordered according to its primary key Emp\_ID.
+An index is created on Email, which is not the field determining the physical ordering.
+What type of index is this generally considered?
+A) Primary index
+B) Secondary index *
+C) Clustering index
+D) Hash bucket
+E) Root index
+EXP: [Unverified: answer worked out by Claude, not given in the source] An index on a field that does not determine the physical order is a secondary (non-clustering) index.
+Source: IBPS RRB SO IT - DBMS
+
+Q: A table EMPLOYEE is defined as:
+CREATE TABLE EMPLOYEE ( Emp\_ID INT PRIMARY KEY, Name VARCHAR(50), Salary
+DECIMAL(10,2) );
+Which statement correctly adds a new column Department to the existing table?
+A) UPDATE EMPLOYEE ADD Department VARCHAR(30);
+B) ALTER EMPLOYEE ADD Department VARCHAR(30);
+C) ALTER TABLE EMPLOYEE ADD Department VARCHAR(30); *
+D) MODIFY TABLE EMPLOYEE ADD Department VARCHAR(30);
+E) INSERT INTO EMPLOYEE ADD Department VARCHAR(30);
+EXP: [Unverified: answer worked out by Claude, not given in the source] ALTER TABLE ... ADD column is the correct DDL to add a column.
+Source: IBPS RRB SO IT - DBMS
+
+Q: A database administrator executes:
+GRANT SELECT, UPDATE ON Accounts TO Analyst;
+Later:
+REVOKE UPDATE ON Accounts FROM Analyst;
+What privilege does Analyst retain, assuming no other grants exist?
+A) Only UPDATE
+B) SELECT and UPDATE
+C) Only SELECT *
+D) No privileges
+E) INSERT and SELECT
+EXP: [Unverified: answer worked out by Claude, not given in the source] Revoking UPDATE leaves only the SELECT privilege.
+Source: IBPS RRB SO IT - DBMS

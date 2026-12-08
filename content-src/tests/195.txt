@@ -1,0 +1,245 @@
+TITLE: Professional Knowledge – Emerging Technologies – Test 4
+SUBJECT: pro-knowledge
+
+Q: A machine learning model is trained to detect fraudulent transactions. It achieves 99.8%
+accuracy on the training dataset but only 72% accuracy on a separate test dataset. Further
+analysis indicates that the model has learned highly specific patterns and noise present in
+the training records.
+Which issue is most likely affecting the model?
+A) Underfitting, because the model has failed to learn enough patterns from the training dataset.
+B) Data normalization, because scaling features always reduces test accuracy.
+C) Reinforcement learning, because the model does not receive enough rewards.
+D) Overfitting, because the model has learned training-specific patterns that do not generalize well to unseen data. *
+E) Clustering, because the model is grouping transactions instead of predicting their labels.
+EXP: [Unverified: answer worked out by Claude, not given in the source] High training accuracy but poor test accuracy is overfitting.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Emerging Technologies
+
+Q: A large banking organization processes millions of transactions every hour. Its systems receive
+structured transaction records, semi-structured application logs and unstructured customer
+communications. Some incoming information is delayed or inaccurate, and the bank wants to extract
+meaningful business insights from the data.
+Which of the following correctly represents the 5 Vs of Big Data?
+A) Volume—data speed; Velocity—data size; Variety—data accuracy; Veracity—business benefit; Value—data formats.
+B) Volume—data accuracy; Velocity—data formats; Variety—data size; Veracity—processing speed; Value— data duplication.
+C) Volume—data size; Velocity—data speed; Variety—data formats; Veracity—data trustworthiness; Value— useful insights and business benefit. *
+D) Volume—data size; Velocity—data accuracy; Variety—business benefit; Veracity—data formats; Value— processing speed.
+E) Volume—data formats; Velocity—data duplication; Variety—data accuracy; Veracity—data size; Value—data speed.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Volume = size, Velocity = speed, Variety = formats, Veracity = trustworthiness, Value = useful insight.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Emerging Technologies
+
+Q: A consortium of banks is planning to implement a shared blockchain-based platform
+for recording interbank transactions. Each participating bank maintains a copy of the
+ledger, and authorized participants can verify transactions without relying on a single
+central database administrator.
+Which of the following best describes the fundamental characteristic of this
+architecture?
+A) Centralized database management, in which a single bank controls every transaction record.
+B) Distributed ledger technology, in which participating nodes maintain and synchronize copies of a shared transaction history according to agreed rules. *
+C) Public-key encryption, in which every transaction must be encrypted using the same secret key.
+D) Data warehousing, in which transaction information is consolidated exclusively for historical reporting.
+E) Traditional file replication, in which multiple copies exist but no mechanism is provided for coordinating ledger updates.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Each node keeps a synchronised copy of a shared ledger: distributed ledger technology.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Emerging Technologies
+
+Q: A bank deploys smart ATMs equipped with sensors that monitor cash levels,
+temperature, door status, power supply and physical tampering. The sensors continuously
+collect operational information and transmit it to a centralized monitoring platform. The
+platform analyzes the incoming data and generates alerts for maintenance teams.
+Which of the following correctly represents the basic IoT architecture in this scenario?
+A) Sensors collect data, the monitoring platform physically detects ATM conditions, and actuators exclusively store historical records.
+B) The cloud platform acts as the only sensor, while the physical ATM functions solely as a data storage device.
+C) Sensors directly replace the network layer, and the monitoring platform operates without receiving data from the devices.
+D) Sensors collect physical measurements, a communication network transmits the data, and a processing or application layer analyzes it and provides monitoring services. *
+E) The application layer collects physical measurements directly without sensors or communication infrastructure.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Sensors (perception), network (transmission) and processing/application layers.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Emerging Technologies
+
+Q: A bank introduces a contactless payment system in which a customer taps a
+compatible card or mobile device near a payment terminal. The terminal communicates
+with the payment instrument over a very short distance to initiate a transaction.
+Which technology is most commonly associated with this short-range contactless
+communication?
+A) Long Range Wide Area Network (LoRaWAN)
+B) Near Field Communication (NFC) *
+C) Simple Mail Transfer Protocol (SMTP)
+D) Border Gateway Protocol (BGP)
+E) File Transfer Protocol (FTP)
+EXP: [Unverified: answer worked out by Claude, not given in the source] Tap-to-pay uses NFC.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Emerging Technologies
+
+Q: Artificial Narrow Intelligence (ANI) differs fundamentally from Artificial General
+Intelligence (AGI) because ANI:
+A) Requires deterministic rules rather than statistical probabilities.
+B) Operates without human-annotated data in all training phases.
+C) Cannot process unstructured data like audio, text, or video.
+D) Is constrained to domain-specific contextual task execution. *
+E) Lacks the ability to utilize machine learning or neural networks.
+EXP: [Unverified: answer worked out by Claude, not given in the source] ANI is limited to specific tasks.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Emerging Technologies
+
+Q: Handling a mix of traditional relational tables, unstructured customer service audio
+calls, and semi-structured JSON logs exemplifies which Big Data dimension?
+A) Validity
+B) Volume
+C) Velocity
+D) Variety *
+E) Veracity
+EXP: [Unverified: answer worked out by Claude, not given in the source] Mixing structured, semi-structured and unstructured data is Variety.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Emerging Technologies
+
+Q: In a 3-layer Internet of Things (IoT) architecture, what primary task is performed at the
+Perception Layer?
+A) Routing encrypted data packets across WAN network backbones.
+B) Rendering graphical dashboard analytics to bank branch managers.
+C) Storing enterprise relational data in centralized database clusters.
+D) Collecting physical-world parameters through sensors and actuators. *
+E) Compiling source code for machine learning model inference.
+EXP: [Unverified: answer worked out by Claude, not given in the source] The perception layer senses the physical world through sensors and actuators.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Emerging Technologies
+
+Q: Which of the following algorithms is specifically an Unsupervised Machine
+Learning method used for grouping unlabeled data?
+A) Support Vector Machine (SVM)
+B) k-Means Clustering *
+C) Logistic Regression
+D) Linear Regression
+E) Decision Tree Classifier
+EXP: [Unverified: answer worked out by Claude, not given in the source] k-means clustering is unsupervised.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Emerging Technologies
+
+Q: What is the primary operational advantage of using a Distributed Ledger
+(Blockchain) over a Traditional Centralized Database in interbank settlement systems?
+A) Complete removal of cryptographic signatures and key pairs.
+B) Ability to silently modify historical transaction records without consensus.
+C) Zero network bandwidth requirement for multi-region replication.
+D) Infinitely higher transaction throughput speed than centralized SQL databases.
+E) Elimination of a single point of failure and single trusted central clearinghouse. *
+EXP: [Unverified: answer worked out by Claude, not given in the source] A distributed ledger removes the single point of failure and central clearing authority.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Emerging Technologies
+
+Q: Consider the following statements regarding Artificial Intelligence (AI):
+1. Narrow AI can outperform humans in certain specialized tasks without possessing general
+human-level intelligence.
+2. The Turing Test directly measures whether a machine is conscious.
+3. Expert systems commonly represent domain knowledge using rules and facts.
+4. Every machine-learning system is an expert system based on explicitly programmed IF–
+THEN rules.
+Which of the following combinations of statements is correct?
+A) Only 1 and 2
+B) Only 2 and 4
+C) Only 1 and 3 *
+D) Only 1, 3 and 4
+E) 1, 2, 3 and 4
+EXP: [Unverified: answer worked out by Claude, not given in the source] 1 and 3 are true; the Turing Test does not measure consciousness, and ML is not rule-based expert systems.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 4 (1)
+
+Q: Which of the following correctly matches the cloud service model with its example?
+A) AWS EC2 – SaaS
+B) Google App Engine – PaaS *
+C) Salesforce – IaaS
+D) AWS EC2 – PaaS
+E) Salesforce – IaaS
+EXP: [Unverified: answer worked out by Claude, not given in the source] Google App Engine is PaaS.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A banking expert system uses predefined IF–THEN rules and domain-specific
+knowledge to assess whether a loan applicant meets specified eligibility conditions.
+Which component primarily stores the domain-specific facts and rules?
+A) Inference Engine
+B) Knowledge Base *
+C) User Interface
+D) Compiler
+E) Operating System Kernel
+EXP: [Unverified: answer worked out by Claude, not given in the source] The knowledge base stores the facts and rules.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Which option correctly represents the responsibility of the customer in the three
+major cloud service models?
+A) IaaS – Manage physical servers; PaaS – Manage networking hardware; SaaS – Manage hypervisor.
+B) IaaS – Manage OS and applications; PaaS – Manage application code and data; SaaS – Use the provider's application. *
+C) IaaS – Manage only data; PaaS – Manage physical servers; SaaS – Manage operating systems.
+D) IaaS – Manage applications only; PaaS – Manage physical storage; SaaS – Manage networking.
+E) IaaS, PaaS and SaaS require customers to manage all infrastructure components.
+EXP: [Unverified: answer worked out by Claude, not given in the source] IaaS: OS and apps; PaaS: code and data; SaaS: just use the app.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A bank wants to introduce an AI-powered chatbot. However, management is uncertain
+about the interface, expected features and interaction flow. Developers create an initial
+working version and demonstrate it to bank employees to gather feedback before
+developing the final system.
+Which model is being used?
+A) Waterfall
+B) Prototyping *
+C) V-Model
+D) Big Bang
+E) Formal Methods
+EXP: [Unverified: answer worked out by Claude, not given in the source] A working model shown for feedback = prototyping.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Several public sector banks collaborate to establish a shared cloud infrastructure.
+All participating banks have similar regulatory, security and compliance requirements.
+The infrastructure is accessible only to these participating organizations.
+Which deployment model is most suitable?
+A) Public Cloud
+B) Private Cloud
+C) Community Cloud *
+D) Hybrid Cloud
+E) Multi-Cloud
+EXP: [Unverified: answer worked out by Claude, not given in the source] Shared by organisations with common requirements = community cloud.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A banking chatbot is designed specifically to answer questions about account balance,
+loan eligibility and transaction status. It cannot independently perform unrelated
+intellectual tasks.
+Which type of AI does it represent?
+A) Artificial General Intelligence
+B) Artificial Superintelligence
+C) Narrow AI *
+D) Strong AI
+E) Human-level universal intelligence
+EXP: [Unverified: answer worked out by Claude, not given in the source] A task-specific chatbot is narrow AI.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A group of banks wants to maintain a shared ledger for trade finance transactions.
+Only approved banks should be allowed to participate in the network. Which
+blockchain type is most appropriate?
+A) Public blockchain
+B) Private or permissioned blockchain *
+C) Open public blockchain without access restrictions
+D) Traditional standalone text file
+E) Peer-to-peer file-sharing network without access control
+EXP: [Unverified: answer worked out by Claude, not given in the source] Approved participants only = permissioned/consortium blockchain.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Which of the following is a potential application of blockchain technology in banking?
+A) Eliminating the need for all banking regulations
+B) Improving transparency and traceability in trade finance transactions *
+C) Increasing monitor refresh rates
+D) Replacing every operating system
+E) Automatically guaranteeing that all submitted data is correct
+EXP: [Unverified: answer worked out by Claude, not given in the source] Blockchain improves trade-finance transparency.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Which AWS service allows users to create an isolated virtual network in the AWS cloud?
+A) Amazon S3
+B) Amazon VPC *
+C) Amazon CloudFront
+D) AWS Lambda
+E) Amazon Route 53
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: A Kubernetes cluster must automatically increase the number of application pods when CPU utilization exceeds a threshold. Which component is responsible?
+A) kubelet
+B) Horizontal Pod Autoscaler *
+C) kube-proxy
+D) etcd
+E) Container Runtime Interface
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: Which platform is associated with VMware for managing virtualized infrastructure and virtual machines?
+A) Hyper-V
+B) vSphere *
+C) V Machine
+D) KVM
+E) Compose
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)

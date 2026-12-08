@@ -1,0 +1,305 @@
+TITLE: Professional Knowledge – Network Security & Cryptography – Test 1
+SUBJECT: pro-knowledge
+
+Q: A security administrator wants a firewall that acts as an intermediary between
+internal clients and external servers, potentially inspecting application-level requests
+rather than simply forwarding packets.
+Which firewall type best matches this requirement?
+A) Packet-filtering firewall
+B) Proxy/Application-level firewall *
+C) Repeater
+D) Hub
+E) Stateless router
+EXP: [Unverified: answer worked out by Claude, not given in the source] A proxy/application-level firewall mediates and inspects application requests.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A malicious program can independently replicate itself across a network
+without requiring a host program.
+Which type of malware is being described?
+A) Trojan Horse
+B) Worm *
+C) Spyware
+D) Adware
+E) Ransomware
+EXP: [Unverified: answer worked out by Claude, not given in the source] A worm self-replicates across networks without a host program.
+Source: IBPS RRB SCALE-2-3 YT - 2026 PYQs
+
+Q: A company wants to protect confidential data even if an unauthorized person intercepts
+the transmitted information.
+Which security technique converts plaintext into an unreadable form?
+A) Hashing
+B) Encryption *
+C) Authentication
+D) Authorization
+E) Auditing
+EXP: [Unverified: answer worked out by Claude, not given in the source] Encryption converts plaintext into unreadable ciphertext.
+Source: IBPS RRB SCALE-2-3 YT - 2026 PYQs
+
+Q: What is a major advantage of SSH key-based authentication over password-based
+authentication?
+A) SSH keys require shorter passwords
+B) SSH keys use cryptographic key pairs and are generally more secure *
+C) SSH keys do not require a username
+D) SSH keys work only on Windows
+E) SSH keys do not require encryption
+EXP: [Unverified: answer worked out by Claude, not given in the source] Key pairs use public-key cryptography and resist brute force and phishing better than passwords.
+Source: IBPS RRB SO IT - PYQs
+
+Q: A bank wants to send a confidential message from Branch A to Branch B using RSA.
+Branch A already knows Branch B's authentic public key, while Branch B keeps its private
+key securely stored.
+Branch A encrypts the plaintext before transmission.
+Which sequence correctly represents the process?
+A) Branch A encrypts using its own private key, and Branch B decrypts using Branch A's public key
+B) Branch A encrypts using Branch B's public key, and Branch B decrypts using Branch B's private key *
+C) Branch A encrypts using Branch B's private key, and Branch B decrypts using Branch A's public key
+D) Branch A encrypts using its own public key, and Branch B decrypts using Branch A's private key
+E) Branch A hashes using Branch B's public key, and Branch B reverses the hash using its private key
+EXP: [Unverified: answer worked out by Claude, not given in the source] Encrypt with the recipient's public key; only the recipient's private key decrypts.
+Source: IBPS SO IT 2026MAINS - YT-Network Security
+
+Q: An attacker discovers two different messages:
+Message A ≠ Message B
+but:
+Hash(Message A) = Hash(Message B)
+Which property of a cryptographic hash function has been compromised?
+A) Preimage resistance
+B) Confidentiality
+C) Collision resistance *
+D) Availability
+E) Authentication
+EXP: [Unverified: answer worked out by Claude, not given in the source] Two different inputs with the same hash break collision resistance.
+Source: IBPS SO IT 2026MAINS - YT-Network Security
+
+Q: An enterprise architecture team is designing a bulk data transmission protocol. Which
+approach represents the correct implementation of a hybrid cryptosystem for optimized
+performance and security?
+A) Encrypt data with RSA private key; encrypt RSA public key with AES.
+B) Hash data using SHA-256; encrypt hash with symmetric key.
+C) Encrypt data with RSA public key; hash secret key with AES.
+D) Encrypt data with AES secret key; encrypt AES secret key with RSA public key. *
+E) Encrypt data with AES private key; encrypt AES key with DES public key.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Encrypt the bulk data with AES and send the AES key encrypted with the recipient's RSA public key.
+Source: IBPS SO IT 2026MAINS - YT-Network Security
+
+Q: A bank needs to satisfy two separate requirements:
+1.Customer transaction data must remain confidential during storage.
+2.A downloaded software update must be checked for accidental or malicious modification.
+Which combination is MOST appropriate?
+A) SHA-256 for confidentiality and DES for integrity
+B) AES for confidentiality and a secure cryptographic hash for integrity checking *
+C) MD5 for confidentiality and RSA for integrity only
+D) SHA-256 for both confidentiality and encryption
+E) AES for hashing and MD5 for encryption
+EXP: [Unverified: answer worked out by Claude, not given in the source] AES gives confidentiality; a secure hash checks integrity.
+Source: IBPS SO IT 2026MAINS - YT-Network Security
+
+Q: User Alice sends a digitally signed document to Bob. Which set of cryptographic
+guarantees does Bob achieve upon successful verification of Alice's signature using
+her public key?
+A) Encryption, Tokenization, and High Availability
+B) Privacy, Authorization, and Session Management
+C) Confidentiality, Anonymity, and Redundancy
+D) Authenticity, Integrity, and Non-Repudiation *
+E) Confidentiality, Availability, and Authorization
+EXP: [Unverified: answer worked out by Claude, not given in the source] A verified signature gives authenticity, integrity and non-repudiation.
+Source: IBPS SO IT 2026MAINS - YT-Network Security
+
+Q: A candidate is given the following statements:
+1.AES uses a 128-bit block size.
+2.AES-256 uses a 256-bit key.
+3.DES uses a 64-bit block size.
+4.DES has an effective 64-bit key because the key is represented in 64 bits.
+5.3DES retains DES's 64-bit block size.
+Which statements are correct?
+A) 1, 2 and 3 only
+B) 1, 2, 3 and 5 only *
+C) 2, 4 and 5 only
+D) 1, 3, 4 and 5 only
+E) All five
+EXP: [Unverified: answer worked out by Claude, not given in the source] 1, 2, 3 and 5 are true; DES's effective key is 56 bits, not 64.
+Source: IBPS SO IT 2026MAINS - YT-Network Security
+
+Q: A network engineer wants to configure firewall rules to secure a corporate intranet.
+Following security best practices, what rule should be placed at the very bottom of the
+firewall rule base?
+A) Allow Port 80 and 443
+B) Explicit Allow ICMP Ping
+C) Implicit Allow Any Any
+D) Implicit Deny All *
+E) Bypass State Tracking for UDP
+EXP: [Unverified: answer worked out by Claude, not given in the source] The last rule should be deny all.
+Source: IBPS SO IT 2026MAINS - YT-Network Security
+
+Q: A bank's security audit finds:
+•DES for database encryption
+•3DES for VPN encryption
+•MD5 for file integrity
+•SHA-1 for digital-signature hashing
+The bank wants to modernize its security architecture.
+Which migration strategy is MOST appropriate conceptually?
+A) Keep DES but increase parity bits; replace SHA-1 with MD5
+B) Replace every algorithm with RSA
+C) Replace AES with DES and MD5 with 3DES
+D) Replace all encryption with SHA-512
+E) Replace DES/3DES with AES and replace MD5/SHA-1 with modern cryptographic schemes *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Replace DES/3DES with AES and MD5/SHA-1 with modern hashes (e.g. SHA-256/SHA-3).
+Source: IBPS SO IT 2026MAINS - YT-Network Security
+
+Q: An organization is choosing a VPN solution for remote workforce access using web
+browsers without installing client software on end-user devices.
+Which technology best fulfills this requirement?
+A) SSL/TLS Clientless Web VPN *
+B) PPTP Remote Access VPN
+C) GRE Tunnel over IPv6
+D) L2TP/IPsec Full-Tunnel Client
+E) IPsec Site-to-Site VPN
+EXP: [Unverified: answer worked out by Claude, not given in the source] A clientless SSL/TLS VPN works from a browser with no client install.
+Source: IBPS SO IT 2026MAINS - YT-Network Security
+
+Q: A web application establishes a secure communication session with a client.
+Asymmetric cryptography is used initially, and symmetric encryption is used for the
+actual bulk data transfer.
+What is the PRIMARY reason for this design?
+A) Symmetric encryption provides non-repudiation
+B) Asymmetric encryption is faster for bulk data
+C) Symmetric encryption is computationally efficient for bulk data *
+D) Asymmetric encryption does not require keys
+E) Hashing is not supported by symmetric encryption
+EXP: [Unverified: answer worked out by Claude, not given in the source] Symmetric encryption is much faster for bulk data.
+Source: IBPS SO IT 2026MAINS - YT-Network Security
+
+Q: A banking application encrypts customer transaction records using AES-256. During a
+security audit, a junior administrator states:
+“Because AES-256 is being used, every plaintext block is 256 bits and every ciphertext
+block is also 256 bits.”
+The senior security engineer rejects this statement.
+Which option BEST explains why?
+A) AES-256 uses a 128-bit key and a 256-bit block
+B) AES-256 uses a 256-bit key and a 256-bit block
+C) AES-256 uses a 256-bit key but operates on a fixed 128-bit block size *
+D) AES-256 uses a variable block size depending on the key length
+E) AES-256 is a hashing algorithm and therefore does not have a block size
+EXP: [Unverified: answer worked out by Claude, not given in the source] AES always uses 128-bit blocks; the 256 refers to the key length.
+Source: IBPS SO IT 2026MAINS - YT-Network Security
+
+Q: A firewall allows incoming packets only when they belong to an already established
+connection initiated from inside the network.
+This functionality is characteristic of:
+A) Stateless packet filtering
+B) Stateful inspection *
+C) Hash verification
+D) Digital signature verification
+E) Proxy ARP
+EXP: [Unverified: answer worked out by Claude, not given in the source] Allowing only packets of established sessions is stateful inspection.
+Source: IBPS SO IT 2026MAINS - YT-Network Security
+
+Q: A security device is deployed inline between the internal network and the Internet.
+When it detects a known attack signature, it immediately drops malicious packets.
+The device is functioning primarily as:
+A) Network-Based IDS
+B) Host-Based IDS
+C) Network-Based IPS *
+D) Certificate Authority
+E) Registration Authority
+EXP: [Unverified: answer worked out by Claude, not given in the source] An inline device that drops attacks is a network-based IPS.
+Source: IBPS SO IT 2026MAINS - YT-Network Security
+
+Q: A company has two branch offices located in Ahmedabad and Mumbai. The
+organization wants the two entire private networks to communicate securely over
+the Internet without requiring individual users to establish separate VPN
+connections.
+Which solution is MOST appropriate?
+A) Remote Access VPN
+B) Site-to-Site VPN *
+C) Hash-based VPN
+D) Host-Based IDS
+E) SSL Certificate only
+EXP: [Unverified: answer worked out by Claude, not given in the source] Linking two whole office networks is a site-to-site VPN.
+Source: IBPS SO IT 2026MAINS - YT-Network Security
+
+Q: A firewall administrator creates the following rule:
+Allow TCP traffic from 192.168.1.0/24 to Server X on Port 443.
+The firewall primarily examines IP addresses, protocol information, and port numbers.
+Which firewall type is MOST closely represented?
+A) Proxy Firewall
+B) Packet-Filtering Firewall *
+C) Host-Based IDS
+D) Certificate Authority
+E) Hash Firewall
+EXP: [Unverified: answer worked out by Claude, not given in the source] Rules on IP addresses, protocol and port are packet filtering.
+Source: IBPS SO IT 2026MAINS - YT-Network Security
+
+Q: A bank needs to encrypt several terabytes of transaction backup data every day. The
+bank requires high-speed encryption and efficient processing.
+Which solution is MOST appropriate?
+A) RSA
+B) AES *
+C) Digital Signature
+D) SHA-256
+E) PKI
+EXP: [Unverified: answer worked out by Claude, not given in the source] AES is fast for encrypting large volumes.
+Source: IBPS SO IT 2026MAINS - YT-Network Security
+
+Q: A digitally signed document is received from Alice. Bob wants to verify:
+•Whether Alice signed the document
+•Whether the document was modified
+What should Bob use?
+A) Alice's Private Key
+B) Alice's Public Key *
+C) Bob's Private Key
+D) Bob's Public Key
+E) A symmetric AES key only
+EXP: [Unverified: answer worked out by Claude, not given in the source] Bob verifies with Alice's public key.
+Source: IBPS SO IT 2026MAINS - YT-Network Security
+
+Q: A security analyst encounters the following algorithms:
+1.SHA-1
+2.SHA-256
+3.SHA-512
+4.SHA-3-256
+Which statement is correct?
+A) All four belong to SHA-2
+B) SHA-1 and SHA-256 belong to SHA-1
+C) SHA-256 and SHA-512 belong to SHA-2, while SHA-3-256 belongs to SHA-3 *
+D) SHA-3-256 belongs to SHA-2 because it produces 256 bits
+E) SHA-512 is part of SHA-3
+EXP: [Unverified: answer worked out by Claude, not given in the source] SHA-256 and SHA-512 are SHA-2; SHA3-256 is SHA-3; SHA-1 is its own family.
+Source: IBPS SO IT 2026MAINS - YT-Network Security
+
+Q: Consider the following situations:
+1.Software secretly monitors a user's activities and collects information.
+2.Software primarily displays unwanted advertisements to the user.
+3.Software encrypts files and demands a ransom.
+4.Software disguises itself as a legitimate application.
+Which option correctly matches them?
+A) 1-Spyware, 2-Adware, 3-Ransomware, 4-Trojan *
+B) 1-Adware, 2-Spyware, 3-Trojan, 4-Worm
+C) 1-Spyware, 2-Ransomware, 3-Adware, 4-Trojan
+D) 1-Trojan, 2-Adware, 3-Spyware, 4-Worm
+E) 1-Worm, 2-Virus, 3-Ransomware, 4-Spyware
+EXP: [Unverified: answer worked out by Claude, not given in the source] Spyware, Adware, Ransomware, Trojan.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A sender calculates a hash of a file and provides the hash value to the receiver.
+The receiver calculates the hash again and compares both values.
+The primary purpose of this process is to verify:
+A) Confidentiality
+B) Availability
+C) Data integrity *
+D) Authorization
+E) Non-repudiation
+EXP: [Unverified: answer worked out by Claude, not given in the source] Comparing hashes verifies data integrity.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A financial institution wants to establish secure communication with another
+organization without first having to exchange a single shared secret key over a
+secure physical channel. It decides to use a public/private key pair.
+Which cryptographic technique BEST matches this requirement?
+A) Symmetric encryption using AES
+B) Symmetric encryption using DES
+C) Asymmetric encryption using RSA *
+D) Hashing using MD5
+E) Hashing using SHA-256
+EXP: [Unverified: answer worked out by Claude, not given in the source] Asymmetric (RSA) avoids pre-sharing a secret key.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3

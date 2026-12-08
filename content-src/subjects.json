@@ -1,5 +1,6 @@
 [
   {"id": "computer-awareness", "name": "Computer Awareness", "short": "Computer Awareness", "code": "CA", "color": "#0d9488"},
   {"id": "it-knowledge", "name": "Professional Knowledge (IT)", "short": "IT Knowledge", "code": "PK", "color": "#2563eb"},
-  {"id": "hindi", "name": "सामान्य हिंदी (General Hindi)", "short": "Hindi", "code": "HI", "color": "#ea580c"}
+  {"id": "hindi", "name": "सामान्य हिंदी (General Hindi)", "short": "Hindi", "code": "HI", "color": "#ea580c"},
+  {"id": "pro-knowledge", "name": "Professional Knowledge", "short": "Prof. Knowledge", "code": "PRK", "color": "#7c3aed", "section": true}
 ]

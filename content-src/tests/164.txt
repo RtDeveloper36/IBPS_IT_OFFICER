@@ -1,0 +1,233 @@
+TITLE: Professional Knowledge – Cyber Security – Test 3
+SUBJECT: pro-knowledge
+
+Q: Which type of malware propagates automatically across networks by exploiting
+software vulnerabilities, without requiring human interaction or attachment to an existing
+host file?
+A) Trojan Horse
+B) Adware
+C) Macro Virus
+D) Worm *
+E) Logic Bomb
+EXP: [Unverified: answer worked out by Claude, not given in the source] Self-propagating via vulnerabilities = worm.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A fintech application wants to obtain a customer's banking information from a bank
+after receiving appropriate authorization. Which technology primarily enables such
+system-to-system interaction?
+A) API *
+B) OCR
+C) RAID
+D) Hypervisor
+E) Compiler
+EXP: [Unverified: answer worked out by Claude, not given in the source] APIs enable system-to-system data sharing.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Miscellaneous Topics
+
+Q: An IT auditor examines whether only authorized employees can access sensitive
+customer information.
+Which control area is primarily being evaluated?
+A) Access control *
+B) Compiler optimization
+C) Cache management
+D) Data compression
+E) Load balancing
+EXP: [Unverified: answer worked out by Claude, not given in the source] Checking who can see sensitive data is access control.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Miscellaneous Topics
+
+Q: Which category of malware hides its presence by hooking OS system calls, modifying
+core system binaries, or altering kernel structures to conceal running processes and
+registry keys?
+A) Adware
+B) Keylogger
+C) Trojan Horse
+D) Rootkit *
+E) Logic Bomb
+EXP: [Unverified: answer worked out by Claude, not given in the source] A rootkit hides itself by hooking system calls and changing kernel structures.
+Source: IBPS SO IT 2026MAINS - YT- Cyber Security
+
+Q: A banking application allows a customer to transfer ₹50,000. An attacker intercepts the
+transaction and changes the amount to ₹5,00,000 before it reaches the server.
+The transaction remains accessible to the customer and the system remains operational.
+Which security property is primarily violated?
+A) Confidentiality
+B) Availability
+C) Integrity *
+D) Authentication
+E) Non-repudiation
+EXP: [Unverified: answer worked out by Claude, not given in the source] Changing the amount in transit breaks integrity.
+Source: IBPS SO IT 2026MAINS - YT- Cyber Security
+
+Q: At which OSI Layer does a Packet Filtering Firewall typically operate to make access
+control decisions?
+A) Presentation Layer (Layer 6)
+B) Transport Layer (Layer 4) and Network Layer (Layer 3) *
+C) Physical Layer (Layer 1)
+D) Application Layer (Layer 7)
+E) Data Link Layer (Layer 2) exclusively
+EXP: [Unverified: answer worked out by Claude, not given in the source] Packet filtering works on IP addresses (Layer 3) and ports (Layer 4).
+Source: IBPS SO IT 2026MAINS - YT- Cyber Security
+
+Q: A user enters an employee ID into a login form. The system then asks for a
+password and an OTP.
+Which sequence best represents the process?
+A) Authentication → Identification → Authorization
+B) Identification → Authorization → Authentication
+C) Authorization → Identification → Authentication
+D) Accounting → Authentication → Identification
+E) Identification → Authentication → Authorization *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Entering an ID is identification, password + OTP is authentication, then access rights are authorization.
+Source: IBPS SO IT 2026MAINS - YT- Cyber Security
+
+Q: Consider the following three malware samples:
+•X: Attaches itself to executable files and spreads when infected files are executed.
+•Y: Automatically propagates across vulnerable network systems without requiring a host file.
+•Z: Appears to be legitimate software but secretly performs malicious activities.
+Which classification is correct?
+A) X-Worm, Y-Virus, Z-Rootkit
+B) X-Virus, Y-Worm, Z-Trojan *
+C) X-Trojan, Y-Virus, Z-Worm
+D) X-Rootkit, Y-Worm, Z-Virus
+E) X-Virus, Y-Trojan, Z-Worm
+EXP: [Unverified: answer worked out by Claude, not given in the source] X is a virus, Y a worm, Z a Trojan.
+Source: IBPS SO IT 2026MAINS - YT- Cyber Security
+
+Q: A security administrator reviews logs showing:
+User: EMP1024
+Login time: 09:15
+Source IP: 10.10.20.15
+Resource accessed: Customer Database
+Action: UPDATE
+Which AAA component is most directly represented by this information?
+A) Authentication
+B) Authorization
+C) Accounting *
+D) Identification
+E) Confidentiality
+EXP: [Unverified: answer worked out by Claude, not given in the source] Logs of who did what and when are accounting.
+Source: IBPS SO IT 2026MAINS - YT- Cyber Security
+
+Q: An attacker silently captures network traffic between two communicating hosts
+without modifying, deleting, or injecting any packets.
+Which classification is most appropriate?
+A) Active attack
+B) Passive attack *
+C) Fabrication attack
+D) Modification attack
+E) Masquerading attack
+EXP: [Unverified: answer worked out by Claude, not given in the source] Capturing traffic without changing it is a passive attack.
+Source: IBPS SO IT 2026MAINS - YT- Cyber Security
+
+Q: Which of the following scenarios describes a violation of Non-repudiation in the
+context of information security?
+A) An attacker intercepts a transaction and reads sensitive data in transit.
+B) A sender transmits a digitally signed contract but later denies sending it. *
+C) An unauthorized user successfully authenticates using stolen credentials.
+D) A user modifies a log file to alter historical event records.
+E) A database server becomes unresponsive due to a flood of ICMP packets.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Denying having sent a signed contract is a non-repudiation issue.
+Source: IBPS SO IT 2026MAINS - YT- Cyber Security
+
+Q: In an ARP Spoofing attack, what specific vulnerability in the Address Resolution
+Protocol is exploited by the attacker?
+A) ARP lacks encryption mechanisms for payload integrity during transmission.
+B) ARP is stateless and accepts unsolicited ARP responses without verifying matching requests. *
+C) ARP messages cannot cross routers, making internal host spoofing undetectable.
+D) ARP relies on TCP port 80 to exchange resolution requests, exposing it to packet inspection.
+E) ARP requires handshake verification that can be bypassed using SYN packets.
+EXP: [Unverified: answer worked out by Claude, not given in the source] ARP is stateless and accepts unsolicited replies without checking.
+Source: IBPS SO IT 2026MAINS - YT- Cyber Security
+
+Q: Which web application vulnerability occurs when an attacker tricks a victim's
+authenticated browser into executing unwanted actions on a trusted web application?
+A) SQL Injection
+B) Cross-Site Scripting (XSS)
+C) Cross-Site Request Forgery (CSRF) *
+D) Command Injection
+E) Directory Traversal
+EXP: [Unverified: answer worked out by Claude, not given in the source] Making a logged-in browser perform unwanted actions is CSRF.
+Source: IBPS SO IT 2026MAINS - YT- Cyber Security
+
+Q: Which of the following social engineering techniques involves directing victims to a
+fake or spoofed website by poisoning local host files or DNS server caches without
+requiring user interaction with email links?
+A) Vishing
+B) Spear Phishing
+C) Phishing
+D) Smishing
+E) Pharming *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Redirecting via poisoned hosts files or DNS caches is pharming.
+Source: IBPS SO IT 2026MAINS - YT- Cyber Security
+
+Q: What is the primary operational distinction between an Intrusion Detection System
+(IDS) and an Intrusion Prevention System (IPS)?
+A) An IDS is a software agent, whereas an IPS is always a physical hardware switch.
+B) An IDS decrypts SSL traffic, whereas an IPS operates solely on unencrypted network traffic.
+C) An IDS is deployed out-of-band (passive) to monitor and alert, whereas an IPS is deployed in-line (active) to detect and block malicious traffic. *
+D) An IDS protects web applications, while an IPS protects database infrastructure.
+E) An IDS relies on anomaly detection, while an IPS relies exclusively on signature matching.
+EXP: [Unverified: answer worked out by Claude, not given in the source] An IDS monitors out-of-band and alerts; an IPS sits inline and blocks.
+Source: IBPS SO IT 2026MAINS - YT- Cyber Security
+
+Q: Which malware type encrypts victim data files and demands financial payment in
+exchange for the decryption key?
+A) Cryptojacking
+B) Logic Bomb
+C) Spyware
+D) Adware
+E) Ransomware *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Encrypting data and demanding payment is ransomware.
+Source: IBPS SO IT 2026MAINS - YT- Cyber Security
+
+Q: An attacker sends packets containing a forged source IP address so that the packets
+appear to originate from a trusted host.
+Which attack is being performed?
+A) MAC spoofing
+B) IP spoofing *
+C) DNS poisoning
+D) Session hijacking
+E) Replay attack
+EXP: [Unverified: answer worked out by Claude, not given in the source] Forging the source IP address is IP spoofing.
+Source: IBPS SO IT 2026MAINS - YT- Cyber Security
+
+Q: An employee successfully logs into a banking system using a valid username,
+password, and MFA. However, when attempting to access the administrator's dashboard,
+the system denies access.
+Which security mechanism is primarily responsible for this denial?
+A) Identification
+B) Authentication
+C) Authorization *
+D) Accounting
+E) Non-repudiation
+EXP: [Unverified: answer worked out by Claude, not given in the source] Being denied the admin dashboard after login is authorization.
+Source: IBPS SO IT 2026MAINS - YT- Cyber Security
+
+Q: A web application constructs a database query by directly concatenating untrusted
+user input. An attacker enters specially crafted input that changes the intended SQL
+query logic.
+What is the underlying security weakness?
+A) Failure to encrypt HTTP traffic
+B) Improper input handling allowing SQL code to alter query structure *
+C) Weak DNS resolution
+D) Improper TCP sequencing
+E) Insufficient network bandwidth
+EXP: [Unverified: answer worked out by Claude, not given in the source] Concatenating untrusted input into SQL lets it change the query (SQL injection).
+Source: IBPS SO IT 2026MAINS - YT- Cyber Security
+
+Q: Which attack relies on modifying an authentic DNS resolver's cache entries so that
+domain queries return IP addresses controlled by an attacker?
+A) ARP Poisoning
+B) DNS Poisoning *
+C) Teardrop Attack
+D) SYN Flooding
+E) Replay Attack
+EXP: [Unverified: answer worked out by Claude, not given in the source] Corrupting a resolver's cache is DNS poisoning.
+Source: IBPS SO IT 2026MAINS - YT- Cyber Security
+
+Q: Which statement correctly distinguishes the two?
+A) DNS spoofing manipulates MAC addresses, while ARP spoofing manipulates domain names
+B) DNS spoofing targets name-to-IP resolution, while ARP spoofing targets IP-to-MAC mapping on a local network *
+C) Both operate exclusively at the transport layer
+D) ARP spoofing requires modification of DNS zone files
+E) DNS spoofing can occur only inside a LAN
+EXP: [Unverified: answer worked out by Claude, not given in the source] DNS spoofing targets name-to-IP lookups; ARP spoofing targets IP-to-MAC mapping on a LAN.
+Source: IBPS SO IT 2026MAINS - YT- Cyber Security

@@ -1,0 +1,287 @@
+TITLE: Professional Knowledge – Programming (C, C++, Java, Python) – Test 1
+SUBJECT: pro-knowledge
+
+Q: Which RAID level is most suitable when both high performance and fault tolerance
+through mirroring are required?
+A) RAID 0
+B) RAID 1
+C) RAID 5
+D) RAID 6
+E) RAID 10 *
+EXP: [Unverified: answer worked out by Claude, not given in the source] RAID 10 combines striping (speed) with mirroring (fault tolerance).
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which gate produces an output of 1 when the two inputs are different?
+A) AND
+B) OR
+C) XOR *
+D) NOR
+E) NAND
+EXP: [Unverified: answer worked out by Claude, not given in the source] XOR outputs 1 when the inputs differ.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: What is the output?
+int main() {
+int x = 5;
+int y = x++ + ++x;
+printf("%d %d", x, y);
+return 0;
+}
+A) 6 11
+B) 7 12 *
+C) 7 11
+D) 6 12
+E) Compilation error
+EXP: [Unverified: answer worked out by Claude, not given in the source] Typical compiler result: x becomes 7, y = 5 + 7 = 12 (strictly, this is undefined behaviour in C).
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: What will be printed?
+int main() {
+int x = 25;
+int \*p = &x;
+printf("%d", \*p);
+return 0;
+}
+A) Address of x
+B) Address of p
+C) 25 *
+D) Garbage value
+E) Compilation error
+EXP: [Unverified: answer worked out by Claude, not given in the source] *p dereferences to the value of x, 25.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: What happens when the following code executes?
+data = {"A": 10, "B": 20}
+print(data\["C"\])
+A) 0
+B) None
+C) "C"
+D) KeyError *
+E) TypeError
+EXP: [Unverified: answer worked out by Claude, not given in the source] Accessing a missing dictionary key raises KeyError.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A singly linked list contains nodes:
+10 → 20 → 30 → 40 → NULL
+A pointer to node 20 is available, but there is no pointer to its predecessor.
+Under the standard singly linked-list representation, which statement is most accurate
+about deleting node 20?
+A) It can always be deleted in O(1) without modifying any other node.
+B) Its predecessor is required to directly unlink it in the conventional approach. *
+C) The entire list must be traversed twice.
+D) The head pointer must always be changed.
+E) Deletion is impossible under any implementation.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Conventional deletion needs the predecessor to relink (copying the next node is a workaround).
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A Python program needs to open an existing text file, read its contents, and then
+automatically ensure that the file is properly closed after the operation.
+Which approach is most appropriate?
+A) open() without closing the file
+B) with open(...) as f: *
+C) delete open(...)
+D) try without any file operation
+E) lambda open(...)
+EXP: [Unverified: answer worked out by Claude, not given in the source] The with statement closes the file automatically.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: What is the output?
+numbers = \[10, 20, 30, 40, 50\]
+print(numbers\[1:4\])
+A) [10, 20, 30]
+B) [20, 30, 40] *
+C) [20, 30, 40, 50]
+D) [10, 20, 30, 40]
+E) [30, 40, 50]
+EXP: [Unverified: answer worked out by Claude, not given in the source] Slice [1:4] gives indices 1–3: [20, 30, 40].
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Consider:
+int a\[\] = {10, 20, 30};
+int \*p = a;
+printf("%d ", \*p);
+printf("%d ", \*(p + 1));
+p++;
+printf("%d", \*p);
+What is the output?
+A) 10 10 20
+B) 10 20 20 *
+C) 10 30 30
+D) 20 30 30
+E) 10 20 30
+EXP: [Unverified: answer worked out by Claude, not given in the source] Prints a[0]=10, a[1]=20, then p++ points to 20.
+Source: IBPS SO IT 2026MAINS - YT- Programming
+
+Q: A dynamically allocated block is no longer required by a program.
+Which statement about free() is correct?
+A) free() destroys the pointer variable itself and guarantees that the pointer becomes NULL.
+B) free() releases the dynamically allocated memory block so that it can be reused by the memory-management system; it does not automatically change the pointer variable to NULL. *
+C) free() copies the contents of the allocated block back into stack memory before releasing it.
+D) free() can be used only with memory allocated using calloc(), not with malloc().
+E) free() permanently reserves the block so that no future allocation can use that memory.
+EXP: [Unverified: answer worked out by Claude, not given in the source] free() returns the block for reuse but does not set the pointer to NULL.
+Source: IBPS SO IT 2026MAINS - YT- Programming
+
+Q: Dynamic memory allocated using functions such as malloc() is generally associated
+with which memory region?
+A) Register memory, because dynamically allocated variables must remain available to the CPU registers.
+B) Stack memory, because every dynamically allocated object automatically becomes a local variable.
+C) Heap or dynamically managed storage, where the allocation exists independently of the lifetime of a particular block-level local variable. *
+D) Code/text segment, because malloc() modifies the executable program instructions.
+E) Read-only memory, because dynamically allocated objects cannot normally be modified.
+EXP: [Unverified: answer worked out by Claude, not given in the source] malloc memory comes from the heap.
+Source: IBPS SO IT 2026MAINS - YT- Programming
+
+Q: What is the output?
+s = "ABCDEFGHIJ"
+print(s\[-2:-8:-2\])
+A) IGE *
+B) IHG
+C) IGE C
+D) IGEC
+E) JHGF
+EXP: [Unverified: answer worked out by Claude, not given in the source] s[-2:-8:-2] takes indices 8, 6, 4: "IGE".
+Source: IBPS SO IT 2026MAINS - YT- Programming
+
+Q: Consider:
+Source Code (.java)
+↓
+javac
+↓
+Bytecode (.class)
+↓
+JVM
+↓
+Machine-level execution
+Which statement best explains this architecture?
+A) javac converts Java source code directly into CPU-specific machine code and the JVM is unnecessary.
+B) javac compiles source code into bytecode, which is executed by the JVM, providing a platform-independent execution model. *
+C) JVM converts source code directly into Java bytecode before compilation.
+D) JRE compiles .java files into .class files during program development.
+E) JDK executes bytecode directly without involving the JVM.
+EXP: [Unverified: answer worked out by Claude, not given in the source] javac makes bytecode, which the JVM runs on any platform.
+Source: IBPS SO IT 2026MAINS - YT- Programming
+
+Q: ```
+int main() {
+    int x = 8;
+
+    int a = x++;
+    int b = --x;
+    int c = ++x;
+    int d = x--;
+
+    cout << a << " " << b << " " << c << " " << d << " " << x;
+}
+```
+What is the output?
+A) 8 8 9 9 8 *
+B) 8 7 8 8 7
+C) 8 8 9 9 9
+D) 9 8 9 8 8
+E) 8 9 10 10 9
+EXP: [Unverified: answer worked out by Claude, not given in the source] a=8 (x→9), b=--x=8, c=++x=9, d=x--=9 (x→8): output 8 8 9 9 8.
+Source: IBPS SO IT 2026MAINS - YT- Programming
+
+Q: Consider:
+s = "0123456789"
+print(s\[7:1:-2\])
+A) 753 *
+B) 864
+C) 7531
+D) 8642
+E) 742
+EXP: [Unverified: answer worked out by Claude, not given in the source] s[7:1:-2] takes indices 7, 5, 3: "753".
+Source: IBPS SO IT 2026MAINS - YT- Programming
+
+Q: Which of the following is NOT a fundamental built-in data type in standard C?
+A) int
+B) char
+C) float
+D) String *
+E) void
+EXP: [Unverified: answer worked out by Claude, not given in the source] C has no built-in String type.
+Source: IBPS SO IT 2026MAINS - YT- Programming
+
+Q: Assume data.txt contains:
+ABCDEFGHIJ
+```
+f = open("data.txt", "r")
+f.seek(5)
+print(f.read(2))
+f.close()
+```
+What is the output?
+A) AB
+B) EF
+C) FG *
+D) GH
+E) DE
+EXP: [Unverified: answer worked out by Claude, not given in the source] After seek(5), read(2) returns "FG".
+Source: IBPS SO IT 2026MAINS - YT- Programming
+
+Q: Which statement about:
+def f():
+try:
+return 10
+finally: print("cleanup")
+is correct?
+A) finally is skipped because return immediately terminates the function.
+B) The finally block normally executes before the function actually returns to its caller. *
+C) finally executes only when an exception occurs.
+D) return inside try prevents execution of finally.
+E) The function always returns None.
+EXP: [Unverified: answer worked out by Claude, not given in the source] finally runs before the function actually returns.
+Source: IBPS SO IT 2026MAINS - YT- Programming
+
+Q: Which of the following is primarily associated with the development side of Java
+rather than merely running an already compiled application?
+A) JVM
+B) JRE
+C) javac compiler *
+D) Java bytecode
+E) Garbage collector
+EXP: [Unverified: answer worked out by Claude, not given in the source] javac is a development tool; the JVM/JRE only run programs.
+Source: IBPS SO IT 2026MAINS - YT- Programming
+
+Q: Which access modifier provides the broadest direct accessibility for a top-level
+class member?
+A) private
+B) default/package-private
+C) protected
+D) public *
+E) static
+EXP: [Unverified: answer worked out by Claude, not given in the source] public gives the widest access.
+Source: IBPS SO IT 2026MAINS - YT- Programming
+
+Q: Which keyword declares that a method may pass an exception to its caller?
+A) throw
+B) throws *
+C) try
+D) catch
+EXP: [Unverified: answer worked out by Claude, not given in the source] throws in a method signature declares exceptions passed to the caller.
+Source: IBPS SO IT 2026MAINS - YT- Programming
+
+Q: What is the output?
+int sum = 0;
+for(int i = 1; i <= 5; i++) {
+if(i == 3)
+continue;
+sum += i;
+}
+cout << sum;
+A) 15
+B) 12 *
+C) 10
+D) 9
+EXP: [Unverified: answer worked out by Claude, not given in the source] 1 + 2 + 4 + 5 = 12 (3 is skipped).
+Source: IBPS SO IT 2026MAINS - YT- Programming
+
+Q: In C++, which type is specifically designed to store true or false?
+A) bit
+B) boolean
+C) bool *
+D) Logical
+E) binary
+EXP: [Unverified: answer worked out by Claude, not given in the source] bool stores true or false in C++.
+Source: IBPS SO IT 2026MAINS - YT- Programming

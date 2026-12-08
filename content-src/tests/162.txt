@@ -1,0 +1,248 @@
+TITLE: Professional Knowledge – Cyber Security – Test 1
+SUBJECT: pro-knowledge
+
+Q: An employee receives an apparently legitimate banking software installer from an
+unknown source. The program appears useful, but after execution it secretly
+performs malicious activities.
+Unlike a worm, it does not primarily spread automatically across networks by
+exploiting vulnerabilities.
+What type of malware is most likely involved?
+A) Virus
+B) Worm
+C) Trojan *
+D) Adware
+E) Spyware
+EXP: [Unverified: answer worked out by Claude, not given in the source] Malicious software disguised as useful software is a Trojan.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: An attacker obtains a valid authenticated user's session identifier and uses it to
+impersonate that user.
+This attack is commonly known as:
+A) XSS
+B) Session hijacking *
+C) SQL normalization
+D) DNS poisoning
+E) Buffer overflow
+EXP: [Unverified: answer worked out by Claude, not given in the source] Using a stolen session ID is session hijacking.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A network security system monitors network traffic, detects malicious activity, and
+generates alerts without automatically blocking the traffic. Another system is deployed
+inline and can actively drop malicious packets before they reach their destination.
+Which classification correctly identifies the two systems?
+A) First — Intrusion Prevention System (IPS); second — passive Intrusion Detection System (IDS)
+B) First — Intrusion Detection System (IDS); second — Intrusion Prevention System (IPS) *
+C) First — Virtual Private Network (VPN); second — firewall only
+D) First — Security Information and Event Management (SIEM); second — antivirus
+E) First — Proxy server; second — digital signature
+EXP: [Unverified: answer worked out by Claude, not given in the source] The alert-only system is an IDS; the inline blocking one is an IPS.
+Source: IBPS RRB SCALE-2-3 YT - Cyber Security
+
+Q: A customer receives a fraudulent email impersonating a bank and containing a link to
+a fake login page designed to steal their banking credentials.
+Which type of cyberattack is being described?
+A) Pharming
+B) Phishing *
+C) Vishing
+D) Smishing
+E) Spoofing Only
+EXP: [Unverified: answer worked out by Claude, not given in the source] A fake bank email linking to a fake login page is phishing.
+Source: IBPS RRB SCALE-2-3 YT - Cyber Security
+
+Q: Which of the following pairings is correctly matched under India's Information
+Technology Act, 2000?
+A) Section 66C — Identity Theft *
+B) Section 66D — Firewall Configuration
+C) Section 70B — Digital Signature Algorithm
+D) Section 43 — Only Physical Theft of Computers
+E) Section 72 — DDoS Traffic Classification
+EXP: [Unverified: answer worked out by Claude, not given in the source] Section 66C of the IT Act covers identity theft.
+Source: IBPS RRB SCALE-2-3 YT - Cyber Security
+
+Q: A company processes digital personal data for a specified purpose. A data
+principal seeks to exercise rights available under India's Digital Personal Data
+Protection Act, 2023.
+Which of the following statements is most appropriate?
+A) The Act applies exclusively to paper records that have never been digitised.
+B) The Act establishes a framework for processing digital personal data and provides specified rights and obligations, subject to its scope and provisions. *
+C) The Act prohibits the use of encryption for protecting personal data.
+D) The Act automatically makes every data breach a criminal offence carrying identical penalties.
+E) The Act applies only to public-sector banks.
+EXP: [Unverified: answer worked out by Claude, not given in the source] The DPDP Act 2023 sets rules for processing digital personal data, with rights and duties within its scope.
+Source: IBPS RRB SCALE-2-3 YT - Cyber Security
+
+Q: A web server becomes unavailable due to a large volume of malicious requests.
+In Incident X, the requests originate from a single attacking computer, whereas in
+Incident Y, they originate from thousands of compromised devices distributed across
+multiple locations.
+Which statement correctly classifies the two incidents?
+A) Incident X is a Distributed Denial-of-Service (DDoS) attack, while Incident Y is a Denial-of- Service (DoS) attack.
+B) Both incidents are necessarily phishing attacks.
+C) Incident X is a Denial-of-Service (DoS) attack, while Incident Y is a Distributed Denial-of- Service (DDoS) attack. *
+D) Incident X is a replay attack, while Incident Y is a brute-force attack.
+E) Both incidents are necessarily SQL injection attacks.
+EXP: [Unverified: answer worked out by Claude, not given in the source] One attacker is DoS; thousands of compromised devices is DDoS.
+Source: IBPS RRB SCALE-2-3 YT - Cyber Security
+
+Q: An attacker secretly monitors network communications to obtain information without
+modifying packets, disrupting communication, or interrupting the service.
+How is this type of attack classified?
+A) Active Attack
+B) Passive Attack *
+C) Replay Attack
+D) Denial-of-Service (DoS) Attack
+E) Masquerading Attack
+EXP: [Unverified: answer worked out by Claude, not given in the source] Eavesdropping without changing anything is a passive attack.
+Source: IBPS RRB SCALE-2-3 YT - Cyber Security
+
+Q: Malicious code attaches itself to a legitimate executable and spreads when the
+infected file is executed. In contrast, another type of malicious program independently
+propagates across vulnerable systems without attaching itself to a host file.
+Which option correctly classifies these two types of malware, respectively?
+A) Trojan Horse and Virus
+B) Worm and Trojan Horse
+C) Virus and Worm *
+D) Spyware and Rootkit
+E) Ransomware and Adware
+EXP: [Unverified: answer worked out by Claude, not given in the source] The file-attaching one is a virus; the self-propagating one is a worm.
+Source: IBPS RRB SCALE-2-3 YT - Cyber Security
+
+Q: An attacker intercepts communication between a banking customer and a server and
+modifies transaction details while the communication continues without either party
+being immediately aware of the interference.
+Which attack is most directly involved?
+A) Man-in-the-Middle (MitM) Attack *
+B) Dictionary Attack
+C) Shoulder Surfing
+D) Logic Bomb
+E) Buffer Overflow
+EXP: [Unverified: answer worked out by Claude, not given in the source] Intercepting and altering traffic between two parties is man-in-the-middle.
+Source: IBPS RRB SCALE-2-3 YT - Cyber Security
+
+Q: A remote employee establishes an encrypted tunnel over a public network to
+securely access an organisation's internal network. However, the employee's laptop
+remains vulnerable to malware infections despite using this technology.
+Which technology is being used?
+A) Intrusion Detection System (IDS)
+B) Virtual Private Network (VPN) *
+C) Domain Name System Security Extensions (DNSSEC)
+D) Redundant Array of Independent Disks (RAID)
+E) Security Information and Event Management (SIEM)
+EXP: [Unverified: answer worked out by Claude, not given in the source] An encrypted tunnel over a public network is a VPN.
+Source: IBPS RRB SCALE-2-3 YT - Cyber Security
+
+Q: Which network protocol is primarily used for secure remote command-line
+administration by encrypting communication between the client and server, unlike Telnet,
+which transmits data in plaintext by default?
+A) File Transfer Protocol (FTP)
+B) Secure Shell (SSH) *
+C) Simple Mail Transfer Protocol (SMTP)
+D) Post Office Protocol Version 3 (POP3)
+E) Simple Network Management Protocol Version 1 (SNMPv1)
+EXP: [Unverified: answer worked out by Claude, not given in the source] SSH encrypts remote command-line sessions.
+Source: IBPS RRB SCALE-2-3 YT - Cyber Security
+
+Q: Which of the following wireless security protocols is generally the strongest choice
+for a modern Wi-Fi network, assuming compatible devices and appropriate
+configuration?
+A) Wired Equivalent Privacy (WEP)
+B) Wi-Fi Protected Access (WPA) using Temporal Key Integrity Protocol (TKIP)
+C) Wi-Fi Protected Access 2 (WPA2) with weak shared passwords
+D) Wi-Fi Protected Access 3 (WPA3) *
+E) Open Wi-Fi without authentication
+EXP: [Unverified: answer worked out by Claude, not given in the source] WPA3 is the strongest of these.
+Source: IBPS RRB SCALE-2-3 YT - Cyber Security
+
+Q: Which security mechanism adds a unique random value to a password before hashing
+it, so that identical passwords produce different stored hash values when different salts
+are used?
+A) Digital Signature
+B) Salting *
+C) Tokenization
+D) Encryption Key Exchange
+E) Packet Filtering
+EXP: [Unverified: answer worked out by Claude, not given in the source] Adding a random value before hashing is salting.
+Source: IBPS RRB SCALE-2-3 YT - Cyber Security
+
+Q: A malicious program disguises itself as legitimate software to deceive users into
+installing and executing it, potentially allowing unauthorized access to their systems.
+What type of malware is being described?
+A) Trojan Horse *
+B) Worm
+C) Rootkit
+D) Virus
+E) Adware
+EXP: [Unverified: answer worked out by Claude, not given in the source] Malware posing as legitimate software is a Trojan horse.
+Source: IBPS RRB SCALE-2-3 YT - Cyber Security
+
+Q: An email system receives a large volume of unsolicited electronic messages sent in
+bulk, often containing advertisements, fraudulent links, or misleading content.
+How are these messages commonly classified?
+A) Spam *
+B) Ransomware
+C) Rootkits
+D) Botnets
+E) Worms
+EXP: [Unverified: answer worked out by Claude, not given in the source] Bulk unsolicited messages are spam.
+Source: IBPS RRB SCALE-2-3 YT - Cyber Security
+
+Q: An attacker captures a valid authentication message exchanged between a user and
+a server and retransmits the same message later in an attempt to gain unauthorized
+access without knowing the user's original credentials.
+Which type of cyberattack is being described?
+A) Replay Attack *
+B) Phishing
+C) SQL Injection
+D) Ransomware
+E) Port Scanning
+EXP: [Unverified: answer worked out by Claude, not given in the source] Re-sending a captured valid message is a replay attack.
+Source: IBPS RRB SCALE-2-3 YT - Cyber Security
+
+Q: An attacker deliberately alters the source IP address field in network packets to make
+them appear as though they originated from a different device or network.
+What is this technique called?
+A) MAC Flooding
+B) IP Spoofing *
+C) ARP Poisoning
+D) DNS Tunnelling
+E) Port Scanning
+EXP: [Unverified: answer worked out by Claude, not given in the source] Forging the source IP address is IP spoofing.
+Source: IBPS RRB SCALE-2-3 YT - Cyber Security
+
+Q: Which cryptographic process converts input data of varying lengths into a fixed-
+length digest and is commonly used to verify data integrity by detecting changes to the
+original content?
+A) Encryption
+B) Hashing *
+C) Encoding
+D) Compression
+E) Tokenization
+EXP: [Unverified: answer worked out by Claude, not given in the source] Hashing makes a fixed-length digest used to check integrity.
+Source: IBPS RRB SCALE-2-3 YT - Cyber Security
+
+Q: Consider the following three cybersecurity incidents:
+• Incident I: Malicious code attaches itself to a legitimate executable and spreads when the
+infected file is executed.
+• Incident II: Malicious software independently propagates across vulnerable networked systems
+without requiring attachment to a host file.
+• Incident III: A fake banking utility appears legitimate but secretly steals users' login credentials.
+Which option correctly classifies the three incidents?
+A) I — Worm; II — Virus; III — Spyware
+B) I — Trojan Horse; II — Ransomware; III — Worm
+C) I — Virus; II — Worm; III — Trojan Horse *
+D) I — Spyware; II — Trojan Horse; III — Virus
+E) I — Ransomware; II — Rootkit; III — Adware
+EXP: [Unverified: answer worked out by Claude, not given in the source] I is a virus, II is a worm, III is a Trojan horse.
+Source: IBPS RRB SCALE-2-3 YT - Cyber Security
+
+Q: An attacker calls an employee and says:
+"I am from your organization's security team. We detected suspicious activity on your
+account. Please tell me the OTP you just received so I can block the transaction."
+Which combination is most appropriate?
+A) Smishing + baiting
+B) Vishing + impersonation *
+C) Pharming + spoofing
+D) Tailgating + pretexting
+E) Watering-hole + whaling
+EXP: [Unverified: answer worked out by Claude, not given in the source] A phone call pretending to be the security team is vishing with impersonation.
+Source: IBPS RRB SO (IT) - Cyber Security

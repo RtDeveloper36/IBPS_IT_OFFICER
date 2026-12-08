@@ -1,0 +1,234 @@
+TITLE: Professional Knowledge – Data Communication & Networking – Test 4
+SUBJECT: pro-knowledge
+
+Q: Which header fields are present in the User Datagram Protocol (UDP) header?
+A) Source Port, Destination Port, Sequence Number, Checksum
+B) Source Port, Destination Port, Length, Checksum *
+C) Source Port, Destination Port, Window Size, Acknowledgment Number
+D) Source Port, Destination Port, Header Length, Flags
+E) Source Port, Destination Port, Urgency Pointer, Options
+EXP: [Unverified: answer worked out by Claude, not given in the source] The UDP header has Source Port, Destination Port, Length and Checksum.
+Source: IBPS RRB SO (IT) - Data Communication & Networking
+
+Q: When a user enters a domain name like www.ibps.in into a web browser, what is
+the correct sequence of DNS servers queried during recursive resolution?
+A) Local Cache → Authoritative → Root
+B) Authoritative → TLD → Root
+C) Root → TLD → Authoritative *
+D) TLD → Root → Authoritative
+E) Authoritative → Root → TLD
+EXP: [Unverified: answer worked out by Claude, not given in the source] Resolution goes Root → TLD → Authoritative server.
+Source: IBPS RRB SO (IT) - Data Communication & Networking
+
+Q: Which Application Layer protocol utilizes port 53 and supports both UDP (for
+standard queries) and TCP (for zone transfers)?
+A) LDAP
+B) TFTP
+C) DNS *
+D) DHCP
+E) SNMP
+EXP: [Unverified: answer worked out by Claude, not given in the source] DNS uses port 53, UDP for queries and TCP for zone transfers.
+Source: IBPS RRB SO (IT) - Data Communication & Networking
+
+Q: Which networking device is specifically designed to connect two disparate networks
+operating on completely different protocol suites by translating data formats across all
+seven OSI layers?
+A) Managed Switch
+B) Application Gateway *
+C) Transparent Bridge
+D) Multi-port Repeater
+E) Wireless Access Point
+EXP: [Unverified: answer worked out by Claude, not given in the source] A gateway (application gateway) translates between completely different protocol suites, working up to layer 7.
+Source: IBPS RRB SO (IT) - Data Communication & Networking
+
+Q: In a TCP connection, if a sender receives three duplicate ACKs (4 ACKs with the
+same sequence number), what immediate action does TCP take?
+A) Terminates the connection via RST
+B) Triggers Fast Retransmit without waiting for the retransmission timer to expire *
+C) Doubles the Retransmission Timeout (RTO) timer
+D) Resets the sliding window to size 0
+E) Sends an ICMP Source Quench message
+EXP: [Unverified: answer worked out by Claude, not given in the source] Three duplicate ACKs trigger Fast Retransmit.
+Source: IBPS RRB SO (IT) - Data Communication & Networking
+
+Q: Border Gateway Protocol (BGP) is fundamentally classified as which type of
+routing protocol?
+A) Path Vector Exterior Gateway *
+B) Pure Link State Interior Gateway
+C) Link State Exterior Gateway
+D) Distance Vector Interior Gateway
+E) Distance Vector Hybrid Gateway
+EXP: [Unverified: answer worked out by Claude, not given in the source] BGP is a path-vector exterior gateway protocol.
+Source: IBPS RRB SO (IT) - Data Communication & Networking
+
+Q: At which layer of the OSI model does a standard Layer 2 network switch operate,
+and what primary address type does it use to make forwarding decisions?
+A) Layer 7 – URL Identifier
+B) Layer 1 – IP Address
+C) Layer 3 – IP Address
+D) Layer 2 – MAC Address *
+E) Layer 4 – Port Number
+EXP: [Unverified: answer worked out by Claude, not given in the source] A layer-2 switch forwards frames using MAC addresses.
+Source: IBPS RRB SO (IT) - Data Communication & Networking
+
+Q: What major architectural improvement does IPv6 introduce to eliminate broadcast
+traffic overhead on local network segments?
+A) Uses CSMA/CD on all links
+B) Increases header size to 128 bytes
+C) Enforces mandatory NAT translation
+D) Replaces Broadcast with Multicast / Anycast *
+E) Requires static IP allocation only
+EXP: [Unverified: answer worked out by Claude, not given in the source] IPv6 has no broadcast; it uses multicast and anycast.
+Source: IBPS RRB SO (IT) - Data Communication & Networking
+
+Q: What underlying Transport Layer protocol and default port number are used by
+HTTP/1.1 for web communications?
+A) TCP port 80 *
+B) TCP port 443
+C) UDP port 443
+D) UDP port 80
+E) SCTP port 8080
+EXP: [Unverified: answer worked out by Claude, not given in the source] HTTP/1.1 runs over TCP port 80 by default.
+Source: IBPS RRB SO (IT) - Data Communication & Networking
+
+Q: What is the primary operational difference between a network Hub and a Layer 2
+Switch?
+A) Hubs manage ARP routing tables
+B) Hubs isolate collision domains
+C) Switches provide dedicated collision domains *
+D) Switches forward frames via flooding
+E) Hubs perform Layer 3 routing
+EXP: [Unverified: answer worked out by Claude, not given in the source] Each switch port is its own collision domain; a hub shares one collision domain.
+Source: IBPS RRB SO (IT) - Data Communication & Networking
+
+Q: In a physical Star topology connected via a central L2 switch, what happens to the
+network if a single workstation's network cable is damaged?
+A) Only that workstation loses connectivity *
+B) Collisions rise across all ports
+C) Switch re-routes data via bus
+D) Token passing stops functioning
+E) Entire network fails completely
+EXP: [Unverified: answer worked out by Claude, not given in the source] In a star topology, a damaged cable affects only the station attached to it.
+Source: IBPS RRB SO (IT) - Data Communication & Networking
+
+Q: Which network topology guarantees the highest redundancy and fault tolerance by
+providing dedicated point-to-point links between every pair of nodes?
+A) Bus Topology
+B) Ring Topology
+C) Full Mesh Topology *
+D) Tree Topology
+E) Star Topology
+EXP: [Unverified: answer worked out by Claude, not given in the source] Full mesh gives dedicated links between every pair of nodes, so it has the most redundancy.
+Source: IBPS RRB SO (IT) - Data Communication & Networking
+
+Q: In a core banking system context, which network type is utilized to securely
+connect geographically scattered bank branches across the nation to the centralized
+Data Center?
+A) LAN using unmanaged switches
+B) WLAN using ad-hoc radios
+C) SAN using local SATA connections
+D) WAN using MPLS / IPsec VPNs *
+E) PAN using Bluetooth
+EXP: [Unverified: answer worked out by Claude, not given in the source] Branches spread across the country are connected over a WAN, typically MPLS or IPsec VPN.
+Source: IBPS RRB SO (IT) - Data Communication & Networking
+
+Q: Which email protocol is specifically designed to allow users to manipulate,
+organize into folders, and manage messages directly on the remote mail server
+without downloading them permanently to a local device?
+A) SMTP
+B) HTTP
+C) POP3
+D) IMAP4 *
+E) MIME
+EXP: [Unverified: answer worked out by Claude, not given in the source] IMAP lets users manage and organise mail on the server.
+Source: IBPS RRB SO (IT) - Data Communication & Networking
+
+Q: What happens when an IP packet's Time-To-Live (TTL) field reaches zero while in
+transit through an intermediate router?
+A) Packet is delivered with low priority
+B) Router increments TTL and forwards to backup interface
+C) Packet is converted into a broadcast frame
+D) Destination host receives an urgent retransmit packet
+E) Router drops the packet and sends an ICMP Time Exceeded message to the source *
+EXP: [Unverified: answer worked out by Claude, not given in the source] At TTL 0 the router discards the packet and sends ICMP Time Exceeded to the source.
+Source: IBPS RRB SO (IT) - Data Communication & Networking
+
+Q: Which multiplexing technique combines multiple optical signals onto a single fiber
+optic strand using different light wavelengths?
+A) TDM (Time Division Multiplexing)
+B) FDM (Frequency Division Multiplexing)
+C) WDM (Wavelength Division Multiplexing) *
+D) CDM (Code Division Multiplexing)
+E) Statistical TDM
+EXP: [Unverified: answer worked out by Claude, not given in the source] WDM combines optical signals using different wavelengths.
+Source: IBPS RRB SO (IT) - Data Communication & Networking
+
+Q: At which OSI layer does Cyclic Redundancy Check (CRC) hardware error detection
+typically take place during frame encapsulation?
+A) Physical Layer
+B) Data Link Layer (MAC Sublayer) *
+C) Network Layer
+D) Transport Layer
+E) Presentation Layer
+EXP: [Unverified: answer worked out by Claude, not given in the source] CRC/FCS error detection is done at the data link layer when frames are built.
+Source: IBPS RRB SO (IT) - Data Communication & Networking
+
+Q: What is the primary technical reason SSH is strictly preferred over Telnet for
+managing financial network infrastructure?
+A) SSH encrypts all traffic using asymmetric/symmetric cryptography *
+B) Telnet lacks compression features
+C) SSH operates over UDP for speed
+D) Telnet limits sessions to 8-bit ASCII
+E) SSH bypasses perimeter firewalls automatically
+EXP: [Unverified: answer worked out by Claude, not given in the source] SSH encrypts the whole session, while Telnet sends everything, including passwords, in clear text.
+Source: IBPS RRB SO (IT) - Data Communication & Networking
+
+Q: Which address resolution protocol maps a known IPv4 address to an unknown
+hardware MAC address on an Ethernet local area network?
+A) DNS
+B) NDP
+C) ARP *
+D) ICMP
+E) RARP
+EXP: [Unverified: answer worked out by Claude, not given in the source] ARP maps an IPv4 address to a MAC address.
+Source: IBPS RRB SO (IT) - Data Communication & Networking
+
+Q: In Frequency Division Multiplexing (FDM), what is inserted between adjacent signal
+channels to prevent overlapping and crosstalk?
+A) Time Slots
+B) Guard Bands *
+C) Preamble Bits
+D) Orthogonal Codes
+E) Synchronous Frames
+EXP: [Unverified: answer worked out by Claude, not given in the source] Guard bands separate adjacent FDM channels.
+Source: IBPS RRB SO (IT) - Data Communication & Networking
+
+Q: What key metric does RIP (Routing Information Protocol) use to evaluate the best
+path to a destination network?
+A) Interface Bandwidth
+B) Path Delay
+C) Composite Metric (Bandwidth + Delay)
+D) Hop Count *
+E) Cost based on Reference Bandwidth
+EXP: [Unverified: answer worked out by Claude, not given in the source] RIP uses hop count as its metric (max 15).
+Source: IBPS RRB SO (IT) - Data Communication & Networking
+
+Q: Under the DPDP Act, a Data Principal can nominate another individual to exercise
+their rights in the event of:
+A) Change of residential address
+B) Death or incapacity *
+C) Change of employment
+D) Change of mobile network
+E) Expiry of a debit card
+EXP: [Unverified: answer worked out by Claude, not given in the source] Nomination applies on death or incapacity.
+Source: IBPS RRB SO (IT) - Miscellaneous Topics
+
+Q: Which HTTP status code indicates that the requested resource was not found on
+the server?
+A) 200
+B) 301
+C) 400
+D) 403
+E) 404 *
+EXP: [Unverified: answer worked out by Claude, not given in the source] 404 = Not Found.
+Source: IBPS RRB SO (IT) - Miscellaneous Topics

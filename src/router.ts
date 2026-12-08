@@ -16,6 +16,7 @@ export const router = createRouter({
     { path: '/bank', name: 'bank', component: () => import('./views/ExpectedView.vue'), meta: { title: 'Question Bank' } },
     { path: '/series', name: 'series', component: () => import('./views/SeriesView.vue'), meta: { title: 'Test Series' } },
     { path: '/tests', name: 'tests', component: () => import('./views/TestsHistory.vue'), meta: { title: 'My tests' } },
+    { path: '/professional', name: 'professional', component: () => import('./views/ProfessionalView.vue'), meta: { title: 'Professional Knowledge' } },
     { path: '/settings', name: 'settings', component: () => import('./views/SettingsView.vue'), meta: { title: 'Settings' } },
     { path: '/:pathMatch(.*)*', redirect: '/' },
   ],

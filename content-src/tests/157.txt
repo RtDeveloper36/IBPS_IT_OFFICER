@@ -1,0 +1,247 @@
+TITLE: Professional Knowledge – Data Communication & Networking – Test 8
+SUBJECT: pro-knowledge
+
+Q: Which network topology provides the highest level of redundancy and fault tolerance by
+establishing direct physical links between every pair of nodes, but incurs the highest
+installation cost?
+A) Star Topology
+B) Tree Topology
+C) Ring Topology
+D) Bus Topology
+E) Full Mesh Topology *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Full mesh: most redundancy, highest cost.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: Which multiplexing technique assigns unique mathematical codes to individual user
+signals, allowing multiple users to share the same frequency spectrum simultaneously?
+A) Frequency Division Multiplexing (FDM)
+B) Synchronous Time Division Multiplexing (Synchronous TDM)
+C) Statistical Time Division Multiplexing (Statistical TDM)
+D) Code Division Multiplexing (CDM) *
+E) Wavelength Division Multiplexing (WDM)
+EXP: [Unverified: answer worked out by Claude, not given in the source] Unique codes per user = CDM (CDMA).
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: Which option correctly maps the standard Protocol Data Unit (PDU) to its respective
+layer in the OSI reference model?
+A) Physical Layer (Layer 1): Packet; Transport Layer (Layer 4): Bit
+B) Network Layer (Layer 3): Packet; Transport Layer (Layer 4): Segment *
+C) Physical Layer (Layer 1): Frame; Data Link Layer (Layer 2): Bit
+D) Data Link Layer (Layer 2): Segment; Network Layer (Layer 3): Packet
+E) Transport Layer (Layer 4): Frame; Session Layer (Layer 5): Data
+EXP: [Unverified: answer worked out by Claude, not given in the source] Network = packet; Transport = segment.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: Which unguided transmission medium is highly susceptible to atmospheric
+attenuation, particularly due to rain, and typically requires line-of-sight propagation using
+parabolic dish antennas?
+A) Infrared Communication
+B) Terrestrial Microwave *
+C) Subsurface Acoustic Waves
+D) Ground-Wave Radio Propagation
+E) Sky-Wave High-Frequency (HF) Signals
+EXP: [Unverified: answer worked out by Claude, not given in the source] Terrestrial microwave needs line of sight and suffers rain fade.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: Which of the following characteristics correctly describes the Open Shortest Path
+First (OSPF) routing protocol?
+A) Distance-vector protocol that uses the Bellman–Ford algorithm to calculate routes
+B) Hybrid routing protocol that uses the Diffusing Update Algorithm (DUAL) to select loop-free paths
+C) Link-state routing protocol that uses Dijkstra’s shortest-path algorithm and floods Link-State Advertisements (LSAs) *
+D) Path-vector routing protocol that establishes routing sessions over TCP port 179
+E) Exterior gateway routing protocol that uses hop count as its primary routing metric
+EXP: [Unverified: answer worked out by Claude, not given in the source] OSPF is link-state, uses Dijkstra and floods LSAs.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: How does a Layer 2 network switch differ functionally from a physical-layer network
+hub during data forwarding?
+A) A switch examines Layer 3 IP headers to forward frames, whereas a hub maintains a MAC address table.
+B) A hub operates in full-duplex mode, whereas a switch operates exclusively in half-duplex mode.
+C) A switch creates a separate collision domain for each port, whereas a hub shares a single collision domain across all ports. *
+D) A hub creates multiple collision domains, whereas a switch maintains a single collision domain across all ports.
+E) A hub selectively forwards frames based on destination addresses, whereas a switch unconditionally broadcasts every frame to all ports.
+EXP: [Unverified: answer worked out by Claude, not given in the source] A switch gives each port its own collision domain.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: During a recursive DNS lookup, which server provides the DNS record containing the
+IP address mapping for a requested fully qualified domain name (FQDN)?
+A) Root Name Server
+B) Local Operating System Hosts File
+C) Top-Level Domain (TLD) Name Server
+D) Recursive DNS Resolver
+E) Authoritative DNS Server *
+EXP: [Unverified: answer worked out by Claude, not given in the source] The authoritative server holds the record.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: In a core banking infrastructure, which network technology establishes secure,
+encrypted point-to-point connections over the public Internet?
+A) Metropolitan Area Network (MAN)
+B) Virtual Local Area Network (VLAN)
+C) Storage Area Network (SAN)
+D) Virtual Private Network (VPN) *
+E) Personal Area Network (PAN)
+EXP: [Unverified: answer worked out by Claude, not given in the source] A VPN creates encrypted tunnels over the internet.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: A Class B network uses its default /16 prefix and is subnetted using a /22 prefix. How
+many subnets are created, and how many usable host addresses are available per
+subnet?
+A) 64 subnets, 1,022 usable hosts per subnet *
+B) 32 subnets, 1,022 usable hosts per subnet
+C) 64 subnets, 1,024 usable hosts per subnet
+D) 16 subnets, 4,094 usable hosts per subnet
+E) 128 subnets, 510 usable hosts per subnet
+EXP: [Unverified: answer worked out by Claude, not given in the source] /16 → /22: 2⁶ = 64 subnets, 2¹⁰ − 2 = 1022 hosts.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: A /24 network is subnetted using a /26 prefix. What are the total number of subnets
+created and the total number of usable host addresses across all subnets?
+A) 4 subnets and 248 usable host addresses *
+B) 4 subnets and 252 usable host addresses
+C) 2 subnets and 124 usable host addresses
+D) 8 subnets and 240 usable host addresses
+E) 4 subnets and 256 usable host addresses
+EXP: [Unverified: answer worked out by Claude, not given in the source] 4 subnets × 62 = 248 usable hosts.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: Two computers have the following configurations:
+• Computer A: 192.168.5.60/26
+• Computer B: 192.168.5.100/26
+Both computers are connected to the same Ethernet switch. Assuming no other routing
+or configuration issues, which statement is correct?
+A) They are in the same subnet because their first three octets are identical.
+B) They are in different subnets and require routing to communicate at Layer 3. *
+C) They are in the same subnet because /26 masks allow 126 usable hosts.
+D) They are in different subnets because their host portions are different.
+E) They cannot communicate because /26 is not a valid subnet mask.
+EXP: [Unverified: answer worked out by Claude, not given in the source] .60 is in .0/26 and .100 is in .64/26: different subnets.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: A firewall allows inbound TCP packets only when they belong to a TCP connection
+initiated by an internal host.
+Which capability most directly enables this behavior?
+A) Stateless filtering based exclusively on source IP addresses.
+B) Stateful inspection that tracks connection information and session state. *
+C) DNS caching that records previously visited websites.
+D) A cryptographic hash that verifies every packet's payload.
+E) A proxy server that necessarily decrypts all traffic.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Stateful inspection tracks connections.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: A host has IP address 172.20.14.77 and subnet mask 255.255.255.240. Which is its
+network address?
+A) 172.20.14.48
+B) 172.20.14.64 *
+C) 172.20.14.72
+D) 172.20.14.80
+E) 172.20.14.77
+EXP: [Unverified: answer worked out by Claude, not given in the source] /28 blocks of 16: 77 falls in .64.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: A network administrator is assigned the IPv4 network 172.16.32.0/20. The
+administrator wants to divide it into equal-sized subnets, each supporting at least 500
+usable host addresses.
+What is the maximum number of equal-sized subnets that can be created?
+A) 4
+B) 8 *
+C) 16
+D) 32
+E) 64
+EXP: [Unverified: answer worked out by Claude, not given in the source] 500 hosts need /23; /20 → /23 gives 2³ = 8 subnets.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: A /24 network is subnetted using /26. What are the total number of subnets and the
+total usable host addresses across all these subnets?
+A) 4 subnets and 248 hosts *
+B) 4 subnets and 252 hosts
+C) 2 subnets and 124 hosts
+D) 8 subnets and 240 hosts
+E) 4 subnets and 256 hosts
+EXP: [Unverified: answer worked out by Claude, not given in the source] 4 subnets × 62 = 248 hosts.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: Which of the following is associated with the Data Principal's rights under
+the DPDP framework?
+A) Right to modify the bank's algorithms
+B) Right to grievance redressal *
+C) Right to control the bank's employees
+D) Right to obtain the bank's source code
+E) Right to choose the bank's database architecture
+EXP: [Unverified: answer worked out by Claude, not given in the source] Grievance redressal is one of the Data Principal's rights.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Miscellaneous Topics
+
+Q: A switch initially has an empty MAC address table. PC-A sends a frame to PC-B. The
+switch does not know PC-B's destination MAC address.
+What will the switch normally do?
+A) Drop the frame immediately
+B) Send the frame only to the router
+C) Flood the frame out appropriate ports except the incoming port *
+D) Replace the destination MAC with an IP address
+E) Send the frame to the DNS server
+EXP: [Unverified: answer worked out by Claude, not given in the source] An unknown destination MAC is flooded out all ports except the incoming one.
+Source: IBPS SO IT 2026MAINS YT Data Communication Networking
+
+Q: An IT Admin needs to assign a public IPv4 address block to a web server sub-
+network. Which of the following IP addresses is valid for use as a globally routable
+public address on the Internet?
+A) 169.254.12.34
+B) 200.50.10.1 *
+C) 192.168.1.100
+D) 172.20.45.9
+E) 10.254.1.5
+EXP: [Unverified: answer worked out by Claude, not given in the source] 200.50.10.1 is public; the others are private or link-local.
+Source: IBPS SO IT 2026MAINS YT Data Communication Networking
+
+Q: A bank's application sends a transaction request. The data passes through the OSI
+stack before being transmitted. Which sequence correctly represents the encapsulation
+order from Application layer toward Physical layer?
+A) Data → Segment → Frame → Packet → Bits
+B) Data → Packet → Segment → Frame → Bits
+C) Segment → Data → Packet → Frame → Bits
+D) Data → Frame → Packet → Segment → Bits
+E) Data → Segment → Packet → Frame → Bits *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Data → Segment → Packet → Frame → Bits.
+Source: IBPS SO IT 2026MAINS YT Data Communication Networking
+
+Q: Which transmission technique uses multiple light wavelengths sent simultaneously
+through a single optical fiber cable to dramatically expand its data carrying capacity?
+A) Wavelength Division Multiplexing (WDM) *
+B) Orthogonal Frequency Division Multiplexing (OFDM)
+C) Frequency Division Multiplexing (FDM)
+D) Statistical Time Division Multiplexing (STDM)
+E) Code Division Multiple Access (CDMA)
+EXP: [Unverified: answer worked out by Claude, not given in the source] WDM sends several wavelengths over one fibre.
+Source: IBPS SO IT 2026MAINS YT Data Communication Networking
+
+Q: A bank is linking two core data centers across a metropolitan region separated by 45
+km. The link requires immunity to electromagnetic interference and maximum
+attenuation resistance.
+Which transmission medium is most appropriate?
+A) Coaxial Thicknet cable
+B) Line-of-sight Infrared transmission
+C) Multi-mode optical fiber
+D) Shielded Twisted Pair (STP) Cat 6A
+E) Single-mode optical fiber *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Single-mode fibre suits long distances (45 km) with EMI immunity and low attenuation.
+Source: IBPS SO IT 2026MAINS YT Data Communication Networking
+
+Q: An IT administrator notices high packet loss due to excessive broadcast storms on a
+network containing legacy hardware. Replacing which device with a Layer 2 Switch will
+isolate broadcast domains?
+A) Replacing a Bridge with a Switch
+B) Replacing a Hub with a Switch *
+C) Replacing a Gateway with a Bridge
+D) Replacing a Switch with a Router
+E) Replacing a Repeater with a Hub
+EXP: [Unverified: answer worked out by Claude, not given in the source] Replacing hubs with switches stops traffic being repeated to every port (separate collision domains); only routers/VLANs truly split broadcast domains, but B is the intended choice.
+Source: IBPS SO IT 2026MAINS YT Data Communication Networking
+
+Q: What is the network ID, broadcast address, and total usable host capacity for an IP
+address assigned with the CIDR notation 192.168.10.138/27?
+A) Network: 192.168.10.0, Broadcast: 192.168.10.255, Usable Hosts: 254
+B) Network: 192.168.10.128, Broadcast: 192.168.10.160, Usable Hosts: 32
+C) Network: 192.168.10.96, Broadcast: 192.168.10.127, Usable Hosts: 30
+D) Network: 192.168.10.128, Broadcast: 192.168.10.159, Usable Hosts: 30 *
+E) Network: 192.168.10.136, Broadcast: 192.168.10.143, Usable Hosts: 6
+EXP: [Unverified: answer worked out by Claude, not given in the source] .138/27 is in block .128–.159, giving 30 usable hosts.
+Source: IBPS SO IT 2026MAINS YT Data Communication Networking

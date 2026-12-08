@@ -1,0 +1,402 @@
+TITLE: Professional Knowledge – OOPs – Test 3
+SUBJECT: pro-knowledge
+
+Q: Consider the following Java code:
+```
+class Employee {
+    int id;
+
+    Employee(int id) {
+        id = id;
+    }
+
+    public static void main(String[] args) {
+        Employee e = new Employee(101);
+        System.out.println(e.id);
+    }
+}
+```
+What will be the output?
+A) 101
+B) 0 *
+C) Compilation error
+D) Runtime exception
+E) Garbage value
+EXP: [Unverified: answer worked out by Claude, not given in the source] id = id assigns the parameter to itself; the field stays at its default 0.
+Source: IBPS RRB SO (IT) - Top 200 - Part 7
+
+Q: A browser sends an HTTP request to a web server, and the server returns
+status code 404.
+What does this status code indicate?
+A) Successful request
+B) Unauthorized access
+C) Requested resource not found *
+D) Internal server error
+E) Permanent redirection
+EXP: [Unverified: answer worked out by Claude, not given in the source] 404 = Not Found.
+Source: IBPS RRB SO (IT) - Top 200 - Part 8
+
+Q: Consider the following JavaScript code:
+```
+let count = 0;
+
+function increment() {
+    count++;
+    document.getElementById("result").innerHTML = count;
+}
+
+document.getElementById("btn").addEventListener("click", increment);
+```
+Which statement correctly describes this code?
+A) The function executes immediately when the event listener is registered.
+B) The function executes whenever the button is clicked and updates the HTML content of the element with ID result. *
+C) addEventListener() creates a new HTML element automatically.
+D) innerHTML is used to attach a click event to an element.
+E) The code updates the CSS style of the button.
+EXP: [Unverified: answer worked out by Claude, not given in the source] The handler runs on each click and updates #result.
+Source: IBPS RRB SO (IT) - Top 200 - Part 8
+
+Q: Consider the following Java code:
+```
+class Parent {
+    static void display() {
+        System.out.println("Parent");
+    }
+}
+
+class Child extends Parent {
+    static void display() {
+        System.out.println("Child");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Parent obj = new Child();
+        obj.display();
+    }
+}
+```
+What is the output?
+A) Parent *
+B) Child
+C) Parent followed by Child
+D) Compilation error because static methods cannot be hidden
+E) Runtime exception
+EXP: [Unverified: answer worked out by Claude, not given in the source] Static methods are hidden, not overridden; the call is resolved by the reference type Parent.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST -
+
+Q: Consider this Python code:
+```
+class Account:
+    def __init__(self, balance):
+        self.__balance = balance
+
+a = Account(5000)
+print(a.__balance)
+```
+What happens when the code executes?
+A) It prints 5000 because double underscores make the variable public.
+B) It prints None because the variable is private.
+C) It raises AttributeError because the attribute is name-mangled. *
+D) It raises SyntaxError because Python does not support private attributes.
+E) It prints 5000 because constructors automatically expose private variables.
+EXP: [Unverified: answer worked out by Claude, not given in the source] self.__balance is name-mangled to _Account__balance, so a.__balance raises AttributeError.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST -
+
+Q: Consider the inheritance structure:
+• A is the parent of B.
+• A is also the parent of C.
+• D inherits from both B and C.
+Which statement is correct?
+A) The structure demonstrates only single inheritance.
+B) The structure demonstrates hierarchical inheritance, but not multiple inheritance.
+C) The structure combines hierarchical and multiple inheritance and is therefore an example of hybrid inheritance. *
+D) The structure is multilevel inheritance only.
+E) The structure is impossible in every object-oriented language.
+EXP: [Unverified: answer worked out by Claude, not given in the source] B and C both inherit from A (hierarchical) and D inherits from both (multiple): hybrid inheritance.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST -
+
+Q: Consider the following code:
+```
+class Test {
+    static int x = 10;
+    int y = 20;
+
+    public static void main(String[] args) {
+        Test t1 = new Test();
+        Test t2 = new Test();
+
+        t1.x = 50;
+        t1.y = 60;
+
+        System.out.println(t2.x + " " + t2.y);
+    }
+}
+```
+What will be the output?
+A) 10 20
+B) 50 20 *
+C) 50 60
+D) 10 60
+E) Compilation error
+EXP: [Unverified: answer worked out by Claude, not given in the source] Static x is shared (50); t2.y is its own 20.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: What is the primary architectural difference between Dynamic Binding (Runtime
+Polymorphism) and Static Binding (Compile-Time Polymorphism)?
+A) Static binding requires interface abstraction, whereas dynamic binding relies exclusively on concrete class inheritance.
+B) Dynamic binding is performed entirely by the linker, whereas static binding is performed by the operating system kernel.
+C) Dynamic binding applies only to overloaded functions, whereas static binding applies exclusively to overridden methods.
+D) Dynamic binding uses runtime method dispatch, often through virtual method tables (vtables), whereas static binding resolves method calls at compile time. *
+E) Static binding executes faster because it uses dynamic reflection, whereas dynamic binding relies on stack frames.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Dynamic binding dispatches at run time (vtables); static binding resolves at compile time.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Consider the following statements about Java:
+1. Method overloading is resolved at compile time.
+2. Method overriding supports runtime polymorphism.
+3. A static method can be overridden in the traditional runtime-polymorphism sense.
+4. A method's return type alone is sufficient to distinguish overloaded methods.
+Which statements are correct?
+A) 1 and 2 only *
+B) 1 and 3 only
+C) 2 and 4 only
+D) 1, 2 and 4 only
+E) All 1, 2, 3 and 4
+EXP: [Unverified: answer worked out by Claude, not given in the source] Statement 3 is false (static methods are hidden, not overridden); statement 4 is false (return type alone can't overload).
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: In Java, what happens if a subclass attempts to override a protected method
+inherited from its superclass by declaring the overriding method as private?
+A) A compile-time error occurs because an overriding method cannot reduce the visibility of the inherited method. *
+B) The superclass method is converted to static at the bytecode level.
+C) The program compiles successfully, and the subclass method hides the superclass method within the subclass scope.
+D) A runtime IllegalAccessException is thrown when an instance of the subclass is created.
+E) The subclass method is treated as an overload and implicitly registered under a compiler- generated alias.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Overriding can't reduce visibility, so this is a compile error.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Consider the following C++ code:
+```
+class A {
+public:
+    void display() {
+        cout << "A";
+    }
+};
+
+class B {
+public:
+    void display() {
+        cout << "B";
+    }
+};
+
+class C : public A, public B {
+};
+
+int main() {
+    C obj;
+    obj.display();
+    return 0;
+}
+```
+What will happen?
+A) A
+B) B
+C) AB
+D) Compilation Error due to ambiguity *
+E) Runtime Error
+EXP: [Unverified: answer worked out by Claude, not given in the source] display() is inherited from both A and B, so the call is ambiguous.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: What is the primary mechanism through which encapsulation improves software
+maintainability in object-oriented programming?
+A) By requiring classes to inherit exclusively from abstract base classes.
+B) By exposing internal memory addresses directly to calling routines to improve execution speed.
+C) By converting all instance variables into static global constants at runtime.
+D) By restricting direct external modification of an object's internal state and providing controlled access through methods. *
+E) By tightly coupling internal state representations with external interface parameters.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Encapsulation restricts direct access to internal state.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A compiler identifies that a variable has been used without being declared, where the
+programming language requires declaration. Which compiler phase is most closely
+associated with this check?
+A) Lexical analysis
+B) Syntax analysis
+C) Semantic analysis *
+D) Code generation
+E) Loading
+EXP: [Unverified: answer worked out by Claude, not given in the source] Undeclared identifiers are caught in semantic analysis.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Which type of inheritance occurs when a child class inherits from multiple classes
+that share a common base superclass, forming a diamond-shaped inheritance
+hierarchy?
+A) Hybrid Inheritance *
+B) Hierarchical Inheritance
+C) Static Polymorphic Inheritance
+D) Single Inheritance
+E) Multilevel Inheritance
+EXP: [Unverified: answer worked out by Claude, not given in the source] A diamond (multiple plus hierarchical) is hybrid inheritance.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Consider the following code:
+```
+class Parent {
+    Parent() {
+        System.out.print("Parent ");
+    }
+}
+
+class Child extends Parent {
+    Child() {
+        System.out.print("Child ");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Child obj = new Child();
+    }
+}
+```
+What will be the output?
+A) Child Parent
+B) Parent Child *
+C) Child
+D) Parent
+E) Compilation Error
+EXP: [Unverified: answer worked out by Claude, not given in the source] The parent constructor runs first: Parent Child.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Consider the following Java code:
+```
+class A {
+    static void display() {
+        System.out.println("A");
+    }
+}
+
+class B extends A {
+    static void display() {
+        System.out.println("B");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        A obj = new B();
+        obj.display();
+    }
+}
+```
+What will be the output?
+A) A *
+B) B
+C) A B
+D) Compilation Error
+E) Runtime Error
+EXP: [Unverified: answer worked out by Claude, not given in the source] Static methods bind to the reference type A, so it prints A.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A software company develops a class SmartDevice that needs to acquire network
+functionality from NetworkDevice and camera functionality from CameraDevice.
+Which inheritance approach is most appropriate in a language supporting multiple inheritance?
+A) Single Inheritance
+B) Multilevel Inheritance
+C) Hierarchical Inheritance
+D) Multiple Inheritance *
+E) Hybrid Inheritance only
+EXP: [Unverified: answer worked out by Claude, not given in the source] Inheriting from two classes = multiple inheritance.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A Java application contains a superclass in package bank and a subclass in another
+package finance. Which access modifier allows a subclass to access an inherited
+member even when the subclass belongs to a different package?
+A) private
+B) default (package-private)
+C) protected *
+D) public only
+E) No access modifier
+EXP: [Unverified: answer worked out by Claude, not given in the source] protected allows subclass access across packages.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A payment application supports multiple payment providers. Every provider must
+implement processPayment(), but each provider can have its own implementation. The
+application also needs to support a common contract across unrelated classes.
+Which Java feature is most appropriate?
+A) Constructor
+B) Interface *
+C) Static variable
+D) Private method
+E) Final class
+EXP: [Unverified: answer worked out by Claude, not given in the source] An interface defines a common contract.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A banking software system has a base class Employee. Three classes — Manager,
+Clerk, and ITOfficer — independently inherit from Employee.
+Which inheritance type is represented?
+A) Single Inheritance
+B) Multiple Inheritance
+C) Multilevel Inheritance
+D) Hierarchical Inheritance *
+E) Hybrid Inheritance
+EXP: [Unverified: answer worked out by Claude, not given in the source] Several subclasses of one base = hierarchical inheritance.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Consider the following C++ code:
+```
+class Base {
+public:
+    virtual void display() {
+        cout << "Base ";
+    }
+};
+
+class Derived : public Base {
+public:
+    void display() override {
+        cout << "Derived ";
+    }
+};
+
+int main() {
+    Base *ptr;
+    Derived obj;
+    ptr = &obj;
+    ptr->display();
+    return 0;
+}
+```
+What will be the output?
+A) Base
+B) Derived *
+C) Base Derived
+D) Compilation Error
+E) Runtime Error
+EXP: [Unverified: answer worked out by Claude, not given in the source] The virtual function dispatches to Derived.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A bank, fintech company, payment platform, API provider and customers interact
+through interconnected digital services to provide financial products. This
+environment is best described as:
+A) Digital ecosystem *
+B) Standalone information system
+C) Traditional TPS only
+D) Physical ecosystem only
+E) Isolated computing architecture
+EXP: [Unverified: answer worked out by Claude, not given in the source] Interconnected digital participants form a digital ecosystem.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Miscellaneous Topics
+
+Q: In Java, what occurs if an abstract class implements an interface containing 3
+abstract methods, but does NOT provide implementations for any of them?
+A) The compiler marks the abstract class as final implicitly.
+B) The code compiles successfully without errors. *
+C) A compilation error occurs stating that methods must be implemented.
+D) A runtime exception AbstractMethodError is thrown during class loading.
+E) The interface methods automatically default to empty concrete methods.
+EXP: [Unverified: answer worked out by Claude, not given in the source] An abstract class may leave interface methods unimplemented; it compiles.
+Source: IBPS SO IT 2026MAINS - YT- OOPs

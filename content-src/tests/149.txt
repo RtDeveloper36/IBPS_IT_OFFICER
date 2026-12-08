@@ -1,0 +1,253 @@
+TITLE: Professional Knowledge – DBMS & SQL – Test 7
+SUBJECT: pro-knowledge
+
+Q: Consider:
+Student\_ID        Name                  Phone\_Numbers
+101               Ravi                  9876, 8765
+102               Aman                  7654
+What is the primary normalization problem?
+A) Partial dependency
+B) Transitive dependency
+C) Non-atomic/repeating values *
+D) Determinant violation
+E) Lossless decomposition
+EXP: [Unverified: answer worked out by Claude, not given in the source] Multiple phone numbers in one cell are non-atomic/repeating values, a 1NF violation.
+Source: IBPS RRB SO IT - DBMS
+
+Q: Transaction T1 updates a salary but has not committed yet. Transaction T2 reads
+that uncommitted value.
+Which isolation problem is illustrated?
+A) Dirty read *
+B) Lost update only
+C) Deadlock only
+D) Crash recovery
+E) Cascading backup
+EXP: [Unverified: answer worked out by Claude, not given in the source] Reading another transaction's uncommitted data is a dirty read.
+Source: IBPS RRB SO IT - DBMS
+
+Q: Consider:
+EMPLOYEE(Employee\_ID, Name)
+and:
+DEPENDENT(Dependent\_Name, Age)
+A dependent is identified only in combination with the employee to whom the
+dependent belongs.
+What is the likely key of DEPENDENT after ER-to-relational mapping?
+A) Dependent_Name only
+B) Employee_ID only
+C) Employee_ID + Dependent_Name *
+D) Age + Dependent_Name
+E) Employee_Name + Age
+EXP: [Unverified: answer worked out by Claude, not given in the source] A weak entity's key is the owner's key plus its partial key: Employee_ID + Dependent_Name.
+Source: IBPS RRB SO IT - DBMS
+
+Q: A transaction transfers money between two accounts. After successful
+completion, the database must continue satisfying constraints such as valid
+balances and referential integrity.
+Which ACID property is primarily concerned with this?
+A) Atomicity
+B) Consistency *
+C) Isolation
+D) Durability
+E) Serializability
+EXP: [Unverified: answer worked out by Claude, not given in the source] Consistency means a transaction takes the database from one valid state to another, keeping all constraints.
+Source: IBPS RRB SO IT - DBMS
+
+Q: A department can have many employees, but every employee belongs to exactly one
+department.
+What is the relationship cardinality from Department to Employee?
+A) 1:1
+B) 1:N *
+C) N:N
+D) M:1 only
+E) 0:1
+EXP: [Unverified: answer worked out by Claude, not given in the source] One department has many employees: 1:N.
+Source: IBPS RRB SO IT - DBMS
+
+Q: An employee can have multiple phone numbers.
+How should Phone\_Number normally be represented in an ER model?
+A) Simple attribute
+B) Derived attribute
+C) Multivalued attribute *
+D) Composite key
+E) Weak entity
+EXP: [Unverified: answer worked out by Claude, not given in the source] An attribute that can have several values per entity is a multivalued attribute.
+Source: IBPS RRB SO IT - DBMS
+
+Q: Suppose:
+CREATE TRIGGER Audit\_Insert AFTER INSERT ON Employee FOR EACH ROW ...
+When is this trigger designed to execute?
+A) Before a SELECT operation
+B) After an employee row is inserted *
+C) Before a database connection is established
+D) Only when the table is dropped
+E) After every COMMIT regardless of table activity
+EXP: [Unverified: answer worked out by Claude, not given in the source] An AFTER INSERT ... FOR EACH ROW trigger fires after each row is inserted.
+Source: IBPS RRB SO IT - DBMS
+
+Q: Consider:
+CREATE TABLE Customer ( Customer\_ID INT PRIMARY KEY, Email VARCHAR(100)
+UNIQUE, Age INT CHECK (Age >= 18), Country VARCHAR(30) DEFAULT 'India', Name
+VARCHAR(50) NOT NULL );
+Which statement is correct?
+A) DEFAULT prevents NULL values in Country under all circumstances.
+B) CHECK guarantees that Age can never be NULL in every DBMS.
+C) UNIQUE is intended to prevent duplicate values in Email. *
+D) NOT NULL allows Name to contain NULL.
+E) PRIMARY KEY permits duplicate Customer_ID values.
+EXP: [Unverified: answer worked out by Claude, not given in the source] A UNIQUE constraint prevents duplicate values in Email.
+Source: IBPS RRB SO IT - DBMS
+
+Q: Consider the following query:
+SELECT D.Dept\_Name, COUNT(E.Emp\_ID) AS Emp\_Count FROM Department D LEFT
+JOIN Employee E ON D.Dept\_ID = E.Dept\_ID GROUP BY D.Dept\_ID, D.Dept\_Name
+HAVING COUNT(E.Emp\_ID) >= 2;
+What does this query return?
+A) Every employee who belongs to a department containing at least two employees.
+B) Departments having at least two matching employees, along with their employee counts. *
+C) Departments having exactly two employees only.
+D) All departments, including those with zero employees.
+E) Employees whose individual salary is greater than two.
+EXP: [Unverified: answer worked out by Claude, not given in the source] The query groups by department and HAVING keeps departments with at least two matching employees, showing their counts.
+Source: IBPS RRB SO IT - DBMS
+
+Q: Given:
+R(A, B, C, D, E)
+FDs:
+A→B
+B→C
+C→D
+D→E
+What is A+?
+A) {A, B}
+B) {A, B, C}
+C) {A, B, C, D}
+D) {A, B, C, D, E} *
+E) {A, E}
+EXP: [Unverified: answer worked out by Claude, not given in the source] A→B→C→D→E, so the closure A+ = {A, B, C, D, E}.
+Source: IBPS RRB SO IT - DBMS
+
+Q: A relation has composite primary key (Student\_ID, Course\_ID) and the following
+dependency:
+Student\_ID → Student\_Name
+What type of dependency is this?
+A) Full functional dependency
+B) Partial dependency *
+C) Transitive dependency
+D) Multivalued dependency
+E) Join dependency
+EXP: [Unverified: answer worked out by Claude, not given in the source] Student_Name depends on only part of the composite key, which is a partial dependency.
+Source: IBPS RRB SO IT - DBMS
+
+Q: Consider:
+EMPLOYEE(Emp\_ID, Emp\_Name, Dept\_ID, Dept\_Name)
+FDs:
+Emp\_ID → Emp\_Name, Dept\_ID
+Dept\_ID → Dept\_Name
+Assume Emp\_ID is the candidate key.
+Why is the relation not in 3NF?
+A) Emp_ID is not a candidate key.
+B) Dept_ID is a non-key attribute determining Dept_Name. *
+C) Emp_Name determines Emp_ID.
+D) Dept_Name determines Dept_ID.
+E) The relation violates 1NF.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Emp_ID → Dept_ID → Dept_Name is a transitive dependency: a non-key attribute determines another non-key attribute.
+Source: IBPS RRB SO IT - DBMS
+
+Q: Consider:
+R(A,B,C,D)
+Candidate key = (A,B)
+FDs:
+A,B → C
+C→D
+Assuming C and D are non-prime attributes, what is the highest normal form?
+A) 1NF
+B) 2NF *
+C) 3NF
+D) BCNF
+E) 4NF
+EXP: [Unverified: answer worked out by Claude, not given in the source] No partial dependency exists (C depends on the full key), but C→D is transitive, so the relation is in 2NF but not 3NF.
+Source: IBPS RRB SO IT - DBMS
+
+Q: A bank maintains a relationship where every customer has exactly one unique
+locker, and every locker is assigned to at most one customer.
+What is the cardinality?
+A) 1:1 *
+B) 1:N
+C) M:N
+D) N:1 only
+E) M:1
+EXP: [Unverified: answer worked out by Claude, not given in the source] Each customer has exactly one locker and each locker at most one customer: 1:1.
+Source: IBPS RRB SO IT - DBMS
+
+Q: Consider the following sequence:
+```
+UPDATE ACCOUNT SET Balance = Balance - 5000 WHERE Account_No = 101;
+SAVEPOINT S1;
+UPDATE ACCOUNT SET Balance = Balance + 5000 WHERE Account_No = 102;
+ROLLBACK TO S1;
+COMMIT;
+```
+Which statement is correct, assuming the statements execute successfully and the DBMS supports this transaction behaviour?
+A) Both updates are permanently saved.
+B) Both updates are rolled back.
+C) The debit on account 101 is committed, while the credit on account 102 is rolled back. *
+D) The credit on account 102 is committed, while the debit is rolled back.
+E) SAVEPOINT automatically commits the first update.
+EXP: [Unverified: answer worked out by Claude, not given in the source] The rollback to S1 undoes only the credit; COMMIT keeps the debit.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: What does lossless decomposition mean in DBMS?
+A) A decomposition in which all functional dependencies are automatically removed
+B) A decomposition in which the original relation can be reconstructed by joining the decomposed relations without spurious tuples *
+C) A decomposition in which every relation must contain a single attribute
+D) A decomposition that permits some original tuples to be lost
+E) A decomposition in which all attributes become candidate keys
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: A relation is normalized into BCNF. Which type of anomaly is specifically reduced by this normalization?
+A) Insertion anomaly
+B) Update anomaly *
+C) Deletion anomaly only
+D) Concurrency anomaly
+E) Phantom-read anomaly
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: Which SQL clause is evaluated after GROUP BY to filter groups based on aggregate conditions?
+A) WHERE
+B) ORDER BY
+C) HAVING *
+D) DISTINCT
+E) LIMIT
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: A development team configures its source-code repository so that every commit automatically triggers a build and automated tests before merging. Which practice is being implemented?
+A) Continuous Integration *
+B) Continuous Deployment
+C) Manual release management
+D) Blue-green deployment
+E) Infrastructure scaling
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: An online banking portal receives a sudden increase in HTTP requests. Which technology distributes incoming traffic across multiple backend servers?
+A) Load balancer *
+B) Compiler
+C) Message serializer
+D) DNSSEC
+E) Database index
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: In a distributed database with multiple replicas, which mechanism helps nodes agree on a consistent/valid value or state?
+A) Consensus protocol *
+B) Round-robin DNS
+C) Local caching only
+D) Lossy compression
+E) Static linking
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: In a university database, one student can enrol in multiple courses, and each course can have multiple students. What type of relationship exists?
+A) One-to-one
+B) One-to-many
+C) Many-to-one
+D) Many-to-many *
+E) Recursive one-to-one
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)

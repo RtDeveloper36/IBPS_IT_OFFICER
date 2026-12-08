@@ -1,0 +1,297 @@
+TITLE: Professional Knowledge – Data Structures & Algorithms – Test 3
+SUBJECT: pro-knowledge
+
+Q: A stack is initially empty. The following operations are performed:
+PUSH(10), PUSH(20), POP(), PUSH(30), PUSH(40), POP()
+What is the final top element?
+A) 10
+B) 20
+C) 30 *
+D) 40
+EXP: [Unverified: answer worked out by Claude, not given in the source] After PUSH 10, PUSH 20, POP, PUSH 30, PUSH 40, POP, the top is 30.
+Source: IBPS RRB SO (IT) - DSA
+
+Q: A bank maintains a secondary IT infrastructure at a geographically separate location to
+restore critical services after a major disaster. This facility is known as:
+A) Proxy Server
+B) Development Server
+C) Disaster Recovery Site *
+D) Web Cache
+E) Print Server
+EXP: [Unverified: answer worked out by Claude, not given in the source] A disaster recovery site restores services after a disaster.
+Source: IBPS RRB SO (IT) - Miscellaneous Topics
+
+Q: Which structural property distinguishes a B+ tree from a standard B-tree of the same
+order, directly improving the performance of range queries and sequential disk scans?
+A) B+ trees allow leaf nodes to exist at varying depths depending on key distribution.
+B) B+ trees eliminate the need for node splitting during insertion by using overflow chains.
+C) B+ trees require every internal node, including the root, to be at least half full.
+D) B+ trees store record pointers in every internal node to eliminate leaf traversal.
+E) B+ trees duplicate search keys in internal nodes and link all leaf nodes sequentially. *
+EXP: [Unverified: answer worked out by Claude, not given in the source] B+ trees keep keys at the leaves and link the leaves for range scans.
+Source: IBPS RRB SO (IT) - Top 200 - Part
+
+Q: An array contains n elements. Consider the following operations on a standard array:
+1. Accessing an element using its index.
+2. Searching for an element in an unsorted array.
+3. Inserting an element at the beginning.
+4. Deleting an element from the middle.
+Assuming shifting is required wherever applicable, which option correctly represents the
+worst-case time complexities?
+A) O(n), O(1), O(1), O(log n)
+B) O(1), O(n), O(n), O(n) *
+C) O(1), O(log n), O(n), O(1)
+D) O(log n), O(n), O(1), O(n)
+E) O(1), O(1), O(n), O(log n)
+EXP: [Unverified: answer worked out by Claude, not given in the source] Index O(1); unsorted search O(n); front insert O(n); middle delete O(n).
+Source: IBPS RRB SO (IT) - Top 200 - Part
+
+Q: An AVL Tree becomes unbalanced when a node is inserted into the left subtree of the
+left child of an unbalanced node.
+Which rotation is required to restore balance?
+A) Left Rotation
+B) Right Rotation *
+C) Left-Right Rotation
+D) Right-Left Rotation
+E) Double Right Rotation
+EXP: [Unverified: answer worked out by Claude, not given in the source] Left-Left imbalance needs a single right rotation.
+Source: IBPS RRB SO (IT) - Top 200 - Part
+
+Q: Which sorting algorithm has O(n log n) worst-case time complexity and O(n) auxiliary spa
+its standard array implementation?
+A) Bubble Sort
+B) Selection Sort
+C) Insertion Sort
+D) Merge Sort *
+E) Quick Sort
+EXP: [Unverified: answer worked out by Claude, not given in the source] Merge sort: O(n log n) worst case, O(n) extra space.
+Source: IBPS RRB SO (IT) - Top 200 - Part
+
+Q: A bank network uses a weighted graph with non-negative edge weights to
+determine the minimum-cost path between two servers.
+Which algorithm is most appropriate?
+A) Prim's Algorithm
+B) Kruskal's Algorithm
+C) Dijkstra's Algorithm *
+D) Depth First Search
+E) Bubble Sort
+EXP: [Unverified: answer worked out by Claude, not given in the source] Dijkstra finds minimum-cost paths with non-negative weights.
+Source: IBPS RRB SO (IT) - Top 200 - Part
+
+Q: For a graph containing V vertices and E edges, which statement regarding adjacency
+matrix and adjacency list is generally correct?
+A) Adjacency matrix requires O(V + E) space, while adjacency list requires O(V²).
+B) Adjacency matrix requires O(V²) space, while adjacency list generally requires O(V + E) space. *
+C) Both representations always require O(V²) space.
+D) Adjacency list provides O(1) edge existence checking in all cases.
+E) Adjacency matrix cannot represent weighted graphs.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Matrix O(V²); list O(V + E).
+Source: IBPS RRB SO (IT) - Top 200 - Part
+
+Q: Which of the following sorting algorithms is generally stable in its standard
+implementation?
+A) Heap Sort
+B) Selection Sort
+C) Merge Sort *
+D) Quick Sort
+E) None of the above
+EXP: [Unverified: answer worked out by Claude, not given in the source] Merge sort is stable.
+Source: IBPS RRB SO (IT) - Top 200 - Part
+
+Q: An array contains 500 elements. A linear search finds the required element at
+the last position.
+How many comparisons will be performed?
+A) 1
+B) 250
+C) 499
+D) 500 *
+E) 250,000
+EXP: [Unverified: answer worked out by Claude, not given in the source] The element at position 500 needs 500 comparisons.
+Source: IBPS RRB SO (IT) - Top 200 - Part 4
+
+Q: A database system needs to sort a very large dataset stored on external storage. The
+sorting algorithm should minimize random disk access and work efficiently with data that
+cannot fit entirely into main memory.
+Which sorting approach is most appropriate?
+A) Bubble Sort
+B) Selection Sort
+C) External Merge Sort *
+D) Insertion Sort
+E) Standard Quick Sort
+EXP: [Unverified: answer worked out by Claude, not given in the source] External merge sort handles data larger than memory with sequential I/O.
+Source: IBPS RRB SO (IT) - Top 200 - Part 4
+
+Q: A binary tree contains 15 nodes and is constructed such that every node has either
+exactly two children or no children.
+Which of the following statements is necessarily TRUE?
+A) The number of leaf nodes is 6.
+B) The number of internal nodes is 8.
+C) The number of leaf nodes is one greater than the number of internal nodes. *
+D) The height of the tree must be 4.
+E) The tree must be a complete binary tree.
+EXP: [Unverified: answer worked out by Claude, not given in the source] In a full binary tree, leaves = internal + 1 (8 leaves, 7 internal).
+Source: IBPS RRB SO (IT) - Top 200 - Part 5
+
+Q: Consider the following tree:
+```
+         40
+       /    \
+     20      60
+    /  \    /  \
+   10  30  50   70
+```
+What is the preorder traversal of the tree?
+A) 40, 20, 60, 50, 10, 30, 70
+B) 10, 20, 40, 50, 60, 30, 70
+C) 40, 20, 10, 30, 60, 50, 70 *
+D) 40, 30, 70, 20, 40, 50, 60
+E) 10, 20, 50, 60, 40, 30, 70
+EXP: [Unverified: answer worked out by Claude, not given in the source] Root, left, right: 40, 20, 10, 30, 60, 50, 70.
+Source: IBPS RRB SO (IT) - Top 200 - Part 5
+
+Q: A Binary Search Tree (BST) contains (n) nodes. A complete inorder traversal is
+performed to display all keys in ascending order.
+What is the time complexity of this traversal?
+A) (O(1))
+B) (O(log n))
+C) (O(n)) *
+D) (O(n log n))
+E) (O(n^2))
+EXP: [Unverified: answer worked out by Claude, not given in the source] Inorder visits each node once: O(n).
+Source: IBPS RRB SO (IT) - Top 200 - Part 5
+
+Q: A banking application uses a binary min-heap to maintain pending transactions based
+on their priority values, where a smaller value represents a higher priority.
+Which of the following statements is INCORRECT?
+A) The minimum element is available at the root.
+B) Insertion generally takes (O(log n)) time.
+C) Extract-min generally takes (O(log n)) time.
+D) Searching for an arbitrary element is guaranteed to take (O(log n)) time. *
+E) A binary heap can be represented efficiently using an array.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Searching a heap for an arbitrary element is O(n).
+Source: IBPS RRB SO (IT) - Top 200 - Part 5
+
+Q: A min-heap is constructed by inserting the following elements sequentially into an
+initially empty binary min-heap:
+40, 20, 30, 10, 50
+Assuming standard bottom-up heap adjustment after each insertion, what will be the
+final level-order representation of the heap?
+A) 10, 20, 30, 40, 50 *
+B) 10, 20, 40, 30, 50
+C) 20, 10, 30, 40, 50
+D) 10, 30, 20, 50, 40
+E) 40, 20, 30, 10, 50
+EXP: [Unverified: answer worked out by Claude, not given in the source] After the sift-ups the heap is 10, 20, 30, 40, 50.
+Source: IBPS RRB SO (IT) - Top 200 - Part 6
+
+Q: A developer compares different sorting algorithms for processing a large collection
+of transaction records.
+Which of the following statements is CORRECT?
+A) Bubble Sort has O(n log n) worst-case time complexity and is always stable.
+B) Selection Sort has O(n²) time complexity in its best, average and worst cases, and its standard implementation is generally unstable. *
+C) Merge Sort has O(n²) worst-case time complexity and requires O(1) auxiliary space in its standard array implementation.
+D) Quick Sort always guarantees O(n log n) worst-case time complexity.
+E) Heap Sort is stable and has O(n²) worst-case time complexity.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Selection sort is Θ(n²) in all cases and generally unstable.
+Source: IBPS RRB SO (IT) - Top 200 - Part 6
+
+Q: A sorted array contains the following elements:
+\[10, 20, 30, 40, 50, 60, 70, 80, 90\]
+A binary search algorithm is used to search for the value 70.
+Assume zero-based indexing and the middle index is calculated as:
+mid = (low + high) / 2
+using integer division.
+Which sequence of middle elements will be examined?
+A) 50 → 70 *
+B) 50 → 80 → 70
+C) 40 → 60 → 70
+D) 50 → 60 → 70
+E) 60 → 80 → 70
+EXP: [Unverified: answer worked out by Claude, not given in the source] mid = 4 → 50; then low = 5, mid = 6 → 70.
+Source: IBPS RRB SO (IT) - Top 200 - Part 6
+
+Q: Consider a BST with the following structure:
+```
+        50
+       /  \
+     30    70
+    /  \  /  \
+   20  40 60  80
+```
+Which sequence represents its postorder traversal?
+A) 50, 30, 20, 40, 70, 60, 80
+B) 20, 30, 40, 50, 60, 70, 80
+C) 20, 40, 30, 60, 80, 70, 50 *
+D) 50, 70, 80, 60, 30, 40, 20
+E) 20, 40, 60, 80, 30, 70, 50
+EXP: [Unverified: answer worked out by Claude, not given in the source] Left, right, root: 20, 40, 30, 60, 80, 70, 50.
+Source: IBPS RRB SO (IT) - Top 200 - Part 8
+
+Q: A BST is created by inserting keys in ascending order:
+10, 20, 30, 40, 50, 60
+What is the time complexity of searching for 60 in this BST in the worst case?
+A) (O(1))
+B) (O(log n))
+C) (O(n)) *
+D) (O(nlog n))
+E) (O(n^2))
+EXP: [Unverified: answer worked out by Claude, not given in the source] Sorted insertion creates a skewed tree, so search is O(n).
+Source: IBPS RRB SO (IT) - Top 200 - Part 8
+
+Q: An array containing (n) elements is converted into a binary heap using the standard
+bottom-up Build-Heap algorithm.
+What is its worst-case time complexity?
+A) (O(1))
+B) (O(log n))
+C) (O(n)) *
+D) (O(nlog n))
+E) (O(n^2))
+EXP: [Unverified: answer worked out by Claude, not given in the source] Bottom-up build-heap is O(n).
+Source: IBPS RRB SO (IT) - Top 200 - Part 8
+
+Q: Which sorting algorithm has best-case (O(n)) time when the input is already
+sorted, but worst-case (O(n^2)) time in its standard implementation?
+A) Merge sort
+B) Heap sort
+C) Quick sort with randomized pivot selection
+D) Insertion sort *
+E) Selection sort
+EXP: [Unverified: answer worked out by Claude, not given in the source] Insertion sort is O(n) on sorted input and O(n²) in the worst case.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 1
+
+Q: In a singly linked list containing (n) nodes, a pointer to the head is available.
+What are the time complexities of inserting a new node at the beginning and
+searching for a value in the worst case, respectively?
+A) (O(1)) and (O(n)) *
+B) (O(n)) and (O(1))
+C) (O(1)) and (O(1))
+D) (O(n)) and (O(n))
+E) (O(log n)) and (O(n))
+EXP: [Unverified: answer worked out by Claude, not given in the source] Insert at head is O(1); searching is O(n).
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 1
+
+Q: Consider the following statements about Bubble Sort, assuming a standard
+implementation that swaps adjacent out-of-order elements.
+I. Its worst-case time complexity is (O(n^2)).
+II. With an early-exit flag, its best-case time complexity is (O(n)).
+III. Standard Bubble Sort is stable if it swaps elements only when the left element is strictly
+greater than the right element.
+IV. Its auxiliary space complexity is (O(n)) in the usual iterative implementation.
+Which of the following statements are correct?
+A) I and II only
+B) I, II and III only *
+C) I, III and IV only
+D) II and IV only
+E) I, II, III and IV
+EXP: [Unverified: answer worked out by Claude, not given in the source] I, II and III are true; bubble sort needs only O(1) extra space, so IV is false.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST -
+
+Q: An array contains records with duplicate keys. Which of the following sorting
+algorithms is normally stable in its standard implementation?
+A) Heap Sort
+B) Selection Sort
+C) Quick Sort using ordinary in-place partitioning
+D) Merge Sort with equal elements taken from the left half first *
+E) None of the above
+EXP: [Unverified: answer worked out by Claude, not given in the source] Merge sort is stable when equal elements are taken from the left half first.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST -

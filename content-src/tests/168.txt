@@ -1,0 +1,250 @@
+TITLE: Professional Knowledge – Operating System – Test 4
+SUBJECT: pro-knowledge
+
+Q: Which of the following correctly represents the basic working architecture
+of an IoT system?
+A) Sensors/Devices → Connectivity/Network → Data Processing → Application *
+B) Database → Printer → Keyboard → Monitor
+C) Application → Scanner → Compiler → Operating System
+D) Router → Compiler → Database → Sensor
+E) Input → CPU → ALU → Register only
+EXP: [Unverified: answer worked out by Claude, not given in the source] Devices → connectivity → processing → application.
+Source: IBPS RRB SO (IT) - Top 200 - Part 8
+
+Q: Which statement about processes and threads is most accurate?
+A) Threads belonging to the same process typically share code, data, and process resources but have their own stacks and execution contexts. *
+B) Every thread has a completely independent address space, just like a separate process.
+C) A context switch between threads of the same process must always replace the process's entire address space.
+D) A process cannot contain more than one thread.
+E) Threads of the same process cannot execute concurrently on different CPU cores.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Threads share code, data and resources but have their own stack and registers.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 1
+
+Q: A process uses demand paging. A referenced page is not currently resident in physical
+memory, and the reference is valid.
+Which sequence best describes the usual handling of this page fault?
+A) Terminate the process immediately, allocate a new CPU, and restart the operating system.
+B) Update the page table first, execute the instruction, and load the page only if another fault occurs.
+C) Replace every page in memory, restart the process from its beginning, and discard its page table.
+D) Disable virtual memory, convert the virtual address to a disk address, and execute directly from disk.
+E) Trap to the OS, validate the reference, obtain a free frame or select a victim, load the required page, update the relevant tables, and restart the faulting instruction. *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Trap to the OS, validate, find a frame, load the page, update tables, restart the instruction.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 1
+
+Q: Consider a system using fixed-size partitioning, where the available memory blocks
+are 100 KB, 500 KB, 200 KB, 300 KB, and 600 KB, in that order. Four processes arrive
+sequentially: P₁ (212 KB), P₂ (417 KB), P₃ (112 KB), and P₄ (426 KB). If the Best-Fit
+allocation strategy is used, which process is allocated to the 500 KB memory block?
+A) P₄
+B) P₁
+C) None of the processes
+D) P₃
+E) P₂ *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Best fit: P1→300, P2(417)→500, P3→200, P4→600, so the 500 KB block goes to P2.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST -
+
+Q: Four processes have the following arrival times and CPU burst times. Under non-
+preemptive Shortest Job First (SJF) scheduling, what is the correct execution order
+of the processes?
+Process           Arrival Time             Burst Time
+P1                0                        5
+P2                1                        3
+P3                2                        8
+P4                3                        6
+A) P2 → P1 → P4 → P3
+B) P1 → P2 → P4 → P3 *
+C) P2 → P4 → P1 → P3
+D) P1 → P4 → P2 → P3
+E) P1 → P2 → P3 → P4
+EXP: [Unverified: answer worked out by Claude, not given in the source] P1 runs first (only one at t=0, finishes at 5); then shortest available: P2(3), P4(6), P3(8).
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST -
+
+Q: ```
+Process  Arrival Time  Burst Time
+P1       0 ms          7 ms
+P2       2 ms          4 ms
+P3       4 ms          3 ms
+```
+Three processes arrive as follows and are scheduled using FCFS.
+What is the average turnaround time?
+A) 8 ms
+B) 8.66 ms *
+C) 10 ms
+D) 11 ms
+E) 12 ms
+EXP: [Unverified: answer worked out by Claude, not given in the source] FCFS completion times 7, 11, 14; turnaround 7, 9, 10; average 26/3 ≈ 8.67 ms.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 4 (1)
+
+Q: ```
+Process  Burst Time
+P1       6 ms
+P2       8 ms
+P3       3 ms
+P4       5 ms
+```
+Four processes arrive at time 0 and are scheduled using non-preemptive SJF.
+What is the average waiting time?
+A) 4 ms
+B) 4.25 ms
+C) 4.5 ms
+D) 5 ms
+E) 6.25 ms *
+EXP: [Unverified: answer worked out by Claude, not given in the source] SJF order 3, 5, 6, 8: waits 0, 3, 8, 14; average 25/4 = 6.25 ms.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 4 (1)
+
+Q: A process is executing when its allocated time quantum expires, causing a context
+switch. The CPU scheduler selects another process from the ready queue. Which of
+the following sets of information must be preserved in the Process Control Block
+(PCB) of the interrupted process to ensure its execution can resume correctly later?
+A) Process identification details, source code, executable instructions and memory allocation records
+B) Program counter, CPU register contents, process state, CPU scheduling information and memory management information *
+C) Process priority, execution history, input/output files, program source code and secondary storage details
+D) CPU register contents, process output, file permissions, interrupt vectors and system call history
+E) Program counter, process ID, executable file location, disk allocation details and completed instruction count
+EXP: [Unverified: answer worked out by Claude, not given in the source] The PC, registers, state, scheduling and memory info are preserved.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A stealthy form of malware modifies core operating system system calls and kernel-
+level drivers to conceal its presence, running processes, and open network ports from
+security tools. How is this malware classified?
+A) Keylogger
+B) Spyware
+C) Ransomware
+D) Rootkit *
+E) Adware
+EXP: [Unverified: answer worked out by Claude, not given in the source] Hiding at kernel level = rootkit.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A system has three page frames, initially empty. The following page reference string is
+given:
+1, 2, 3, 1, 4, 5
+Using FIFO page replacement, how many page faults will occur?
+A) 3
+B) 4
+C) 5 *
+D) 6
+E) 2
+EXP: [Unverified: answer worked out by Claude, not given in the source] FIFO: faults on 1, 2, 3, 4, 5 = 5.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: ```
+Process  Burst Time
+P1       7
+P2       4
+P3       1
+P4       4
+```
+Consider the following processes. All processes arrive at time 0.
+Using non-preemptive SJF scheduling, what is the average waiting time?
+A) 3.50 units
+B) 3.25 units
+C) 3.75 units *
+D) 4.00 units
+E) 4.25 units
+EXP: [Unverified: answer worked out by Claude, not given in the source] Order P3, P2, P4, P1; waits 0, 1, 5, 9 → 15/4 = 3.75.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A CPU completes 120 processes in 60 seconds. Assuming the measurement interval
+is representative, what is the throughput?
+A) 0.5 processes/second
+B) 1 process/second
+C) 2 processes/second *
+D) 60 processes/second
+E) 120 processes/second
+EXP: [Unverified: answer worked out by Claude, not given in the source] 120 / 60 = 2 processes per second.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Which statement about the Banker's algorithm is correct?
+A) It is a deadlock detection algorithm that identifies existing deadlocks only.
+B) It grants every resource request immediately if resources are currently available.
+C) It grants a resource request only if the resulting system state remains safe. *
+D) It works without knowing the maximum resource requirement of each process.
+E) It prevents deadlock by allowing circular wait.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Banker's algorithm grants a request only if the state stays safe.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A system has three free memory holes of sizes 100 KB, 500 KB, and 200 KB, in that
+order. A process requests 180 KB. Using First Fit, which hole is selected, and what is its
+remaining size?
+A) 100 KB hole; 100 KB remains
+B) 500 KB hole; 320 KB remains *
+C) 200 KB hole; 20 KB remains
+D) 500 KB hole; 180 KB remains
+E) No hole can accommodate the process
+EXP: [Unverified: answer worked out by Claude, not given in the source] The first hole ≥ 180 KB is 500 KB; 320 KB remains.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: A system must guarantee that a critical task finishes within a strict deadline. Missing
+the deadline could cause catastrophic consequences. Which OS type is most
+appropriate?
+A) Batch operating system
+B) Soft real-time operating system
+C) Hard real-time operating system *
+D) Time-sharing operating system
+E) Distributed operating system
+EXP: [Unverified: answer worked out by Claude, not given in the source] Catastrophic deadline misses need a hard real-time OS.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: A system prevents deadlocks by requiring processes to request all resources they
+will need before beginning execution. Which deadlock condition is being eliminated?
+A) Mutual exclusion
+B) Hold and wait *
+C) No preemption
+D) Circular wait only
+E) Resource sharing
+EXP: [Unverified: answer worked out by Claude, not given in the source] Requesting everything up front removes hold and wait.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: Which statement about the Optimal page replacement algorithm is correct?
+A) It replaces the page that was used least recently.
+B) It replaces the page that entered memory earliest.
+C) It replaces the page whose next use is farthest in the future. *
+D) It replaces the page with the smallest page number.
+E) It always replaces the page with the lowest frequency in the past.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Optimal replaces the page used farthest in the future.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: Which concept most appropriately describes an environment in which organizations,
+customers, technologies, platforms and other participants interact digitally to create and
+exchange value?
+A) Digital ecosystem *
+B) Batch-processing environment
+C) Standalone computing
+D) Traditional file system
+E) Local operating environment
+EXP: [Unverified: answer worked out by Claude, not given in the source] This describes a digital ecosystem.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Miscellaneous Topics
+
+Q: A banking application asks a customer to provide information about how their
+personal data will be processed. This communication is primarily associated with:
+A) Notice *
+B) Encryption
+C) Anonymisation
+D) Data masking
+E) Tokenization
+EXP: [Unverified: answer worked out by Claude, not given in the source] Telling users how their data will be processed is a notice.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Miscellaneous Topics
+
+Q: A processor operates at 500 MHz and has a memory bandwidth of 4 GB/s. Approximately how many bytes are transferred per clock cycle, using 1 GB = 10^9 bytes?
+A) 2 bytes
+B) 4 bytes
+C) 8 bytes *
+D) 16 bytes
+E) 32 bytes
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: A processor has a 32 KB cache and a cache-block size of 64 bytes. How many cache lines are present?
+A) 128
+B) 256
+C) 512 *
+D) 1024
+E) 2048
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: Which term describes a group of CUDA GPU threads that execute together?
+A) Block
+B) Warp *
+C) Grid
+D) Kernel
+E) Stream
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)

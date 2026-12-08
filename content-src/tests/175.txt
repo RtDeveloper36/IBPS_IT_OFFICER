@@ -1,0 +1,385 @@
+TITLE: Professional Knowledge – OOPs – Test 2
+SUBJECT: pro-knowledge
+
+Q: Which object-oriented programming concept separates what an object does from how
+it performs its operations by exposing essential features while hiding implementation
+details?
+A) Polymorphism
+B) Inheritance
+C) Abstraction *
+D) Encapsulation
+E) Instantiation
+EXP: [Unverified: answer worked out by Claude, not given in the source] Abstraction exposes what an object does and hides how.
+Source: IBPS RRB SO (IT) - OOPs
+
+Q: Which type of inheritance occurs when a derived class serves as the base class for
+another class, forming a chain of inheritance across multiple levels?
+A) Single Inheritance
+B) Multiple Inheritance
+C) Hierarchical Inheritance
+D) Multilevel Inheritance *
+E) Hybrid Inheritance
+EXP: [Unverified: answer worked out by Claude, not given in the source] A chain of derivations is multilevel inheritance.
+Source: IBPS RRB SO (IT) - OOPs
+
+Q: ```
+class Test {
+public:
+    static int count;
+
+    Test() { count++; }
+};
+
+int Test::count = 0;
+
+int main() {
+    Test a, b;
+    Test c;
+    cout << a.count << " " << b.count << " " << c.count;
+}
+```
+What is the output?
+A) 1 1 1
+B) 1 2 3
+C) 3 3 3 *
+D) 0 0 3
+E) Compilation error because static members cannot be accessed through objects
+EXP: [Unverified: answer worked out by Claude, not given in the source] count is shared and incremented three times, so each prints 3.
+Source: IBPS RRB SO (IT) - OOPs
+
+Q: In C++, during dynamic binding (runtime polymorphism), how is the appropriate
+overridden virtual function implementation typically located at runtime?
+A) By dynamically parsing metadata annotations using reflection.
+B) By dereferencing the object's virtual pointer (vptr) to access the appropriate entry in the virtual function table (vtable). *
+C) By comparing class-name strings in a global registry table.
+D) By re-evaluating constructor source code through standard compilation hooks.
+E) By performing stack frame unwinding to locate matching function signatures.
+EXP: [Unverified: answer worked out by Claude, not given in the source] The call goes through the object's vptr into the class vtable.
+Source: IBPS RRB SO (IT) - OOPs
+
+Q: In C++, what is the default access specifier for members of a class when no access
+specifier is explicitly declared?
+A) private *
+B) protected
+C) internal
+D) public
+E) package-private
+EXP: [Unverified: answer worked out by Claude, not given in the source] Class members are private by default in C++.
+Source: IBPS RRB SO (IT) - OOPs
+
+Q: What is the primary limitation of static methods in Java regarding access to instance-
+specific members?
+A) They cannot be overloaded using different parameter types.
+B) They cannot be declared with the public access modifier.
+C) They cannot accept object instances as method parameters.
+D) They cannot directly access non-static instance fields or use the this reference. *
+E) They cannot invoke other static helper methods defined within the same class.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Static methods have no this, so they cannot directly use instance members.
+Source: IBPS RRB SO (IT) - OOPs
+
+Q: ```
+class A {
+public:
+    void show() { cout << "A"; }
+};
+
+class B {
+public:
+    void show() { cout << "B"; }
+};
+
+class C : public A, public B {};
+
+int main() {
+    C obj;
+    obj.show();
+}
+```
+What happens?
+A) A
+B) B
+C) AB
+D) Compilation error because show() is ambiguous *
+E) Runtime error
+EXP: [Unverified: answer worked out by Claude, not given in the source] show() exists in both A and B, so obj.show() is ambiguous and does not compile.
+Source: IBPS RRB SO (IT) - OOPs
+
+Q: ```
+class Shape {
+public:
+    virtual double area() = 0;
+};
+
+class Circle : public Shape {
+public:
+    double area() override {
+        return 3.14 * 2 * 2;
+    }
+};
+```
+Which statement is correct?
+A) Both Shape and Circle are abstract classes.
+B) Shape is abstract, but Circle can be instantiated. *
+C) Shape can be instantiated, but Circle cannot.
+D) The code is invalid because C++ does not support abstract classes.
+E) Circle must declare its own constructor to become concrete.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Shape has a pure virtual function (abstract); Circle overrides it, so it can be instantiated.
+Source: IBPS RRB SO (IT) - OOPs
+
+Q: Which statement correctly describes Java interfaces in modern Java?
+A) Interfaces cannot contain any implemented methods.
+B) Interfaces can contain instance constructors to initialize implementing-class objects.
+C) Interfaces can declare abstract methods and may also provide default and static methods with implementations. *
+D) A class can implement exactly one interface.
+E) Interface fields can be ordinary per-object mutable instance variables.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Interfaces can have abstract, default and static methods.
+Source: IBPS RRB SO (IT) - OOPs
+
+Q: Consider the following statements:
+1. Encapsulation combines data and methods into a single unit and controls access to
+internal state.
+2. Abstraction exposes essential functionality while hiding implementation details.
+3. A static member belongs to the class rather than to individual object instances.
+4. A constructor is inherited automatically by every derived class in C++.
+5. A destructor in C++ can be virtual to support correct cleanup through a base-class
+pointer.
+Which of the following is correct?
+A) Only 1, 2 and 3
+B) Only 1, 2, 3 and 5 *
+C) Only 2, 3, 4 and 5
+D) Only 1, 3, 4 and 5
+E) All 1, 2, 3, 4 and 5
+EXP: [Unverified: answer worked out by Claude, not given in the source] Statement 4 is false; constructors aren't inherited automatically.
+Source: IBPS RRB SO (IT) - Top 200 - Part
+
+Q: Consider the following Java code:
+```
+class Test {
+    static int x = 10;
+    int y = 20;
+
+    void display() {
+        x++;
+        y++;
+        System.out.println(x + " " + y);
+    }
+
+    public static void main(String[] args) {
+        Test t1 = new Test();
+        Test t2 = new Test();
+
+        t1.display();
+        t2.display();
+    }
+}
+```
+What will be the output?
+A) 11 21 11 21
+B) 11 21 12 22
+C) 11 21 12 21 *
+D) 12 21 12 22
+E) 10 21 11 21
+EXP: [Unverified: answer worked out by Claude, not given in the source] Static x is shared (11, then 12); y is per-object (21 each).
+Source: IBPS RRB SO (IT) - Top 200 - Part
+
+Q: Consider the following statements about Java abstract classes and interfaces:
+1. An abstract class can have constructors.
+2. An interface can contain abstract methods and default methods.
+3. A Java class can extend multiple classes.
+4. A Java class can implement multiple interfaces.
+5. An abstract class can contain both abstract and concrete methods.
+Which option is correct?
+A) Only 1, 2 and 3
+B) Only 1, 3 and 4
+C) Only 1, 2, 4 and 5 *
+D) Only 2, 3, 4 and 5
+E) All 1, 2, 3, 4 and 5
+EXP: [Unverified: answer worked out by Claude, not given in the source] Statement 3 is false; Java has single class inheritance.
+Source: IBPS RRB SO (IT) - Top 200 - Part
+
+Q: Consider the following statements regarding access specifiers in C++:
+1. Public members can be accessed from outside the class through an object, subject
+to normal access rules.
+2. Private members cannot be directly accessed by derived classes.
+3. Protected members can be accessed by derived classes, subject to inheritance and
+object-access rules.
+4. Private members are completely inaccessible even to friend functions.
+Which statements are correct?
+A) Only 1 and 2
+B) Only 2 and 3
+C) Only 1, 2 and 3 *
+D) Only 1, 3 and 4
+E) All 1, 2, 3 and 4
+EXP: [Unverified: answer worked out by Claude, not given in the source] Statement 4 is false; friends can access private members.
+Source: IBPS RRB SO (IT) - Top 200 - Part
+
+Q: Consider the following code:
+```
+class Shape {
+public:
+    virtual void draw() = 0;
+};
+
+class Circle : public Shape {
+public:
+    void draw() {
+​        // Implementation
+    }
+};
+```
+Which statement is correct?
+A) Shape is a concrete class because it contains a virtual function.
+B) Shape is an abstract class, and Circle can be instantiated because it implements the inherited pure virtual function. *
+C) Circle is also necessarily an abstract class because it inherits from an abstract class.
+D) Pure virtual functions cannot be overridden.
+E) An abstract class cannot contain constructors.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Circle implements the pure virtual function, so it is concrete.
+Source: IBPS RRB SO (IT) - Top 200 - Part
+
+Q: A bank develops a deep learning model to identify fraudulent transactions. The model
+receives transaction amount, location, time and merchant details as input and produces
+a fraud probability as output.
+Which neural network structure correctly represents this process?
+A) Output layer → Input layer → Hidden layer
+B) Hidden layer → Output layer → Input layer
+C) Input layer → Hidden layer(s) → Output layer *
+D) Input layer → Output layer → Database layer
+E) Database layer → Hidden layer → Input layer
+EXP: [Unverified: answer worked out by Claude, not given in the source] Input layer → hidden layer(s) → output layer.
+Source: IBPS RRB SO (IT) - Top 200 - Part 4
+
+Q: ```
+class A:
+    def show(self):
+        print("A", end=" ")
+
+class B(A):
+    def show(self):
+        print("B", end=" ")
+        super().show()
+
+class C(B):
+    def show(self):
+        print("C", end=" ")
+        super().show()
+
+obj = C()
+obj.show()
+```
+Output?
+A) A B C
+B) C B A *
+C) C A B
+D) B C A
+E) A C B
+EXP: [Unverified: answer worked out by Claude, not given in the source] C prints C, then super() → B prints B, then A prints A.
+Source: IBPS RRB SO (IT) - Top 200 - Part 4
+
+Q: Consider the following class structure:
+Class C inherits from Class A and Class B.
+Which statement correctly describes this inheritance relationship?
+A) Single Inheritance
+B) Multilevel Inheritance
+C) Multiple Inheritance *
+D) Hierarchical Inheritance
+E) Hybrid Inheritance
+EXP: [Unverified: answer worked out by Claude, not given in the source] One class inheriting two parents is multiple inheritance.
+Source: IBPS RRB SO (IT) - Top 200 - Part 5
+
+Q: Consider the following Java code:
+```
+class Employee {
+    Employee() {
+        System.out.println("Default");
+    }
+
+    Employee(int id) {
+        System.out.println("Parameterized");
+    }
+}
+
+public class Test {
+    public static void main(String[] args) {
+        Employee e1 = new Employee();
+        Employee e2 = new Employee(101);
+    }
+}
+```
+What will be the output?
+A) Default
+B) Parameterized
+C) Default Parameterized *
+D) Parameterized Default
+E) Compilation Error
+EXP: [Unverified: answer worked out by Claude, not given in the source] e1 prints Default, then e2 prints Parameterized.
+Source: IBPS RRB SO (IT) - Top 200 - Part 5
+
+Q: A banking application contains a BankAccount class. The account balance is
+declared private, and users can access or modify it only through methods such as
+getBalance() and withdraw().
+Which OOP concept is primarily demonstrated by restricting direct access to the
+balance?
+A) Inheritance
+B) Runtime Polymorphism
+C) Encapsulation *
+D) Method Overloading
+E) Abstraction
+EXP: [Unverified: answer worked out by Claude, not given in the source] A private balance accessed only via methods = encapsulation.
+Source: IBPS RRB SO (IT) - Top 200 - Part 5
+
+Q: Which statement correctly describes destructors and garbage collection?
+A) Java provides a guaranteed destructor that executes immediately when an object goes out of scope.
+B) Python's __del__() is guaranteed to execute immediately when an object is deleted.
+C) C++ destructors are automatically called when an object's lifetime ends, while Java uses garbage collection without deterministic destructor execution. *
+D) Java and Python use the same deterministic destructor mechanism as C++.
+E) Destructors are used only to initialize objects.
+EXP: [Unverified: answer worked out by Claude, not given in the source] C++ destructors are deterministic; Java relies on non-deterministic GC.
+Source: IBPS RRB SO (IT) - Top 200 - Part 6
+
+Q: Which of the following statements correctly distinguishes an abstract class from an
+interface in Java?
+A) An abstract class cannot contain instance variables, but an interface can.
+B) A class can extend multiple abstract classes but implement only one interface.
+C) An abstract class can have constructors and instance state, whereas an interface cannot be instantiated and its fields are implicitly public static final. *
+D) Interfaces cannot contain any implemented methods in modern Java.
+E) Abstract classes must contain only abstract methods.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Abstract classes can have constructors and state; interface fields are public static final.
+Source: IBPS RRB SO (IT) - Top 200 - Part 6
+
+Q: A developer creates a payment interface that exposes only pay(), while hiding the
+internal operations such as authentication, balance verification, and transaction
+processing.
+Which concept best describes hiding implementation complexity and exposing
+essential functionality?
+A) Encapsulation
+B) Abstraction *
+C) Inheritance
+D) Dynamic binding
+E) Composition
+EXP: [Unverified: answer worked out by Claude, not given in the source] Hiding complexity and exposing essentials is abstraction.
+Source: IBPS RRB SO (IT) - Top 200 - Part 7
+
+Q: Consider the following Java code:
+```
+abstract class Payment {
+    abstract void process();
+
+    void display() {
+        System.out.println("Payment");
+    }
+}
+
+class UPI extends Payment {
+    void process() {
+        System.out.println("UPI");
+    }
+}
+```
+Which statement is correct?
+A) Payment cannot contain concrete methods.
+B) UPI must implement the abstract method process(). *
+C) Abstract classes cannot have constructors.
+D) Objects of Payment can be created directly.
+E) UPI cannot inherit from an abstract class.
+EXP: [Unverified: answer worked out by Claude, not given in the source] A concrete subclass must implement the abstract method.
+Source: IBPS RRB SO (IT) - Top 200 - Part 7

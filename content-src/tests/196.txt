@@ -1,0 +1,174 @@
+TITLE: Professional Knowledge – Data Warehousing & Data Mining – Test 1
+SUBJECT: pro-knowledge
+
+Q: Which option correctly classifies the following algorithms?
+•Linear Regression
+•Decision Tree
+•K-Means
+•k-NN
+A) All are unsupervised algorithms.
+B) All are supervised algorithms.
+C) Linear Regression and Decision Tree are supervised; K-Means is unsupervised; k-NN is generally supervised. *
+D) Linear Regression is unsupervised; K-Means is supervised.
+E) Only K-Means is a machine-learning algorithm.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Regression, Decision Tree and k-NN are supervised; K-Means is unsupervised.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: An AI agent learns to optimize ATM cash replenishment decisions. It takes an action,
+receives a reward or penalty, and gradually learns a strategy that maximizes its
+cumulative reward.
+Which learning paradigm is illustrated?
+A) Supervised learning
+B) Unsupervised learning
+C) Reinforcement learning *
+D) Batch learning only
+E) Transfer learning
+EXP: [Unverified: answer worked out by Claude, not given in the source] Learning from rewards and penalties is reinforcement learning.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which of the following is NOT a supervised machine learning algorithm?
+A) Linear Regression
+B) Logistic Regression
+C) Decision Tree
+D) K-Means Clustering *
+E) Support Vector Machine
+EXP: [Unverified: answer worked out by Claude, not given in the source] K-Means is unsupervised clustering.
+Source: IBPS RRB SO IT - PYQs
+
+Q: A bank has historical loan applications where each record is labeled "Default" or "No
+Default." A model is trained using these labeled examples.
+Which type of machine learning is being used?
+A) Unsupervised learning
+B) Reinforcement learning
+C) Supervised learning *
+D) Clustering only
+E) Generative learning only
+EXP: [Unverified: answer worked out by Claude, not given in the source] Labelled examples → supervised learning.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which algorithm is primarily associated with unsupervised learning?
+A) Linear Regression
+B) Decision Tree
+C) K-Means *
+D) Support Vector Machine
+E) Logistic Regression
+EXP: [Unverified: answer worked out by Claude, not given in the source] K-Means is unsupervised.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A banking chatbot is designed specifically to answer customer queries, assist with
+account-related requests, and perform a predefined range of tasks. It does not
+possess general human-level intelligence across unrelated domains.
+How should this system generally be classified?
+A) Artificial General Intelligence
+B) Artificial Narrow Intelligence *
+C) Superintelligence
+D) Human intelligence
+E) Unsupervised intelligence
+EXP: [Unverified: answer worked out by Claude, not given in the source] A task-specific chatbot is narrow AI.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A data scientist has a dataset containing customer records where each record is
+labeled as either "fraud" or "not fraud." The goal is to train a model that predicts the label
+for new transactions.
+Which combination correctly identifies the learning type and a suitable algorithm?
+A) Unsupervised learning — K-means
+B) Supervised learning — Decision Tree *
+C) Reinforcement learning — K-means
+D) Unsupervised learning — Linear Regression
+E) Reinforcement learning — Decision Tree only
+EXP: [Unverified: answer worked out by Claude, not given in the source] Labelled data → supervised learning, e.g. a Decision Tree.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A bank has a large dataset of customer transaction records but no predefined labels
+or categories. The bank wants to discover natural groups of customers based on
+transaction behavior. After developing the model, the team divides labeled data into
+separate training and testing datasets for another predictive task.
+Which statement is most accurate?
+A) Customer grouping is supervised learning using linear regression
+B) Customer grouping can use unsupervised learning such as K-means; training data is used to learn patterns, while testing data evaluates performance on unseen data *
+C) Customer grouping is reinforcement learning because customers receive rewards
+D) Testing data must always be larger than training data
+E) K-means is primarily a supervised classification algorithm
+EXP: [Unverified: answer worked out by Claude, not given in the source] K-means is unsupervised; the train/test split evaluates on unseen data.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A bank wants to allow customers to make payments using a virtual representation of
+their actual card number instead of sharing the original card details with merchants.
+Which technology is used?
+A) Data Mining
+B) Tokenization *
+C) Data Replication
+D) Data Deduplication
+E) Steganography
+EXP: [Unverified: answer worked out by Claude, not given in the source] Tokenization replaces card numbers with tokens.
+Source: IBPS RRB SO (IT) - Miscellaneous Topics
+
+Q: A banking organization extracts data from multiple sources, transforms it into a
+consistent format and loads it into a centralized data warehouse.
+Which process is being performed?
+A) OLTP
+B) ETL *
+C) DNS
+D) RAID
+E) NAT
+EXP: [Unverified: answer worked out by Claude, not given in the source] Extract-Transform-Load = ETL.
+Source: IBPS RRB SO (IT) - Miscellaneous Topics
+
+Q: A bank wants to estimate the expected loan amount a customer may borrow based on
+salary, age, credit history, and existing liabilities. The output is a continuous numerical
+value.
+Which algorithm is a suitable basic choice?
+A) K-means
+B) Logistic regression
+C) Linear regression *
+D) Association rule mining
+E) Apriori
+EXP: [Unverified: answer worked out by Claude, not given in the source] Linear regression predicts continuous values.
+Source: IBPS RRB SO (IT) - Top 200 - Part 3
+
+Q: A fraud detection team uses a model that repeatedly divides the dataset based on
+conditions such as transaction amount, location, and transaction frequency, ultimately
+reaching decision outcomes at leaf nodes.
+Which algorithm is most likely being used?
+A) K-means
+B) Linear regression
+C) PCA
+D) Apriori
+E) Decision tree *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Splitting on conditions down to leaf decisions = decision tree.
+Source: IBPS RRB SO (IT) - Top 200 - Part 3
+
+Q: A bank uses an ML model to classify loan applications as low-risk or high-risk.
+During training, the model is provided with historical applications and their known risk
+categories.
+Which pair correctly identifies the learning approach and the task?
+A) Reinforcement learning — clustering
+B) Unsupervised learning — regression
+C) Reinforcement learning — dimensionality reduction
+D) Unsupervised learning — association
+E) Supervised learning — classification *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Labelled categories → supervised classification.
+Source: IBPS RRB SO (IT) - Top 200 - Part 3
+
+Q: A bank uses a system to analyse a customer's sequence of financial transactions
+over several months. The order of transactions is important for identifying unusual
+spending behaviour.
+Which neural network architecture is particularly associated with sequential data?
+A) CNN
+B) RNN *
+C) K-Means
+D) Decision Tree
+E) Linear Regression
+EXP: [Unverified: answer worked out by Claude, not given in the source] RNNs model sequential data.
+Source: IBPS RRB SO (IT) - Top 200 - Part 4
+
+Q: A machine learning algorithm identifies a decision boundary that separates two classes
+while attempting to maximize the margin between them.
+Which algorithm is being described?
+A) K-means
+B) Linear Regression
+C) Support Vector Machine *
+D) Apriori
+E) Principal Component Analysis
+EXP: [Unverified: answer worked out by Claude, not given in the source] SVM maximises the margin between classes.
+Source: IBPS RRB SO (IT) - Top 200 - Part 8

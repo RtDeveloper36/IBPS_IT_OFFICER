@@ -1,0 +1,175 @@
+TITLE: Professional Knowledge – Data Communication & Networking – Test 9
+SUBJECT: pro-knowledge
+
+Q: A Core Banking System router receives a packet destined for 10.1.15.45. The routing
+table contains five matching routes listed below.
+Which route will the router select to forward the packet?
+A) 10.1.12.0/20 via Next-Hop A
+B) 0.0.0.0/0 via Default Gateway
+C) 10.1.0.0/16 via Next-Hop C
+D) 10.1.15.0/24 via Next-Hop B *
+E) 10.0.0.0/8 via Next-Hop D
+EXP: [Unverified: answer worked out by Claude, not given in the source] The longest matching prefix, 10.1.15.0/24, wins.
+Source: IBPS SO IT 2026MAINS YT Data Communication Networking
+
+Q: A bank workstation has IP address 192.168.1.20/24 and wants to communicate with
+a server at 192.168.2.50/24. The workstation determines that the destination is outside
+its local subnet.
+What MAC address should the workstation ultimately need to resolve using ARP for
+the first Ethernet frame?
+A) MAC address of the remote server
+B) MAC address of the DNS server
+C) MAC address of the default gateway *
+D) MAC address of the switch management interface
+E) MAC address of the ISP's router
+EXP: [Unverified: answer worked out by Claude, not given in the source] For a remote destination the frame goes to the default gateway, so ARP for its MAC.
+Source: IBPS SO IT 2026MAINS YT Data Communication Networking
+
+Q: Which dynamic routing protocol utilizes the Dijkstra Shortest Path First (SPF)
+algorithm, supports hierarchical areas, and converges rapidly without counting-to-
+infinity problems?
+A) BGP
+B) RIPv1
+C) OSPF *
+D) EGP
+E) RIPv2
+EXP: [Unverified: answer worked out by Claude, not given in the source] OSPF is link-state, uses Dijkstra SPF and supports areas.
+Source: IBPS SO IT 2026MAINS YT Data Communication Networking
+
+Q: A bank connects branch offices to the central Core Banking System (CBS) using
+IPsec tunnels over public broadband. Which network architecture and security
+mechanism is being implemented?
+A) Metropolitan Area Network (MAN) over Fiber
+B) Classful Intranet without Gateway
+C) Storage Area Network (SAN) over LAN
+D) Virtual Private Network (VPN) over WAN *
+E) Personal Area Network (PAN) over Bluetooth
+EXP: [Unverified: answer worked out by Claude, not given in the source] IPsec tunnels over public broadband form a site-to-site VPN over the WAN.
+Source: IBPS SO IT 2026MAINS YT Data Communication Networking
+
+Q: When a workstation requests a Web page over HTTPS, what is the exact order of
+protocols invoked starting from name resolution down to secure channel
+establishment?
+A) TCP Handshake → DNS → HTTP GET Request → TLS Handshake
+B) DHCP → TLS Handshake → DNS → TCP Handshake
+C) DNS → TCP Handshake → TLS/SSL Handshake → HTTP GET Request *
+D) HTTP GET Request → DNS → TLS Handshake → TCP Handshake
+E) TLS Handshake → DNS → TCP Handshake → HTTP GET Request
+EXP: [Unverified: answer worked out by Claude, not given in the source] DNS lookup, TCP handshake, TLS handshake, then the HTTP request.
+Source: IBPS SO IT 2026MAINS YT Data Communication Networking
+
+Q: Which email protocol is specifically designed for retrieving messages while keeping
+them stored and synchronized across multiple client devices on the server?
+A) SMTP (Simple Mail Transfer Protocol)
+B) MIME (Multipurpose Internet Mail Extensions)
+C) IMAP (Internet Message Access Protocol) *
+D) SNMP (Simple Network Management Protocol)
+E) POP3 (Post Office Protocol v3)
+EXP: [Unverified: answer worked out by Claude, not given in the source] IMAP keeps messages on the server and in sync across devices.
+Source: IBPS SO IT 2026MAINS YT Data Communication Networking
+
+Q: A frame sent from Host A to Host B passes through two Layer 2 switches and one
+Layer 3 router.
+How do the Layer 2 (MAC) and Layer 3 (IP) addresses change as the frame traverses
+the router?
+A) Both MAC and IP addresses change at every switch and router.
+B) Source and Destination MAC addresses change at the router; Source and Destination IP addresses remain unchanged. *
+C) MAC addresses change at switches, while IP addresses change at routers.
+D) Source and Destination IP addresses change; MAC addresses remain unchanged.
+E) Neither MAC nor IP addresses change anywhere along the path.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Routers rewrite source and destination MAC addresses; IP addresses stay the same (no NAT).
+Source: IBPS SO IT 2026MAINS YT Data Communication Networking
+
+Q: A frame contains a parity bit. The receiver determines that the number of 1s does
+not satisfy the expected parity rule.
+What has most likely occurred?
+A) Routing failure
+B) Framing failure
+C) Transmission error *
+D) DNS failure
+E) Congestion collapse
+EXP: [Unverified: answer worked out by Claude, not given in the source] A parity mismatch means a transmission error.
+Source: IBPS SO IT 2026MAINS YT Data Communication Networking
+
+Q: An IPv4 packet is fragmented because it is larger than the MTU of an outgoing network.
+Which combination of fields helps the receiver reconstruct the original packet?
+A) TTL and Protocol
+B) Identification, Flags and Fragment Offset *
+C) Version and IHL
+D) DSCP and ECN
+E) Source Address and TTL
+EXP: [Unverified: answer worked out by Claude, not given in the source] Identification, Flags and Fragment Offset are used for reassembly.
+Source: IBPS SO IT 2026MAINS YT Data Communication Networking
+
+Q: A bank's infrastructure team is planning a long-term migration from IPv4 to IPv6.
+One major motivation is the enormous increase in address space.
+Which statement is correct?
+A) IPv4 uses 32-bit addresses and IPv6 uses 64-bit addresses
+B) IPv4 uses 64-bit addresses and IPv6 uses 128-bit addresses
+C) IPv4 uses 32-bit addresses and IPv6 uses 128-bit addresses *
+D) Both IPv4 and IPv6 use 128-bit addresses
+E) IPv6 uses variable-length addresses
+EXP: [Unverified: answer worked out by Claude, not given in the source] IPv4 is 32-bit; IPv6 is 128-bit.
+Source: IBPS SO IT 2026MAINS YT Data Communication Networking
+
+Q: Which device, under traditional networking behavior, is primarily used to separate
+broadcast domains?
+A) Hub
+B) Repeater
+C) Router *
+D) Switch
+E) Patch panel
+EXP: [Unverified: answer worked out by Claude, not given in the source] Routers separate broadcast domains.
+Source: IBPS SO IT 2026MAINS YT Data Communication Networking
+
+Q: A bank uses an application gateway to enable communication between two systems
+that use significantly different communication protocols and application-layer
+conventions.
+Which device/function is most appropriate?
+A) Repeater
+B) Hub
+C) Gateway *
+D) Passive bridge
+E) Layer-1 switch
+EXP: [Unverified: answer worked out by Claude, not given in the source] A gateway connects systems using different protocols.
+Source: IBPS SO IT 2026MAINS YT Data Communication Networking
+
+Q: A TCP connection operates over a network with a bandwidth of 100 Mbps and a round-trip propagation delay of 40 ms. What is the minimum TCP window size required to achieve 100% link utilization?
+A) 125 KB
+B) 250 KB
+C) 375 KB
+D) 500 KB *
+E) 625 KB
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: In a sliding-window protocol, frames 0, 1, 2, 3 and 4 are transmitted. Acknowledgements for frames 0, 1 and 2 are received. Assuming the sender's window advances normally, which new frame can be transmitted next?
+A) Frame 0
+B) Frame 2
+C) Frame 3
+D) Frame 5 *
+E) Frame 6
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: Given the network address 192.23.20.0/24, what subnet mask is required to create 8 equal-sized subnets?
+A) 255.255.255.128
+B) 255.255.255.192
+C) 255.255.255.224 *
+D) 255.255.255.240
+E) 255.255.255.248
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: What is the primary purpose of CRC (Cyclic Redundancy Check) in data communication?
+A) Encrypting transmitted data
+B) Detecting accidental errors in transmitted data *
+C) Correcting and detecting errors
+D) Compressing data packets
+E) Correcting all burst errors automatically
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: Under India's Digital Personal Data Protection framework, which legislation is associated with the Data Protection Board's powers resembling those of a civil court?
+A) Information Technology Act, 2000
+B) Digital Personal Data Protection Act, 2023 *
+C) Indian Evidence Act, 1872
+D) Payment and Settlement Systems Act, 2007
+E) Copyright Act, 1957
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)

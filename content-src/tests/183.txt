@@ -1,0 +1,340 @@
+TITLE: Professional Knowledge – Data Structures & Algorithms – Test 2
+SUBJECT: pro-knowledge
+
+Q: Consider:
+```
+1
+ \
+  2
+   \
+    3
+     \
+      4
+```
+What are the inorder and preorder traversals respectively?
+A) Inorder: 1,2,3,4; Preorder: 1,2,3,4 *
+B) Inorder: 4,3,2,1; Preorder: 1,2,3,4
+C) Inorder: 1,2,3,4; Preorder: 4,3,2,1
+D) Inorder: 4,3,2,1; Preorder: 4,3,2,1
+E) Inorder: 2,3,4,1; Preorder: 1,4,3,2
+EXP: [Unverified: answer worked out by Claude, not given in the source] In a right-skewed tree both inorder (L, root, R) and preorder (root, L, R) give 1,2,3,4.
+Source: IBPS SO IT 2026MAINS - YT- DSA
+
+Q: Consider the following pseudocode:
+for i = 1 to n:
+j=1
+while j <= n:
+print(i, j)
+j=j\*2
+What is the time complexity?
+A) O(n²)
+B) O(log n)
+C) O(n log n) *
+D) O(2ⁿ)
+E) O(n)
+EXP: [Unverified: answer worked out by Claude, not given in the source] The outer loop runs n times and the inner loop log n times: O(n log n).
+Source: IBPS SO IT 2026MAINS - YT- DSA
+
+Q: Given:
+Preorder: A, B, D, E, C, F
+Inorder: D, B, E, A, C, F
+Which is the postorder traversal?
+A) D, E, B, F, C, A *
+B) B, D, E, C, F, A
+C) D, B, E, C, F, A
+D) A, B, D, E, C, F
+E) F, C, E, D, B, A
+EXP: [Unverified: answer worked out by Claude, not given in the source] The tree is A(B(D, E), C(-, F)), so postorder is D, E, B, F, C, A.
+Source: IBPS SO IT 2026MAINS - YT- DSA
+
+Q: Which postfix expression correctly represents:
+A + B \* (C - D)
+A) AB+CD-∗
+B) ABCD-*+ *
+C) AB+CD-∗
+D) ABCD+-∗
+E) A B * C D - +
+EXP: [Unverified: answer worked out by Claude, not given in the source] A + B*(C-D) → A B (C D -) * + = ABCD-*+.
+Source: IBPS SO IT 2026MAINS - YT- DSA
+
+Q: Which sorting algorithm among the following is generally considered stable in its
+standard implementation?
+A) Quick Sort
+B) Heap Sort
+C) Selection Sort
+D) Merge Sort *
+E) Shell Sort
+EXP: [Unverified: answer worked out by Claude, not given in the source] Merge sort is stable.
+Source: IBPS SO IT 2026MAINS - YT- DSA
+
+Q: A binary tree contains a maximum of 31 nodes. What is the minimum height required
+for the tree if the root is considered at height 0?
+A) 3
+B) 4 *
+C) 5
+D) 6
+E) 7
+EXP: [Unverified: answer worked out by Claude, not given in the source] A perfect binary tree of height 4 has 2^5 − 1 = 31 nodes.
+Source: IBPS SO IT 2026MAINS - YT- DSA
+
+Q: When building a heap from an unsorted array of n elements using the standard
+bottom-up heapify algorithm (Build-Heap), what is the tight time complexity?
+A) O(log n)
+B) O(n²)
+C) O(1)
+D) O(n) *
+E) O(n log n)
+EXP: [Unverified: answer worked out by Claude, not given in the source] Bottom-up Build-Heap runs in O(n) time.
+Source: IBPS SO IT 2026MAINS - YT- DSA
+
+Q: A problem requires trying multiple possible choices, abandoning a partial solution
+as soon as it is determined that the choice cannot lead to a valid complete solution.
+Which algorithmic technique best describes this approach?
+A) Greedy algorithm
+B) Backtracking *
+C) Binary search
+D) Hashing
+E) Heapification
+EXP: [Unverified: answer worked out by Claude, not given in the source] Abandoning partial solutions that cannot succeed is backtracking.
+Source: IBPS SO IT 2026MAINS - YT- DSA
+
+Q: For a valid Binary Search Tree containing distinct keys, which traversal always
+produces the keys in ascending order?
+A) Preorder
+B) Postorder
+C) Level-order
+D) Inorder *
+E) Reverse preorder
+EXP: [Unverified: answer worked out by Claude, not given in the source] Inorder traversal of a BST is ascending.
+Source: IBPS SO IT 2026MAINS - YT- DSA
+
+Q: Consider Quick Sort where the pivot repeatedly becomes either the smallest or
+largest element of the current subarray.
+What will be the worst-case time complexity?
+A) O(n log n)
+B) O(log n)
+C) O(n²) *
+D) O(n)
+E) O(1)
+EXP: [Unverified: answer worked out by Claude, not given in the source] Always choosing the smallest or largest element as pivot gives O(n²).
+Source: IBPS SO IT 2026MAINS - YT- DSA
+
+Q: Consider:
+enqueue(5)
+enqueue(10)
+x = dequeue()
+enqueue(15)
+y = dequeue()
+print(x + y)
+What is printed?
+A) 10
+B) 15 *
+C) 20
+D) 25
+E) 30
+EXP: [Unverified: answer worked out by Claude, not given in the source] x = 5 and y = 10, so 15.
+Source: IBPS SO IT 2026MAINS - YT- DSA
+
+Q: An array contains n elements and has enough unused capacity at the end.
+If an element is inserted at the beginning of the array while preserving the order of
+existing elements, what is the worst-case time complexity?
+A) O(1)
+B) O(log n)
+C) O(n) *
+D) O(n log n)
+E) O(n²)
+EXP: [Unverified: answer worked out by Claude, not given in the source] All n elements must shift right, so O(n).
+Source: IBPS RRB SO (IT) - DSA
+
+Q: Consider the binary tree:
+```
+        10
+       /  \
+      5    15
+     / \     \
+    2   7     20
+```
+what is the inorder traversal?
+A) 10 5 2 7 15 20
+B) 2 5 7 10 15 20 *
+C) 2 7 5 20 15 10
+D) 10 15 20 5 2 7
+E) 5 2 7 10 20 15
+EXP: [Unverified: answer worked out by Claude, not given in the source] Inorder (left, root, right): 2 5 7 10 15 20.
+Source: IBPS RRB SO (IT) - DSA
+
+Q: Consider linear probing with table size 10 and hash function h(k)=k mod 10. If keys
+23 and 33 are inserted sequentially, where will 33 be placed if index 3 is occupied?
+A) 0
+B) 2
+C) 3
+D) 4 *
+E) 5
+EXP: [Unverified: answer worked out by Claude, not given in the source] 33 mod 10 = 3 is taken, so linear probing puts it at index 4.
+Source: IBPS RRB SO (IT) - DSA
+
+Q: ```
+A = [3, 6, 2, 8, 5]
+
+FOR i = 0 TO 4
+    IF A[i] % 2 == 0
+        A[i] = A[i] + 3
+    ELSE
+        A[i] = A[i] - 1
+    END IF
+END FOR
+
+PRINT A
+```
+What is the final array?
+A) [2, 9, 5, 11, 4] *
+B) [6, 9, 5, 11, 4]
+C) [6, 3, 5, 8, 4]
+D) [2, 9, 2, 11, 5]
+E) [6, 9, 5, 11, 6]
+EXP: [Unverified: answer worked out by Claude, not given in the source] Even values get +3 and odd values −1: [2, 9, 5, 11, 4].
+Source: IBPS RRB SO (IT) - DSA
+
+Q: Which operation on a conventional contiguous array generally requires shifting
+elements and therefore takes O(n) time in the worst case?
+A) Accessing A[i]
+B) Updating A[i]
+C) Inserting an element at the beginning *
+D) Reading the last element
+E) Accessing an element using a known index
+EXP: [Unverified: answer worked out by Claude, not given in the source] Inserting at the front needs all elements shifted.
+Source: IBPS RRB SO (IT) - DSA
+
+Q: Evaluate the following pseudo-code:
+```
+S = empty stack
+
+PUSH(S, 2)
+PUSH(S, 3)
+
+a = POP(S)
+b = POP(S)
+
+PUSH(S, a * b)
+
+PUSH(S, 4)
+
+a = POP(S)
+b = POP(S)
+
+PRINT a - b
+```
+What is printed?
+A) -2 *
+B) 2
+C) 4
+D) 6
+E) 8
+EXP: [Unverified: answer worked out by Claude, not given in the source] a=3, b=2, push 6; push 4; then a=4, b=6, so a − b = −2.
+Source: IBPS RRB SO (IT) - DSA
+
+Q: Consider the following binary tree:
+```
+        50
+       /  \
+     30    70
+    /  \   /  \
+   20  40 60  80
+
+TRAVERSE(node)
+IF node != NULL
+    TRAVERSE(node.left)
+    PRINT node.data
+    TRAVERSE(node.right)
+END IF
+```
+Which traversal is produced by the following algorithm?
+A) 50 30 20 40 70 60 80
+B) 20 30 40 50 60 70 80 *
+C) 20 40 30 60 80 70 50
+D) 80 70 60 50 40 30 20
+E) 30 20 40 50 70 60 80
+EXP: [Unverified: answer worked out by Claude, not given in the source] The algorithm is inorder traversal (left, node, right): 20 30 40 50 60 70 80.
+Source: IBPS RRB SO (IT) - DSA
+
+Q: A circular linked list differs from a linear linked list because:
+A) It cannot contain more than one node
+B) Its last node points back to the first node *
+C) Every node contains two data fields
+D) Nodes must be stored contiguously
+E) It does not require pointers
+EXP: [Unverified: answer worked out by Claude, not given in the source] In a circular list the last node points back to the first.
+Source: IBPS RRB SO (IT) - DSA
+
+Q: For the list:
+```
+current = head
+
+WHILE current != NULL
+    IF current.data == 30
+        PRINT "FOUND"
+        BREAK
+    END IF
+
+    current = current.next
+END WHILE
+```
+10 → 20 → 30 → 40 → NULL
+What happens?
+A) FOUND is never printed
+B) FOUND is printed once *
+C) FOUND is printed twice
+D) Infinite loop occurs
+E) NULL is printed
+EXP: [Unverified: answer worked out by Claude, not given in the source] The loop reaches 30, prints FOUND once and breaks.
+Source: IBPS RRB SO (IT) - DSA
+
+Q: When an element is inserted into a binary heap, the element is usually moved
+upward repeatedly until the heap property is restored. This process is called:
+A) Heapify-up *
+B) Heapify-down
+C) Tree rotation
+D) Path compression
+E) Rehashing
+EXP: [Unverified: answer worked out by Claude, not given in the source] Moving a newly inserted element upward is heapify-up (sift-up).
+Source: IBPS RRB SO (IT) - DSA
+
+Q: Which property is most characteristic of a B-Tree compared with a binary search tree?
+A) Every node has at most two children
+B) Nodes can contain multiple keys and multiple children *
+C) It cannot store sorted keys
+D) It does not support searching
+E) It must always be completely unbalanced
+EXP: [Unverified: answer worked out by Claude, not given in the source] B-tree nodes hold several keys and have several children.
+Source: IBPS RRB SO (IT) - DSA
+
+Q: For a Binary Search Tree, which traversal produces the keys in sorted ascending order?
+A) Preorder
+B) Postorder
+C) Inorder *
+D) Level-order
+E) Reverse preorder
+EXP: [Unverified: answer worked out by Claude, not given in the source] Inorder traversal of a BST gives ascending order.
+Source: IBPS RRB SO (IT) - DSA
+
+Q: In a singly linked list, deleting a node when a pointer to its previous node is already
+available takes:
+A) O(1) *
+B) O(log n)
+C) O(n)
+D) O(n log n)
+E) O(n²)
+EXP: [Unverified: answer worked out by Claude, not given in the source] With the previous node known, deletion is just a pointer change: O(1).
+Source: IBPS RRB SO (IT) - DSA
+
+Q: Consider the string:
+DATASTRUCTURE
+Which of the following operations has O(1) complexity when the string is represented as a
+fixed-size character array and its length is already known?
+A) Searching for a character
+B) Reversing the complete string
+C) Accessing the character at index i *
+D) Counting the number of vowels
+E) Comparing the entire string with another string
+EXP: [Unverified: answer worked out by Claude, not given in the source] Indexing a character array is O(1).
+Source: IBPS RRB SO (IT) - DSA

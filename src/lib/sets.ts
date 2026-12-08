@@ -46,5 +46,6 @@ export async function startTimedTest(ids: string[], title: string, minutes: numb
 /** Where to go back to from a test: the Test Series list for a series test, otherwise `fallback`. */
 export function paperHome(paperId: string | undefined, fallback: string): string {
   if (paperId?.startsWith('series-')) return `/series#t${paperId.split('-')[1]}`
+  if (paperId?.startsWith('pro-')) return `/professional#t${paperId.split('-')[1]}`
   return fallback
 }

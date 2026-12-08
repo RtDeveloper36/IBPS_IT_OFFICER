@@ -1,0 +1,286 @@
+TITLE: Professional Knowledge – Data Structures & Algorithms – Test 1
+SUBJECT: pro-knowledge
+
+Q: A graph represents a bank's network of branches. Starting from one branch, the
+system wants to visit vertices level by level, first visiting all immediate neighbors, then
+their neighbors, and so on.
+Which traversal and supporting data structure are most appropriate?
+A) DFS + Stack
+B) BFS + Queue *
+C) BFS + Stack
+D) DFS + Queue
+E) Dijkstra + Stack
+EXP: [Unverified: answer worked out by Claude, not given in the source] Level-by-level traversal is BFS using a queue.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: An array represents an unordered collection of values that needs to be converted into a
+valid heap. The heapify operation is applied to restore the heap property.
+Which statement is correct?
+A) Heapify always sorts the complete array in ascending order.
+B) Heapify establishes the heap property; it is a fundamental operation used in heap construction and heap sort. *
+C) Heapify converts a heap into a linked list.
+D) Heapify can only be performed on a BST.
+E) Heapify requires a graph adjacency matrix.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Heapify restores the heap property and is used in building heaps and heap sort.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which algorithm is commonly used to find the shortest paths from a single source
+vertex to other vertices in a weighted graph with non-negative edge weights?
+A) Prim's Algorithm
+B) Kruskal's Algorithm
+C) Dijkstra's Algorithm *
+D) Floyd-Warshall Algorithm
+E) DFS
+EXP: [Unverified: answer worked out by Claude, not given in the source] Dijkstra's algorithm finds single-source shortest paths with non-negative weights.
+Source: IBPS RRB SO IT - PYQs
+
+Q: Which traversal technique visits the Root node first, followed by the Left subtree
+and then the Right subtree?
+A) Inorder Traversal
+B) Postorder Traversal
+C) Preorder Traversal *
+D) Level Order Traversal
+E) Reverse Order Traversal
+EXP: [Unverified: answer worked out by Claude, not given in the source] Preorder visits Root, Left, Right.
+Source: IBPS RRB SO IT - PYQs
+
+Q: Consider the following traversal characteristics:
+1.Root → Left → Right
+2.Left → Root → Right
+3.Left → Right → Root
+4.Visit nodes level by level
+Which option correctly matches them?
+A) 1-Level-order, 2-Inorder, 3-Preorder, 4-Postorder
+B) 1-Inorder, 2-Preorder, 3-Postorder, 4-BFS
+C) 1-Postorder, 2-Inorder, 3-Preorder, 4-DFS
+D) 1-Preorder, 2-Postorder, 3-Inorder, 4-BFS
+E) 1-Preorder, 2-Inorder, 3-Postorder, 4-Level-order *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Preorder, Inorder, Postorder, Level-order.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: A system administrator wants to search for the word ERROR inside server.log.
+Which command is most appropriate?
+A) find ERROR server.log
+B) grep "ERROR" server.log *
+C) search "ERROR" server.log
+D) locate ERROR server.log
+E) scan ERROR server.log
+EXP: [Unverified: answer worked out by Claude, not given in the source] grep searches text in files.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which operation generally has O(1) time complexity in an array but may require O(n)
+time in a singly linked list?
+A) Accessing an element by index *
+B) Inserting at the beginning
+C) Deleting the first node
+D) Traversing all elements
+E) Searching for a value
+EXP: [Unverified: answer worked out by Claude, not given in the source] Index access is O(1) in an array but O(n) in a linked list.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: In a singly linked list, insertion of a new node immediately after a given node whose
+address/reference is already available takes:
+A) O(1) *
+B) O(log n)
+C) O(n)
+D) O(n log n)
+E) O(n²)
+EXP: [Unverified: answer worked out by Claude, not given in the source] Insertion after a known node is O(1).
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: When reversing a singly linked list iteratively, which set of references/pointers is
+typically sufficient?
+A) Only head
+B) Only tail
+C) prev, current, and next *
+D) Two stacks and one queue
+E) Only next
+EXP: [Unverified: answer worked out by Claude, not given in the source] prev, current and next pointers are enough.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which data structure is commonly used by an algorithm for converting an infix
+expression to postfix?
+A) Queue
+B) Stack *
+C) Heap
+D) Linked list only
+E) Graph
+EXP: [Unverified: answer worked out by Claude, not given in the source] Infix-to-postfix conversion uses an operator stack.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Why are B-Trees particularly useful in database systems and file systems?
+A) They require all data to be stored in RAM.
+B) They reduce the height of the tree and minimize disk I/O operations. *
+C) They can contain only two children per node.
+D) They are identical to linked lists.
+E) They cannot support searching.
+EXP: [Unverified: answer worked out by Claude, not given in the source] B-trees are short and wide, minimising disk I/O.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: In BFS, when should a vertex ideally be marked as visited to avoid unnecessary
+repeated processing?
+A) Only after all its descendants are processed
+B) When it is discovered/enqueued *
+C) Only when it is dequeued for the second time
+D) After the entire BFS finishes
+E) Never; BFS does not require visited tracking
+EXP: [Unverified: answer worked out by Claude, not given in the source] Mark a vertex when it is enqueued to avoid duplicates.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Recursive DFS internally relies on which mechanism to keep track of unfinished
+function calls?
+A) Queue
+B) Call Stack *
+C) Heap
+D) Hash Table
+E) Circular Buffer
+EXP: [Unverified: answer worked out by Claude, not given in the source] Recursive DFS uses the call stack.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: In a priority queue, elements are removed according to their priority rather than
+simply according to their arrival order.
+Which statement is correct?
+A) It always behaves exactly like a simple FIFO queue
+B) The highest- or lowest-priority element is selected according to the queue's priority convention *
+C) It must always be implemented using a linked list
+D) It cannot contain duplicate priorities
+EXP: [Unverified: answer worked out by Claude, not given in the source] Removal is by priority, according to the queue's convention.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A Binary Search Tree follows the property that for every node, values in its left
+subtree are smaller and values in its right subtree are larger, assuming distinct keys.
+Which traversal produces the keys in sorted ascending order?
+A) Preorder
+B) Postorder
+C) Level-order
+D) Inorder *
+E) Reverse level-order
+EXP: [Unverified: answer worked out by Claude, not given in the source] Inorder traversal of a BST gives sorted order.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: For the following binary tree:
+```
+      10
+     /  \
+    5    15
+   / \     \
+  2   7     20
+```
+What is the preorder traversal?
+A) 2, 5, 7, 10, 15, 20
+B) 10, 5, 2, 7, 15, 20 *
+C) 2, 7, 5, 20, 15, 10
+D) 10, 15, 20, 5, 7, 2
+E) 5, 2, 7, 10, 15, 20
+EXP: [Unverified: answer worked out by Claude, not given in the source] Root, left subtree, right subtree: 10, 5, 2, 7, 15, 20.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A one-dimensional array contains n elements stored in contiguous memory
+locations. An element must be inserted at the beginning of the array while preserving
+the order of all existing elements. Assuming sufficient space is available, what is the
+worst-case time complexity of this operation?
+A) O(1)
+B) O(log n)
+C) O(n) *
+D) O(n log n)
+E) O(n²)
+EXP: [Unverified: answer worked out by Claude, not given in the source] All n elements shift right: O(n).
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Consider a singly linked list:
+10 → 20 → 30 → 40 → NULL
+After reversing the list, what should the resulting sequence be?
+A) 10 → 20 → 30 → 40 → NULL
+B) 40 → 30 → 20 → 10 → NULL *
+C) 20 → 10 → 40 → 30 → NULL
+D) 40 → 10 → 20 → 30 → NULL
+E) 30 → 40 → 10 → 20 → NULL
+EXP: [Unverified: answer worked out by Claude, not given in the source] Reversed: 40 → 30 → 20 → 10.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A recursive function repeatedly calls itself. Which data structure is fundamentally
+associated with maintaining information about active function calls?
+A) Queue
+B) Stack *
+C) Heap
+D) Circular queue
+E) Adjacency matrix
+EXP: [Unverified: answer worked out by Claude, not given in the source] The call stack tracks active calls.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A singly linked list contains n nodes. A pointer to the last node is available, but no
+pointer to the previous node is maintained.
+What is the complexity of deleting the last node?
+A) O(1)
+B) O(log n)
+C) O(n) *
+D) O(n log n)
+E) O(n²)
+EXP: [Unverified: answer worked out by Claude, not given in the source] To delete the last node you need its predecessor, which requires traversing the list: O(n).
+Source: IBPS SO IT 2026MAINS - YT- DSA
+
+Q: While reversing a singly linked list iteratively, three pointers are commonly
+maintained: prev, current, and next.
+What is the primary purpose of storing next before changing current.next?
+A) To detect a cycle
+B) To determine the list length
+C) To find the tail node
+D) To maintain sorted order
+E) To avoid losing access to the remaining list *
+EXP: [Unverified: answer worked out by Claude, not given in the source] Saving next first keeps access to the rest of the list.
+Source: IBPS SO IT 2026MAINS - YT- DSA
+
+Q: Consider:
+A = \[2, 4, 6, 8, 10\]
+for i = 0 to 4:
+if A\[i\] > 5:
+A\[i\] = A\[i\] / 2
+print(A)
+What will be the final array?
+A) [2, 4, 3, 4, 5] *
+B) [1, 2, 3, 4, 5]
+C) [2, 4, 6, 8, 10]
+D) [2, 4, 12, 16, 20]
+E) [1, 4, 3, 4, 5]
+EXP: [Unverified: answer worked out by Claude, not given in the source] Values above 5 are halved: [2, 4, 3, 4, 5].
+Source: IBPS SO IT 2026MAINS - YT- DSA
+
+Q: Consider:
+```
+        10
+       /  \
+     20    30
+    / \    / \
+   40  50 60  70
+```
+What is the level-order traversal?
+A) 40, 50, 20, 60, 70, 30, 10
+B) 10, 20, 30, 40, 50, 60, 70 *
+C) 10, 30, 20, 70, 60, 50, 40
+D) 40, 20, 50, 10, 60, 30, 70
+E) 20, 10, 30, 40, 50, 60, 70
+EXP: [Unverified: answer worked out by Claude, not given in the source] Level order visits level by level, left to right: 10, 20, 30, 40, 50, 60, 70.
+Source: IBPS SO IT 2026MAINS - YT- DSA
+
+Q: An array contains 8 elements:
+\[5, 10, 15, 20, 25, 30, 35, 40\]
+If the first element is deleted while preserving the relative order of all remaining
+elements, what is the primary operation responsible for the linear complexity?
+A) Binary searching
+B) Hashing
+C) Shifting elements *
+D) Sorting elements
+E) Comparing every pair
+EXP: [Unverified: answer worked out by Claude, not given in the source] Deleting the first element means shifting the rest left.
+Source: IBPS SO IT 2026MAINS - YT- DSA
+
+Q: Using:
+h(k) = k mod 10
+which pair of keys produces a collision?
+A) 12 and 23
+B) 15 and 26
+C) 21 and 31 *
+D) 32 and 43
+E) 17 and 28
+EXP: [Unverified: answer worked out by Claude, not given in the source] 21 mod 10 = 31 mod 10 = 1, a collision.
+Source: IBPS SO IT 2026MAINS - YT- DSA

@@ -1,0 +1,248 @@
+TITLE: Professional Knowledge – Data Structures & Algorithms – Test 4
+SUBJECT: pro-knowledge
+
+Q: What are the worst-case time complexities of Linear Search and Binary Search,
+respectively, when searching for an element in an array of (n) elements?
+A) (O(log n)) and (O(n))
+B) (O(n)) and (O(log n)) *
+C) (O(n)) and (O(n))
+D) (O(1)) and (O(log n))
+E) (O(nlog n)) and (O(n))
+EXP: [Unverified: answer worked out by Claude, not given in the source] Linear search is O(n); binary search is O(log n).
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 3
+
+Q: Which algorithmic approach is traditionally associated with distance-vector routing
+protocols, in which routers periodically exchange routing information with their
+directly connected neighbors to determine the best paths to destination networks?
+A) Dijkstra’s shortest-path algorithm using a complete link-state database
+B) Bellman–Ford-style iterative distance calculations using information received from neighboring routers *
+C) Kruskal’s minimum spanning tree algorithm for selecting network links
+D) RSA public-key cryptography for establishing secure routing information exchange
+E) Binary search on a sorted routing table to identify the shortest path
+EXP: [Unverified: answer worked out by Claude, not given in the source] Distance-vector protocols use Bellman–Ford-style updates from neighbours.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 3
+
+Q: What is the time complexity of constructing a binary heap from an unsorted array
+using the standard bottom-up Build-Heap procedure?
+A) (O(1))
+B) (O(log n))
+C) (O(n)) *
+D) (O(nlog n))
+E) (O(n^2))
+EXP: [Unverified: answer worked out by Claude, not given in the source] Bottom-up build-heap is O(n).
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 3
+
+Q: What is the overall time complexity?
+for (int i = 1; i <= n; i \*= 2) {
+for (int j = 1; j <= n; j++) {
+​// Constant time operation
+}
+}
+A) (O(n))
+B) (O(nlog n)) *
+C) (O(n^2))
+D) (O(log n))
+E) (O(n^2log n))
+EXP: [Unverified: answer worked out by Claude, not given in the source] log n outer × n inner = O(n log n).
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Which statement about a binary heap is correct?
+A) A max-heap always has its elements arranged in completely sorted order.
+B) In a min-heap, every parent is greater than or equal to its children.
+C) Building a binary heap using the bottom-up heapify method takes \(O(n)\) time. *
+D) Searching for an arbitrary element in a binary heap always takes \(O(\log n)\) time.
+E) A binary heap must be implemented using a linked list.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Bottom-up heapify is O(n).
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Which data structure is primarily used by the standard iterative implementations of
+BFS and DFS, respectively?
+A) Stack and Queue
+B) Queue and Stack *
+C) Stack and Priority Queue
+D) Queue and Queue
+E) Priority Queue and Stack
+EXP: [Unverified: answer worked out by Claude, not given in the source] BFS uses a queue; DFS uses a stack.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Which sorting algorithm has the following complexity characteristics in its standard
+implementation?
+•   Best case: (O(n))
+•   Average case: (O(n^2))
+•   Worst case: (O(n^2))
+•   Stable sorting
+A) Merge Sort
+B) Heap Sort
+C) Insertion Sort *
+D) Quick Sort
+E) Selection Sort
+EXP: [Unverified: answer worked out by Claude, not given in the source] Insertion sort: O(n) best, O(n²) average/worst, stable.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: What is the auxiliary space complexity of the standard recursive merge sort algorithm
+for an array of (n) elements?
+A) (O(1))
+B) (O(log n))
+C) (O(n)) *
+D) (O(nlogn))
+E) (O(n^2))
+EXP: [Unverified: answer worked out by Claude, not given in the source] Merge sort needs O(n) auxiliary space.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Consider the following function:
+```
+F(n):
+    if n <= 1:
+        return 1
+    return n * F(n - 1)
+```
+What does F(5) return, and what is the time complexity in terms of (n)?
+A) 15 and (O(log n))
+B) 24 and (O(n))
+C) 120 and (O(n)) *
+D) 120 and (O(n^2))
+E) 720 and (O(2^n))
+EXP: [Unverified: answer worked out by Claude, not given in the source] 5! = 120 with n calls: O(n).
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: A weighted directed graph contains edges with non-negative weights. A programmer
+wants to compute shortest paths from a single source.
+Which statement about Dijkstra’s algorithm is correct?
+A) It works correctly with arbitrary negative-weight edges as long as there are no cycles.
+B) It computes a minimum spanning tree rather than shortest paths.
+C) It is designed for single-source shortest paths with non-negative edge weights. *
+D) It can process only undirected graphs.
+E) It always takes (O(V^2)) time regardless of the graph representation and priority-queue implementation.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Dijkstra: single source, non-negative weights.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: Consider the following pseudocode:
+```
+for i = 1 to n:
+    j = 1
+    while j < n:
+        j = j * 2
+```
+What is the overall time complexity?
+A) (O(n))
+B) (O(nlog n)) *
+C) (O(n^2))
+D) (O(log n))
+E) (O(n^2log n))
+EXP: [Unverified: answer worked out by Claude, not given in the source] n × log n iterations: O(n log n).
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: A network administrator wants to find the minimum number of edges between a
+source computer and every other reachable computer in an unweighted graph.
+Which algorithm is most appropriate?
+A) Depth-First Search (DFS), because it always explores the shortest path first.
+B) Breadth-First Search (BFS), because it explores vertices level by level. *
+C) Dijkstra’s algorithm, which is mandatory even when every edge has equal weight.
+D) Kruskal’s algorithm, because it minimizes path length from a source.
+E) Prim’s algorithm, because it visits vertices in increasing distance order.
+EXP: [Unverified: answer worked out by Claude, not given in the source] BFS gives fewest-edge paths in unweighted graphs.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: Consider a singly linked list:
+10 → 20 → 30 → 40 → NULL
+A standard iterative reversal algorithm maintains three pointers: prev, curr, and next.
+Which operation order correctly reverses the links without losing access to the remaining nodes?
+A) Update curr.next = prev, then store next = curr.next, then advance curr.
+B) Store next = curr.next, update curr.next = prev, then advance prev = curr and curr = next. *
+C) Advance curr = curr.next, then update curr.next = prev, then save the original head.
+D) Update prev.next = curr, then advance prev = curr.next.
+E) Swap the data values of the head and tail repeatedly without changing links.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Save next, reverse the link, then advance prev and curr.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: In a blockchain, what is the primary role of a cryptographic hash associated
+with a block?
+A) To increase the physical storage capacity of a computer
+B) To generate a fixed-length digital fingerprint of data *
+C) To convert every transaction into an image
+D) To assign IP addresses to network nodes
+E) To replace the consensus mechanism
+EXP: [Unverified: answer worked out by Claude, not given in the source] A hash is a fixed-length fingerprint of the block data.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: A Change Advisory Board (CAB) in an IT service-management environment is
+primarily associated with:
+A) Writing application source code
+B) Evaluating and advising on significant IT changes *
+C) Performing database normalization
+D) Designing CPU architecture
+E) Creating encryption algorithms
+EXP: [Unverified: answer worked out by Claude, not given in the source] A CAB evaluates and advises on significant IT changes.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Miscellaneous Topics
+
+Q: In a sequence of values, insertions and deletions frequently occur in the middle. Which data structure is generally most suitable?
+A) Array
+B) Linked list *
+C) Stack
+D) Binary search tree
+E) Circular queue
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: A search engine stores billions of URLs and wants to check whether a URL is definitely absent or possibly present before a database lookup. Which data structure is most suitable?
+A) Bloom filter *
+B) AVL tree
+C) Stack
+D) Adjacency matrix
+E) Priority queue
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: Which indexing technique primarily uses a tree structure to organize search keys?
+A) Hash indexing
+B) Bitmap indexing
+C) B-tree indexing *
+D) Inverted-file indexing
+E) Direct-address indexing
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: A BST contains 1023 nodes. One node is inserted at the rightmost position. What is the maximum height of the resulting tree, considering height in terms of edges?
+A) 9
+B) 10 *
+C) 11
+D) 12
+E) 1024
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: An AVL tree initially contains the keys 40, 20, 60, 30, 50 and 70. A new key 10 is inserted. What restructuring operation is required to maintain AVL balance?
+A) LL rotation
+B) RR rotation
+C) LR rotation
+D) RL rotation
+E) No rotation is required *
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: A min heap contains 127 elements. How many key comparisons are required to delete the minimum element, assuming the last element is moved to the root and sifted down?
+A) 5
+B) 6
+C) 7 *
+D) 8
+E) 9
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: Given a binary search tree containing 40, 20, 60, 30, 50 and 70, which traversal visits the keys in ascending order?
+A) Preorder traversal
+B) Postorder traversal
+C) Inorder traversal *
+D) Level-order traversal
+E) Reverse level-order traversal
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: Which algorithm can find a path more efficiently than Dijkstra's algorithm when a suitable consistent heuristic function is available?
+A) Bellman–Ford algorithm
+B) Floyd–Warshall algorithm
+C) A* search algorithm *
+D) Kruskal's algorithm
+E) Prim's algorithm
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: A control-flow graph has 18 edges and 14 nodes. Assuming one connected component, what is its cyclomatic complexity?
+A) 4
+B) 5
+C) 6 *
+D) 7
+E) 8
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)

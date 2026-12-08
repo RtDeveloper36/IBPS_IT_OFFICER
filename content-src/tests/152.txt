@@ -1,0 +1,230 @@
+TITLE: Professional Knowledge – Data Communication & Networking – Test 3
+SUBJECT: pro-knowledge
+
+Q: A web server hosting a online banking portal becomes completely unresponsive to
+legitimate customer connection requests. Network traffic monitoring reveals millions of
+incoming TCP SYN packets originating from thousands of distinct botnet IP addresses
+globally, overwhelming the server's TCP connection state memory pool.
+Which specific attack type is being executed?
+A) Distributed Denial of Service (DDoS) SYN Flood *
+B) Session Hijacking
+C) SQL Injection (SQLi) exfiltration
+D) Cross-Site Scripting (XSS)
+E) Man-in-the-Middle eavesdropping
+EXP: [Unverified: answer worked out by Claude, not given in the source] Botnet SYN packets exhausting connection state = DDoS SYN flood.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Which system can detect malicious network activity and actively block or
+prevent it?
+A) IDS
+B) IPS *
+C) DNS
+D) DHCP
+E) Proxy cache
+EXP: [Unverified: answer worked out by Claude, not given in the source] An IPS detects and actively blocks malicious traffic; an IDS only alerts.
+Source: IBPS RRB SCALE-2-3 YT - Computer Network (1)
+
+Q: An attack in which an attacker overwhelms a service with a large volume of traffic
+from multiple compromised systems is called:
+A) Phishing
+B) DDoS *
+C) Spoofing
+D) Shoulder surfing
+E) Data compression
+EXP: [Unverified: answer worked out by Claude, not given in the source] Flooding a service from many compromised machines is DDoS.
+Source: IBPS RRB SCALE-2-3 YT - Computer Network (1)
+
+Q: Which system translates a URL/domain name into an IP address before a
+client communicates with the destination server?
+A) DHCP
+B) DNS *
+C) FTP
+D) SMTP
+E) ARP only
+EXP: [Unverified: answer worked out by Claude, not given in the source] DNS translates domain names into IP addresses.
+Source: IBPS RRB SCALE-2-3 YT - Computer Network (1)
+
+Q: How many bits are present in an IPv6 address?
+A) 32
+B) 48
+C) 64
+D) 96
+E) 128 *
+EXP: [Unverified: answer worked out by Claude, not given in the source] IPv6 addresses are 128 bits.
+Source: IBPS RRB SCALE-2-3 YT - Computer Network (1)
+
+Q: Which IPv4 address class was traditionally associated with multicast?
+A) Class A
+B) Class B
+C) Class C
+D) Class D *
+E) Class E
+EXP: [Unverified: answer worked out by Claude, not given in the source] Class D (224–239) is for multicast.
+Source: IBPS RRB SCALE-2-3 YT - Computer Network (1)
+
+Q: In which transmission technique are bits generally sent one after another over a
+single communication channel?
+A) Parallel transmission
+B) Serial transmission *
+C) Broadcast transmission
+D) Duplex transmission
+E) Multiplex transmission
+EXP: [Unverified: answer worked out by Claude, not given in the source] Serial transmission sends bits one after another on one channel.
+Source: IBPS RRB SCALE-2-3 YT - Computer Network (1)
+
+Q: A normal telephone conversation is an example of:
+A) Simplex
+B) Half-duplex
+C) Full-duplex *
+D) Unidirectional
+E) Offline transmission
+EXP: [Unverified: answer worked out by Claude, not given in the source] Both parties can talk at once, so it is full-duplex.
+Source: IBPS RRB SCALE-2-3 YT - Computer Network (1)
+
+Q: Which of the following is classified as an unguided transmission medium in a
+computer network, where data signals propagate through free space without requiring a
+physical cable?
+A) Shielded Twisted Pair (STP) cable
+B) Single-mode optical fiber
+C) Unshielded Twisted Pair (UTP) cable
+D) Radio waves *
+E) Coaxial cable
+EXP: [Unverified: answer worked out by Claude, not given in the source] Radio waves travel through free space (unguided).
+Source: IBPS RRB SCALE-2-3 YT - Computer Network (1)
+
+Q: Which device converts signals between digital and analog forms for certain types
+of Internet connections?
+A) Switch
+B) Router
+C) Modem *
+D) Bridge
+E) Repeater
+EXP: [Unverified: answer worked out by Claude, not given in the source] A modem converts between digital and analog signals.
+Source: IBPS RRB SCALE-2-3 YT - Computer Network (1)
+
+Q: Which device broadcasts incoming data to all connected ports without intelligently
+forwarding based on MAC addresses?
+A) Router
+B) Switch
+C) Hub *
+D) Gateway
+E) Firewall
+EXP: [Unverified: answer worked out by Claude, not given in the source] A hub repeats incoming data to all ports.
+Source: IBPS RRB SCALE-2-3 YT - Computer Network (1)
+
+Q: Which port is commonly associated with HTTPS?
+A) 23
+B) 53
+C) 80
+D) 110
+E) 443 *
+EXP: [Unverified: answer worked out by Claude, not given in the source] HTTPS uses port 443.
+Source: IBPS RRB SCALE-2-3 YT - Computer Network (1)
+
+Q: Which protocol is used to report network errors and diagnostic information?
+A) TCP
+B) ICMP *
+C) FTP
+D) SMTP
+E) POP3
+EXP: [Unverified: answer worked out by Claude, not given in the source] ICMP reports errors and diagnostics.
+Source: IBPS RRB SCALE-2-3 YT - Computer Network (1)
+
+Q: Which protocol is commonly used by network devices to exchange management and
+monitoring information?
+A) SNMP *
+B) SMTP
+C) POP3
+D) FTP
+E) HTTP
+EXP: [Unverified: answer worked out by Claude, not given in the source] SNMP is used for network management and monitoring.
+Source: IBPS RRB SCALE-2-3 YT - Computer Network (1)
+
+Q: Which protocol is commonly associated with downloading email messages from a
+mail server?
+A) POP3 *
+B) HTTP
+C) ARP
+D) SNMP
+E) SSH
+EXP: [Unverified: answer worked out by Claude, not given in the source] POP3 downloads mail from a server.
+Source: IBPS RRB SCALE-2-3 YT - Computer Network (1)
+
+Q: Which OSI layer is primarily responsible for transmitting raw bits over the
+physical communication medium?
+A) Application
+B) Presentation
+C) Network
+D) Physical *
+E) Transport
+EXP: [Unverified: answer worked out by Claude, not given in the source] The Physical layer transmits raw bits.
+Source: IBPS RRB SCALE-2-3 YT - Computer Network (1)
+
+Q: Which protocol is connection-oriented and provides reliable delivery?
+A) UDP
+B) IP
+C) TCP *
+D) ICMP
+E) ARP
+EXP: Source: IBPS RRB SCALE-2-3 YT - Computer Network (1)
+
+Q: Which is the lowest layer of the OSI model?
+A) Data Link
+B) Network
+C) Physical *
+D) Transport
+E) Session
+EXP: [Unverified: answer worked out by Claude, not given in the source] The Physical layer is the lowest OSI layer.
+Source: IBPS RRB SCALE-2-3 YT - Computer Network (1)
+
+Q: An organization is assigned the IPv4 network block 192.168.10.0/24 and needs to
+divide it into subnets, each supporting a minimum of 28 host interfaces.
+Which subnet mask should be applied to maximize the number of valid subnets?
+A) 255.255.255.192
+B) 255.255.255.240
+C) 255.255.255.128
+D) 255.255.255.248
+E) 255.255.255.224 *
+EXP: [Unverified: answer worked out by Claude, not given in the source] 28 hosts need 5 host bits (30 usable), so /27 = 255.255.255.224, giving 8 subnets.
+Source: IBPS RRB SO (IT) - Data Communication & Networking
+
+Q: What are the exact TCP flags set during the classic 3-Way Handshake connection
+establishment process between Client \(C) and Server (S)?
+A) C → S: SYN; S → C: ACK; C → S: FIN
+B) C → S: SYN; S → C: SYN-ACK; C → S: ACK *
+C) C → S: CONNECT; S → C: ACCEPT; C → S: ACK
+D) C → S: SYN; S → C: SYN; C → S: ACK
+E) C → S: ACK; S → C: SYN-ACK; C → S: SYN
+EXP: [Unverified: answer worked out by Claude, not given in the source] The handshake is SYN, SYN-ACK, ACK.
+Source: IBPS RRB SO (IT) - Data Communication & Networking
+
+Q: Which physical guided transmission medium is LEAST susceptible to
+electromagnetic interference (EMI), radio frequency interference, and attenuation over
+long distances?
+A) Shielded Twisted Pair (STP)
+B) Unshielded Twisted Pair (UTP Cat 6)
+C) Coaxial Cable (RG-59)
+D) Optical Fiber Cable *
+E) Twinaxial Cable
+EXP: [Unverified: answer worked out by Claude, not given in the source] Optical fibre carries light, so it is immune to EMI/RFI and has low attenuation.
+Source: IBPS RRB SO (IT) - Data Communication & Networking
+
+Q: What primary limitation inherent to Distance Vector routing protocols like RIP is
+solved by the “split horizon with poison reverse” technique?
+A) Lack of Authentication in packets
+B) Slow convergence due to link speed
+C) Two-node routing loop formation *
+D) High memory consumption on routers
+E) Inability to support CIDR networks
+EXP: [Unverified: answer worked out by Claude, not given in the source] Split horizon with poison reverse prevents two-node routing loops (count-to-infinity between neighbours).
+Source: IBPS RRB SO (IT) - Data Communication & Networking
+
+Q: What is the primary operational distinction between the Logical Link Control (LLC)
+sublayer and the Medium Access Control (MAC) sublayer of the Data Link Layer?
+A) LLC manages physical media access; MAC handles IP routing.
+B) LLC provides an interface to the Network Layer and supports logical link control; MAC manages frame addressing and access to the physical medium. *
+C) LLC generates frame check sequences; MAC performs encryption.
+D) LLC manages physical cable specifications; MAC manages TCP sessions.
+E) LLC operates at Layer 3; MAC operates at Layer 1.
+EXP: [Unverified: answer worked out by Claude, not given in the source] LLC interfaces with the network layer (flow/error control); MAC handles addressing and media access.
+Source: IBPS RRB SO (IT) - Data Communication & Networking

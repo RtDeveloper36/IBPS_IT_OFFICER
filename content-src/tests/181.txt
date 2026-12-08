@@ -1,0 +1,302 @@
+TITLE: Professional Knowledge – Programming (C, C++, Java, Python) – Test 4
+SUBJECT: pro-knowledge
+
+Q: Consider the following Linux shell command:
+mkdir backup && cd backup
+Under which condition will the shell execute the cd backup command?
+A) Always, even if the mkdir backup command fails.
+B) Only if the mkdir backup command completes successfully. *
+C) Only if the mkdir backup command fails.
+D) Only after the computer restarts.
+E) Never, because && is an invalid shell operator.
+EXP: [Unverified: answer worked out by Claude, not given in the source] && runs the second command only if the first succeeds.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 3
+
+Q: ```
+def add_item(x, items=[]):
+    items.append(x)
+    return items
+
+print(add_item(1))
+print(add_item(2))
+print(add_item(3, []))
+```
+What is the output?
+A) [1], [2], [3]
+B) [1], [1, 2], [3] *
+C) [1], [1, 2], [1, 2, 3]
+D) [1, 2, 3] printed three times
+E) A TypeError on the second call
+EXP: [Unverified: answer worked out by Claude, not given in the source] The default list is created once and shared, so calls give [1], [1, 2]; the third call passes a new list: [3].
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 4 (1)
+
+Q: ```
+a = [10, 20, [30, 40]]
+b = a[:]
+b[0] = 99
+b[2][0] = 77
+
+print(a)
+print(b)
+```
+What is the output?
+A) [10, 20, [30, 40]] and [99, 20, [77, 40]]
+B) [99, 20, [77, 40]] and [99, 20, [77, 40]]
+C) [10, 20, [77, 40]] and [99, 20, [77, 40]] *
+D) [10, 20, [77, 40]] and [10, 20, [77, 40]]
+E) A TypeError occurs because nested lists cannot be copied.
+EXP: [Unverified: answer worked out by Claude, not given in the source] a[:] is a shallow copy: b[0] changes only b, but the inner list is shared, so both show 77.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 4 (1)
+
+Q: ```
+int main() {
+    int a[] = {2, 4, 6, 8};
+    int *p = &a[1];
+    int *q = p + 2;
+
+    *p += 3;
+    *q -= 2;
+
+    cout << a[1] << " " << a[3];
+}
+```
+What is printed?
+A) 4 8
+B) 7 6 *
+C) 7 8
+D) 4 6
+E) 5 7
+EXP: [Unverified: answer worked out by Claude, not given in the source] p points to a[1] (4 → 7) and q to a[3] (8 → 6), so it prints "7 6".
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 4 (1)
+
+Q: ```
+s = {1, 2, 2, 3}
+s.add(3)
+s.add(4)
+
+print(len(s))
+print(2 in s, 5 in s)
+```
+What is the output?
+A) 6 followed by True False
+B) 4 followed by True False *
+C) 5 followed by True True
+D) 3 followed by False False
+E) A ValueError because duplicate elements are not allowed.
+EXP: [Unverified: answer worked out by Claude, not given in the source] The set is {1, 2, 3, 4}: length 4, then True False.
+Source: IBPS SO (IT) 2026(MAINS) - YT- MOCK TEST - 4 (1)
+
+Q: Consider the following code:
+try:
+x = 10 / 2
+print("A")
+except ZeroDivisionError:
+print("B")
+finally:
+print("C")
+What will be printed?
+A) A B C
+B) A C *
+C) B C
+D) B only
+E) Program terminates without printing anything
+EXP: [Unverified: answer worked out by Claude, not given in the source] No exception: prints A, then finally prints C.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: A file contains BANKING2026. It is opened using r+ mode, and the following statement
+is executed:
+f.write("IT")
+Assuming the file uses a compatible text encoding, what will the file contain?
+A) ITBANKING2026
+B) BANKING2026IT
+C) ITNKING2026 *
+D) BANKING2026
+E) The file becomes empty.
+EXP: [Unverified: answer worked out by Claude, not given in the source] r+ overwrites from the start: ITNKING2026.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Which Python file-opening mode provides both reading and writing operations in
+binary format without truncating an existing file?
+A) wb
+B) rb
+C) ab
+D) rb+ *
+E) wb+
+EXP: [Unverified: answer worked out by Claude, not given in the source] rb+ reads and writes in binary without truncating.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Consider the following code:
+data = {"A": 10, "B": 20, "A": 30}
+s = {1, 2, 2, 3, 3, 3}
+print(data\["A"\])
+print(len(s))
+What will be the output?
+A) 10 and 6
+B) 30 and 3 *
+C) 10 and 3
+D) 30 and 6
+E) KeyError and 3
+EXP: [Unverified: answer worked out by Claude, not given in the source] A duplicate key keeps the last value (30); the set has 3 elements.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Which statement about malloc() and calloc() in C is correct?
+A) malloc() initializes allocated memory to zero, while calloc() does not.
+B) calloc() allocates memory for multiple elements and initializes all allocated bytes to zero, whereas malloc() does not initialize the allocated memory. *
+C) malloc() and calloc() both return an integer value.
+D) Memory allocated using malloc() cannot be released using free().
+E) calloc() is used only for allocating character arrays.
+EXP: [Unverified: answer worked out by Claude, not given in the source] calloc zero-initialises; malloc doesn't.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Consider the following JavaScript code:
+document.getElementById("btn").addEventListener("click", function() {
+alert("Transaction Submitted"); });
+When will the alert message appear?
+A) Immediately when the HTML page is downloaded
+B) Whenever the mouse moves over the button
+C) When the user clicks the element whose ID is btn *
+D) Only when the browser is closed
+E) Whenever the page is refreshed
+EXP: [Unverified: answer worked out by Claude, not given in the source] The alert fires on click of #btn.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Marathon
+
+Q: Consider the following Python code:
+```
+x = [10, 20, 30]
+y = x
+y.append(40)
+x = x + [50]
+print(y)
+```
+What will be the output?
+A) [10, 20, 30, 40, 50]
+B) [10, 20, 30, 40] *
+C) [10, 20, 30, 50]
+D) [50]
+E) An error occurs because lists cannot be reassigned.
+EXP: [Unverified: answer worked out by Claude, not given in the source] y aliases the original list (with 40); x + [50] creates a new list.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: Consider the following code:
+data = {"a": 1, "b": 2, "a": 3}
+items = {1, 2, 2, 3, 3, 3}
+print(len(data), len(items))
+What will be printed?
+A) 3 6
+B) 2 3 *
+C) 3 3
+D) 2 6
+E) An error occurs because duplicate keys are not allowed in dictionaries.
+EXP: [Unverified: answer worked out by Claude, not given in the source] The dict has 2 keys; the set has 3 items.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: A Python program needs to open an existing text file, read its contents, and ensure the
+file is automatically closed even if an exception occurs during processing. Which
+approach is most appropriate?
+A) open("data.txt", "w") without closing the file
+B) open("data.txt", "a") and read using write()
+C) with open("data.txt", "r") as f: followed by reading from f *
+D) import data.txt and use the module to read the file
+E) open("data.txt", "x") followed by read()
+EXP: [Unverified: answer worked out by Claude, not given in the source] with open(...) closes the file automatically.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 1
+
+Q: A Python program needs to open an existing file in a mode that allows reading and
+writing without truncating its existing contents.
+Which file mode is most appropriate?
+A) w
+B) r
+C) a
+D) r+ *
+E) x
+EXP: [Unverified: answer worked out by Claude, not given in the source] r+ reads and writes without truncating.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Consider the following C code:
+```
+int main() {
+    int x = 25;
+    int *p = &x;
+
+    *p = *p + 15;
+
+    printf("%d %d", x, *p);
+
+    return 0;
+}
+```
+What will be the output?
+A) 25 40
+B) 40 40 *
+C) 40 25
+D) Address of x followed by 40
+E) Compilation Error
+EXP: [Unverified: answer worked out by Claude, not given in the source] *p updates x to 40; both print 40.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Which of the following represents a commonly taught sequence of compiler phases?
+A) Code generation → Lexical analysis → Syntax analysis → Semantic analysis
+B) Lexical analysis → Syntax analysis → Semantic analysis → Intermediate code generation → Code optimization → Target code generation *
+C) Linking → Loading → Lexical analysis → Parsing
+D) Execution → Compilation → Tokenization → Linking
+E) Semantic analysis → Execution → Lexical analysis → Loading
+EXP: [Unverified: answer worked out by Claude, not given in the source] Lexical → Syntax → Semantic → IR → Optimisation → Code generation.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Mini Marathon - 2
+
+Q: Which sequence correctly represents the general management hierarchy from lower to
+higher level?
+A) Strategic → Tactical → Operational
+B) Operational → Tactical → Strategic *
+C) Tactical → Operational → Strategic
+D) Operational → Strategic → Tactical
+E) Tactical → Strategic → Operational
+EXP: [Unverified: answer worked out by Claude, not given in the source] Operational → Tactical → Strategic (lower to higher).
+Source: IBPS SO (IT) 2026(MAINS) - YT- Miscellaneous Topics
+
+Q: Which sequence most appropriately represents a typical digital lending workflow?
+A) Disbursement → KYC → Application → Credit assessment
+B) Application → KYC → Credit assessment → Decision → Disbursement *
+C) Credit assessment → Disbursement → KYC → Application
+D) KYC → Disbursement → Application → Repayment
+E) Application → Repayment → KYC → Credit assessment
+EXP: [Unverified: answer worked out by Claude, not given in the source] Application, KYC, credit assessment, decision, disbursement.
+Source: IBPS SO (IT) 2026(MAINS) - YT- Miscellaneous Topics
+
+Q: Consider the following Python code:
+```
+x = [1, 2, 3]
+y = x
+z = x.copy()
+
+y.append(4)
+z.append(5)
+
+print(x)
+print(y)
+print(z)
+```
+Which of the following is the correct output (print(x), print(y), print(z))?
+A) [1, 2, 3] / [1, 2, 3, 4] / [1, 2, 3, 5]
+B) [1, 2, 3, 4] / [1, 2, 3, 4] / [1, 2, 3, 5] *
+C) [1, 2, 3, 4, 5] / [1, 2, 3, 4, 5] / [1, 2, 3, 4, 5]
+D) [1, 2, 3, 4] / [1, 2, 3] / [1, 2, 3, 5]
+E) [1, 2, 3, 5] / [1, 2, 3, 4] / [1, 2, 3, 5]
+EXP: [Unverified: answer worked out by Claude, not given in the source] y is the same list as x (gets 4); z is a copy (gets 5).
+Source: IBPS SO IT 2026MAINS - YT- Programming
+
+Q: What will be the output of the following C statement?
+printf("%d", 12 % 5 + 12 / 5);
+A) 2
+B) 3
+C) 4 *
+D) 5
+E) 7
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)
+
+Q: Which compiler optimization replaces a constant expression such as 8 \* 5 with 40 at compile time?
+A) Loop unrolling
+B) Constant folding *
+C) Dead-code elimination
+D) Register allocation
+E) Common subexpression elimination
+EXP: Source: IBPS SO IT Mains 2026 – 50 Questions (memory-based)

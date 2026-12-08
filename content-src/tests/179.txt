@@ -1,0 +1,290 @@
+TITLE: Professional Knowledge – Programming (C, C++, Java, Python) – Test 2
+SUBJECT: pro-knowledge
+
+Q: Which RAID level requires a minimum of three disks for implementation?
+A) RAID 0
+B) RAID 1
+C) RAID 5 *
+D) RAID 10
+E) RAID 0+1
+EXP: [Unverified: answer worked out by Claude, not given in the source] RAID 5 (striping with distributed parity) needs at least three disks.
+Source: IBPS RRB SO IT - PYQs
+
+Q: Which of the following operators generally has right-to-left associativity in
+C++?
+A) +
+B) -
+C) ∗
+D) = *
+E) /
+EXP: [Unverified: answer worked out by Claude, not given in the source] Assignment (=) is right-to-left associative.
+Source: IBPS RRB SO IT - PYQs
+
+Q: Which sequence correctly represents the order in which Python searches for an
+unqualified variable name?
+A) Local → Global → Enclosing → Built-in
+B) Local → Enclosing → Global → Built-in *
+C) Enclosing → Local → Global → Built-in
+D) Local → Built-in → Enclosing → Global
+E) Global → Enclosing → Local → Built-in
+EXP: [Unverified: answer worked out by Claude, not given in the source] Python uses the LEGB rule: Local → Enclosing → Global → Built-in.
+Source: IBPS RRB SO IT - PYQs
+
+Q: Consider the following Python Code:
+a = \[1, 2, 3\]
+b = \[1, 2, 3\]
+print(a == b)
+print(a is b)
+What is the Output ?
+A) True True
+B) False False
+C) True False *
+D) False True
+EXP: [Unverified: answer worked out by Claude, not given in the source] == compares values (True); is compares identity, and these are two different list objects (False).
+Source: IBPS RRB SO IT - PYQs
+
+Q: Which file mode is used to open a file for both reading and writing without truncating
+the existing content?
+A) w
+B) r
+C) a
+D) r+ *
+E) w+
+EXP: [Unverified: answer worked out by Claude, not given in the source] r+ opens for reading and writing without truncating.
+Source: IBPS RRB SO IT - PYQs
+
+Q: A Linux administrator wants to display all files, including hidden files, in the current
+directory in a detailed/list format. Which command should be used?
+A) ls -h
+B) ls -a
+C) ls -l
+D) ls -la *
+E) dir -all
+EXP: [Unverified: answer worked out by Claude, not given in the source] ls -la lists all files, including hidden ones, in long format.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which command creates a new directory named reports?
+A) new reports
+B) mkdir reports *
+C) makedir reports
+D) md reports.txt
+E) create reports
+EXP: [Unverified: answer worked out by Claude, not given in the source] mkdir creates a directory.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which command is commonly used to display the contents of a text file directly in
+the terminal?
+A) cat *
+B) show
+C) display
+D) readfile
+E) viewcat
+EXP: [Unverified: answer worked out by Claude, not given in the source] cat prints file contents.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: What is the output?
+print(True + True + False)
+A) True
+B) False
+C) 2 *
+D) 1
+E) TypeError
+EXP: [Unverified: answer worked out by Claude, not given in the source] True + True + False = 1 + 1 + 0 = 2.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: What is the output?
+def test():
+print("Hello")
+x = test()
+print(x)
+A) Hello Hello
+B) None None
+C) Hello None *
+D) None Hello
+E) Error
+EXP: [Unverified: answer worked out by Claude, not given in the source] The call prints Hello; the function returns None, which is then printed.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which command is used to modify existing records in a table?
+A) ALTER
+B) MODIFY
+C) UPDATE *
+D) INSERT
+E) CHANGE
+EXP: [Unverified: answer worked out by Claude, not given in the source] UPDATE modifies existing rows.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Which IPv6 address type is intended for communication with the nearest one among
+multiple possible interfaces?
+A) Unicast
+B) Broadcast
+C) Anycast *
+D) Multicast
+E) Loopback
+EXP: [Unverified: answer worked out by Claude, not given in the source] Anycast delivers to the nearest interface.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: What is the output?
+def fun(x=10):
+return x \* 2
+print(fun())
+print(fun(5))
+A) 10 5
+B) 20 10 *
+C) 20 5
+D) 10 10
+E) Error
+EXP: [Unverified: answer worked out by Claude, not given in the source] fun() → 20; fun(5) → 10.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3
+
+Q: Consider the following C code:
+\#include int main() {
+int arr\[\] = {5, 10, 15, 20};
+int \*p = arr + 2;
+printf("%d", \*p);
+return 0;
+}
+What will be displayed?
+A) 5
+B) 10
+C) 15 *
+D) 20
+E) Address of arr[2]
+EXP: [Unverified: answer worked out by Claude, not given in the source] arr + 2 points to arr[2] = 15.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: A banking application stores customer account numbers in a collection where:
+•duplicate account numbers must automatically be eliminated,
+•membership testing should be efficient,
+•the order of elements is not important.
+Which Python data structure is most appropriate?
+A) List
+B) Tuple
+C) Dictionary
+D) Set *
+E) String
+EXP: [Unverified: answer worked out by Claude, not given in the source] A set removes duplicates and has fast membership tests.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: What is the decimal equivalent of:
+(2F)₁₆
+A) 45
+B) 46
+C) 47 *
+D) 48
+E) 49
+EXP: [Unverified: answer worked out by Claude, not given in the source] 2×16 + 15 = 47.
+Source: IBPS SO IT 2026PRE YT Marathon Top 50 Mock Test 3 1
+
+Q: Under the DPDP Act, which provision deals with the transfer of personal data
+outside India?
+A) Section 5
+B) Section 8
+C) Section 10
+D) Section 16 *
+E) Section 25
+EXP: [Unverified: answer worked out by Claude, not given in the source] Section 16 of the DPDP Act covers transfer outside India.
+Source: IBPS RRB SO (IT) - Miscellaneous Topics
+
+Q: ```
+int main() {
+    int a = 10;
+    int *p = &a;
+    int **q = &p;
+
+    **q = 50;
+
+    printf("%d", a);
+
+    return 0;
+}
+```
+What will be the output?
+A) 10
+B) 50 *
+C) Address of a
+D) Address of p
+E) Compilation error
+EXP: [Unverified: answer worked out by Claude, not given in the source] **q modifies a through p, so it prints 50.
+Source: IBPS RRB SO (IT) - Programming
+
+Q: Which of the following statements about the static and virtual keywords in C++ is
+correct?
+A) A static data member has a separate copy for each object, while a virtual function prevents function overriding in derived classes.
+B) Static members belong to the class rather than individual objects, while virtual functions enable runtime polymorphism through dynamic dispatch. *
+C) Static member functions can directly access non-static data members, while virtual functions are used to allocate memory dynamically.
+D) Static members can only be accessed through objects, while virtual functions prevent inheritance between classes.
+E) Static members are always private, while virtual functions make all members of a class accessible to derived classes.
+EXP: [Unverified: answer worked out by Claude, not given in the source] Static = class-level; virtual = dynamic dispatch.
+Source: IBPS RRB SO (IT) - Programming
+
+Q: ```
+def modify(lst):
+    lst = lst + [4]
+    return lst
+
+def update(lst):
+    lst += [5]
+    return lst
+
+a = [1, 2, 3]
+
+modify(a)
+update(a)
+
+print(a)
+```
+What will the following code print?
+A) [1, 2, 3]
+B) [1, 2, 3, 4, 5]
+C) [1, 2, 3, 5] *
+D) [1, 2, 3, 4]
+E) TypeError
+EXP: [Unverified: answer worked out by Claude, not given in the source] modify rebinds locally (no effect); += mutates a: [1, 2, 3, 5].
+Source: IBPS RRB SO (IT) - Programming
+
+Q: Which file mode opens an existing file for both reading and writing in binary mode
+without truncating its existing content?
+A) wb
+B) rb
+C) r+b *
+D) w+b
+E) xb
+EXP: [Unverified: answer worked out by Claude, not given in the source] r+b reads and writes in binary without truncating.
+Source: IBPS RRB SO (IT) - Programming
+
+Q: ```
+class Test {
+public:
+    Test() {
+        cout << "Constructor ";
+    }
+
+    ~Test() {
+        cout << "Destructor";
+    }
+};
+
+int main() {
+    Test t;
+    cout << "Main ";
+    return 0;
+}
+```
+What will be the output of this C++ program?
+A) Constructor Main Destructor *
+B) Main Constructor Destructor
+C) Constructor Destructor Main
+D) Destructor Constructor Main
+E) Constructor Main
+EXP: [Unverified: answer worked out by Claude, not given in the source] Constructor, then Main, then the destructor at scope exit.
+Source: IBPS RRB SO (IT) - Programming
+
+Q: Which of the following statements about the friend and new keywords in C++ is correct?
+A) A friend function automatically becomes a class member, while new allocates memory statically during compilation.
+B) A friend function can access private and protected members of the class granting friendship, while new dynamically allocates memory for an object. *
+C) A friend function can access private members of every class, while new is used only to release dynamically allocated memory.
+D) Friendship is automatically inherited by derived classes, while new creates objects without allocating memory.
+E) A friend function must be declared only in the private section, while new is used to invoke virtual functions.
+EXP: [Unverified: answer worked out by Claude, not given in the source] friend accesses private members; new allocates dynamically.
+Source: IBPS RRB SO (IT) - Programming

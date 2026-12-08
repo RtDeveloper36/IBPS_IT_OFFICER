@@ -7,6 +7,8 @@ export interface Subject {
   short: string
   color: string
   order: number
+  /** Shown only in its own sidebar section (not in Question Bank, Test Series, Search or Home) */
+  section?: boolean
 }
 
 export type VerificationStatus = 'confirmed' | 'corrected' | 'disputed' | 'unverified' | 'no-key'
